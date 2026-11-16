@@ -4,7 +4,9 @@ An agentic AI service connecting European university research with scientific co
 
 ## Project status
 
-Data research, broad source collection and refresh feasibility experiments are complete. A persistent SQLite catalogue and BM25 project search are implemented and smoke-tested. Model-grounded generation, specialist agents and the HTML interface have not been implemented. The interface is the final implementation phase.
+Data research, broad source collection and refresh feasibility experiments are complete. A persistent SQLite catalogue and BM25 project search are implemented and smoke-tested. A 250-project semantic RAG pilot with cached OpenAI embeddings and structured generation is implemented and experimentally evaluated. A revised workflow separates request clarification from source-ID selection and fixes the observed routing/citation failures on the reused development cases. Independent factual-support and generalisation gates are not yet satisfied; specialist agents and the HTML interface remain pending. The interface is the final implementation phase.
+
+An isolated query-adapter training experiment is complete: one of 40 project-disjoint synthetic test queries improved, while BM25 already achieved the same top-one score. The adapter remains disabled; see the experiment report for limitations.
 
 The retained catalogue contains 5,887 European education-institution records and 82,813 project records with European participation. These categories include similar education bodies and historical projects; they are not counts of verified universities or currently open collaborations. See the coverage and freshness reports for definitions.
 
@@ -27,10 +29,12 @@ runtime/    Local SQLite database; excluded from Git
 - [European data coverage and freshness](docs/data-coverage.md)
 - [Refresh feasibility experiments](docs/refresh-feasibility.md)
 - [Retrieval development evaluation](docs/retrieval-evaluation.md)
+- [Semantic RAG pilot, commands and actual results](docs/rag-pilot.md)
+- [Embedding adapter training experiment](docs/embedding-adaptation.md)
 
 ## Run the existing scripts
 
-Use Python 3 from the repository root. The current scripts use only the standard library; they do not require model credentials.
+Use Python 3 from the repository root. The scripts use only the standard library. Data/BM25 scripts need no model credentials; the new semantic RAG commands require the ignored local `.env` described in [the pilot guide](docs/rag-pilot.md).
 
 ```sh
 python3 scripts/build_coverage_inventory.py
@@ -39,6 +43,7 @@ python3 scripts/build_database.py
 python3 scripts/search_projects.py "algorithmic collusion recommender systems"
 python3 scripts/read_project.py 101306931
 python3 scripts/evaluate_retrieval.py
+python3 scripts/research_workflow.py "I study paediatric tumour segmentation and seek comparable research." --method semantic
 python3 -m unittest discover -s tests -v
 ```
 
@@ -56,6 +61,6 @@ The local project folder includes the collected snapshots. `data/raw/` and `data
 4. Add outreach controls, persistence and operational checks.
 5. Evaluate the backend, then implement the HTML/CSS/JavaScript interface.
 
-Three labelled development cases now cover similarity, a complementary lead and missing-information clarification. The two retrieval queries return the expected candidate first, but one also returns a known domain-mismatched result; clarification and grounded answers remain unimplemented. These are development diagnostics, not a final benchmark.
+Three labelled development cases now cover similarity, a complementary lead and missing-information clarification. The two retrieval queries return the expected candidate first, but one also returns a known domain-mismatched result; The semantic pilot now adds generation and clarification checks, with documented failures that must be resolved before L4. These are development diagnostics, not a final benchmark.
 
 The service investigates market potential. Actual validation requires stakeholder evidence. Email submission always requires explicit approval of the exact reviewed message; initial sending is mocked.
