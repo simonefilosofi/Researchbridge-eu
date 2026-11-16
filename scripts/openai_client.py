@@ -60,10 +60,10 @@ def normalise(vector):
     return [x/norm for x in vector]
 
 
-def embed(texts, model):
+def embed(texts, model, timeout=90):
     if not texts or any(not text.strip() for text in texts):
         raise ValueError('Embedding inputs must be nonempty.')
-    response = request('embeddings',{'model':model,'input':texts,'encoding_format':'float'})
+    response = request('embeddings',{'model':model,'input':texts,'encoding_format':'float'},timeout=timeout)
     rows = sorted(response.get('data',[]),key=lambda r:r['index'])
     if [r['index'] for r in rows] != list(range(len(texts))):
         raise ValueError('Embedding response indices do not match the input batch.')
@@ -73,12 +73,12 @@ def embed(texts, model):
     return vectors,response.get('usage',{}),response.get('model',model)
 
 
-def structured_response(messages, schema, model, max_output_tokens=1800):
+def structured_response(messages, schema, model, max_output_tokens=1800, timeout=90):
     payload={'model':model,'input':messages,'store':False,'max_output_tokens':max_output_tokens,
              'text':{'format':{'type':'json_schema','name':'research_connections','strict':True,'schema':schema}}}
     if model.startswith('gpt-5'):
         payload['reasoning']={'effort':'none'}
-    response=request('responses',payload)
+    response=request('responses',payload,timeout=timeout)
     if response.get('status')!='completed':
         raise RuntimeError('Model response incomplete; no recommendation is published.')
     content=[c for item in response.get('output',[]) for c in item.get('content',[])]

@@ -118,7 +118,7 @@ def index_embeddings(db_path=DEFAULT_DB,cache_path=DEFAULT_CACHE,batch_size=16):
             'dimensions':dimensions,'api_input_tokens':usage_tokens,'seconds':round(time.monotonic()-started,3)}
 
 
-def retrieve(query,method='semantic',db_path=DEFAULT_DB,cache_path=DEFAULT_CACHE,limit=5):
+def retrieve(query,method='semantic',db_path=DEFAULT_DB,cache_path=DEFAULT_CACHE,limit=5,timeout=90):
     if not query.strip() or len(query)>4000 or not 1<=limit<=8:
         raise ValueError('Use a nonempty query of at most 4,000 characters and a limit of 1–8.')
     rows,fingerprint,as_of=passages(db_path)
@@ -143,7 +143,7 @@ def retrieve(query,method='semantic',db_path=DEFAULT_DB,cache_path=DEFAULT_CACHE
                 if cached is None:
                     raise RuntimeError('Pilot embedding cache is incomplete; run rag_pilot.py index first.')
                 vectors.append((row['id'],normalise(json.loads(cached[0]))))
-        q_vectors,usage,_=embed([query],model);q=q_vectors[0]
+        q_vectors,usage,_=embed([query],model,timeout=timeout);q=q_vectors[0]
         if any(len(v)!=len(q) for _,v in vectors):
             raise ValueError('Query/document embedding dimensions differ.')
         ranked=sorted([(i,sum(a*b for a,b in zip(q,v))) for i,v in vectors],key=lambda r:(-r[1],r[0]))

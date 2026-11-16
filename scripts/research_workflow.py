@@ -45,12 +45,12 @@ def usage_total(attempts):
             for key in ('input_tokens','output_tokens','total_tokens')}
 
 
-def assess_request(question,model=None):
+def assess_request(question,model=None,timeout=90):
     if not question.strip() or len(question)>4000:
         raise ValueError('Use a nonempty research request of at most 4,000 characters.')
     model=model or load_environment()['generation_model']
     result,usage,resolved=structured_response([
-        {'role':'system','content':ASSESS_PROMPT},{'role':'user','content':question}],ASSESS_SCHEMA,model,450)
+        {'role':'system','content':ASSESS_PROMPT},{'role':'user','content':question}],ASSESS_SCHEMA,model,450,timeout=timeout)
     if set(result)!=set(ASSESS_SCHEMA['properties']):
         raise ValueError('Invalid request assessment fields.')
     if any(not isinstance(result[k],str) for k in ('scientific_task','wanted_contribution')):
