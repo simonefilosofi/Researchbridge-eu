@@ -1,0 +1,21 @@
+{
+  "frozen_at": "2026-11-16T21:52:26.578345+00:00",
+  "dataset_sha256": "86c026b2002bb207d01d1fde64442f99203cb30aadf529e12e270a6036c19e75",
+  "training_objective": "Squared error between unit query transformed by a linear residual adapter and the normalised mean of the seed project passage vectors, with positive ridge regularisation. Base embedding model and document vectors frozen. No explicit hard-negative training.",
+  "grid": {
+    "ridge": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "strength": [
+      0.25,
+      0.5,
+      1.0
+    ]
+  },
+  "selection": "Validation MRR@10, then recall@5, hit@1; ties prefer smaller strength and larger ridge. Identity baseline evaluated separately. Select best nonzero candidate before evaluating test.",
+  "test": "40 synthetic queries, 20 seed projects, disjoint from training and validation. Only one known-positive project per query; incomplete relevance judgments.",
+  "promotion_gate": "Validation and test MRR@10 must both improve strictly over frozen embeddings, with no reduction in test known-positive recall@5. Exploratory only; never automatically enable in application.",
+  "label_quality": "Model-generated source-recovery queries. Source IDs and leakage checked; no independent expert relevance labels. QUDITS acronym check initially confused the lower-case technical word qudits with the uppercase identifier; case-sensitive validation was adopted before any retrieval scores were computed."
+}
