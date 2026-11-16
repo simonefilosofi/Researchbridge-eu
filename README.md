@@ -26,6 +26,7 @@ runtime/    Local SQLite database; excluded from Git
 - [University project discovery](docs/university-project-discovery.md)
 - [European data coverage and freshness](docs/data-coverage.md)
 - [Refresh feasibility experiments](docs/refresh-feasibility.md)
+- [Retrieval development evaluation](docs/retrieval-evaluation.md)
 
 ## Run the existing scripts
 
@@ -36,6 +37,8 @@ python3 scripts/build_coverage_inventory.py
 python3 scripts/check_refresh_feasibility.py
 python3 scripts/build_database.py
 python3 scripts/search_projects.py "algorithmic collusion recommender systems"
+python3 scripts/read_project.py 101306931
+python3 scripts/evaluate_retrieval.py
 python3 -m unittest discover -s tests -v
 ```
 
@@ -52,5 +55,7 @@ The local project folder includes the collected snapshots. `data/raw/` and `data
 3. Add distinct scientific, industry and verification roles with conditional routing.
 4. Add outreach controls, persistence and operational checks.
 5. Evaluate the backend, then implement the HTML/CSS/JavaScript interface.
+
+Three labelled development cases now cover similarity, a complementary lead and missing-information clarification. The two retrieval queries return the expected candidate first, but one also returns a known domain-mismatched result; clarification and grounded answers remain unimplemented. These are development diagnostics, not a final benchmark.
 
 The service investigates market potential. Actual validation requires stakeholder evidence. Email submission always requires explicit approval of the exact reviewed message; initial sending is mocked.

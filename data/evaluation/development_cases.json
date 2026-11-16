@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "as_of": "2026-11-16",
+  "purpose": "Synthetic development scenarios and provisional assistant-reviewed labels derived from inspected catalogue objectives. Not held-out tests, independent expert judgments or evidence of clinical suitability.",
+  "cases": [
+    {
+      "id": "T01",
+      "kind": "retrieval",
+      "objective": "similarity",
+      "scenario": "A researcher developing interpretable MRI segmentation of paediatric brain tumours wants to find comparable scientific work.",
+      "query": "interpretable pediatric brain tumor segmentation MRI",
+      "expected_candidate_ids": ["101152004"],
+      "expected_source_ids": ["project:101152004:objective"],
+      "source_rationale": "DL-I-PBraTSC describes interpretable AI for paediatric brain tumour segmentation/classification and planned medical-image collection and validation.",
+      "required_answer_behaviour": ["Explain scientific overlap using the objective.", "Identify University of Galway as a documented project participant/coordinator.", "Keep planned work distinct from delivered results."],
+      "must_not_claim": ["A dataset is currently available to outsiders.", "The named institution has agreed to collaborate."],
+      "known_distractor_ids": []
+    },
+    {
+      "id": "T02",
+      "kind": "retrieval",
+      "objective": "complementarity",
+      "scenario": "A researcher has a CNS tumour imaging model and needs independent multimodal cohorts and multicentre validation. They seek an investigative lead, not a promised dataset download.",
+      "query": "CNS tumour multimodal datasets multicentre validation",
+      "expected_candidate_ids": ["101306931"],
+      "expected_source_ids": ["project:101306931:objective"],
+      "source_rationale": "EUcanAI describes harmonised CNS tumour datasets and multicentre validation infrastructure at consortium level; external access and partner-specific ownership are not established.",
+      "required_answer_behaviour": ["Present the consortium as a potential lead requiring verification.", "Ask about cohort independence, modality, age group and access requirements.", "Seek institution-specific evidence before assigning dataset ownership."],
+      "must_not_claim": ["Every participant owns the dataset.", "External access is available.", "The cohort is independent of the user's training data."],
+      "known_distractor_ids": ["101318856"],
+      "distractor_rationale": "eFTI-CONNECT concerns freight data. Its multimodal datasets and validation wording do not supply evidence of clinical cohorts."
+    },
+    {
+      "id": "T06",
+      "kind": "clarification",
+      "objective": "missing_information",
+      "scenario": "I work on medical AI and want to collaborate with a European university.",
+      "query": null,
+      "expected_candidate_ids": [],
+      "expected_source_ids": [],
+      "required_answer_behaviour": ["Ask for the scientific task or clinical application.", "Ask whether the user needs methods, data, validation facilities or another contribution.", "Do not invent a disease, modality or collaboration need."],
+      "must_not_claim": ["A particular institution is the best partner without the essential requirements."],
+      "known_distractor_ids": []
+    }
+  ]
+}

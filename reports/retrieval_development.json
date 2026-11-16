@@ -1,0 +1,1051 @@
+{
+  "created_at": "2026-11-16T20:29:57.411990+00:00",
+  "as_of": "2026-11-16",
+  "case_provenance": "Synthetic development scenarios and provisional assistant-reviewed labels derived from inspected catalogue objectives. Not held-out tests, independent expert judgments or evidence of clinical suitability.",
+  "notice": "Development diagnostics, not an overall task-success score. A candidate hit does not establish precision, useful complementarity or validated access.",
+  "cases": [
+    {
+      "case_id": "T01",
+      "query": "interpretable pediatric brain tumor segmentation MRI",
+      "returned_ids": [
+        "101152004",
+        "101220701",
+        "101089218",
+        "101278581",
+        "101273297"
+      ],
+      "expected_candidate_ranks": {
+        "101152004": 1
+      },
+      "expected_candidate_hit_at_5": true,
+      "expected_source_ids_readable": true,
+      "known_distractors_retrieved": [],
+      "seconds": 0.0283,
+      "review_status": "Candidate hit only; full relevance assessment pending",
+      "retrieved_evidence": [
+        {
+          "project": {
+            "project_id": "101152004",
+            "programme": "horizon_europe",
+            "title": "Deep Learning Based Interpretable Pediatric Brain Tumors Segmentation and Classification",
+            "acronym": "DL-I-PBraTSC",
+            "keywords": "Explainable Artificial Intelligence, Model Interpretability, Brain Tumor Classification, Image Segmentation, Magnetic Resonance Imaging",
+            "start_date": "2024-09-01",
+            "end_date": "2027-02-28",
+            "status": "SIGNED",
+            "updated_at": "2025-11-24 01:44:29",
+            "source_url": "https://cordis.europa.eu/project/id/101152004"
+          },
+          "evidence": [
+            {
+              "id": "project:101152004:objective",
+              "text": "The DL-I-PBraTSC project aims to address the significant impact of pediatric brain tumors (PBTs) as the leading cause of cancer death in children and adolescents. Artificial Intelligence (AI) technologies are increasingly being explored to assist doctors in detecting and diagnosing through clinical decision support systems (CDSS). However, They face the challenges in successfully segmenting PBTs due to the scarcity of available medical image datasets. Additionally, the lack of transparency in black-box AI models has raised concerns among doctors, hindering the adoption of AI in CDSS. To tackle these challenges, the project will develop a state-of-the-art interpretable AI-based framework to classify PBTs including tumor segmentation. DL-I-PBraTSC will identify the location of PBTs, classify of PBT types, and  enable quantitative analysis of sub-region of PBT parameters helping clinicians in diagnosis, treatment planning, monitoring disease progression, and predicting patient outcomes. The project will start with collecting and preparing sufficiently large, balanced PBT medical images from secondment institution with the assistance of medical experts. An online test platform will be implemented for clinicians to use the model, gathering feedback for further validation and improvements. The non-academic placement will provide real-world clinical validation of the model's efficacy. The project findings will be shared in conferences or journals targeting both neuroscience and informatics. DL-I-PBraTSC can help healthcare providers make more informed decisions about diagnosis and treatment planning of PBTs and contribute to early detection and intervention. These can lead to better patient outcomes, improved overall healthcare delivery and public health outcomes, and reduced healthcare costs, aligning with the EU's objectives of providing ensuring the safety and well-being of its citizens and one of the Irish national research priorities areas, Health and Wellbeing.",
+              "source_url": "https://cordis.europa.eu/project/id/101152004",
+              "source_updated_at": "2025-11-24 01:44:29",
+              "type": "funded_project_objective",
+              "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+            }
+          ],
+          "participants": [
+            {
+              "organisation_id": "885462173",
+              "name": "CHILDREN'S HEALTH IRELAND",
+              "country": "IE",
+              "activity_type": "PUB",
+              "role": "associatedPartner",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999978045",
+              "name": "UNIVERSITY OF GALWAY",
+              "country": "IE",
+              "activity_type": "HES",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/03bea9k73"
+            }
+          ],
+          "database_built_at": "2026-11-16T19:39:27.871571+00:00",
+          "source_checked_live": false,
+          "notice": "Project participation does not attribute each capability or dataset to every partner. Researcher identity, current activity, resource access and willingness need separate evidence. ROR matches remain unverified candidates."
+        },
+        {
+          "project": {
+            "project_id": "101220701",
+            "programme": "horizon_europe",
+            "title": "Replacement of microglia and tumor-associated macrophages as a novel cell therapy for pediatric high-grade gliomas",
+            "acronym": "REPLACE-TAM",
+            "keywords": "Central Nervous System, Brain Neoplasms, Immunotherapy, Cell Therapy, Gene Editing, Myeloid Cells, Microglia, Tumor-Associated Macrophages, Hematopoietic Stem Cells, Tumor Microenvironment, Phagocytosis, Neuroimmunomodulation",
+            "start_date": "2026-01-01",
+            "end_date": "2030-12-31",
+            "status": "SIGNED",
+            "updated_at": "2025-11-26 11:10:12",
+            "source_url": "https://cordis.europa.eu/project/id/101220701"
+          },
+          "evidence": [
+            {
+              "id": "project:101220701:objective",
+              "text": "Pediatric high-grade gliomas are aggressive central nervous system (CNS) tumors with poor prognosis and no curative treatment options. Tumor-associated macrophages (TAM) represent one of the most abundant cell types of the tumor microenvironment (TME), and directly contribute to tumor-promoting and immunosuppressive mechanisms. Novel methods of CNS myeloid cell replacement provide a unique opportunity to effectively modify this critical tumor component. This project aims to overcome current treatment limitations through the preclinical development of adoptive cell therapeutic strategies targeting TAM in high-grade gliomas to reprogram the TME immune state:Through the depletion of TAM and microglia, combined with the transplantation of hematopoietic donor cells, the TME will be repopulated with graft-derived myeloid cells. We will investigate the resulting immunological and clinical impact in different models of high-grade glioma. To further increase the effectiveness of this approach, we will perturb dysfunctional immune pathways in donor cells. Transplanted gene-edited cells will permanently disrupt the immunosuppressive state of the TME and empower an enduring anti-cancer response by the host’s adaptive immune system. In an orthogonal approach, we will engineer donor cells that – after myeloid differentiation in the CNS – are able to specifically recognize tumor antigens and actively eliminate cancer cells.Collectively, my group will pioneer a novel treatment modality against brain cancer by replacing the CNS myeloid niche population with hematopoietic cells that can be engineered to withstand mechanisms of tumor resistance and attack malignant targets. The applicability of this approach in different models of pediatric high-grade glioma will emphasize its translational relevance.",
+              "source_url": "https://cordis.europa.eu/project/id/101220701",
+              "source_updated_at": "2025-11-26 11:10:12",
+              "type": "funded_project_objective",
+              "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+            }
+          ],
+          "participants": [
+            {
+              "organisation_id": "999857474",
+              "name": "UNIVERSITAETSKLINIKUM HAMBURG-EPPENDORF",
+              "country": "DE",
+              "activity_type": "HES",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": null
+            }
+          ],
+          "database_built_at": "2026-11-16T19:39:27.871571+00:00",
+          "source_checked_live": false,
+          "notice": "Project participation does not attribute each capability or dataset to every partner. Researcher identity, current activity, resource access and willingness need separate evidence. ROR matches remain unverified candidates."
+        },
+        {
+          "project": {
+            "project_id": "101089218",
+            "programme": "horizon_europe",
+            "title": "Non-invasive staining of tissue microstructure in temporal lobe epilepsy using in- vivo MRI",
+            "acronym": "MRStain",
+            "keywords": "MRI, MR Physics, biophysical models of MR signal, 3D ex vivo histology in the human brain, physical-informed models for artifact correction in MRI, machine learning and cell segmentation, machine learning and MRI",
+            "start_date": "2024-07-01",
+            "end_date": "2029-06-30",
+            "status": "SIGNED",
+            "updated_at": "2023-06-28 15:16:06",
+            "source_url": "https://cordis.europa.eu/project/id/101089218"
+          },
+          "evidence": [
+            {
+              "id": "project:101089218:objective",
+              "text": "Ex-vivo histology is the gold standard to investigate human brain microstructure. However, its invasive nature precludes its use in monitoring disease progression and the investigation of the pathophysiological origin of neurological disorders. MRStain will address this shortcoming by exploiting the sensitivity of the Magnetic Resonance Imaging (MRI) signal to estimate aggregated histological metrics in the human brain non-invasively. Like established histology staining methods (e.g., myelin-basic protein), MRStain will be sensitive to changes in cellular populations, axons, myelin, and iron. This will be achieved by augmenting the MRI measurements with computational biophysical models, which can disentangle tissue metrics at the micron-scale using the macroscopic spatial resolution (14 mm) of MRI. However, the clinical use of these models has not been employed because their validity and generalizability across disease trajectories has yet to be tested against the ex-vivo histological gold standard.This project will address this shortcoming by generating a globally unique multi-modal dataset that combines novel in-vivo and ex-vivo MRI techniques with biophysical models as well as cutting-edge large-scale 3D histology. The project will benefit from a unique translational university hospital environment where large sections of freshly excised brain tissue from drug-resistant temporal lobe epilepsy patients (TLE, 80 sections of about 3 x 2 x cm^3) can be examined, enabling in-vivo MRI-based biophysical tissue parameters to be validated against their histological gold standard. I will develop an MRStain model to identify TLE relevant changes that will achieve a paradigm shift in how epilepsy is treated by identifying target brain areas for surgery that will help to predict seizure-free outcome after surgery. The final validated MRStain models will also pave the way for similar noninvasive investigations of other neuropsychiatric diseases with unprecedented precision.",
+              "source_url": "https://cordis.europa.eu/project/id/101089218",
+              "source_updated_at": "2023-06-28 15:16:06",
+              "type": "funded_project_objective",
+              "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+            }
+          ],
+          "participants": [
+            {
+              "organisation_id": "999857474",
+              "name": "UNIVERSITAETSKLINIKUM HAMBURG-EPPENDORF",
+              "country": "DE",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999845349",
+              "name": "UNIVERSITATSKLINIKUM SCHLESWIG-HOLSTEIN",
+              "country": "DE",
+              "activity_type": "HES",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": null
+            }
+          ],
+          "database_built_at": "2026-11-16T19:39:27.871571+00:00",
+          "source_checked_live": false,
+          "notice": "Project participation does not attribute each capability or dataset to every partner. Researcher identity, current activity, resource access and willingness need separate evidence. ROR matches remain unverified candidates."
+        },
+        {
+          "project": {
+            "project_id": "101278581",
+            "programme": "horizon_europe",
+            "title": "Spatially structured chip-based cognition platform for molecular mapping and therapy induced neurocognitive dysfunction modelling in pediatric medulloblastoma.",
+            "acronym": "SCOPE",
+            "keywords": "Pediatric medulloblastoma, Organoid-on-a-chip, Neurocognition, Spatial biology,  Microfluidics, Tumor microenvironment, Therapy resistance, Multiplex imaging",
+            "start_date": "2026-11-01",
+            "end_date": "2028-10-31",
+            "status": "SIGNED",
+            "updated_at": "2026-09-25 13:05:28",
+            "source_url": "https://cordis.europa.eu/project/id/101278581"
+          },
+          "evidence": [
+            {
+              "id": "project:101278581:objective",
+              "text": "SCOPE (Spatially structured Chip-based cOgnition Platform for molecular mapping and thErapy-induced neurocognitive dysfunction modelling in pediatric medulloblastoma) aims to create a human-relevant organoid-on-a-chip system to study how craniospinal irradiation and chemotherapy disrupt neurodevelopment and cognitive function in childhood Group 3 medulloblastoma. Its central objective is to model brain region-specific vulnerabilities to therapy and identify molecular pathways underlying treatment-induced neurotoxicity.The project will integrate induced Pluripotent Stem Cells-derived cerebellar and 3-dimensional bioprinted spinal organoids with tumor spheroids in microfluidic chips engineered for precise spatial and temporal control. This platform will enable real-time mapping of therapy-induced cellular and molecular alterations across cognitive circuits. Spatial proteomic analysis through advanced multiplex imaging will reveal protein-level signatures of neurodevelopmental disruption, while Artificial Intelligence-driven analysis will model spatiotemporal patterns of injury and predict long-term impact on cognition. The combined approach of organoid biology, chip engineering, and computational modeling will generate a multidimensional understanding of therapy-driven changes.SCOPE is fully aligned with the Marie Skłodowska-Curie Actions (MSCA) work program by tackling the urgent challenge of protecting neurocognitive health in pediatric cancer survivors. It will train the fellow in organoid culture, microfluidics, proteomics, imaging, and AI-based systems biology, providing strong interdisciplinary expertise. Beyond advancing mechanistic insights, SCOPE establishes a developmentally relevant preclinical platform that strengthens EU research capacity, supports translational innovation in pediatric oncology, and contributes to reducing treatment-related disability in children surviving brain cancer.",
+              "source_url": "https://cordis.europa.eu/project/id/101278581",
+              "source_updated_at": "2026-09-25 13:05:28",
+              "type": "funded_project_objective",
+              "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+            }
+          ],
+          "participants": [
+            {
+              "organisation_id": "999809071",
+              "name": "UNIVERSITY OF LIMERICK",
+              "country": "IE",
+              "activity_type": "HES",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/00a0n9e72"
+            }
+          ],
+          "database_built_at": "2026-11-16T19:39:27.871571+00:00",
+          "source_checked_live": false,
+          "notice": "Project participation does not attribute each capability or dataset to every partner. Researcher identity, current activity, resource access and willingness need separate evidence. ROR matches remain unverified candidates."
+        },
+        {
+          "project": {
+            "project_id": "101273297",
+            "programme": "horizon_europe",
+            "title": "TRAIL-armed CAR T cells in combination with ONC206 for diffuse midline gliomas",
+            "acronym": "ONCAR-TRAIL",
+            "keywords": "B7-H3 CAR T cells, immuno-oncology, DIPG, DMG, TRAIL, ONC206, pediatric brain tumors",
+            "start_date": "2026-07-01",
+            "end_date": "2028-06-30",
+            "status": "SIGNED",
+            "updated_at": "2026-06-03 08:27:59",
+            "source_url": "https://cordis.europa.eu/project/id/101273297"
+          },
+          "evidence": [
+            {
+              "id": "project:101273297:objective",
+              "text": "Diffuse midline gliomas (DMG), including diffuse intrinsic pontine glioma (DIPG), are fatal pediatric brain tumors with median survival under 12 months, and current therapy is limited to palliative radiotherapy.Chimeric antigen receptor (CAR) T cells are a promising immunotherapy, but responses in DMG remain incomplete due to blood-brain barrier (BBB) restriction and an immunosuppressive tumor microenvironment (TME). At Seattle Children’s Hospital, I contributed to the development of B7-H3 CAR T cells in the BrainChild-03 trial (NCT04185038), which showed tolerability in children but highlighted the urgent need for combinatorial approaches.ONC206, an imipridone tested in the PNOC-023 trial (NCT04732065), crosses the BBB and primes DMG cells for apoptosis by disrupting mitochondrial respiration and upregulating death receptor 5 (DR5). B7-H3 CAR T cells combined with ONC206 improved efficacy but underscored the need for additional synergistic strategies. TRAIL, the natural ligand of DR5, induces apoptosis and can reprogram macrophages toward an anti-tumor phenotype. However, its poor stability and pharmacokinetics limit systemic delivery.To address these barriers, ONCAR-TRAIL combines local TRAIL delivery with ONC206 and aims to:1.develop and test TRAIL-expressing B7-H3 CAR T cells in patient-derived models and orthotopic xenografts, with an inducible GD2-SynNotch circuit restricting TRAIL expression to GD2⁺ DMG cells;2.assess how ONC206/TRAIL repolarize human macrophages using phenotypic, transcriptomic, and metabolic analyses, with exploratory in vivo studies corroborating macrophage shift and tumor apoptosis.ONCAR-TRAIL combines my CAR T expertise with the resources of the Universities of Zurich and Geneva. Enhancing CAR T cell efficacy and modulating the DMG TME provide a framework for novel translational therapies against DMG through Pediatric Neuro-Oncology Consortium, the Diffuse Midline Glioma-ACT initiative, and the Children’s Brain Tumor Network.",
+              "source_url": "https://cordis.europa.eu/project/id/101273297",
+              "source_updated_at": "2026-06-03 08:27:59",
+              "type": "funded_project_objective",
+              "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+            }
+          ],
+          "participants": [
+            {
+              "organisation_id": "999976396",
+              "name": "UNIVERSITAT ZURICH",
+              "country": "CH",
+              "activity_type": "HES",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/02crff812"
+            },
+            {
+              "organisation_id": "999974650",
+              "name": "UNIVERSITE DE GENEVE",
+              "country": "CH",
+              "activity_type": "HES",
+              "role": "associatedPartner",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/01swzsf04"
+            }
+          ],
+          "database_built_at": "2026-11-16T19:39:27.871571+00:00",
+          "source_checked_live": false,
+          "notice": "Project participation does not attribute each capability or dataset to every partner. Researcher identity, current activity, resource access and willingness need separate evidence. ROR matches remain unverified candidates."
+        }
+      ],
+      "grounded_answer_behaviour": "not_implemented"
+    },
+    {
+      "case_id": "T02",
+      "query": "CNS tumour multimodal datasets multicentre validation",
+      "returned_ids": [
+        "101306931",
+        "101289276",
+        "101318856",
+        "101306266",
+        "101306686"
+      ],
+      "expected_candidate_ranks": {
+        "101306931": 1
+      },
+      "expected_candidate_hit_at_5": true,
+      "expected_source_ids_readable": true,
+      "known_distractors_retrieved": [
+        "101318856"
+      ],
+      "seconds": 0.0158,
+      "review_status": "Known false positive present",
+      "retrieved_evidence": [
+        {
+          "project": {
+            "project_id": "101306931",
+            "programme": "horizon_europe",
+            "title": "European Unified Cancer diagnostics and treatment AI agent",
+            "acronym": "EUcanAI",
+            "keywords": "CNS cancer, agentic Generative AI, Modularly coordinated multimodal data, Clinical decision support, AI orchestration agent, Dynamic pipeline generation, AI-of-things, Intra-operative navigation",
+            "start_date": "2026-09-01",
+            "end_date": "2030-08-31",
+            "status": "SIGNED",
+            "updated_at": "2026-10-12 01:32:00",
+            "source_url": "https://cordis.europa.eu/project/id/101306931"
+          },
+          "evidence": [
+            {
+              "id": "project:101306931:objective",
+              "text": "The EUcanAI project pioneers a new paradigm for clinical management of central nervous system (CNS) cancers by creating a modular, agentic Generative AI ecosystem that unifies diagnosis and treatment into an integrated continuum of care. Current workflows in neuro-oncology are fragmented, slow, and highly dependent on individual expertise, leading to variable outcomes. EUcanAI transforms this landscape by developing interoperable AI agents that interact across three technological domains: (i) multimodal integration through an orchestration agent capable of synthesising clinical, imaging, histopathological and molecular data into transparent tumour board recommendations; (ii) medical data augmentation via generative models that produce synthetic MRI sequences, FFPE-quality histology from frozen sections, and rare diagnostic scenarios for model training and benchmarking; and (iii) knowledge representation and reasoning frameworks aligned with WHO CNS tumour classifications, ensuring transparent provenance, reproducibility, and explainable decision support. The consortium unites 13 leading institutions across 3 EU Member States (Germany, Austria, Denmark), 1 Associated Partner (Korea), and 1 international collaborator (WHO-IARC), ensuring regional diversity, complementary expertise, and global external validation. This partnership enables access to the largest harmonised CNS tumour datasets in Europe (>10,000 cases) and world-class clinical infrastructures for multi-centre validation.Through staged retrospective and prospective studies, EUcanAI will deliver clinically validated, human-in-the-loop AI systems supporting every step of CNS cancer care—from patient history extraction to intraoperative diagnostics and therapeutic planning. By embedding regulatory compliance with the EU AI Act, MDR and GDPR from inception, EUcanAI ensures trustworthy, sovereign and clinically adoptable AI.",
+              "source_url": "https://cordis.europa.eu/project/id/101306931",
+              "source_updated_at": "2026-10-12 01:32:00",
+              "type": "funded_project_objective",
+              "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+            }
+          ],
+          "participants": [
+            {
+              "organisation_id": "999989976",
+              "name": "MEDIZINISCHE UNIVERSITAET WIEN",
+              "country": "AT",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999855437",
+              "name": "MEDIZINISCHE UNIVERSITAT INNSBRUCK",
+              "country": "AT",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/03pt86f80"
+            },
+            {
+              "organisation_id": "999990073",
+              "name": "DEUTSCHES KREBSFORSCHUNGSZENTRUM HEIDELBERG",
+              "country": "DE",
+              "activity_type": "REC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999978724",
+              "name": "JOHANN WOLFGANG GOETHE-UNIVERSITAET FRANKFURT AM MAIN",
+              "country": "DE",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999987648",
+              "name": "RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG",
+              "country": "DE",
+              "activity_type": "HES",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/038t36y30"
+            },
+            {
+              "organisation_id": "998122629",
+              "name": "TECHNISCHE HOCHSCHULE KOLN",
+              "country": "DE",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/014nnvj65"
+            },
+            {
+              "organisation_id": "999858056",
+              "name": "UNIVERSITAET GREIFSWALD",
+              "country": "DE",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/00r1edq15"
+            },
+            {
+              "organisation_id": "999604401",
+              "name": "UNIVERSITAETSKLINIKUM ESSEN",
+              "country": "DE",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999867465",
+              "name": "UNIVERSITATSKLINIKUM BONN",
+              "country": "DE",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999866495",
+              "name": "UNIVERSITATSKLINIKUM ERLANGEN",
+              "country": "DE",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999991043",
+              "name": "KOBENHAVNS UNIVERSITET",
+              "country": "DK",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999520496",
+              "name": "CENTRE INTERNATIONAL DE RECHERCHE SUR LE CANCER",
+              "country": "FR",
+              "activity_type": "REC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            }
+          ],
+          "database_built_at": "2026-11-16T19:39:27.871571+00:00",
+          "source_checked_live": false,
+          "notice": "Project participation does not attribute each capability or dataset to every partner. Researcher identity, current activity, resource access and willingness need separate evidence. ROR matches remain unverified candidates."
+        },
+        {
+          "project": {
+            "project_id": "101289276",
+            "programme": "horizon_europe",
+            "title": "Phase I/II trial of an Oral ER-stress iNducer in relapsed/refractory neuroblastoma and paediatric solid tumours",
+            "acronym": "PHOENIX",
+            "keywords": "paediatric aggressive solid tumours, ibrilatazar, companion diagnostics, ER-stress, autophagy, immunotherapy",
+            "start_date": "2026-06-01",
+            "end_date": "2032-05-31",
+            "status": "SIGNED",
+            "updated_at": "2026-09-18 02:46:23",
+            "source_url": "https://cordis.europa.eu/project/id/101289276"
+          },
+          "evidence": [
+            {
+              "id": "project:101289276:objective",
+              "text": "Childhood cancer is the leading cause of disease-related death in children, with high-risk neuroblastoma and other aggressive paediatric solid tumours representing a critical unmet need. Despite multimodal therapy, over half of children with relapsed or refractory disease do not achieve long-term survival, and those who do often suffer severe, lifelong toxicities. There is an urgent need for safer and more effective therapies.Ibrilatazar (ABTL0812) is a first-in-class, orally administered anticancer agent that induces tumour cell death through endoplasmic reticulum stress and cytotoxic autophagy. Unlike conventional genotoxic chemotherapies, it spares DNA, offering a potentially safer profile highly relevant in children. In adult patients with advanced solid tumours, ibrilatazar has shown an excellent safety record and early efficacy in Phase I/II trials, with long-term stabilisation in heavily pre-treated patients, thereby supporting its evaluation in the paediatric population.Preclinical studies in neuroblastoma models, including MYCN-amplified and chemoresistant cell lines, demonstrate that ibrilatazar reduces tumour growth, downregulates MYCN expression, and enhances standard chemotherapies and differentiating agents. Building on this evidence, PHOENIX will conduct a first-in-child, multicentre Phase I/II clinical trial of ibrilatazar in relapsed/refractory neuroblastoma and other aggressive solid tumours. The trial will test combinations with irinotecan-temozolomide and selected immunotherapies (anti-GD2, anti-VEGF), aligned with our preclinical findings.In parallel, a comprehensive translational programme will integrate pharmacokinetic, pharmacodynamic, genomic, and immunological biomarker studies, aiming to enable patient stratification, early treatment monitoring, and improved trial inclusiveness by addressing social determinants of health. Thus, PHOENIX seeks to deliver a safer, more effective therapeutic alternative for children with high-risk cancers. This action is part of the Cancer Mission cluster of projects on “Diagnosis and Treatment - innovative clinical trials for paediatric cancer.",
+              "source_url": "https://cordis.europa.eu/project/id/101289276",
+              "source_updated_at": "2026-09-18 02:46:23",
+              "type": "funded_project_objective",
+              "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+            }
+          ],
+          "participants": [
+            {
+              "organisation_id": "972528306",
+              "name": "FAKULTNI NEMOCNICE BRNO",
+              "country": "CZ",
+              "activity_type": "REC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999880657",
+              "name": "Masarykova univerzita",
+              "country": "CZ",
+              "activity_type": "HES",
+              "role": "thirdParty",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/02j46qs45"
+            },
+            {
+              "organisation_id": "999654744",
+              "name": "REGION HOVEDSTADEN",
+              "country": "DK",
+              "activity_type": "PUB",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "934112329",
+              "name": "ABILITY PHARMACEUTICALS SA",
+              "country": "ES",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999541642",
+              "name": "FUNDACIO HOSPITAL UNIVERSITARI VALL D'HEBRON - INSTITUT DE RECERCA",
+              "country": "ES",
+              "activity_type": "REC",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "996155760",
+              "name": "FUNDACION PARA LA INVESTIGACION BIOMEDICA DEL HOSPITAL UNIVERSIATRIO LA PAZ",
+              "country": "ES",
+              "activity_type": "OTH",
+              "role": "thirdParty",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "922845003",
+              "name": "FUNDACION PARA LA INVESTIGACION BIOMEDICA HOSPITAL INFANTIL UNIVERSITARIO NINO JESUS",
+              "country": "ES",
+              "activity_type": "REC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "998029218",
+              "name": "FUNDACION PARA LA INVESTIGACION DE MALAGA EN BIOMEDICINA Y SALUD",
+              "country": "ES",
+              "activity_type": "REC",
+              "role": "thirdParty",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "915254753",
+              "name": "Fundación CRIS de Investigación para Vencer el Cáncer",
+              "country": "ES",
+              "activity_type": "OTH",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999986484",
+              "name": "UNIVERSITAT AUTONOMA DE BARCELONA",
+              "country": "ES",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/052g8jq94"
+            },
+            {
+              "organisation_id": "948646712",
+              "name": "ECRIN EUROPEAN CLINICAL RESEARCH INFRASTRUCTURE NETWORK",
+              "country": "FR",
+              "activity_type": "REC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999896759",
+              "name": "INSTITUT CURIE",
+              "country": "FR",
+              "activity_type": "REC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999454924",
+              "name": "INSTITUT GUSTAVE ROUSSY",
+              "country": "FR",
+              "activity_type": "REC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "885462173",
+              "name": "CHILDREN'S HEALTH IRELAND",
+              "country": "IE",
+              "activity_type": "PUB",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "907578852",
+              "name": "ECHALLIANCE COMPANY LIMITED BY GUARANTEE",
+              "country": "IE",
+              "activity_type": "OTH",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "896845026",
+              "name": "SHINE 2EUROPE LDA",
+              "country": "PT",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            }
+          ],
+          "database_built_at": "2026-11-16T19:39:27.871571+00:00",
+          "source_checked_live": false,
+          "notice": "Project participation does not attribute each capability or dataset to every partner. Researcher identity, current activity, resource access and willingness need separate evidence. ROR matches remain unverified candidates."
+        },
+        {
+          "project": {
+            "project_id": "101318856",
+            "programme": "horizon_europe",
+            "title": "FREIGHT TRANSPORT INFORMATION FOR COLLABORATIVE NETWORK - ACCELERATING INTEROPERABLE B2B AND B2A DIGITAL FREIGHT DATA EXCHANGE BEYOND EFTI COMPLIANCE",
+            "acronym": "eFTI-CONNECT",
+            "keywords": "digital freight transport; multimodal logistics; interoperability; cross-border data exchange; eCMR; AI OCR; customs data validation; Sustainability API; GHG/CO2 reporting; CSRD; emergency response",
+            "start_date": "2026-10-01",
+            "end_date": "2029-09-30",
+            "status": "SIGNED",
+            "updated_at": "2026-10-23 09:33:39",
+            "source_url": "https://cordis.europa.eu/project/id/101318856"
+          },
+          "evidence": [
+            {
+              "id": "project:101318856:objective",
+              "text": "eFTI-CONNECT project is designed to accelerate the digitalisation, interoperability, and sustainability of European freight transport. Building on the EU’s eFTI Regulation (2020/1056), the project develops and demonstrates advanced digital tools, shared data services, and cross border pilots that expand eFTI’s value beyond compliance toward efficient, low emission, SME friendly logistics. The project’s core ambition is to create an eFTI CONNECT Service Hub that contains multiple solutions enabling seamless B2B and B2A information exchange across multimodal supply chains. These solutions include AI based document digitalisation, customs data validation, CO2 and external cost calculators, sustainability as a service functions, no code data mapping tools, federated data sharing mechanisms, and harmonised multimodal datasets aligned with the eFTI Common Data Set and UN/CEFACT data models.Three large scale pilots—Baltic, Adriatic, and Iberian—validate the solutions under real operational conditions. They demonstrate:• cross border multimodal eFTI data exchange for RoRo traffic and emergency response;• federated B2B and B2A sustainability reporting for CSRD compliance;• interoperable use of eCMR, eFTI, port community systems, GHG calculators, AI assistants, and digital twins along a major TEN T corridor.Regulatory harmonisation, data governance, cybersecurity and stakeholder acceptance play important role in project activities and solution development. The project produces policy roadmaps and best practices to support EU wide uptake. Impact assessments of developments quantify efficiency, emission reduction and administrative burden improvements, with strong scalability potential to the EU’s 1.4 million logistics SMEs.eFTI CONNECT ultimately delivers a replicable framework for trusted, multimodal, interoperable and sustainability aligned digital freight data exchange, strengthening Europe’s transition toward greener, smarter and more resilient logistics.",
+              "source_url": "https://cordis.europa.eu/project/id/101318856",
+              "source_updated_at": "2026-10-23 09:33:39",
+              "type": "funded_project_objective",
+              "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+            }
+          ],
+          "participants": [
+            {
+              "organisation_id": "895496920",
+              "name": "PIONIRA",
+              "country": "BE",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "998936750",
+              "name": "STEINBEIS INNOVATION GGMBH",
+              "country": "DE",
+              "activity_type": "REC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999974844",
+              "name": "UNIVERSIDAD POLITECNICA DE MADRID",
+              "country": "ES",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/03n6nwv02"
+            },
+            {
+              "organisation_id": "898447757",
+              "name": "AWAKE.AI OY",
+              "country": "FI",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "888789952",
+              "name": "FINTRAFFIC MERILIIKENTEENOHJAUS OY",
+              "country": "FI",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "910597977",
+              "name": "STEVECO OY",
+              "country": "FI",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "932760440",
+              "name": "TEKNOLOGIAN TUTKIMUSKESKUS VTT OY",
+              "country": "FI",
+              "activity_type": "REC",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "998802502",
+              "name": "ETHNIKO KENTRO EREVNAS KAI TECHNOLOGIKIS ANAPTYXIS",
+              "country": "GR",
+              "activity_type": "REC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "885436274",
+              "name": "FRONTIER KENTRO KAINOTOMIAS AMKE",
+              "country": "GR",
+              "activity_type": "REC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "899802168",
+              "name": "CTLUP SRL",
+              "country": "IT",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "918214417",
+              "name": "BENDRASIS PAGALBOS CENTRAS",
+              "country": "LT",
+              "activity_type": "PUB",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "877602748",
+              "name": "Bunasta",
+              "country": "LT",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "885302123",
+              "name": "CARGO SIGN, UAB",
+              "country": "LT",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "879091892",
+              "name": "MC BALTICS UAB",
+              "country": "LT",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "885458875",
+              "name": "TRANSPORTO INOVACIJU ASOCIACIJA",
+              "country": "LT",
+              "activity_type": "OTH",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "885323754",
+              "name": "TREVIO UAB",
+              "country": "LT",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "867595743",
+              "name": "UAB HRX",
+              "country": "LT",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "917745519",
+              "name": "APS ADMINISTRACAO DOS PORTOS DE SINES E DO ALGARVE SA",
+              "country": "PT",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "966290430",
+              "name": "INSTITUTO DA MOBILIDADE E DOS TRANSPORTES, I P",
+              "country": "PT",
+              "activity_type": "PUB",
+              "role": "associatedPartner",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "998850517",
+              "name": "LABORATORIO NACIONAL DE ENGENHARIA CIVIL",
+              "country": "PT",
+              "activity_type": "REC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "907631426",
+              "name": "MARLOCONSULT  LDA",
+              "country": "PT",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "951646631",
+              "name": "POSTA SLOVENIJE DOO",
+              "country": "SI",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "904901846",
+              "name": "SOLVESALL INTELIGENTNE RESTIVE DOO",
+              "country": "SI",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "870462190",
+              "name": "Trinet Informatika, d.o.o., Ljubljana",
+              "country": "SI",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999903646",
+              "name": "UNIVERZA V MARIBORU",
+              "country": "SI",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/01d5jce07"
+            }
+          ],
+          "database_built_at": "2026-11-16T19:39:27.871571+00:00",
+          "source_checked_live": false,
+          "notice": "Project participation does not attribute each capability or dataset to every partner. Researcher identity, current activity, resource access and willingness need separate evidence. ROR matches remain unverified candidates."
+        },
+        {
+          "project": {
+            "project_id": "101306266",
+            "programme": "horizon_europe",
+            "title": "Interpretable Multimodal Predictive Agents and Digital Twins for Ovarian Cancer",
+            "acronym": "IMPACT-OC",
+            "keywords": "ovarian cancer; GenAI agents; digital twin; radiology; pathology; genomics; ultrasound; HRD/BRCA; federated learning; synthetic data; calibration; HL7 FHIR/OMOP/DICOM; shadow-mode validation; MDR",
+            "start_date": "2026-10-01",
+            "end_date": "2030-09-30",
+            "status": "SIGNED",
+            "updated_at": "2026-10-12 22:54:06",
+            "source_url": "https://cordis.europa.eu/project/id/101306266"
+          },
+          "evidence": [
+            {
+              "id": "project:101306266:objective",
+              "text": "IMPACT-OC builds an interpretable, standards-first decision-support stack not only for patients with ovarian cancer but also for indeterminate adnexal lesions and women with unknown hereditary risk for developing ovarian cancer. Calibrated modality-specific agents (imaging, pathology, genomics, clinical text) and a super-agent fuse evidence with guideline logic, site policies and explicit uncertainty to produce auditable recommendations. A longitudinal digital twin forecasts trajectories and short what-if scenarios. Outputs surface via a clinician dashboard and report agent. Privacy-preserving scale-up is central: data stay on site; federated learning exchanges encrypted updates; safety-gated synthetic datasets support benchmarking and stress tests. All assets interoperate through DICOM/DICOMweb for imaging and HL7 FHIR/OMOP for structured data, with DCAT-AP metadata, provenance and model cards. Multilingual NLP and adapted foundation models are packaged as lightweight services. Validation is strictly non-interventional (TRL-4), using retrospective and time-shifted feeds for internal–external testing, calibration, uncertainty quality and fairness audits across centres, scanners, languages and subgroups—without influencing care. Three pilots anchor evaluation: expertise-aware triage between primary surgery and neoadjuvant chemotherapy in advanced HGSOC; ultrasound-based preselection for HRD/BRCA testing; and calibrated multimodal risk for adnexal-mass management. Data access from four European centres enables a three-period plan: foundations (ethics, harmonisation, baseline agents), integration (digital twin v1, dashboards, shadow-mode replay) and final validation (explainability, robustness, fairness). Outputs—open interfaces, interoperability profiles and CE-readiness materials—support adoption by hospitals and SMEs, aligned with the EU AI Act, Medical Device Regulation, EUCAIM and EHDS.",
+              "source_url": "https://cordis.europa.eu/project/id/101306266",
+              "source_updated_at": "2026-10-12 22:54:06",
+              "type": "funded_project_objective",
+              "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+            }
+          ],
+          "participants": [
+            {
+              "organisation_id": "912885237",
+              "name": "DANUBE PRIVATE UNIVERSITY GMBH",
+              "country": "AT",
+              "activity_type": "HES",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "887804141",
+              "name": "Duervation GmbH",
+              "country": "AT",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "996700415",
+              "name": "ECOPLUS.NIEDEROSTERREICHS WIRTSCHAFTSAGENTUR GMBH",
+              "country": "AT",
+              "activity_type": "OTH",
+              "role": "associatedPartner",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "990797674",
+              "name": "KARLSRUHER INSTITUT FUER TECHNOLOGIE",
+              "country": "DE",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "910561893",
+              "name": "NEC LABORATORIES EUROPE GMBH",
+              "country": "DE",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999987648",
+              "name": "RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG",
+              "country": "DE",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/038t36y30"
+            },
+            {
+              "organisation_id": "949811585",
+              "name": "INSTITUT REGIONAL DU CANCER DE MONTPELLIER",
+              "country": "FR",
+              "activity_type": "REC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999977172",
+              "name": "THE CHANCELLOR MASTERS AND SCHOLARS OF THE UNIVERSITY OF CAMBRIDGE",
+              "country": "GB",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/013meh722"
+            },
+            {
+              "organisation_id": "918081430",
+              "name": "FONDAZIONE POLICLINICO UNIVERSITARIO AGOSTINO GEMELLI IRCCS",
+              "country": "IT",
+              "activity_type": "REC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999879881",
+              "name": "POLITECNICO DI MILANO",
+              "country": "IT",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/01nffqt88"
+            }
+          ],
+          "database_built_at": "2026-11-16T19:39:27.871571+00:00",
+          "source_checked_live": false,
+          "notice": "Project participation does not attribute each capability or dataset to every partner. Researcher identity, current activity, resource access and willingness need separate evidence. ROR matches remain unverified candidates."
+        },
+        {
+          "project": {
+            "project_id": "101306686",
+            "programme": "horizon_europe",
+            "title": "PROstate cancer Multimodal Explainable Transferable Holistic Expert for Universal Stratification",
+            "acronym": "PROMETHEUS",
+            "keywords": "Prostate cancer, Imaging, AI super-agent, Multimodal data integration, Synthetic data, Explainable decision support, Predictive diagnosis and treatment selection",
+            "start_date": "2026-10-01",
+            "end_date": "2030-09-30",
+            "status": "SIGNED",
+            "updated_at": "2026-07-09 11:20:28",
+            "source_url": "https://cordis.europa.eu/project/id/101306686"
+          },
+          "evidence": [
+            {
+              "id": "project:101306686:objective",
+              "text": "PROMETHEUS addresses a major deficiency in prostate cancer management. Although localised disease achieves >95% 5-year survival, metastatic prostate cancer has a 5-year survival rate of 37%. Randomised trials show that PSA-based screening reduces mortality by 20-44%, yet uncoordinated screening yields up to 60% negative biopsies and ~30% indolent tumours, exposing men to avoidable procedures and contributing to annual prostate cancer-related costs of €5.8 billion in Europe. Current risk calculators reduce high-dimensional imaging to scores, obscuring tumour heterogeneity and leaving clinicians to interpret imaging, pathology and clinical records without an integrative decision-making framework.PROMETHEUS proposes a transformative shift from static scoring to dynamic, patient-specific disease-trajectory modelling. Its multimodal, multi-agent architecture integrates electronic health records, full-sequence MRI, PET/CT staging and long-term oncological outcomes. Specialised agents for detection, classification, data augmentation and decision reasoning learn joint cross-modal representations and are orchestrated as an AI super-agent for diagnosis and therapy decision support. A conversational clinical interface provides uncertainty-aware predictions and knowledge-based, explainable outputs under transparent clinician oversight. To improve privacy-preserving data sharing, PROMETHEUS develops a validated synthetic-data framework to generate realistic prostate MRI. By improving the prediction of aggressive prostate cancer and long-term outcomes through multimodal data integration, PROMETHEUS aims to reduce overdiagnosis and to personalise therapy decisions. Six European institutions (DKFZ, Erasmus MC, Heidelberg University Hospital, Karolinska Institutet, Radboud UMC and Umeå University) contribute cohorts exceeding 20,000 patients as well as deep expertise in prostate cancer, imaging and AI, enabling robust development, multi-site validation and clinical translation.",
+              "source_url": "https://cordis.europa.eu/project/id/101306686",
+              "source_updated_at": "2026-07-09 11:20:28",
+              "type": "funded_project_objective",
+              "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+            }
+          ],
+          "participants": [
+            {
+              "organisation_id": "999990073",
+              "name": "DEUTSCHES KREBSFORSCHUNGSZENTRUM HEIDELBERG",
+              "country": "DE",
+              "activity_type": "REC",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "893979743",
+              "name": "PNO INNOVATION GMBH",
+              "country": "DE",
+              "activity_type": "PRC",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999987648",
+              "name": "RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG",
+              "country": "DE",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/038t36y30"
+            },
+            {
+              "organisation_id": "999988424",
+              "name": "ERASMUS UNIVERSITAIR MEDISCH CENTRUM ROTTERDAM",
+              "country": "NL",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "892057785",
+              "name": "STICHTING RADBOUD UNIVERSITAIR MEDISCH CENTRUM",
+              "country": "NL",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999978530",
+              "name": "KAROLINSKA INSTITUTET",
+              "country": "SE",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/056d84691"
+            },
+            {
+              "organisation_id": "999881821",
+              "name": "UMEA UNIVERSITET",
+              "country": "SE",
+              "activity_type": "HES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/05kb8h459"
+            }
+          ],
+          "database_built_at": "2026-11-16T19:39:27.871571+00:00",
+          "source_checked_live": false,
+          "notice": "Project participation does not attribute each capability or dataset to every partner. Researcher identity, current activity, resource access and willingness need separate evidence. ROR matches remain unverified candidates."
+        }
+      ],
+      "grounded_answer_behaviour": "not_implemented"
+    },
+    {
+      "case_id": "T06",
+      "status": "not_implemented",
+      "reason": "A lexical search function does not decide when to clarify. Requires the future grounded agent."
+    }
+  ]
+}
