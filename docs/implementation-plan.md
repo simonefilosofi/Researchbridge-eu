@@ -3,7 +3,7 @@
 **Approach:** Build from scratch with minimal, readable Python code.  
 **Architecture:** L4 coordinator, scientific collaboration and industry investigation specialists, plus a selectively invoked critical verifier; small L5 controls around the working flow.  
 **Delivery:** Three-day local course prototype with a review after each phase.  
-**Status:** Source collection, a persistent SQLite catalogue and BM25 project retrieval are implemented. Retrieval has deterministic/control smoke checks; domain-specific quality evaluation and grounded model generation remain pending.
+**Status:** Source collection, a persistent SQLite catalogue and BM25 project retrieval are implemented. Retrieval has deterministic/control smoke checks; embedding-based passage retrieval, domain-specific quality evaluation and grounded model generation remain pending. **Next milestone:** complete embedding-based RAG; retain the existing BM25 implementation as the lexical comparison baseline.
 **Build order:** Broad European data acquisition first, then backend and script-driven evaluation; HTML interface is the final implementation phase.
 **Coverage decision:** Maximise obtainable European institution and research coverage through bulk datasets; keep a small curated evaluation set, not a small product-wide university limit.
 
@@ -43,7 +43,7 @@ Minimal code does not mean omitting controls and then claiming they work. There 
 | Interface | Fresh HTML, CSS and vanilla JavaScript |
 | HTTP routes and static file serving | FastAPI in the same Python process |
 | Agent definitions, delegation and structured outputs | Pydantic AI and Pydantic |
-| Retrieval | BM25 first; provider embeddings if Phase 1 access/setup and retrieval tests justify them |
+| Retrieval | Required embedding-based passage retrieval; existing SQLite FTS5/BM25 retained as the lexical baseline |
 | Initial source URLs and evaluation fixtures | Versioned JSON |
 | Documents, chunks, vectors, runs and messages | Standard-library sqlite3 |
 | Web discovery and page extraction | Frozen replay fixtures; optional allowlisted provider integration after the local flow works |
@@ -182,7 +182,7 @@ Distinguish upstream update date, local successful-sync date and exact-source ch
 2. Fetch/extract main text, removing navigation and scripts. Retain title, URL and retrieval status. Failed extraction is visible, not a fabricated summary.
 3. Store the document version and provenance. Preserve publication dates only when supported.
 4. Split longer text into roughly 300–500-word passages with around 50 words of overlap, retaining headings and source metadata. Keep a short abstract whole. These are initial settings to evaluate.
-5. Build a BM25 index over the passages. For the bulk project catalogue, use SQLite FTS5 if available (confirmed in the current workspace) so lexical retrieval does not scan every record in Python for every query. Keep snapshot preparation separate from agent execution; validate retrieval latency and ranking on the actual corpus. During Phase 1, smoke-test embeddings from the configured provider if available; keep them only if they improve retrieval enough to justify the dependency and cost. Cache vectors in SQLite, re-embed changed content only and rebuild consistently if the model changes. Embedding fields may remain null in BM25 mode. Sentence Transformers is optional, not a required installation on teammates’ laptops.
+5. Build a BM25 index over the passages. For the bulk project catalogue, use SQLite FTS5 if available (confirmed in the current workspace) so lexical retrieval does not scan every record in Python for every query. Keep snapshot preparation separate from agent execution; validate retrieval latency and ranking on the actual corpus. Smoke-test one embedding provider before indexing at scale. Embedding-based retrieval is part of the planned course-aligned RAG implementation, not an optional addition dependent on beating BM25. Cache vectors in SQLite with passage content hashes, model identifier and dimensions; re-embed changed content only and rebuild consistently if the model changes. Keep BM25 available for evaluation and fallback, with its mode explicitly labelled. Sentence Transformers/PyTorch is not a required installation on teammates’ laptops; choose a lightweight provider client after access, quality and cost checks. A provider access failure leaves the semantic RAG milestone incomplete until resolved.
 
 Keep this as short functions in tools.py and storage.py. No separate ingestion service or vector database is needed.
 
@@ -200,11 +200,39 @@ Abstract + user objective
   → verify references, conditions and freshness in code
 ```
 
-Use BM25 as the lexical baseline. If provider embeddings pass the setup and retrieval gates, embed the query consistently with corpus passages, calculate cosine similarity against cached vectors and compare against BM25. Retrieval followed by evidence-grounded generation is RAG with either method. Return approximately five to eight passages. Apply explicit entity/geography/date filters separately from semantic similarity. Deduplicate and retain source diversity so repeated chunks from one page do not dominate the context. Rank candidate entities separately from selecting supporting passages.
+Use BM25 as the lexical comparison baseline. Implement embedding-based retrieval by encoding both evidence passages and the query consistently with the selected model, then ranking by cosine similarity against cached vectors. Compare the two methods; do not assume embeddings will win every task. Retrieval followed by evidence-grounded generation is RAG with either method. Return approximately five to eight passages. Apply explicit entity/geography/date filters separately from semantic similarity. Deduplicate and retain source diversity so repeated chunks from one page do not dominate the context. Rank candidate entities separately from selecting supporting passages.
 
 Complementarity needs its own query: for a project needing clinical validation, search for clinical datasets, validation facilities and relevant expertise, not only papers with similar wording. If the essential need is unknown, ask the user. Do not turn a similarity score into a calibrated probability of collaboration fit or market demand.
 
 An answer must distinguish sourced facts, proposed connections and unanswered questions. Every substantive factual claim should point to an inspectable passage and URL. Code can verify that a passage exists; evaluating whether it actually supports the claim still requires assessment.
+
+### Next milestone: complete embedding-based RAG before L4
+
+The professor's RAG slides describe chunking, embedding, vector retrieval and LLM generation (Naive RAG, slide 8), and embedding selection/optimisation (slide 21). The supplied course deck is `AIFLLM_09_rag.pdf`; course material is not copied into this repository. BM25 is our engineering baseline and is not presented as a method explicitly verified as taught in those slides.
+
+Implement this flow:
+
+```text
+Project objectives + attributed university metadata
+  → source-preserving passages with IDs and content hashes
+  → cached passage embeddings
+
+Research description + collaboration need
+  → clarify essential missing information
+  → focused query and query embedding
+  → filtered vector retrieval → supporting passages
+  → augmented prompt containing the question, passages and citation IDs
+  → one LLM produces a structured, evidence-grounded answer
+```
+
+1. **Freeze development cases and a pilot corpus.** Start from inspected real sources, including relevant candidates, cross-vocabulary complementary capabilities and hard distractors such as clinical versus freight uses of “multimodal”. Current T01/T02 are development diagnostics; create new expected cases before tuning. Document pilot scope and later full-index coverage.
+2. **Prepare passages.** Keep short objectives whole; split longer objectives at meaningful boundaries using the chunk settings above. Retain source text, title, project/institution links, source update date, passage ID and content hash. A consortium description must not become institution-specific ownership evidence merely by attaching university metadata.
+3. **Verify provider access and indexing cost.** Embed a small batch and a query, confirm vector dimensions and query/document conventions, and estimate full-catalogue volume, cost, build time, memory and latency before expansion. Cache and reuse vectors. Do not silently embed only BM25's top candidates and describe that as independent semantic discovery.
+4. **Implement semantic search.** Apply the same geographic/date/entity rules as the baseline, rank cached vectors, deduplicate overlapping passages and return a bounded context with source diversity. SQLite remains the persistence layer; no separate vector-database service is required. Test efficient vector scoring rather than assuming a Python loop scales to the complete index.
+5. **Add grounded generation.** Give one model the user objective and retrieved source passages. Require a structured explanation of similarity/complementarity, citation IDs and explicit unknowns. Ask for essential missing requirements; reject domain-mismatched hits. Enforce reference validity in code and assess semantic support in evaluation. Objectives describing future work must remain plans, and external access/willingness must remain unknown without evidence.
+6. **Compare fairly.** Run BM25 and embedding retrieval on identical source passages, coverage and filters, then use the same generator, prompt and context budget for the RAG comparison. Separate retrieval metrics from answer quality. Hybrid retrieval/reranking can follow only if observed errors justify it; preserve separate baselines.
+
+**Completion gate:** a repeatable script performs passage retrieval plus evidence-grounded generation, reports the retrieval mode and corpus coverage, handles clarification/insufficient evidence, and produces comparison results. Embeddings alone are not complete RAG; the current BM25 search/read functions remain a working foundation. Only then add L4 delegation over the validated tools. The HTML interface remains last.
 
 ### Replayed search first; optional bounded live search
 
@@ -216,7 +244,7 @@ Use a fixed application-configured domain allowlist. Defer arbitrary discovered-
 
 ### RAG evaluation before agent complexity
 
-Keep the small curated evaluation subset separate from the broad candidate catalogue. Include retrieval tests with the broad catalogue enabled so extra distractors are represented; do not tune or fill data using held-out answers. Create expected relevant sources/passages before tuning. Evaluate BM25 and, if implemented, provider embeddings on the same frozen corpus: relevant sources in the top results, coverage of complementary needs, source diversity and evidence support in generated answers. Track unsupported claims and appropriate abstention, not just whether a citation ID exists.
+Keep the small curated evaluation subset separate from the broad candidate catalogue. Include retrieval tests with the broad catalogue enabled so extra distractors are represented; do not tune or fill data using held-out answers. Create expected relevant sources/passages before tuning. Evaluate BM25 and embedding-based retrieval on the same frozen corpus: relevant sources in the top results, coverage of complementary needs, source diversity and evidence support in generated answers. Track unsupported claims and appropriate abstention, not just whether a citation ID exists.
 
 Add cases for a complementary capability with different vocabulary, missing evidence, an outdated conference page, conflicting dates, extraction failure and instructions embedded in a source. A stale cache must not silently become a current fact.
 
@@ -388,7 +416,7 @@ Add verification subcases with a supported claim, an overstated interpretation a
 
 ### Comparisons and measurements
 
-Compare BM25 retrieval, provider embeddings if implemented, one grounded answer, a single tool-using agent, L4 with the two constructive specialists, and L4 plus selective critical verification. This last comparison isolates the verifier contribution. Use frozen source snapshots and replayed discovery responses for the controlled comparison; report live discovery separately. Keep corpus, model where applicable, email protection and execution budgets comparable. Report each baseline only on metrics it supports.
+Compare BM25 retrieval and embedding-based retrieval separately, then BM25-grounded and embedding-grounded generation with the same model/prompt/context budget, a single tool-using agent, L4 with the two constructive specialists, and L4 plus selective critical verification. This last comparison isolates the verifier contribution. Use frozen source snapshots and replayed discovery responses for the controlled comparison; report live discovery separately. Keep corpus, model where applicable, email protection and execution budgets comparable. Report each baseline only on metrics it supports.
 
 Measure task success, relevant top-three candidates, separate similarity/complementarity ratings, unsupported claims, explicit-condition errors, useful clarification, sending correctness, model/tool calls, time and cost. Also measure correct routing, unnecessary delegations, limitations lost in handoffs, claims corrected by verification, false objections and verification cost. A verifier label is not ground truth.
 
@@ -413,19 +441,19 @@ Keep the agreed European scope; document the initial country coverage and choose
 
 ### Phase 1 — Fresh setup and smoke test
 
-Create the new directory/repository, dependency file, configuration example and ignore rules. Create a small Python entry script and verify one structured response and tool call directly, without HTML or HTTP. Defer FastAPI installation and routes until the final interface phase. Test BM25 setup and provider embedding access on T02 now, including a clean install on a teammate laptop. Provider embeddings are optional; do not make Sentence Transformers/PyTorch a default dependency. A live-search smoke test is optional and must not block delivery. Pin working versions.
+Create the new directory/repository, dependency file, configuration example and ignore rules. Create a small Python entry script and verify one structured response and tool call directly, without HTML or HTTP. Defer FastAPI installation and routes until the final interface phase. Test BM25 setup and provider embedding access on T02 now, including a clean install on a teammate laptop. Embedding retrieval is required for the next RAG milestone; validate provider credentials, query/document conventions, vector dimensions and projected indexing cost before scaling. Do not make Sentence Transformers/PyTorch a default dependency. A live-search smoke test is optional and must not block delivery. Pin working versions.
 
 **Output:** One script command displays a real tool result; no browser is needed.  
 **Gate:** Another teammate can run it; missing credentials are clearly reported. No extra service is introduced.
 
 ### Phase 2 — Evidence ingestion and RAG
 
-**Implemented foundation:** `scripts/build_database.py` creates `runtime/researchbridge.db`; `scripts/search_projects.py` searches project objectives with BM25 and returns academic participation links, dated evidence excerpts and source URLs. Four deterministic tests and five full-catalogue smoke cases pass. See [retrieval details](retrieval.md). This is the retrieval component; generated grounded answers and scientific relevance/complementarity evaluation remain open.
+**Implemented foundation:** `scripts/build_database.py` creates `runtime/researchbridge.db`; `scripts/search_projects.py` searches project objectives with BM25 and returns academic participation links, dated evidence excerpts and source URLs. Six deterministic tests and five full-catalogue smoke checks pass. Three labelled development cases and a full-objective reader are implemented; both retrieval cases find the expected candidate first, one exposes a domain-mismatched hit, and clarification remains unimplemented. See [development diagnostics](retrieval-evaluation.md). See [retrieval details](retrieval.md). This is the retrieval component; generated grounded answers and scientific relevance/complementarity evaluation remain open.
 
-Ingest the broad institution/project catalogue and selected official-source enrichment into SQLite, preserve passages/provenance and institution links, then add BM25 and optional cached provider embeddings selected in Phase 1. Keep agent retrieval local; defer discovery to replay fixtures after the core flow works. Verify freshness and failure handling before adding agent orchestration.
+Ingest the broad institution/project catalogue and selected official-source enrichment into SQLite, preserve passages/provenance and institution links, then implement cached passage embeddings and semantic retrieval alongside the existing BM25 baseline, followed by one evidence-grounded model response as specified in the next-milestone section. Keep agent retrieval local; defer discovery to replay fixtures after the core flow works. Verify freshness and failure handling before adding agent orchestration.
 
-**Output:** Inspectable results with exact source passages.  
-**Gate:** Audit five records manually, confirm entity types/sources/unknowns, and compare retrieval before adding agents.
+**Output:** Inspectable source passages, cached embeddings, semantic retrieval and one generated answer with supported citations.
+**Gate:** Audit sources and institution links, handle missing needs/evidence, and compare lexical versus semantic retrieval and grounded answers on the same corpus. Report costs and failures before adding multi-agent orchestration.
 
 ### Phase 3 — Complete single-agent path
 
@@ -487,7 +515,10 @@ Do not add a second model, Jev, a framework or a database just to increase appar
 - [ ] European discovery scope explicitly configured; country/location evidenced and programme eligibility checked separately.
 - [ ] Broad European institution/project catalogue with documented snapshot counts and coverage gaps.
 - [ ] Separate curated evaluation evidence across several European countries, with versioned passages, dates and bounded refresh.
-- [ ] BM25 RAG baseline; provider embeddings only if setup and retrieval gains justify them.
+- [ ] BM25 lexical baseline retained and measured.
+- [ ] Source-preserving passages, cached embeddings and semantic retrieval implemented with documented coverage/cost.
+- [ ] Complete RAG: retrieved evidence supplied to one LLM for grounded generation, citations, unknowns and clarification.
+- [ ] Fair BM25-versus-embedding retrieval and grounded-answer comparison on the same corpus.
 - [ ] Coordinator and distinct scientific/industry roles with conditional delegation and enforced retrieval scopes.
 - [ ] Selective versioned critical verification, evaluated separately from the two-specialist configuration.
 - [ ] Curated corpus disclosed; web discovery evaluated in replay, optional live example reported separately.
@@ -509,4 +540,4 @@ Do not add a second model, Jev, a framework or a database just to increase appar
 - [Sentence Transformers search](https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html).
 - [Python SQLite](https://docs.python.org/3/library/sqlite3.html) and [SMTP](https://docs.python.org/3/library/smtplib.html).
 
-Exact dependency versions, model access and startup commands will be verified in Phase 1. This document is a build plan, not a claim that those files or integrations already exist.
+Existing standard-library scripts and the BM25 database are implemented as recorded above. Embedding/model provider access, dependency versions and new startup commands must be verified in the next smoke test. Planned semantic retrieval, generation and multi-agent integrations are not claimed as implemented.
