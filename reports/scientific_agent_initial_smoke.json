@@ -1,0 +1,326 @@
+{
+  "as_of": "2026-11-16",
+  "runs": [
+    {
+      "case_id": "T01",
+      "mode": "pilot_semantic",
+      "investigation": {
+        "agent": "scientific_collaboration",
+        "status": "clarification",
+        "assessment": {
+          "clarification_questions": [
+            "What is the specific scientific task you want comparable work for (e.g., model interpretability approach, segmentation setting/targets, dataset/clinical task)?",
+            "What specific contribution do you want to make/claim as comparable work (e.g., a new interpretability method, a new dataset, validation results, deployment capability)?"
+          ],
+          "scientific_task": "interpretable MRI segmentation of paediatric brain tumours",
+          "wanted_contribution": "",
+          "status": "clarification",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 218,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 100,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 318
+          },
+          "prompt_sha256": "9fa597b0b308a13da69762ac09cb0030ed4d34152e335a1e85c60fc2cd8dc449"
+        },
+        "findings": null,
+        "trace": [],
+        "model_attempts": [
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 218,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 100,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 318
+            },
+            "status": "completed"
+          }
+        ],
+        "limits": {
+          "model_calls": 8,
+          "tool_calls": 4,
+          "seconds": 90
+        },
+        "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0
+        },
+        "response_replay_processing_seconds": 0.0,
+        "live_end_to_end_seconds": null
+      },
+      "expected_candidate_returned": false,
+      "clarification_check": null,
+      "relationship_check": null,
+      "independent_factual_support_review": "pending"
+    },
+    {
+      "case_id": "T02",
+      "mode": "catalogue_bm25",
+      "investigation": {
+        "agent": "scientific_collaboration",
+        "status": "incomplete",
+        "assessment": {
+          "clarification_questions": [],
+          "scientific_task": "CNS tumour imaging model independent multimodal cohorts and multicentre validation",
+          "wanted_contribution": "An investigative lead, not a promised dataset download",
+          "status": "ready",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 229,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 102,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 331
+          },
+          "prompt_sha256": "9fa597b0b308a13da69762ac09cb0030ed4d34152e335a1e85c60fc2cd8dc449"
+        },
+        "findings": null,
+        "trace": [
+          {
+            "action": "search_knowledge",
+            "query": "CNS tumour imaging multimodal cohort multicentre validation model independent",
+            "project_id": "",
+            "reason": "Find European projects aligned with multimodal, model-independent CNS tumour imaging validation across multiple cohorts/centres.",
+            "result": {
+              "entity_types": [
+                "research_project",
+                "higher_education_participant"
+              ],
+              "mode": "catalogue_bm25",
+              "coverage": "Full retained catalogue using lexical BM25, filtered to scheduled ongoing projects with European HES participation.",
+              "as_of": "2026-11-16",
+              "results": [
+                {
+                  "project_id": "101306931",
+                  "title": "European Unified Cancer diagnostics and treatment AI agent",
+                  "excerpt": " … domains: (i) [multimodal] integration through an orchestration agent capable of synthesising clinical, [imaging], histopathological and molecular data into transparent [tumour] board recommendations; (ii) medical data augmentation via generative models that produce synthetic MRI sequences, FFPE-quality histology from frozen sections, and rare diagnostic scenarios for [model] training and … ",
+                  "source_url": "https://cordis.europa.eu/project/id/101306931"
+                },
+                {
+                  "project_id": "101137416",
+                  "title": "3D Decision Support Tool for Brain Tumor Surgery",
+                  "excerpt": " … [tumour] surgeries, such as critical tissue and brain [tumour] margins differentiation or the interpretation of large amount of data available provided by several [independent] devices.To overcome these challenges, STRATUM will develop a 3D Decision Support Tool for brain surgery guidance and diagnostics (reaching TRL7) based on [multimodal] … ",
+                  "source_url": "https://cordis.europa.eu/project/id/101137416"
+                },
+                {
+                  "project_id": "101306686",
+                  "title": "PROstate cancer Multimodal Explainable Transferable Holistic Expert for Universal Stratification",
+                  "excerpt": " … Current risk calculators reduce high-dimensional [imaging] to scores, obscuring [tumour] heterogeneity and leaving clinicians to interpret [imaging], pathology and clinical records without an integrative decision-making framework.PROMETHEUS proposes a transformative shift from static scoring to dynamic, patient-specific disease-trajectory modelling. Its [multimodal], multi-agent architecture … ",
+                  "source_url": "https://cordis.europa.eu/project/id/101306686"
+                },
+                {
+                  "project_id": "101137233",
+                  "title": "Multimodal 3D Holographic tool and real-time Guidance System with point-of-care diagnostics for surgical planning and interventions on liver and pancreatic cancers",
+                  "excerpt": " … Even though advancements in medical [imaging] modalities (CT, MRI, ultrasound) have greatly improved surgical outcomes, their interpretation towards deciding a specific course of action remains subjective. In addition, these modalities have several limitations when used alone (e.g., missed lesions; cannot provide a 3D visualization of key structures … ",
+                  "source_url": "https://cordis.europa.eu/project/id/101137233"
+                },
+                {
+                  "project_id": "101126235",
+                  "title": "A Data-driven Approach to Microstructural Imaging",
+                  "excerpt": " … In ADAMI, I will take the next leap in microstructure [imaging] by approaching the problem in a completely data-driven fashion as opposed to the state-of-the-art that is [model]-driven. This paradigm shift will enable me to turn the MRI scanner into a powerful in … ",
+                  "source_url": "https://cordis.europa.eu/project/id/101126235"
+                }
+              ],
+              "embedding_usage": {}
+            }
+          },
+          {
+            "action": "read_source",
+            "query": "CNS tumour imaging model independent multimodal cohorts multicentre validation objectives",
+            "project_id": "101306931",
+            "reason": "Check whether this project explicitly targets model-independent multimodal CNS tumour imaging across independent multicentre cohorts, and identify any validation methodology relevant to your investigation lead."
+          }
+        ],
+        "model_attempts": [
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 229,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 102,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 331
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 315,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 63,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 378
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1011,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 70,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1081
+            },
+            "status": "completed"
+          }
+        ],
+        "limits": {
+          "model_calls": 8,
+          "tool_calls": 4,
+          "seconds": 90
+        },
+        "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+        "retrieval_mode": "catalogue_bm25",
+        "as_of": "2026-11-16",
+        "error": "Irrelevant action arguments must be empty.",
+        "counts": {
+          "model_calls": 3,
+          "tool_calls": 1
+        },
+        "response_replay_processing_seconds": 0.038,
+        "live_end_to_end_seconds": null
+      },
+      "expected_candidate_returned": false,
+      "clarification_check": null,
+      "relationship_check": null,
+      "independent_factual_support_review": "pending"
+    },
+    {
+      "case_id": "T06",
+      "mode": "pilot_semantic",
+      "investigation": {
+        "agent": "scientific_collaboration",
+        "status": "clarification",
+        "assessment": {
+          "clarification_questions": [
+            "What specific research task (topic/problem) do you want to collaborate on?",
+            "What wanted contribution would you like to provide/achieve (e.g., a dataset, model, validation, complementary data, facilities, analysis)?"
+          ],
+          "scientific_task": "",
+          "wanted_contribution": "",
+          "status": "clarification",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 212,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 70,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 282
+          },
+          "prompt_sha256": "9fa597b0b308a13da69762ac09cb0030ed4d34152e335a1e85c60fc2cd8dc449"
+        },
+        "findings": null,
+        "trace": [],
+        "model_attempts": [
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 212,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 70,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 282
+            },
+            "status": "completed"
+          }
+        ],
+        "limits": {
+          "model_calls": 8,
+          "tool_calls": 4,
+          "seconds": 90
+        },
+        "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0
+        },
+        "response_replay_processing_seconds": 0.0,
+        "live_end_to_end_seconds": null
+      },
+      "expected_candidate_returned": null,
+      "clarification_check": true,
+      "relationship_check": null,
+      "independent_factual_support_review": "pending"
+    }
+  ],
+  "notice": "Partial development snapshot: original free-text clarification and rejected unused-argument dispatch. Transport preparation placeholders excluded. Subsequent fixes and full outcomes are in scientific_agent_development.json."
+}

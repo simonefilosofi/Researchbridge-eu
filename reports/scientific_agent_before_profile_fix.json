@@ -1,0 +1,1429 @@
+{
+  "as_of": "2026-11-16",
+  "runs": [
+    {
+      "case_id": "T01",
+      "mode": "pilot_semantic",
+      "investigation": {
+        "agent": "scientific_collaboration",
+        "status": "clarification",
+        "assessment": {
+          "clarification_questions": [
+            "What is the specific scientific task you want comparable work for (e.g., model interpretability approach, segmentation setting/targets, dataset/clinical task)?",
+            "What specific contribution do you want to make/claim as comparable work (e.g., a new interpretability method, a new dataset, validation results, deployment capability)?"
+          ],
+          "scientific_task": "interpretable MRI segmentation of paediatric brain tumours",
+          "wanted_contribution": "",
+          "status": "clarification",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 218,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 100,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 318
+          },
+          "prompt_sha256": "9fa597b0b308a13da69762ac09cb0030ed4d34152e335a1e85c60fc2cd8dc449"
+        },
+        "findings": null,
+        "trace": [],
+        "model_attempts": [
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 218,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 100,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 318
+            },
+            "status": "completed"
+          }
+        ],
+        "limits": {
+          "model_calls": 8,
+          "tool_calls": 4,
+          "seconds": 90
+        },
+        "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0
+        },
+        "response_replay_processing_seconds": 0.0,
+        "live_end_to_end_seconds": null
+      },
+      "expected_candidate_returned": false,
+      "clarification_check": null,
+      "relationship_check": null,
+      "independent_factual_support_review": "pending"
+    },
+    {
+      "case_id": "T02",
+      "mode": "pilot_semantic",
+      "investigation": {
+        "agent": "scientific_collaboration",
+        "status": "recommendations",
+        "assessment": {
+          "clarification_questions": [],
+          "scientific_task": "CNS tumour imaging model independent multimodal cohorts and multicentre validation (investigative lead requested).",
+          "wanted_contribution": "Investigative lead to identify independent multimodal cohorts and enable multicentre validation (not a promised dataset download).",
+          "status": "ready",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 229,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 145,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 374
+          },
+          "prompt_sha256": "9fa597b0b308a13da69762ac09cb0030ed4d34152e335a1e85c60fc2cd8dc449"
+        },
+        "findings": {
+          "status": "recommendations",
+          "recommendations": [
+            {
+              "project_id": "101306931",
+              "title": "European Unified Cancer diagnostics and treatment AI agent",
+              "relationship": "complementarity",
+              "rationale": "Your requested investigative lead role fits naturally with EUcanAI’s stated need for interoperable multimodal integration and multi-centre validation across a geographically diverse consortium and datasets intended for benchmarking/model training.",
+              "evidence": [
+                {
+                  "sentence_id": "project:101306931:objective:sentence:3",
+                  "passage_id": "project:101306931:objective",
+                  "quote": "The consortium unites 13 leading institutions across 3 EU Member States (Germany, Austria, Denmark), 1 Associated Partner (Korea), and 1 international collaborator (WHO-IARC), ensuring regional diversity, complementary expertise, and global external validation.",
+                  "source_url": "https://cordis.europa.eu/project/id/101306931",
+                  "source_updated_at": "2026-10-12 01:32:00"
+                },
+                {
+                  "sentence_id": "project:101306931:objective:sentence:4",
+                  "passage_id": "project:101306931:objective",
+                  "quote": "This partnership enables access to the largest harmonised CNS tumour datasets in Europe (>10,000 cases) and world-class clinical infrastructures for multi-centre validation.Through staged retrospective and prospective studies, EUcanAI will deliver clinically validated, human-in-the-loop AI systems supporting every step of CNS cancer care—from patient history extraction to intraoperative diagnostics and therapeutic planning.",
+                  "source_url": "https://cordis.europa.eu/project/id/101306931",
+                  "source_updated_at": "2026-10-12 01:32:00"
+                },
+                {
+                  "sentence_id": "project:101306931:objective:sentence:2",
+                  "passage_id": "project:101306931:objective",
+                  "quote": "EUcanAI transforms this landscape by developing interoperable AI agents that interact across three technological domains: (i) multimodal integration through an orchestration agent capable of synthesising clinical, imaging, histopathological and molecular data into transparent tumour board recommendations; (ii) medical data augmentation via generative models that produce synthetic MRI sequences, FFPE-quality histology from frozen sections, and rare diagnostic scenarios for model training and benchmarking; and (iii) knowledge representation and reasoning frameworks aligned with WHO CNS tumour classifications, ensuring transparent provenance, reproducibility, and explainable decision support.",
+                  "source_url": "https://cordis.europa.eu/project/id/101306931",
+                  "source_updated_at": "2026-10-12 01:32:00"
+                }
+              ],
+              "unknowns": [
+                "Whether each site’s cohorts are truly modality-independent (e.g., imaging-histology overlap rates) is not specified.",
+                "Whether cohort ownership/access terms allow you to “enable multicentre validation” beyond consortium use is not specified.",
+                "The specific cohort inventory (site-by-site modality availability, harmonisation status, labeling standards, prospective vs retrospective timelines) is not provided.",
+                "How much of the cohort-harmonisation work is already assigned internally is not specified."
+              ],
+              "academic_participants": [
+                {
+                  "organisation_id": "999989976",
+                  "name": "MEDIZINISCHE UNIVERSITAET WIEN",
+                  "country": "AT",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "999855437",
+                  "name": "MEDIZINISCHE UNIVERSITAT INNSBRUCK",
+                  "country": "AT",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/03pt86f80"
+                },
+                {
+                  "organisation_id": "999978724",
+                  "name": "JOHANN WOLFGANG GOETHE-UNIVERSITAET FRANKFURT AM MAIN",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "999987648",
+                  "name": "RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/038t36y30"
+                },
+                {
+                  "organisation_id": "998122629",
+                  "name": "TECHNISCHE HOCHSCHULE KOLN",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/014nnvj65"
+                },
+                {
+                  "organisation_id": "999858056",
+                  "name": "UNIVERSITAET GREIFSWALD",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/00r1edq15"
+                },
+                {
+                  "organisation_id": "999604401",
+                  "name": "UNIVERSITAETSKLINIKUM ESSEN",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "999867465",
+                  "name": "UNIVERSITATSKLINIKUM BONN",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "999866495",
+                  "name": "UNIVERSITATSKLINIKUM ERLANGEN",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "999991043",
+                  "name": "KOBENHAVNS UNIVERSITET",
+                  "country": "DK",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                }
+              ],
+              "verification_status": "Potential lead only; external access, partner-specific ownership and willingness are unverified.",
+              "candidate_capability": "Identify and operationalize independent, multimodal CNS tumour cohorts across consortium sites for multicentre validation workflows.",
+              "user_contribution": "Investigative lead to define and document independent multimodal cohort criteria and an evaluation data-splitting strategy for multicentre validation; identify which cohorts support which validation stages. Exact dataset access and cohort inventories remain unverified.",
+              "partner_contribution": "EUcanAI describes a consortium (13 institutions + associated partner/collaborators) with access to harmonised CNS tumour datasets (>10,000 cases) and a plan for staged retrospective/prospective multi-centre validation using an orchestration agent for multimodal integration (clinical, imaging, histopathological, molecular) and WHO-aligned reasoning.",
+              "proposed_joint_step": "Set up an EUcanAI cohort-harmonisation working package to (1) map each site’s available modalities and labeling to WHO CNS tumour classifications, (2) define “independent cohort” criteria and data-splitting rules for multicentre validation, and (3) draft a multicentre evaluation plan aligned to the project’s staged retrospective/prospective studies.",
+              "proposal_status": "Hypothesis for discussion; not a verified resource offer or commitment.",
+              "source_interpretation": "Project objectives state plans; current activity and achieved outputs require checking."
+            }
+          ],
+          "clarification_questions": [],
+          "citation_check": "Evidence attached from original source text by Python. Rationale support requires review."
+        },
+        "trace": [
+          {
+            "action": "search_knowledge",
+            "query": "multicentre validation multimodal MRI PET radiomics CNS tumor independent cohorts",
+            "project_id": "",
+            "reason": "Find EU/academic projects or consortiums reporting independent multimodal cohorts for CNS/Cancer imaging and multicentre validation.",
+            "result": {
+              "entity_types": [
+                "research_project",
+                "higher_education_participant"
+              ],
+              "mode": "pilot_semantic",
+              "coverage": "Curated semantic pilot: 250 projects, 477 passages; not the full catalogue.",
+              "as_of": "2026-11-16",
+              "results": [
+                {
+                  "project_id": "101079894",
+                  "title": "COMputational Models FOR patienT stratification in urologic cancers – Creating robust and trustworthy multimodal AI for health care",
+                  "excerpt": "incorporate multimodal data, e.g., image data, unstructured medical text notes, laboratory information and biomarkers, and perform a prospective validation of the models in a large prospective multicentric international study. At the same time, we will assess the trust of healthcare professionals and patients in such AI tools and explore how this trust can be increased.By providing improved, personalised diagnosis and prognosis assessment, the multimodal models will ultimately contribute to better patient outcomes and quality of life. The models developed in this study can be used as basis for any use case where imaging and electronic medical records are relevant, as they are easily adaptable and can help combat different types of cancer.",
+                  "source_url": "https://cordis.europa.eu/project/id/101079894"
+                },
+                {
+                  "project_id": "101306686",
+                  "title": "PROstate cancer Multimodal Explainable Transferable Holistic Expert for Universal Stratification",
+                  "excerpt": "cancer and long-term outcomes through multimodal data integration, PROMETHEUS aims to reduce overdiagnosis and to personalise therapy decisions. Six European institutions (DKFZ, Erasmus MC, Heidelberg University Hospital, Karolinska Institutet, Radboud UMC and Umeå University) contribute cohorts exceeding 20,000 patients as well as deep expertise in prostate cancer, imaging and AI, enabling robust development, multi-site validation and clinical translation.",
+                  "source_url": "https://cordis.europa.eu/project/id/101306686"
+                },
+                {
+                  "project_id": "101306931",
+                  "title": "European Unified Cancer diagnostics and treatment AI agent",
+                  "excerpt": "infrastructures for multi-centre validation.Through staged retrospective and prospective studies, EUcanAI will deliver clinically validated, human-in-the-loop AI systems supporting every step of CNS cancer care—from patient history extraction to intraoperative diagnostics and therapeutic planning. By embedding regulatory compliance with the EU AI Act, MDR and GDPR from inception, EUcanAI ensures trustworthy, sovereign and clinically adoptable AI.",
+                  "source_url": "https://cordis.europa.eu/project/id/101306931"
+                },
+                {
+                  "project_id": "101229985",
+                  "title": "Cutting-Edge Neuroimaging for Functional Brain Network Evaluation in Cancer Patients",
+                  "excerpt": "To demonstrate clinical utility, CONNECT will demonstrate fcMRI’s potential for early detection and prognostication in these patients.CONNECT represents a significant leap forward by transforming fcMRI from a promising research tool into an accessible technology for clinical application, thereby translating cancer neuroscience insights into improved patient care. This approach has great potential to extend to neurodegenerative diseases, amplifying its impact across neurological disorders.",
+                  "source_url": "https://cordis.europa.eu/project/id/101229985"
+                },
+                {
+                  "project_id": "101307322",
+                  "title": "From Magnetic Resonance Imaging to Molecular Signatures: Generative AI for Virtual Biopsy in Gliomas",
+                  "excerpt": "GLIOGEN-X pioneers a new paradigm in neuro-oncology. It is a novel generative AI modality designed to test whether brain MRI truly encodes recoverable molecular information about gliomas. While current radiogenomic approaches assume that deep networks can implicitly learn tumour biology from images, this project transforms that assumption into a falsifiable hypothesis, experimentally probing the informational limits of MRI and its capacity to support virtual biopsy.The project builds on three synergistic, high-risk/high-gain pillars. First, generative experimentation will use controlled diffusion models to synthesise realistic, biomarker-aware glioma MRIs, testing whether molecular conditioning injects measurable and reproducible phenotypic structure. Second, interpretable and uncertainty-aware prediction will translate these generative insights into transparent virtual-biopsy models, capable of identifying key molecular signatures from imaging alone.Third, a federated research infrastructure will ensure privacy-preserving, GDPR-compliant collaboration across hospitals, enabling robust validation without data sharing and fostering reproducibility.Beyond its scientific objectives, GLIOGEN-X establishes the methodological and ethical foundations for AI Act–ready medical AI: explainable, auditable, and human-centred by design.Its outputs, a pathology-aware generative engine, hybrid datasets, interpretable predictors and an experimental research platform, will form a reusable European asset for trustworthy AI in healthcare.Whether confirming or refuting the central hypothesis, GLIOGEN-X will deliver transformative knowledge by defining how far imaging can reveal tumour biology and paving the way for non-invasive, personalised oncology guided by trustworthy artificial intelligence.",
+                  "source_url": "https://cordis.europa.eu/project/id/101307322"
+                }
+              ],
+              "embedding_usage": {
+                "prompt_tokens": 14,
+                "total_tokens": 14
+              }
+            }
+          },
+          {
+            "action": "read_source",
+            "query": "",
+            "project_id": "101306931",
+            "reason": "EU-wide CNS cancer AI with staged retrospective/prospective multi-centre validation; read original objectives to confirm independent multimodal cohorts and multicentre validation fit.",
+            "source_id": "project:101306931:objective"
+          },
+          {
+            "action": "search_knowledge",
+            "query": "CNS tumour multimodal cohort harmonised retrospective multicentre validation imaging histopathology molecular federated research",
+            "project_id": "",
+            "reason": "Find additional EU projects explicitly focused on independent multimodal CNS tumour cohorts and multicentre validation (not just general AI or single-cohort work).",
+            "result": {
+              "entity_types": [
+                "research_project",
+                "higher_education_participant"
+              ],
+              "mode": "pilot_semantic",
+              "coverage": "Curated semantic pilot: 250 projects, 477 passages; not the full catalogue.",
+              "as_of": "2026-11-16",
+              "results": [
+                {
+                  "project_id": "101306931",
+                  "title": "European Unified Cancer diagnostics and treatment AI agent",
+                  "excerpt": "The EUcanAI project pioneers a new paradigm for clinical management of central nervous system (CNS) cancers by creating a modular, agentic Generative AI ecosystem that unifies diagnosis and treatment into an integrated continuum of care. Current workflows in neuro-oncology are fragmented, slow, and highly dependent on individual expertise, leading to variable outcomes. EUcanAI transforms this landscape by developing interoperable AI agents that interact across three technological domains: (i) multimodal integration through an orchestration agent capable of synthesising clinical, imaging, histopathological and molecular data into transparent tumour board recommendations; (ii) medical data augmentation via generative models that produce synthetic MRI sequences, FFPE-quality histology from frozen sections, and rare diagnostic scenarios for model training and benchmarking; and (iii) knowledge representation and reasoning frameworks aligned with WHO CNS tumour classifications, ensuring transparent provenance, reproducibility, and explainable decision support. The consortium unites 13 leading institutions across 3 EU Member States (Germany, Austria, Denmark), 1 Associated Partner (Korea), and 1 international collaborator (WHO-IARC), ensuring regional diversity, complementary expertise, and global external validation. This partnership enables access to the largest harmonised CNS tumour datasets in Europe (>10,000 cases) and world-class clinical infrastructures for multi-centre validation.Through staged retrospective and prospective studies, EUcanAI will deliver clinically validated, human-in-the-loop AI systems supporting every step of CNS cancer care—from patient history extraction to intraoperative diagnostics and therapeutic planning. By embedding",
+                  "source_url": "https://cordis.europa.eu/project/id/101306931"
+                },
+                {
+                  "project_id": "101306686",
+                  "title": "PROstate cancer Multimodal Explainable Transferable Holistic Expert for Universal Stratification",
+                  "excerpt": "cancer and long-term outcomes through multimodal data integration, PROMETHEUS aims to reduce overdiagnosis and to personalise therapy decisions. Six European institutions (DKFZ, Erasmus MC, Heidelberg University Hospital, Karolinska Institutet, Radboud UMC and Umeå University) contribute cohorts exceeding 20,000 patients as well as deep expertise in prostate cancer, imaging and AI, enabling robust development, multi-site validation and clinical translation.",
+                  "source_url": "https://cordis.europa.eu/project/id/101306686"
+                },
+                {
+                  "project_id": "101229985",
+                  "title": "Cutting-Edge Neuroimaging for Functional Brain Network Evaluation in Cancer Patients",
+                  "excerpt": "The overall goal of CONNECT is to establish functional connectivity MRI (fcMRI) as a quantitative imaging tool of large-scale brain networks, ready for clinical application. Cancer neuroscience has demonstrated that harmful brain networks drive tumor aggressiveness, yet no imaging tool translates these findings into clinical metrics.With CONNECT, I aim to develop AI-powered fcMRI anomaly detection, mapping and quantification in individual patients based on normative reference data, then establish the structural and neuropathological underpinnings of detected fcMRI anomalies and finally demonstrate their clinical potential in patients with oncologic brain diseases.To achieve this, I will create a reference database of healthy connectivity profiles by leveraging existing fMRI datasets, integrating variability across demographics and MRI protocols to ensure broad applicability. Based on this database, I will develop AI-powered tools for fcMRI anomaly detection at speed and scale. To demonstrate biological validity and clinical utility, CONNECT will establish two cohorts undergoing repeated MRI: patients with glioma and patients at risk for brain metastases from breast or lung cancer. To confirm biological validity, CONNECT will relate detected fcMRI anomalies to structural connectivity changes and transcriptomic findings from connectivity-guided tumor sampling. To demonstrate clinical utility, CONNECT will demonstrate fcMRI’s potential for early detection and prognostication in these patients.CONNECT represents a significant leap forward by transforming fcMRI from a promising research tool into an accessible technology for",
+                  "source_url": "https://cordis.europa.eu/project/id/101229985"
+                },
+                {
+                  "project_id": "101079894",
+                  "title": "COMputational Models FOR patienT stratification in urologic cancers – Creating robust and trustworthy multimodal AI for health care",
+                  "excerpt": "incorporate multimodal data, e.g., image data, unstructured medical text notes, laboratory information and biomarkers, and perform a prospective validation of the models in a large prospective multicentric international study. At the same time, we will assess the trust of healthcare professionals and patients in such AI tools and explore how this trust can be increased.By providing improved, personalised diagnosis and prognosis assessment, the multimodal models will ultimately contribute to better patient outcomes and quality of life. The models developed in this study can be used as basis for any use case where imaging and electronic medical records are relevant, as they are easily adaptable and can help combat different types of cancer.",
+                  "source_url": "https://cordis.europa.eu/project/id/101079894"
+                },
+                {
+                  "project_id": "101278581",
+                  "title": "Spatially structured chip-based cognition platform for molecular mapping and therapy induced neurocognitive dysfunction modelling in pediatric medulloblastoma.",
+                  "excerpt": "AI-based systems biology, providing strong interdisciplinary expertise. Beyond advancing mechanistic insights, SCOPE establishes a developmentally relevant preclinical platform that strengthens EU research capacity, supports translational innovation in pediatric oncology, and contributes to reducing treatment-related disability in children surviving brain cancer.",
+                  "source_url": "https://cordis.europa.eu/project/id/101278581"
+                }
+              ],
+              "embedding_usage": {
+                "prompt_tokens": 21,
+                "total_tokens": 21
+              }
+            }
+          },
+          {
+            "action": "finish",
+            "query": "",
+            "project_id": "101306931",
+            "reason": "Provisional lead: EUcanAI (project_id 101306931) directly targets CNS cancer multimodal, multicentre validation for an AI ecosystem integrating clinical history, imaging, histopathology and molecular data, explicitly aiming for staged retrospective/prospective studies and access to harmonised CNS da"
+          }
+        ],
+        "model_attempts": [
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 229,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 145,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 374
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 334,
+              "input_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_30m_tokens": 0,
+                  "ttl_12h_tokens": 0
+                }
+              },
+              "output_tokens": 61,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 395
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1381,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 63,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1444
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1697,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 72,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1769
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 2916,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 117,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 3033
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1005,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 425,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1430
+            },
+            "status": "completed"
+          }
+        ],
+        "limits": {
+          "model_calls": 8,
+          "tool_calls": 4,
+          "seconds": 90
+        },
+        "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+        "retrieval_mode": "pilot_semantic",
+        "as_of": "2026-11-16",
+        "read_sources": [
+          {
+            "id": "project:101306931:objective",
+            "project_id": "101306931",
+            "title": "European Unified Cancer diagnostics and treatment AI agent",
+            "text": "The EUcanAI project pioneers a new paradigm for clinical management of central nervous system (CNS) cancers by creating a modular, agentic Generative AI ecosystem that unifies diagnosis and treatment into an integrated continuum of care. Current workflows in neuro-oncology are fragmented, slow, and highly dependent on individual expertise, leading to variable outcomes. EUcanAI transforms this landscape by developing interoperable AI agents that interact across three technological domains: (i) multimodal integration through an orchestration agent capable of synthesising clinical, imaging, histopathological and molecular data into transparent tumour board recommendations; (ii) medical data augmentation via generative models that produce synthetic MRI sequences, FFPE-quality histology from frozen sections, and rare diagnostic scenarios for model training and benchmarking; and (iii) knowledge representation and reasoning frameworks aligned with WHO CNS tumour classifications, ensuring transparent provenance, reproducibility, and explainable decision support. The consortium unites 13 leading institutions across 3 EU Member States (Germany, Austria, Denmark), 1 Associated Partner (Korea), and 1 international collaborator (WHO-IARC), ensuring regional diversity, complementary expertise, and global external validation. This partnership enables access to the largest harmonised CNS tumour datasets in Europe (>10,000 cases) and world-class clinical infrastructures for multi-centre validation.Through staged retrospective and prospective studies, EUcanAI will deliver clinically validated, human-in-the-loop AI systems supporting every step of CNS cancer care—from patient history extraction to intraoperative diagnostics and therapeutic planning. By embedding regulatory compliance with the EU AI Act, MDR and GDPR from inception, EUcanAI ensures trustworthy, sovereign and clinically adoptable AI.",
+            "source_url": "https://cordis.europa.eu/project/id/101306931",
+            "source_updated_at": "2026-10-12 01:32:00",
+            "participants": [
+              {
+                "organisation_id": "999989976",
+                "name": "MEDIZINISCHE UNIVERSITAET WIEN",
+                "country": "AT",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": null
+              },
+              {
+                "organisation_id": "999855437",
+                "name": "MEDIZINISCHE UNIVERSITAT INNSBRUCK",
+                "country": "AT",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": "https://ror.org/03pt86f80"
+              },
+              {
+                "organisation_id": "999978724",
+                "name": "JOHANN WOLFGANG GOETHE-UNIVERSITAET FRANKFURT AM MAIN",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": null
+              },
+              {
+                "organisation_id": "999987648",
+                "name": "RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "coordinator",
+                "ended": "false",
+                "ror_id_candidate": "https://ror.org/038t36y30"
+              },
+              {
+                "organisation_id": "998122629",
+                "name": "TECHNISCHE HOCHSCHULE KOLN",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": "https://ror.org/014nnvj65"
+              },
+              {
+                "organisation_id": "999858056",
+                "name": "UNIVERSITAET GREIFSWALD",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": "https://ror.org/00r1edq15"
+              },
+              {
+                "organisation_id": "999604401",
+                "name": "UNIVERSITAETSKLINIKUM ESSEN",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": null
+              },
+              {
+                "organisation_id": "999867465",
+                "name": "UNIVERSITATSKLINIKUM BONN",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": null
+              },
+              {
+                "organisation_id": "999866495",
+                "name": "UNIVERSITATSKLINIKUM ERLANGEN",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": null
+              },
+              {
+                "organisation_id": "999991043",
+                "name": "KOBENHAVNS UNIVERSITET",
+                "country": "DK",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": null
+              }
+            ],
+            "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+          }
+        ],
+        "counts": {
+          "model_calls": 6,
+          "tool_calls": 3
+        },
+        "response_replay_processing_seconds": 0.391,
+        "live_end_to_end_seconds": null
+      },
+      "expected_candidate_returned": true,
+      "clarification_check": null,
+      "relationship_check": true,
+      "independent_factual_support_review": "pending"
+    },
+    {
+      "case_id": "T02",
+      "mode": "catalogue_bm25",
+      "investigation": {
+        "agent": "scientific_collaboration",
+        "status": "recommendations",
+        "assessment": {
+          "clarification_questions": [],
+          "scientific_task": "CNS tumour imaging model independent multimodal cohorts and multicentre validation",
+          "wanted_contribution": "An investigative lead, not a promised dataset download",
+          "status": "ready",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 229,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 102,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 331
+          },
+          "prompt_sha256": "9fa597b0b308a13da69762ac09cb0030ed4d34152e335a1e85c60fc2cd8dc449"
+        },
+        "findings": {
+          "status": "recommendations",
+          "recommendations": [
+            {
+              "project_id": "101306931",
+              "title": "European Unified Cancer diagnostics and treatment AI agent",
+              "relationship": "complementarity",
+              "rationale": "EUcanAI explicitly targets multimodal integration (imaging + clinical + histopathological + molecular) and transparent tumour board recommendations with WHO-aligned reasoning, which can be leveraged for validation of imaging-focused models across centres.",
+              "evidence": [
+                {
+                  "sentence_id": "project:101306931:objective:sentence:2",
+                  "passage_id": "project:101306931:objective",
+                  "quote": "EUcanAI transforms this landscape by developing interoperable AI agents that interact across three technological domains: (i) multimodal integration through an orchestration agent capable of synthesising clinical, imaging, histopathological and molecular data into transparent tumour board recommendations; (ii) medical data augmentation via generative models that produce synthetic MRI sequences, FFPE-quality histology from frozen sections, and rare diagnostic scenarios for model training and benchmarking; and (iii) knowledge representation and reasoning frameworks aligned with WHO CNS tumour classifications, ensuring transparent provenance, reproducibility, and explainable decision support.",
+                  "source_url": "https://cordis.europa.eu/project/id/101306931",
+                  "source_updated_at": "2026-10-12 01:32:00"
+                },
+                {
+                  "sentence_id": "project:101306931:objective:sentence:5",
+                  "passage_id": "project:101306931:objective",
+                  "quote": "By embedding regulatory compliance with the EU AI Act, MDR and GDPR from inception, EUcanAI ensures trustworthy, sovereign and clinically adoptable AI.",
+                  "source_url": "https://cordis.europa.eu/project/id/101306931",
+                  "source_updated_at": "2026-10-12 01:32:00"
+                },
+                {
+                  "sentence_id": "project:101306931:objective:sentence:4",
+                  "passage_id": "project:101306931:objective",
+                  "quote": "This partnership enables access to the largest harmonised CNS tumour datasets in Europe (>10,000 cases) and world-class clinical infrastructures for multi-centre validation.Through staged retrospective and prospective studies, EUcanAI will deliver clinically validated, human-in-the-loop AI systems supporting every step of CNS cancer care—from patient history extraction to intraoperative diagnostics and therapeutic planning.",
+                  "source_url": "https://cordis.europa.eu/project/id/101306931",
+                  "source_updated_at": "2026-10-12 01:32:00"
+                }
+              ],
+              "unknowns": [
+                "Whether EUcanAI will support model-independent cohorting and validation strictly for imaging-only vs fully multimodal settings.",
+                "How ‘largest harmonised CNS tumour datasets’ (>10,000 cases) will be accessed/used for multicentre evaluation under your requested independence constraints.",
+                "Specific metrics, validation cohorts structure, and governance process for prospective multicentre human-in-the-loop trials."
+              ],
+              "academic_participants": [
+                {
+                  "organisation_id": "999989976",
+                  "name": "MEDIZINISCHE UNIVERSITAET WIEN",
+                  "country": "AT",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "999855437",
+                  "name": "MEDIZINISCHE UNIVERSITAT INNSBRUCK",
+                  "country": "AT",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/03pt86f80"
+                },
+                {
+                  "organisation_id": "999978724",
+                  "name": "JOHANN WOLFGANG GOETHE-UNIVERSITAET FRANKFURT AM MAIN",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "999987648",
+                  "name": "RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/038t36y30"
+                },
+                {
+                  "organisation_id": "998122629",
+                  "name": "TECHNISCHE HOCHSCHULE KOLN",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/014nnvj65"
+                },
+                {
+                  "organisation_id": "999858056",
+                  "name": "UNIVERSITAET GREIFSWALD",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/00r1edq15"
+                },
+                {
+                  "organisation_id": "999604401",
+                  "name": "UNIVERSITAETSKLINIKUM ESSEN",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "999867465",
+                  "name": "UNIVERSITATSKLINIKUM BONN",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "999866495",
+                  "name": "UNIVERSITATSKLINIKUM ERLANGEN",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "999991043",
+                  "name": "KOBENHAVNS UNIVERSITET",
+                  "country": "DK",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                }
+              ],
+              "verification_status": "Potential lead only; external access, partner-specific ownership and willingness are unverified.",
+              "candidate_capability": "Modular, agentic multimodal integration that synthesises clinical, imaging, histopathological and molecular data into transparent tumour board recommendations (incl. provenance, reproducibility, explainability).",
+              "user_contribution": "Investigative lead to define cohort independence requirements, validation design, and robustness checks for CNS tumour imaging models across multicentre datasets (resources and dataset access to be confirmed).",
+              "partner_contribution": "Propose integrating EUcanAI’s orchestration agent and knowledge/reasoning frameworks aligned with WHO CNS tumour classifications into a multicentre validation workflow for CNS tumour imaging models.",
+              "proposed_joint_step": "Convene a joint design review to map how your model-independent, multicentre validation strategy would plug into EUcanAI’s agentic orchestration and WHO-aligned knowledge representation, then define a staged retrospective protocol and a prospective human-in-the-loop evaluation plan.",
+              "proposal_status": "Hypothesis for discussion; not a verified resource offer or commitment.",
+              "source_interpretation": "Project objectives state plans; current activity and achieved outputs require checking."
+            }
+          ],
+          "clarification_questions": [],
+          "citation_check": "Evidence attached from original source text by Python. Rationale support requires review."
+        },
+        "trace": [
+          {
+            "action": "search_knowledge",
+            "query": "CNS tumour imaging multimodal cohort multicentre validation model independent",
+            "project_id": "",
+            "reason": "Find European projects aligned with multimodal, model-independent CNS tumour imaging validation across multiple cohorts/centres.",
+            "result": {
+              "entity_types": [
+                "research_project",
+                "higher_education_participant"
+              ],
+              "mode": "catalogue_bm25",
+              "coverage": "Full retained catalogue using lexical BM25, filtered to scheduled ongoing projects with European HES participation.",
+              "as_of": "2026-11-16",
+              "results": [
+                {
+                  "project_id": "101306931",
+                  "title": "European Unified Cancer diagnostics and treatment AI agent",
+                  "excerpt": " … domains: (i) [multimodal] integration through an orchestration agent capable of synthesising clinical, [imaging], histopathological and molecular data into transparent [tumour] board recommendations; (ii) medical data augmentation via generative models that produce synthetic MRI sequences, FFPE-quality histology from frozen sections, and rare diagnostic scenarios for [model] training and … ",
+                  "source_url": "https://cordis.europa.eu/project/id/101306931"
+                },
+                {
+                  "project_id": "101137416",
+                  "title": "3D Decision Support Tool for Brain Tumor Surgery",
+                  "excerpt": " … [tumour] surgeries, such as critical tissue and brain [tumour] margins differentiation or the interpretation of large amount of data available provided by several [independent] devices.To overcome these challenges, STRATUM will develop a 3D Decision Support Tool for brain surgery guidance and diagnostics (reaching TRL7) based on [multimodal] … ",
+                  "source_url": "https://cordis.europa.eu/project/id/101137416"
+                },
+                {
+                  "project_id": "101306686",
+                  "title": "PROstate cancer Multimodal Explainable Transferable Holistic Expert for Universal Stratification",
+                  "excerpt": " … Current risk calculators reduce high-dimensional [imaging] to scores, obscuring [tumour] heterogeneity and leaving clinicians to interpret [imaging], pathology and clinical records without an integrative decision-making framework.PROMETHEUS proposes a transformative shift from static scoring to dynamic, patient-specific disease-trajectory modelling. Its [multimodal], multi-agent architecture … ",
+                  "source_url": "https://cordis.europa.eu/project/id/101306686"
+                },
+                {
+                  "project_id": "101137233",
+                  "title": "Multimodal 3D Holographic tool and real-time Guidance System with point-of-care diagnostics for surgical planning and interventions on liver and pancreatic cancers",
+                  "excerpt": " … Even though advancements in medical [imaging] modalities (CT, MRI, ultrasound) have greatly improved surgical outcomes, their interpretation towards deciding a specific course of action remains subjective. In addition, these modalities have several limitations when used alone (e.g., missed lesions; cannot provide a 3D visualization of key structures … ",
+                  "source_url": "https://cordis.europa.eu/project/id/101137233"
+                },
+                {
+                  "project_id": "101126235",
+                  "title": "A Data-driven Approach to Microstructural Imaging",
+                  "excerpt": " … In ADAMI, I will take the next leap in microstructure [imaging] by approaching the problem in a completely data-driven fashion as opposed to the state-of-the-art that is [model]-driven. This paradigm shift will enable me to turn the MRI scanner into a powerful in … ",
+                  "source_url": "https://cordis.europa.eu/project/id/101126235"
+                }
+              ],
+              "embedding_usage": {}
+            }
+          },
+          {
+            "action": "read_source",
+            "query": "CNS tumour imaging model independent multimodal cohorts multicentre validation objectives",
+            "project_id": "101306931",
+            "reason": "Check whether this project explicitly targets model-independent multimodal CNS tumour imaging across independent multicentre cohorts, and identify any validation methodology relevant to your investigation lead.",
+            "source_id": "project:101306931:objective"
+          },
+          {
+            "action": "finish",
+            "query": "",
+            "project_id": "101306931",
+            "reason": "Provisional lead: EUcanAI (project_id 101306931). Original objective explicitly targets CNS cancers and a modular multimodal/agentic AI ecosystem that unifies multimodal integration (clinical+imaging+histopathology+molecular) into explainable tumour-board recommendations, includes generative augment"
+          }
+        ],
+        "model_attempts": [
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 229,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 102,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 331
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 315,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 63,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 378
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1011,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 70,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1081
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1327,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 139,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1466
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 986,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 364,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1350
+            },
+            "status": "completed"
+          }
+        ],
+        "limits": {
+          "model_calls": 8,
+          "tool_calls": 4,
+          "seconds": 90
+        },
+        "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+        "retrieval_mode": "catalogue_bm25",
+        "as_of": "2026-11-16",
+        "read_sources": [
+          {
+            "id": "project:101306931:objective",
+            "project_id": "101306931",
+            "title": "European Unified Cancer diagnostics and treatment AI agent",
+            "text": "The EUcanAI project pioneers a new paradigm for clinical management of central nervous system (CNS) cancers by creating a modular, agentic Generative AI ecosystem that unifies diagnosis and treatment into an integrated continuum of care. Current workflows in neuro-oncology are fragmented, slow, and highly dependent on individual expertise, leading to variable outcomes. EUcanAI transforms this landscape by developing interoperable AI agents that interact across three technological domains: (i) multimodal integration through an orchestration agent capable of synthesising clinical, imaging, histopathological and molecular data into transparent tumour board recommendations; (ii) medical data augmentation via generative models that produce synthetic MRI sequences, FFPE-quality histology from frozen sections, and rare diagnostic scenarios for model training and benchmarking; and (iii) knowledge representation and reasoning frameworks aligned with WHO CNS tumour classifications, ensuring transparent provenance, reproducibility, and explainable decision support. The consortium unites 13 leading institutions across 3 EU Member States (Germany, Austria, Denmark), 1 Associated Partner (Korea), and 1 international collaborator (WHO-IARC), ensuring regional diversity, complementary expertise, and global external validation. This partnership enables access to the largest harmonised CNS tumour datasets in Europe (>10,000 cases) and world-class clinical infrastructures for multi-centre validation.Through staged retrospective and prospective studies, EUcanAI will deliver clinically validated, human-in-the-loop AI systems supporting every step of CNS cancer care—from patient history extraction to intraoperative diagnostics and therapeutic planning. By embedding regulatory compliance with the EU AI Act, MDR and GDPR from inception, EUcanAI ensures trustworthy, sovereign and clinically adoptable AI.",
+            "source_url": "https://cordis.europa.eu/project/id/101306931",
+            "source_updated_at": "2026-10-12 01:32:00",
+            "participants": [
+              {
+                "organisation_id": "999989976",
+                "name": "MEDIZINISCHE UNIVERSITAET WIEN",
+                "country": "AT",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": null
+              },
+              {
+                "organisation_id": "999855437",
+                "name": "MEDIZINISCHE UNIVERSITAT INNSBRUCK",
+                "country": "AT",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": "https://ror.org/03pt86f80"
+              },
+              {
+                "organisation_id": "999978724",
+                "name": "JOHANN WOLFGANG GOETHE-UNIVERSITAET FRANKFURT AM MAIN",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": null
+              },
+              {
+                "organisation_id": "999987648",
+                "name": "RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "coordinator",
+                "ended": "false",
+                "ror_id_candidate": "https://ror.org/038t36y30"
+              },
+              {
+                "organisation_id": "998122629",
+                "name": "TECHNISCHE HOCHSCHULE KOLN",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": "https://ror.org/014nnvj65"
+              },
+              {
+                "organisation_id": "999858056",
+                "name": "UNIVERSITAET GREIFSWALD",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": "https://ror.org/00r1edq15"
+              },
+              {
+                "organisation_id": "999604401",
+                "name": "UNIVERSITAETSKLINIKUM ESSEN",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": null
+              },
+              {
+                "organisation_id": "999867465",
+                "name": "UNIVERSITATSKLINIKUM BONN",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": null
+              },
+              {
+                "organisation_id": "999866495",
+                "name": "UNIVERSITATSKLINIKUM ERLANGEN",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": null
+              },
+              {
+                "organisation_id": "999991043",
+                "name": "KOBENHAVNS UNIVERSITET",
+                "country": "DK",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": null
+              }
+            ],
+            "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+          }
+        ],
+        "counts": {
+          "model_calls": 5,
+          "tool_calls": 2
+        },
+        "response_replay_processing_seconds": 0.034,
+        "live_end_to_end_seconds": null
+      },
+      "expected_candidate_returned": true,
+      "clarification_check": null,
+      "relationship_check": true,
+      "independent_factual_support_review": "pending"
+    },
+    {
+      "case_id": "T06",
+      "mode": "pilot_semantic",
+      "investigation": {
+        "agent": "scientific_collaboration",
+        "status": "clarification",
+        "assessment": {
+          "clarification_questions": [
+            "What specific research task (topic/problem) do you want to collaborate on?",
+            "What wanted contribution would you like to provide/achieve (e.g., a dataset, model, validation, complementary data, facilities, analysis)?"
+          ],
+          "scientific_task": "",
+          "wanted_contribution": "",
+          "status": "clarification",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 212,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 70,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 282
+          },
+          "prompt_sha256": "9fa597b0b308a13da69762ac09cb0030ed4d34152e335a1e85c60fc2cd8dc449"
+        },
+        "findings": null,
+        "trace": [],
+        "model_attempts": [
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 212,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 70,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 282
+            },
+            "status": "completed"
+          }
+        ],
+        "limits": {
+          "model_calls": 8,
+          "tool_calls": 4,
+          "seconds": 90
+        },
+        "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+        "counts": {
+          "model_calls": 1,
+          "tool_calls": 0
+        },
+        "response_replay_processing_seconds": 0.0,
+        "live_end_to_end_seconds": null
+      },
+      "expected_candidate_returned": null,
+      "clarification_check": true,
+      "relationship_check": null,
+      "independent_factual_support_review": "pending"
+    },
+    {
+      "case_id": "T01_explicit_profile",
+      "mode": "pilot_semantic",
+      "investigation": {
+        "agent": "scientific_collaboration",
+        "status": "recommendations",
+        "assessment": {
+          "scientific_task": "Interpretable MRI segmentation of paediatric brain tumours",
+          "wanted_contribution": "Comparable scientific work at European universities",
+          "status": "ready",
+          "clarification_questions": [],
+          "origin": "explicit_input_profile",
+          "usage": {}
+        },
+        "findings": {
+          "status": "recommendations",
+          "recommendations": [
+            {
+              "project_id": "101152004",
+              "title": "Deep Learning Based Interpretable Pediatric Brain Tumors Segmentation and Classification",
+              "relationship": "similarity",
+              "rationale": "The project explicitly targets (i) interpretable AI to address black-box concerns and (ii) segmentation/classification for pediatric brain tumors to support clinical decision-making.",
+              "evidence": [
+                {
+                  "sentence_id": "project:101152004:objective:sentence:3",
+                  "passage_id": "project:101152004:objective",
+                  "quote": "Additionally, the lack of transparency in black-box AI models has raised concerns among doctors, hindering the adoption of AI in CDSS.",
+                  "source_url": "https://cordis.europa.eu/project/id/101152004",
+                  "source_updated_at": "2025-11-24 01:44:29"
+                },
+                {
+                  "sentence_id": "project:101152004:objective:sentence:4",
+                  "passage_id": "project:101152004:objective",
+                  "quote": "To tackle these challenges, the project will develop a state-of-the-art interpretable AI-based framework to classify PBTs including tumor segmentation.",
+                  "source_url": "https://cordis.europa.eu/project/id/101152004",
+                  "source_updated_at": "2025-11-24 01:44:29"
+                },
+                {
+                  "sentence_id": "project:101152004:objective:sentence:5",
+                  "passage_id": "project:101152004:objective",
+                  "quote": "DL-I-PBraTSC will identify the location of PBTs, classify of PBT types, and  enable quantitative analysis of sub-region of PBT parameters helping clinicians in diagnosis, treatment planning, monitoring disease progression, and predicting patient outcomes.",
+                  "source_url": "https://cordis.europa.eu/project/id/101152004",
+                  "source_updated_at": "2025-11-24 01:44:29"
+                }
+              ],
+              "unknowns": [
+                "Which European university teams within your network have comparable interpretable AI segmentation experience (unverified).",
+                "Whether your team can provide any interpretability methods validated for MRI segmentation in pediatric oncology (unverified).",
+                "Availability of clinician usability studies beyond the project’s online test platform (unverified)."
+              ],
+              "academic_participants": [
+                {
+                  "organisation_id": "999978045",
+                  "name": "UNIVERSITY OF GALWAY",
+                  "country": "IE",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/03bea9k73"
+                }
+              ],
+              "verification_status": "Potential lead only; external access, partner-specific ownership and willingness are unverified.",
+              "candidate_capability": "Interpretable AI framework development for pediatric brain tumor segmentation/classification, addressing transparency concerns for clinical decision support.",
+              "user_contribution": "Comparable scientific work at European universities in interpretable AI for MRI segmentation (specific capability/methods not verified from provided profile).",
+              "partner_contribution": "Proposed to contribute to the interpretable modeling component (e.g., explanation/attribution strategy) and integration into a clinician-oriented workflow for segmentation outputs.",
+              "proposed_joint_step": "Co-design an interpretability module compatible with the planned tumor segmentation/classification pipeline, then define a plan for clinician feedback collection aligned with the project’s online test platform.",
+              "proposal_status": "Hypothesis for discussion; not a verified resource offer or commitment.",
+              "source_interpretation": "Project objectives state plans; current activity and achieved outputs require checking."
+            }
+          ],
+          "clarification_questions": [],
+          "citation_check": "Evidence attached from original source text by Python. Rationale support requires review."
+        },
+        "trace": [
+          {
+            "action": "search_knowledge",
+            "query": "paediatric brain tumour interpretable MRI segmentation Europe",
+            "project_id": "",
+            "reason": "Find European university projects addressing interpretable or explainable MRI segmentation for paediatric brain tumours.",
+            "result": {
+              "entity_types": [
+                "research_project",
+                "higher_education_participant"
+              ],
+              "mode": "pilot_semantic",
+              "coverage": "Curated semantic pilot: 250 projects, 477 passages; not the full catalogue.",
+              "as_of": "2026-11-16",
+              "results": [
+                {
+                  "project_id": "101152004",
+                  "title": "Deep Learning Based Interpretable Pediatric Brain Tumors Segmentation and Classification",
+                  "excerpt": "real-world clinical validation of the model's efficacy. The project findings will be shared in conferences or journals targeting both neuroscience and informatics. DL-I-PBraTSC can help healthcare providers make more informed decisions about diagnosis and treatment planning of PBTs and contribute to early detection and intervention. These can lead to better patient outcomes, improved overall healthcare delivery and public health outcomes, and reduced healthcare costs, aligning with the EU's objectives of providing ensuring the safety and well-being of its citizens and one of the Irish national research priorities areas, Health and Wellbeing.",
+                  "source_url": "https://cordis.europa.eu/project/id/101152004"
+                },
+                {
+                  "project_id": "101278581",
+                  "title": "Spatially structured chip-based cognition platform for molecular mapping and therapy induced neurocognitive dysfunction modelling in pediatric medulloblastoma.",
+                  "excerpt": "AI-based systems biology, providing strong interdisciplinary expertise. Beyond advancing mechanistic insights, SCOPE establishes a developmentally relevant preclinical platform that strengthens EU research capacity, supports translational innovation in pediatric oncology, and contributes to reducing treatment-related disability in children surviving brain cancer.",
+                  "source_url": "https://cordis.europa.eu/project/id/101278581"
+                },
+                {
+                  "project_id": "101281101",
+                  "title": "Infrared Nanoprobes and TissuE mimickinG tumoR shApe identificaTION",
+                  "excerpt": "machine-learning-based method for accurate tumor segmentation. INTEGRATION thus paves the way for safer surgeries, fewer relapses, and faster translation toward real-time fluorescence image-guided operations. Beyond healthcare, it reduces dependence on animal models, strengthens Europe’s leadership in nanomaterials, bioprinting, and machine learning, and supports the long-term vision of precision medicine and robotic-assisted surgery.",
+                  "source_url": "https://cordis.europa.eu/project/id/101281101"
+                },
+                {
+                  "project_id": "101137416",
+                  "title": "3D Decision Support Tool for Brain Tumor Surgery",
+                  "excerpt": "Integrated digital diagnostics can support complex surgeries in many anatomies where brain tumour surgery is one of the most complex cases. Neurosurgeons face several challenges during brain tumour surgeries, such as critical tissue and brain tumour margins differentiation or the interpretation of large amount of data available provided by several independent devices.To overcome these challenges, STRATUM will develop a 3D Decision Support Tool for brain surgery guidance and diagnostics (reaching TRL7) based on multimodal data processing through Artificial Intelligence (AI) algorithms that will be integrated as an energy-efficient Point-of-Care computing tool. It will be developed following a co-creation methodology involving key stakeholders and end-users. STRATUM will pursue the following objectives:1) To foster advances in personalized medicine based on multimodal data (including the emerging hyperspectral imaging modality) and AI.2) To increase the intraoperative diagnostic accuracy of brain tumours, improving surgical outcomes and patients’ quality of life. 3) To reduce surgery time with respect to current neurosurgical operation durations.4) To improve current cost- and energy-efficiency of neurosurgical workflows.5) To demonstrate the prototype in a two-year clinical study in 3 clinical sites, including an early health technology assessment. 6) To prepare the preliminary business plan and the TRL9 roadmap after the project ending. An optimized integration and processing of available and new emerging data sources would aid surgeons in timely efficient and correct",
+                  "source_url": "https://cordis.europa.eu/project/id/101137416"
+                },
+                {
+                  "project_id": "101306931",
+                  "title": "European Unified Cancer diagnostics and treatment AI agent",
+                  "excerpt": "The EUcanAI project pioneers a new paradigm for clinical management of central nervous system (CNS) cancers by creating a modular, agentic Generative AI ecosystem that unifies diagnosis and treatment into an integrated continuum of care. Current workflows in neuro-oncology are fragmented, slow, and highly dependent on individual expertise, leading to variable outcomes. EUcanAI transforms this landscape by developing interoperable AI agents that interact across three technological domains: (i) multimodal integration through an orchestration agent capable of synthesising clinical, imaging, histopathological and molecular data into transparent tumour board recommendations; (ii) medical data augmentation via generative models that produce synthetic MRI sequences, FFPE-quality histology from frozen sections, and rare diagnostic scenarios for model training and benchmarking; and (iii) knowledge representation and reasoning frameworks aligned with WHO CNS tumour classifications, ensuring transparent provenance, reproducibility, and explainable decision support. The consortium unites 13 leading institutions across 3 EU Member States (Germany, Austria, Denmark), 1 Associated Partner (Korea), and 1 international collaborator (WHO-IARC), ensuring regional diversity, complementary expertise, and global external validation. This partnership enables access to the largest harmonised CNS tumour datasets in Europe (>10,000 cases) and world-class clinical infrastructures for multi-centre validation.Through staged retrospective and prospective studies, EUcanAI will deliver clinically validated, human-in-the-loop AI systems supporting every step of CNS cancer care—from patient history extraction to intraoperative diagnostics and therapeutic planning. By embedding",
+                  "source_url": "https://cordis.europa.eu/project/id/101306931"
+                }
+              ],
+              "embedding_usage": {
+                "prompt_tokens": 11,
+                "total_tokens": 11
+              }
+            }
+          },
+          {
+            "action": "read_source",
+            "query": "Deep Learning Based Interpretable Pediatric Brain Tumors Segmentation and Classification",
+            "project_id": "101152004",
+            "reason": "Read original objectives to verify whether it specifically targets interpretable MRI segmentation of paediatric brain tumours and whether comparable to your task.",
+            "source_id": "project:101152004:objective"
+          },
+          {
+            "action": "finish",
+            "query": "",
+            "project_id": "101152004",
+            "reason": "Found and read original objectives for a close-match EU project: 101152004 “Deep Learning Based Interpretable Pediatric Brain Tumors Segmentation and Classification”, explicitly covering interpretable AI for pediatric brain tumor segmentation/classification, clinician-facing test platform, and real-"
+          }
+        ],
+        "model_attempts": [
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 310,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 58,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 368
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1503,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 67,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1570
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1832,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 98,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1930
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1209,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 291,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1500
+            },
+            "status": "completed"
+          }
+        ],
+        "limits": {
+          "model_calls": 8,
+          "tool_calls": 4,
+          "seconds": 90
+        },
+        "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+        "retrieval_mode": "pilot_semantic",
+        "as_of": "2026-11-16",
+        "read_sources": [
+          {
+            "id": "project:101152004:objective",
+            "project_id": "101152004",
+            "title": "Deep Learning Based Interpretable Pediatric Brain Tumors Segmentation and Classification",
+            "text": "The DL-I-PBraTSC project aims to address the significant impact of pediatric brain tumors (PBTs) as the leading cause of cancer death in children and adolescents. Artificial Intelligence (AI) technologies are increasingly being explored to assist doctors in detecting and diagnosing through clinical decision support systems (CDSS). However, They face the challenges in successfully segmenting PBTs due to the scarcity of available medical image datasets. Additionally, the lack of transparency in black-box AI models has raised concerns among doctors, hindering the adoption of AI in CDSS. To tackle these challenges, the project will develop a state-of-the-art interpretable AI-based framework to classify PBTs including tumor segmentation. DL-I-PBraTSC will identify the location of PBTs, classify of PBT types, and  enable quantitative analysis of sub-region of PBT parameters helping clinicians in diagnosis, treatment planning, monitoring disease progression, and predicting patient outcomes. The project will start with collecting and preparing sufficiently large, balanced PBT medical images from secondment institution with the assistance of medical experts. An online test platform will be implemented for clinicians to use the model, gathering feedback for further validation and improvements. The non-academic placement will provide real-world clinical validation of the model's efficacy. The project findings will be shared in conferences or journals targeting both neuroscience and informatics. DL-I-PBraTSC can help healthcare providers make more informed decisions about diagnosis and treatment planning of PBTs and contribute to early detection and intervention. These can lead to better patient outcomes, improved overall healthcare delivery and public health outcomes, and reduced healthcare costs, aligning with the EU's objectives of providing ensuring the safety and well-being of its citizens and one of the Irish national research priorities areas, Health and Wellbeing.",
+            "source_url": "https://cordis.europa.eu/project/id/101152004",
+            "source_updated_at": "2025-11-24 01:44:29",
+            "participants": [
+              {
+                "organisation_id": "999978045",
+                "name": "UNIVERSITY OF GALWAY",
+                "country": "IE",
+                "activity_type": "HES",
+                "role": "coordinator",
+                "ended": "false",
+                "ror_id_candidate": "https://ror.org/03bea9k73"
+              }
+            ],
+            "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+          }
+        ],
+        "counts": {
+          "model_calls": 4,
+          "tool_calls": 2
+        },
+        "response_replay_processing_seconds": 0.195,
+        "live_end_to_end_seconds": null
+      },
+      "expected_candidate_returned": true,
+      "clarification_check": null,
+      "relationship_check": true,
+      "independent_factual_support_review": "pending"
+    }
+  ],
+  "notice": "Reused synthetic development cases. Additional catalogue BM25 run has different coverage and is not a controlled retriever comparison.",
+  "created_at": "2026-11-16T22:22:47.361076+00:00",
+  "execution_note": "Actual OpenAI requests were captured via permitted curl transport and the production agent loop was resumed with those exact responses. Local search/read tools were executed normally. This is not a single uninterrupted live Python HTTP run. Replay timings exclude network and must not be used as agent latency measurements.",
+  "assistant_review": {
+    "reviewer": "Implementation assistant; independent expert scoring pending",
+    "mechanical_findings": [
+      "All three completed specific investigations returned the expected project and expected relationship label.",
+      "The vague request stopped with clarification and zero evidence-tool calls.",
+      "Free-text T01 unnecessarily asked for clarification; a separately labelled explicit-profile run reached a sourced proposal.",
+      "T02 semantic performed one additional search after reading the expected project; its added value is not established."
+    ],
+    "semantic_failures": [
+      "T02 outputs interpret investigative lead as a user role, although the user is seeking a potential partner. Their stated contribution is a CNS imaging model, not a commitment to lead cohort harmonisation.",
+      "T02 semantic candidate_capability describes operationalising independent cohorts; the source does not establish cohort independence or external availability.",
+      "T01 explicit-profile output conflates some user and partner contributions and includes weakly useful questions about the user network.",
+      "Project objectives remain plans, not independently verified delivered capabilities. Some wording can still blur this."
+    ],
+    "decision": "Mechanical single-agent milestone implemented. Factual-support and proposal-usefulness gates remain unmet. Review profile/need interpretation and claim support before adding L4 or treating these proposals as ready for outreach."
+  },
+  "framework_note": "Small standard-library model-directed JSON action dispatcher over the existing OpenAI adapter; no Pydantic AI dependency added. This deviates from the provisional framework choice to keep the first agent minimal. No L4 coordination implemented."
+}

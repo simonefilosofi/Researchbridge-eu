@@ -1,0 +1,266 @@
+{
+  "scope": "Cumulative scientific-agent implementation calls, including discarded duplicates, schema-debugging calls, final schema/input revisions and query embeddings. Prior experiments have separate audits.",
+  "estimated_total_cost_usd": 0.01454442,
+  "call_count": 31,
+  "rates_per_million_tokens": {
+    "embedding_input": 0.02,
+    "nano_input": 0.2,
+    "nano_cached_input": 0.02,
+    "nano_output": 1.25
+  },
+  "pricing_sources": [
+    "https://developers.openai.com/api/docs/models/text-embedding-3-small",
+    "https://developers.openai.com/api/docs/models/gpt-5.4-nano"
+  ],
+  "notice": "Public list-price estimate, not an invoice. Previous experiments audited separately.",
+  "calls": [
+    {
+      "request_id": "T01-pilot_semantic-responses-5fef64d4b72bf668",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 218,
+      "output_tokens": 100,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0001686
+    },
+    {
+      "request_id": "T01_explicit_profile-pilot_semantic-embeddings-aa127e7624324efb",
+      "model": "text-embedding-3-small",
+      "input_tokens": 11,
+      "output_tokens": 0,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 2.2e-07
+    },
+    {
+      "request_id": "T01_explicit_profile-pilot_semantic-responses-27f125bec05af43d",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1249,
+      "output_tokens": 293,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00061605
+    },
+    {
+      "request_id": "T01_explicit_profile-pilot_semantic-responses-36f5f72a68bf30b4",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1991,
+      "output_tokens": 286,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0007557
+    },
+    {
+      "request_id": "T01_explicit_profile-pilot_semantic-responses-4066e0a735ba0d5b",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 310,
+      "output_tokens": 58,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0001345
+    },
+    {
+      "request_id": "T01_explicit_profile-pilot_semantic-responses-8ffb6561b97dc0b1",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1055,
+      "output_tokens": 643,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00101475
+    },
+    {
+      "request_id": "T01_explicit_profile-pilot_semantic-responses-b9603861ede6585b",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1503,
+      "output_tokens": 67,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00038435
+    },
+    {
+      "request_id": "T01_explicit_profile-pilot_semantic-responses-d8c196f16ab93e1f",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1832,
+      "output_tokens": 98,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0004889
+    },
+    {
+      "request_id": "T01_explicit_profile-pilot_semantic-responses-da43f35e6a3cf5ae",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1209,
+      "output_tokens": 291,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00060555
+    },
+    {
+      "request_id": "T01_explicit_profile-pilot_semantic-responses-eec1d56496fc2d6a",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1643,
+      "output_tokens": 301,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00070485
+    },
+    {
+      "request_id": "T02-catalogue_bm25-responses-078bdfa3f4cb9843",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1327,
+      "output_tokens": 139,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00043915
+    },
+    {
+      "request_id": "T02-catalogue_bm25-responses-4575a6b62329c6c7",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1592,
+      "output_tokens": 340,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0007434
+    },
+    {
+      "request_id": "T02-catalogue_bm25-responses-4fa70b7cd9a2bc79",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1204,
+      "output_tokens": 340,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0006658
+    },
+    {
+      "request_id": "T02-catalogue_bm25-responses-9370de07865b0b41",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 315,
+      "output_tokens": 63,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00014175
+    },
+    {
+      "request_id": "T02-catalogue_bm25-responses-a4c084926435a8d9",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 986,
+      "output_tokens": 364,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0006522
+    },
+    {
+      "request_id": "T02-catalogue_bm25-responses-aad5ca069351aa5a",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1011,
+      "output_tokens": 70,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0002897
+    },
+    {
+      "request_id": "T02-catalogue_bm25-responses-d6611f5859d1deda",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 229,
+      "output_tokens": 102,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0001733
+    },
+    {
+      "request_id": "T02-catalogue_bm25-responses-f35d8ee333733193",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1026,
+      "output_tokens": 322,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0006077
+    },
+    {
+      "request_id": "T02-pilot_semantic-embeddings-9f15a71808fc65c9",
+      "model": "text-embedding-3-small",
+      "input_tokens": 14,
+      "output_tokens": 0,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 2.8e-07
+    },
+    {
+      "request_id": "T02-pilot_semantic-embeddings-c54dc01e226234c0",
+      "model": "text-embedding-3-small",
+      "input_tokens": 21,
+      "output_tokens": 0,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 4.2e-07
+    },
+    {
+      "request_id": "T02-pilot_semantic-responses-0d6fdccd18184922",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 2916,
+      "output_tokens": 117,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00072945
+    },
+    {
+      "request_id": "T02-pilot_semantic-responses-0ebd8ec55bfc60f0",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 923,
+      "output_tokens": 837,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00123085
+    },
+    {
+      "request_id": "T02-pilot_semantic-responses-2487b5ae0ffdb455",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 334,
+      "output_tokens": 61,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00014305
+    },
+    {
+      "request_id": "T02-pilot_semantic-responses-2b274f563f760041",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1697,
+      "output_tokens": 72,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0004294
+    },
+    {
+      "request_id": "T02-pilot_semantic-responses-928c4d799a29b355",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1005,
+      "output_tokens": 425,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00073225
+    },
+    {
+      "request_id": "T02-pilot_semantic-responses-97018baa558ced96",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1223,
+      "output_tokens": 321,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00064585
+    },
+    {
+      "request_id": "T02-pilot_semantic-responses-d6611f5859d1deda",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 229,
+      "output_tokens": 145,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00022705
+    },
+    {
+      "request_id": "T02-pilot_semantic-responses-e308c39884f52128",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1381,
+      "output_tokens": 63,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00035495
+    },
+    {
+      "request_id": "T02-pilot_semantic-responses-e799c365ce2ce13c",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1045,
+      "output_tokens": 325,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00061525
+    },
+    {
+      "request_id": "T02-pilot_semantic-responses-ea02b284997a14c5",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1590,
+      "output_tokens": 321,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00071925
+    },
+    {
+      "request_id": "T06-pilot_semantic-responses-843a6ae23e20a3b3",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 212,
+      "output_tokens": 70,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0001299
+    }
+  ]
+}
