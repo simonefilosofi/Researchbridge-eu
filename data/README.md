@@ -20,3 +20,5 @@ The builder expects the four archives listed in `sources.json` under `data/raw/`
 The builder regenerates the primary ROR/CORDIS inventories and base coverage summary. Publication samples and extra audit results were prepared separately during source research. It is a research-data builder, not an atomic production refresh service.
 
 Attribution: ROR version DOI in the manifest (CC0 registry metadata; preserve underlying location attribution), European Commission CORDIS programme data (reuse notices in retained catalogue metadata), and OpenAlex API metadata (CC0). Original university pages and full text require their own reuse checks.
+
+After preparing the inventories, run `python3 scripts/build_database.py` from the repository root to create the local search database under `runtime/`. This generated database is excluded from Git. See [retrieval documentation](../docs/retrieval.md).

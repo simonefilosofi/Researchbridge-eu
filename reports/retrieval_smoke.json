@@ -1,0 +1,882 @@
+{
+  "as_of": "2026-11-16",
+  "database_counts": {
+    "institutions": 5887,
+    "projects": 82813,
+    "participations": 441336
+  },
+  "status": "passed",
+  "cases": [
+    {
+      "case": "known_project",
+      "query": "AI Comp algorithmic collusion",
+      "seconds": 0.0249,
+      "results": [
+        {
+          "project_id": "101098332",
+          "programme": "horizon_europe",
+          "title": "Artificial Intelligence and Competition",
+          "acronym": "AI-Comp",
+          "keywords": "Competing with AI, recommender systems, algorithmic pricing, algorithmic collusion,",
+          "start_date": "2023-11-01",
+          "end_date": "2028-10-31",
+          "status": "SIGNED",
+          "updated_at": "2025-01-03 10:47:16",
+          "source_url": "https://cordis.europa.eu/project/id/101098332",
+          "bm25_score": -40.50706034520467,
+          "evidence_excerpt": " … This proposal sets forth an important first step of an articulated research program on [AI] and Competition. The proposal is structured as three organic projects focusing on two important classes of [AI] algorithms. The first class, price-setting algorithms, are tools that are used by online merchants to … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999914510",
+              "name": "LUISS LIBERA UNIVERSITA INTERNAZIONALE DEGLI STUDI SOCIALI GUIDO CARLI",
+              "country": "IT",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": null
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101220912",
+          "programme": "horizon_europe",
+          "title": "Collusion and Imperfect Competition in Labor Markets: A Unified Approach",
+          "acronym": "COLLABOR",
+          "keywords": "",
+          "start_date": "2026-01-01",
+          "end_date": "2030-12-31",
+          "status": "SIGNED",
+          "updated_at": "2025-11-26 11:11:34",
+          "source_url": "https://cordis.europa.eu/project/id/101220912",
+          "bm25_score": -16.757878701485712,
+          "evidence_excerpt": "In recent years, the European Commission and national competition authorities have shown significant interest in [collusion] and anticompetitive practices in labor markets. While extensive research has enhanced our understanding of imperfectly competitive labor markets, a critical gap remains in our comprehension of modern anticompetitive practices and explicit [collusion] … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999974941",
+              "name": "THE UNIVERSITY OF EDINBURGH",
+              "country": "GB",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": null
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101161651",
+          "programme": "horizon_europe",
+          "title": "Participatory Algorithmic Justice: A multi-sited ethnography to advance algorithmic justice through participatory design",
+          "acronym": "PARTIALJUSTICE",
+          "keywords": "ETHNOGRAPHY, ARTIFICIAL INTELLIGENCE, JUSTICE, INEQUALITY, ETHICS, PARTICIPATORY RESEARCH, GRAPHIC ART",
+          "start_date": "2025-09-01",
+          "end_date": "2030-08-31",
+          "status": "SIGNED",
+          "updated_at": "2026-10-19 02:46:40",
+          "source_url": "https://cordis.europa.eu/project/id/101161651",
+          "bm25_score": -16.07029125706215,
+          "evidence_excerpt": " … it centers the experiences of marginalized communities and develops interventions into [AI] concerns that are designed by and for those communities. This project develops the novel approach of participatory [algorithmic] justice. Participatory [algorithmic] justice defines a concept and standards of practice for collaborative research to better understand who … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999977463",
+              "name": "TECHNISCHE UNIVERSITAET MUENCHEN",
+              "country": "DE",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/02kkvpp62"
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101088645",
+          "programme": "horizon_europe",
+          "title": "The Culture of Algorithmic Models: Advancing the Historical Epistemology of Artificial Intelligence",
+          "acronym": "AIMODELS",
+          "keywords": "",
+          "start_date": "2024-01-01",
+          "end_date": "2028-12-31",
+          "status": "SIGNED",
+          "updated_at": "2023-09-22 17:33:06",
+          "source_url": "https://cordis.europa.eu/project/id/101088645",
+          "bm25_score": -15.56306757642406,
+          "evidence_excerpt": " … What is the logical and technical form of the current paradigm of [AI], machine learning, and what is its origin? The project traces the origins of machine learning back to the invention of [algorithmic] modelling (more precisely, [algorithmic] statistical modelling) that took shape in the artificial neural networks … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999897341",
+              "name": "UNIVERSITA CA' FOSCARI  VENEZIA",
+              "country": "IT",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/04yzxz566"
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101053661",
+          "programme": "horizon_europe",
+          "title": "Computational Microscopy of Cells",
+          "acronym": "COMP-O-CELL",
+          "keywords": "Molecular dynamics; Coarse-grain models; Cell membranes; Martini force field; Protein-lipid interplay",
+          "start_date": "2022-09-01",
+          "end_date": "2027-08-31",
+          "status": "SIGNED",
+          "updated_at": "2026-01-14 09:49:52",
+          "source_url": "https://cordis.europa.eu/project/id/101053661",
+          "bm25_score": -13.98855994496362,
+          "evidence_excerpt": "As an integral part of cell architecture, cell membranes are central to cell functioning. Comprising a heterogeneous mixture of proteins and lipids, cell membranes are constantly adapting their structural organization to regulate cellular processes. Malfunction at the level of lipid-protein interaction is implicated in numerous diseases , and … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999989782",
+              "name": "RIJKSUNIVERSITEIT GRONINGEN",
+              "country": "NL",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/012p63287"
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        }
+      ],
+      "quality_assessment": "Smoke check only; scientific relevance and complementarity require human evaluation."
+    },
+    {
+      "case": "complementary_resource",
+      "query": "clinical validation patient datasets",
+      "seconds": 0.0197,
+      "results": [
+        {
+          "project_id": "101172872",
+          "programme": "horizon_europe",
+          "title": "Synthetic Data Generation Framework for Integrated Validation of Use Cases and AI Healthcare Applications",
+          "acronym": "SYNTHIA",
+          "keywords": "Synthetic data generation, SD publishing platform, federated infrastructure, patient data  privacy protection, bias minimisation, quality assessment, clinical utility validation, ELSI, regulatory impl",
+          "start_date": "2024-09-01",
+          "end_date": "2029-08-31",
+          "status": "SIGNED",
+          "updated_at": "2026-07-20 16:13:20",
+          "source_url": "https://cordis.europa.eu/project/id/101172872",
+          "bm25_score": -17.17050752966298,
+          "evidence_excerpt": " … [datasets], as well as to SDG workflows and SD assessment frameworks. The federated infrastructure will rely on extended open-source frameworks for interoperability with other data-sharing infrastructures in the context of the European Health Data Space. A multidisciplinary collaboration of SDG developers, FAIR data experts, [clinical] researchers … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999866883",
+              "name": "UNIVERSITAT WIEN",
+              "country": "AT",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/03prydq77"
+            },
+            {
+              "organisation_id": "999600909",
+              "name": "CENTRE HOSPITALIER UNIVERSITAIRE VAUDOIS",
+              "country": "CH",
+              "role": "associatedPartner",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999992692",
+              "name": "CHARITE - UNIVERSITAETSMEDIZIN BERLIN",
+              "country": "DE",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999974844",
+              "name": "UNIVERSIDAD POLITECNICA DE MADRID",
+              "country": "ES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/03n6nwv02"
+            },
+            {
+              "organisation_id": "999993953",
+              "name": "ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA",
+              "country": "IT",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/01111rn36"
+            },
+            {
+              "organisation_id": "999990849",
+              "name": "ACADEMISCH ZIEKENHUIS LEIDEN",
+              "country": "NL",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999988424",
+              "name": "ERASMUS UNIVERSITAIR MEDISCH CENTRUM ROTTERDAM",
+              "country": "NL",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101252995",
+          "programme": "horizon_europe",
+          "title": "GENz-trials: Revolutionizing Clinical Trials to Optimize Assessment of Healthcare Innovations",
+          "acronym": "GENz-trials",
+          "keywords": "Synthetic Control Arms, Artificial Intelligence, Clinical Trials, Emulation, Clinical Trials WorkFlow Optimization, HTA, Healthcare",
+          "start_date": "2026-01-01",
+          "end_date": "2030-12-31",
+          "status": "SIGNED",
+          "updated_at": "2026-10-01 14:19:54",
+          "source_url": "https://cordis.europa.eu/project/id/101252995",
+          "bm25_score": -15.61685961864457,
+          "evidence_excerpt": " … ii) Artificial Intelligence (AI)-driven [patient] recruitment by analysing large-scale Electronic Health Records (EHRs), and real-world [datasets] to optimize matching between patients and trial protocols, improving enrolment rates, inclusiveness, and avoidance of [patient] dropout. iii) integration of Digital Twins (DTs) and Synthetic Control Arms (SCAs) for … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999991334",
+              "name": "KATHOLIEKE UNIVERSITEIT LEUVEN",
+              "country": "BE",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/05f950310"
+            },
+            {
+              "organisation_id": "999895692",
+              "name": "ARISTOTELIO PANEPISTIMIO THESSALONIKIS",
+              "country": "GR",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": null
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101306931",
+          "programme": "horizon_europe",
+          "title": "European Unified Cancer diagnostics and treatment AI agent",
+          "acronym": "EUcanAI",
+          "keywords": "CNS cancer, agentic Generative AI, Modularly coordinated multimodal data, Clinical decision support, AI orchestration agent, Dynamic pipeline generation, AI-of-things, Intra-operative navigation",
+          "start_date": "2026-09-01",
+          "end_date": "2030-08-31",
+          "status": "SIGNED",
+          "updated_at": "2026-10-12 01:32:00",
+          "source_url": "https://cordis.europa.eu/project/id/101306931",
+          "bm25_score": -15.20963557835356,
+          "evidence_excerpt": " … harmonised CNS tumour [datasets] in Europe (>10,000 cases) and world-class [clinical] infrastructures for multi-centre [validation].Through staged retrospective and prospective studies, EUcanAI will deliver clinically validated, human-in-the-loop AI systems supporting every step of CNS cancer care—from [patient] history extraction to intraoperative … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999989976",
+              "name": "MEDIZINISCHE UNIVERSITAET WIEN",
+              "country": "AT",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999855437",
+              "name": "MEDIZINISCHE UNIVERSITAT INNSBRUCK",
+              "country": "AT",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/03pt86f80"
+            },
+            {
+              "organisation_id": "999978724",
+              "name": "JOHANN WOLFGANG GOETHE-UNIVERSITAET FRANKFURT AM MAIN",
+              "country": "DE",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999987648",
+              "name": "RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG",
+              "country": "DE",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/038t36y30"
+            },
+            {
+              "organisation_id": "998122629",
+              "name": "TECHNISCHE HOCHSCHULE KOLN",
+              "country": "DE",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/014nnvj65"
+            },
+            {
+              "organisation_id": "999858056",
+              "name": "UNIVERSITAET GREIFSWALD",
+              "country": "DE",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/00r1edq15"
+            },
+            {
+              "organisation_id": "999604401",
+              "name": "UNIVERSITAETSKLINIKUM ESSEN",
+              "country": "DE",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999867465",
+              "name": "UNIVERSITATSKLINIKUM BONN",
+              "country": "DE",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999866495",
+              "name": "UNIVERSITATSKLINIKUM ERLANGEN",
+              "country": "DE",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999991043",
+              "name": "KOBENHAVNS UNIVERSITET",
+              "country": "DK",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101152004",
+          "programme": "horizon_europe",
+          "title": "Deep Learning Based Interpretable Pediatric Brain Tumors Segmentation and Classification",
+          "acronym": "DL-I-PBraTSC",
+          "keywords": "Explainable Artificial Intelligence, Model Interpretability, Brain Tumor Classification, Image Segmentation, Magnetic Resonance Imaging",
+          "start_date": "2024-09-01",
+          "end_date": "2027-02-28",
+          "status": "SIGNED",
+          "updated_at": "2025-11-24 01:44:29",
+          "source_url": "https://cordis.europa.eu/project/id/101152004",
+          "bm25_score": -14.847966780097245,
+          "evidence_excerpt": " … An online test platform will be implemented for clinicians to use the model, gathering feedback for further [validation] and improvements. The non-academic placement will provide real-world [clinical] [validation] of the model's efficacy. The project findings will be shared in conferences or journals targeting both neuroscience … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999978045",
+              "name": "UNIVERSITY OF GALWAY",
+              "country": "IE",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/03bea9k73"
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101334326",
+          "programme": "horizon_europe",
+          "title": "XGlucoNet++: A Transformer-Based, Explainable and Safe Decision Support System for Personalized Glycemic Control in Intensive Care Units",
+          "acronym": "XGlucoNet",
+          "keywords": "Explainable AI, Reinforcement Learning, ICU Decision Support, Time-Series Forecasting, Graph Neural Networks, Glycemic Control, Medical AI Ethics, Model Calibration, Precision Medicine.",
+          "start_date": "2026-06-01",
+          "end_date": "2028-05-31",
+          "status": "SIGNED",
+          "updated_at": "2026-05-19 08:49:59",
+          "source_url": "https://cordis.europa.eu/project/id/101334326",
+          "bm25_score": -14.598443175746903,
+          "evidence_excerpt": " … deep learning, [patient]-specific graph representations, and evidence-aware policy learning. Aligned with Horizon Europe’s values, the project embeds ethical AI design, subgroup fairness assessments, and open science practices. [Validation] will be conducted on both retrospective and prospective ICU [datasets], in collaboration with [clinical] experts, to enhance … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999899087",
+              "name": "POLITECHNIKA SLASKA",
+              "country": "PL",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/02dyjk442"
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        }
+      ],
+      "quality_assessment": "Smoke check only; scientific relevance and complementarity require human evaluation."
+    },
+    {
+      "case": "country_filter",
+      "query": "renewable energy",
+      "seconds": 0.0183,
+      "results": [
+        {
+          "project_id": "101197884",
+          "programme": "horizon_europe",
+          "title": "Renewable Energy Site Selection using Artificial Intelligence and Geographic Information System",
+          "acronym": "RESSAIG",
+          "keywords": "Renewable Energy, Site Selection, Geographic Information System, Remote Sensing  ,Multicriteria Decision Analysis ,",
+          "start_date": "2025-09-01",
+          "end_date": "2027-08-31",
+          "status": "SIGNED",
+          "updated_at": "2026-08-26 14:49:48",
+          "source_url": "https://cordis.europa.eu/project/id/101197884",
+          "bm25_score": -9.853145483567994,
+          "evidence_excerpt": "The RESSAIG project ([Renewable] [Energy] Site Selection using Artificial Intelligence and Geographic Information System) aims to enhance the identification and development of sites for clean [renewable] [energy] sources, such as photovoltaic (PV) arrays and both onshore and offshore wind farms. Utilizing a blend of Artificial Intelligence (AI), deep … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999841954",
+              "name": "UNIVERSITA DEGLI STUDI DI TRENTO",
+              "country": "IT",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/05trd4x28"
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101230578",
+          "programme": "horizon_europe",
+          "title": "Innovative Transactive Renewable Energy Communities",
+          "acronym": "INNO-TREC",
+          "keywords": "Renewable Energy Communities, Photovoltaic Systems, Transactive Energy, Digital Tools, Markets",
+          "start_date": "2026-01-01",
+          "end_date": "2029-06-30",
+          "status": "SIGNED",
+          "updated_at": "2026-07-27 19:56:58",
+          "source_url": "https://cordis.europa.eu/project/id/101230578",
+          "bm25_score": -9.653515951757964,
+          "evidence_excerpt": "INNO-TREC brings together a group of preeminent [energy] industry and research partners focused on revolutionising the RECs sector. It is fully aligned with the EU’s vision for the [energy] transition as it proposes to develop the next generation of tools, methodologies and platforms that really work … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999840208",
+              "name": "UNIVERSIDAD DE CASTILLA - LA MANCHA",
+              "country": "ES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/05r78ng12"
+            },
+            {
+              "organisation_id": "999440762",
+              "name": "CRANFIELD UNIVERSITY",
+              "country": "GB",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/05cncd958"
+            },
+            {
+              "organisation_id": "999975717",
+              "name": "UNIVERSITY COLLEGE CORK -  NATIONAL UNIVERSITY OF IRELAND, CORK",
+              "country": "IE",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999977754",
+              "name": "POLITECNICO DI TORINO",
+              "country": "IT",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/00bgk9508"
+            },
+            {
+              "organisation_id": "999894916",
+              "name": "UNIVERSIDADE DO PORTO",
+              "country": "PT",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/043pwc612"
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101118265",
+          "programme": "horizon_europe",
+          "title": "Demonstrating energy intensive industry-integrated solutions to produce liquid renewable energy carriers from CAPTUred carbon emissionS",
+          "acronym": "CAPTUS",
+          "keywords": "Carbon capture and utilisation technologies, Energy Carrier, Renewable energies, Carbon emissions, CO2 conversion processes, industry decarbonisation",
+          "start_date": "2023-06-01",
+          "end_date": "2027-05-31",
+          "status": "SIGNED",
+          "updated_at": "2026-05-12 18:14:10",
+          "source_url": "https://cordis.europa.eu/project/id/101118265",
+          "bm25_score": -9.540034662339806,
+          "evidence_excerpt": "GHG emissions reduction policies to mitigate climate change heavily impact on [energy] intensive industries, leading to loss of employment and competitiveness. In addition, variable [renewable] generation faces high risks from electricity curtailment if [renewable] surplus is not used. Carbon capture and utilisation technologies that make use of industrial … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999880075",
+              "name": "UNIVERSIDAD DE CANTABRIA",
+              "country": "ES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/046ffzj20"
+            },
+            {
+              "organisation_id": "999976687",
+              "name": "UNIVERSITA DEGLI STUDI DI GENOVA",
+              "country": "IT",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/0107c5v14"
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101284632",
+          "programme": "horizon_europe",
+          "title": "Landing Just Transitions: Local Politics and Land Justice in European Renewable Energy Development",
+          "acronym": "JUSTLANDING",
+          "keywords": "Energy transition, land justice, just transitions, local governance, power and participation, resistance, conflict transformation, data governance, sustainability transformation",
+          "start_date": "2026-10-01",
+          "end_date": "2029-03-31",
+          "status": "SIGNED",
+          "updated_at": "2026-08-10 15:14:05",
+          "source_url": "https://cordis.europa.eu/project/id/101284632",
+          "bm25_score": -9.465160265291198,
+          "evidence_excerpt": "\"Can Europe's [renewable] [energy] expansion respect land justice while achieving climate neutrality? JUSTLANDING addresses this challenge through a 30-month project examining how local governance shapes land justice outcomes in EU [renewable] [energy] planning. The project develops the concept of \"land-sensitive just transition\", pathways that recognize … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999995602",
+              "name": "UNIVERSITA DEGLI STUDI DI PADOVA",
+              "country": "IT",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/00240q980"
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101116076",
+          "programme": "horizon_europe",
+          "title": "Sustainable renewable energy VALUE chains for answering FARMers’ needs",
+          "acronym": "VALUE4FARM",
+          "keywords": "Biogas; Biomethane; Renewable energy; Agriculture; Sustainability; Farmers; Value chain; Agricultural protocol; Crop rotation; Decision-tool.",
+          "start_date": "2023-09-01",
+          "end_date": "2027-02-28",
+          "status": "SIGNED",
+          "updated_at": "2026-02-16 13:08:51",
+          "source_url": "https://cordis.europa.eu/project/id/101116076",
+          "bm25_score": -9.393831201360644,
+          "evidence_excerpt": "In order to defossilise the agricultural sector in line with the EU Green Deal, the local incorporation of [renewable] [energy] technologies matching local farmers’ needs in terms of electricity, heat, mobility, waste and land management is key. In this context, the VALUE4FARM project will gather 14 partners (including … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999997736",
+              "name": "AARHUS UNIVERSITET",
+              "country": "DK",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/01aj84f44"
+            },
+            {
+              "organisation_id": "999984156",
+              "name": "THE UNIVERSITY OF READING",
+              "country": "GB",
+              "role": "associatedPartner",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999915771",
+              "name": "UNIVERSITA CATTOLICA DEL SACRO CUORE",
+              "country": "IT",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/03h7r5v07"
+            },
+            {
+              "organisation_id": "999981634",
+              "name": "WAGENINGEN UNIVERSITY",
+              "country": "NL",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/04qw24q55"
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        }
+      ],
+      "quality_assessment": "Smoke check only; scientific relevance and complementarity require human evaluation."
+    },
+    {
+      "case": "historical_search",
+      "query": "solar carbon capture",
+      "seconds": 0.0228,
+      "results": [
+        {
+          "project_id": "101211980",
+          "programme": "horizon_europe",
+          "title": "Hybrid Dye sanitised solar cell -Electrochemical Cell System for Simultaneous Energy Generation and Carbon dioxide Capture: A Novel Approach for Sustainable Energy Production",
+          "acronym": "SHAPE",
+          "keywords": "Perovskite solar cell, natural dyes sensitized solar cell, carbon capture, Deep Eutectic solvents",
+          "start_date": "2025-11-01",
+          "end_date": "2027-10-31",
+          "status": "SIGNED",
+          "updated_at": "2026-08-30 23:26:54",
+          "source_url": "https://cordis.europa.eu/project/id/101211980",
+          "bm25_score": -19.832590823133113,
+          "evidence_excerpt": "Project SHAPE ([Solar] Harnessing for Advanced energy Production and Emission [capture]) will develop a novel [solar] cell system involving two major innovations: an advanced power production cell and an integrated [carbon] dioxide (CO2) [capture] cell. The system will utilize third-generation photovoltaic technology, specifically a dye-sensitized [solar] … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999907526",
+              "name": "THE UNIVERSITY OF BIRMINGHAM",
+              "country": "GB",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": null
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101069359",
+          "programme": "horizon_europe",
+          "title": "Full spectrum SOLar Direct Air Capture & conversion",
+          "acronym": "SolDAC",
+          "keywords": "zero-carbon, solar energy, air mining, Negative Emission Technologies (NET), Direct Air Capture (DAC), photo-electrochemical conversion (PEC), full spectrum solar collector (FSS)",
+          "start_date": "2022-09-01",
+          "end_date": "2025-08-31",
+          "status": "SIGNED",
+          "updated_at": "2026-03-27 15:10:23",
+          "source_url": "https://cordis.europa.eu/project/id/101069359",
+          "bm25_score": -18.821717872611767,
+          "evidence_excerpt": " … of [carbon] dioxide into ethylene. The PEC exploits bandwidth-selected light from a [solar] collector (FSS) that splits the [solar] spectrum for electricity and heat generation at efficiency higher than standalone PV modules and standalone [solar] thermal collectors. Heat is used in an innovative direct air [capture] (DAC … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999838559",
+              "name": "UNIVERSIDAD DE LLEIDA",
+              "country": "ES",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999984253",
+              "name": "THE UNIVERSITY COURT OF THE UNIVERSITY OF ST ANDREWS",
+              "country": "GB",
+              "role": "associatedPartner",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999974941",
+              "name": "THE UNIVERSITY OF EDINBURGH",
+              "country": "GB",
+              "role": "associatedPartner",
+              "ended": "false",
+              "ror_id_candidate": null
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101211217",
+          "programme": "horizon_europe",
+          "title": "Solar-Driven Photocatalytic CO2 Reduction by Layered Double Hydroxide Coated Biomass-Derived Carbon: Materials to Reactor Scale up",
+          "acronym": "SOLCORL",
+          "keywords": "Layered Double Hydroxide,  CO2 Capture and Utilization,  Biomass-derived Carbon,  Waste-to-Wealth,  Reactor Scale-up,  Solar Energy Utilization,  Circular Economy",
+          "start_date": "2025-06-01",
+          "end_date": "2027-05-31",
+          "status": "SIGNED",
+          "updated_at": "2025-06-05 16:18:58",
+          "source_url": "https://cordis.europa.eu/project/id/101211217",
+          "bm25_score": -16.87316048115221,
+          "evidence_excerpt": " … The project will exploit two-dimensional layered hydroxides (LDHs) coated onto bio-derived [carbon] substrates from brewery and distillery waste—an estimated 300 million tons are produced globally each year. These materials will be integrated into a [solar] concentrator system designed to enhance sunlight concentration, significantly boosting the … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999853400",
+              "name": "HERIOT-WATT UNIVERSITY",
+              "country": "GB",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/04mghma93"
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101122323",
+          "programme": "horizon_europe",
+          "title": "From solar energy to fuel: A holistic artificial photosynthesis platform for the production of viable solar fuels",
+          "acronym": "REFINE",
+          "keywords": "artificial photosynthesis, carbon capture and utilization, butanol, energy, fuels, solar fuels",
+          "start_date": "2023-11-01",
+          "end_date": "2027-10-31",
+          "status": "SIGNED",
+          "updated_at": "2026-08-26 14:42:19",
+          "source_url": "https://cordis.europa.eu/project/id/101122323",
+          "bm25_score": -16.865753867436183,
+          "evidence_excerpt": " … storage into hydrocarbons through CO2 [capture] and transformation in an advanced bio-refining system is proposed. In this, hydrogen produced by water photoelectrolysis is combined with captured CO2 and directly fed to biocultures that selectively produce isopropanol and butanol as high energy [solar] fuels, and the only energy … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999983962",
+              "name": "RHEINISCH-WESTFAELISCHE TECHNISCHE HOCHSCHULE AACHEN",
+              "country": "DE",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999884440",
+              "name": "UNIVERSIDAD DE ALMERIA",
+              "country": "ES",
+              "role": "thirdParty",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/003d3xx08"
+            },
+            {
+              "organisation_id": "999990752",
+              "name": "LOUGHBOROUGH UNIVERSITY",
+              "country": "GB",
+              "role": "associatedPartner",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/04vg4w365"
+            },
+            {
+              "organisation_id": "999974068",
+              "name": "UNIVERSITY OF STRATHCLYDE",
+              "country": "GB",
+              "role": "associatedPartner",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/00n3w3b69"
+            },
+            {
+              "organisation_id": "999895692",
+              "name": "ARISTOTELIO PANEPISTIMIO THESSALONIKIS",
+              "country": "GR",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999734284",
+              "name": "UNIVERSITA DEGLI STUDI DI PALERMO",
+              "country": "IT",
+              "role": "associatedPartner",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/044k9ta02"
+            },
+            {
+              "organisation_id": "991104000",
+              "name": "OSLO UNIVERSITETSSYKEHUS HF",
+              "country": "NO",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999975814",
+              "name": "UNIVERSITETET I OSLO",
+              "country": "NO",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/01xtthb56"
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        },
+        {
+          "project_id": "101172911",
+          "programme": "horizon_europe",
+          "title": "Solar to Butanol – Solar Butanol Production by Solid-state Photosynthetic Cell Factories",
+          "acronym": "S2B",
+          "keywords": "Synthetic biology, photosynthesis, biocatalytic production, engineered living materials, nanocellulose, cyanobacteria, photobioreactor, solar fuels, immobilization, solar butanol, algae",
+          "start_date": "2024-10-01",
+          "end_date": "2028-09-30",
+          "status": "SIGNED",
+          "updated_at": "2026-06-17 16:11:51",
+          "source_url": "https://cordis.europa.eu/project/id/101172911",
+          "bm25_score": -15.751760816722497,
+          "evidence_excerpt": " … as energy and [carbon] flows, towards butanol formation. Simultaneously, S2B will improve light management, enhance CO2 [capture] efficiency, and facilitate downstream processes by separating butanol from the production medium. Consequently, the primary technological innovation of S2B will be the continuous, long-term direct [solar] butanol production by photosynthetic … ",
+          "academic_participants": [
+            {
+              "organisation_id": "999903355",
+              "name": "ABO AKADEMI",
+              "country": "FI",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/029pk6x14"
+            },
+            {
+              "organisation_id": "999591209",
+              "name": "LAPPEENRANNAN-LAHDEN TEKNILLINEN YLIOPISTO LUT",
+              "country": "FI",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999903064",
+              "name": "TURUN YLIOPISTO",
+              "country": "FI",
+              "role": "coordinator",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/05vghhr25"
+            },
+            {
+              "organisation_id": "888458988",
+              "name": "NANTES UNIVERSITE",
+              "country": "FR",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/03gnr7b55"
+            },
+            {
+              "organisation_id": "954530344",
+              "name": "STICHTING VU",
+              "country": "NL",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            },
+            {
+              "organisation_id": "999900833",
+              "name": "UNIVERSITEIT TWENTE",
+              "country": "NL",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": "https://ror.org/006hf6230"
+            },
+            {
+              "organisation_id": "999990946",
+              "name": "KUNGLIGA TEKNISKA HOEGSKOLAN",
+              "country": "SE",
+              "role": "participant",
+              "ended": "false",
+              "ror_id_candidate": null
+            }
+          ],
+          "availability": "unverified",
+          "ror_matches_verified": false
+        }
+      ],
+      "quality_assessment": "Smoke check only; scientific relevance and complementarity require human evaluation."
+    },
+    {
+      "case": "no_evidence",
+      "query": "unfindablecapabilityxyz",
+      "seconds": 0.0003,
+      "results": [],
+      "quality_assessment": "Smoke check only; scientific relevance and complementarity require human evaluation."
+    }
+  ]
+}

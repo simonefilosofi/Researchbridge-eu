@@ -4,7 +4,7 @@ An agentic AI service connecting European university research with scientific co
 
 ## Project status
 
-Data research, broad source collection and refresh feasibility experiments are complete. The application, retrieval index, specialist agents and HTML interface have not been implemented. The interface is the final implementation phase.
+Data research, broad source collection and refresh feasibility experiments are complete. A persistent SQLite catalogue and BM25 project search are implemented and smoke-tested. Model-grounded generation, specialist agents and the HTML interface have not been implemented. The interface is the final implementation phase.
 
 The retained catalogue contains 5,887 European education-institution records and 82,813 project records with European participation. These categories include similar education bodies and historical projects; they are not counts of verified universities or currently open collaborations. See the coverage and freshness reports for definitions.
 
@@ -15,6 +15,8 @@ docs/       Implementation plan and source research
 scripts/    Standard-library data preparation and feasibility experiments
 data/       Source manifest, examples and local snapshots
 reports/    Tracked coverage, freshness and experiment results
+tests/      Deterministic retrieval and safe-rebuild checks
+runtime/    Local SQLite database; excluded from Git
 ```
 
 ## Documentation
@@ -27,14 +29,19 @@ reports/    Tracked coverage, freshness and experiment results
 
 ## Run the existing scripts
 
-Use Python 3 from the repository root. The two current scripts use only the standard library; they do not require model credentials.
+Use Python 3 from the repository root. The current scripts use only the standard library; they do not require model credentials.
 
 ```sh
 python3 scripts/build_coverage_inventory.py
 python3 scripts/check_refresh_feasibility.py
+python3 scripts/build_database.py
+python3 scripts/search_projects.py "algorithmic collusion recommender systems"
+python3 -m unittest discover -s tests -v
 ```
 
 The first rebuilds the main inventories from local archives. The second uses real processed snapshots in a temporary SQLite database to test repeat imports, simulated changes and rollback. It does not start the service or configure scheduled updates.
+
+The database builder atomically creates `runtime/researchbridge.db` from the prepared inventories. BM25 search returns source excerpts, CORDIS URLs and academic participants. It defaults to scheduled, signed projects with a non-ended academic participation. Use `--status all` for historical records, `--country IT` for academic participants in Italy and `--as-of YYYY-MM-DD` for reproducible date filtering. This is lexical retrieval, not a verified collaboration recommendation. See [retrieval behaviour](docs/retrieval.md).
 
 The local project folder includes the collected snapshots. `data/raw/` and `data/processed/` are excluded from Git. The source manifest and [data setup instructions](data/README.md) explain how to provision another machine. Audit reports under `reports/` remain tracked.
 

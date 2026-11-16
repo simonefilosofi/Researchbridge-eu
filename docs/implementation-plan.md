@@ -3,7 +3,7 @@
 **Approach:** Build from scratch with minimal, readable Python code.  
 **Architecture:** L4 coordinator, scientific collaboration and industry investigation specialists, plus a selectively invoked critical verifier; small L5 controls around the working flow.  
 **Delivery:** Three-day local course prototype with a review after each phase.  
-**Status:** Plan only; application implementation has not started.
+**Status:** Source collection, a persistent SQLite catalogue and BM25 project retrieval are implemented. Retrieval has deterministic/control smoke checks; domain-specific quality evaluation and grounded model generation remain pending.
 **Build order:** Broad European data acquisition first, then backend and script-driven evaluation; HTML interface is the final implementation phase.
 **Coverage decision:** Maximise obtainable European institution and research coverage through bulk datasets; keep a small curated evaluation set, not a small product-wide university limit.
 
@@ -419,6 +419,8 @@ Create the new directory/repository, dependency file, configuration example and 
 **Gate:** Another teammate can run it; missing credentials are clearly reported. No extra service is introduced.
 
 ### Phase 2 — Evidence ingestion and RAG
+
+**Implemented foundation:** `scripts/build_database.py` creates `runtime/researchbridge.db`; `scripts/search_projects.py` searches project objectives with BM25 and returns academic participation links, dated evidence excerpts and source URLs. Four deterministic tests and five full-catalogue smoke cases pass. See [retrieval details](retrieval.md). This is the retrieval component; generated grounded answers and scientific relevance/complementarity evaluation remain open.
 
 Ingest the broad institution/project catalogue and selected official-source enrichment into SQLite, preserve passages/provenance and institution links, then add BM25 and optional cached provider embeddings selected in Phase 1. Keep agent retrieval local; defer discovery to replay fixtures after the core flow works. Verify freshness and failure handling before adding agent orchestration.
 
