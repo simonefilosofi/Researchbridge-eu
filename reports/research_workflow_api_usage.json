@@ -1,0 +1,69 @@
+{
+  "estimated_total_cost_usd": 0.00442895,
+  "call_count": 7,
+  "scope": "This workflow revision only: three request assessments and four lead selections, no new embeddings. Public rates, not invoice; prior experiment audit retained separately.",
+  "rates_per_million_tokens": {
+    "input": 0.2,
+    "cached_input": 0.02,
+    "output": 1.25
+  },
+  "pricing_source": "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+  "calls": [
+    {
+      "request_id": "responses-0d8c84938494568f",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 2553,
+      "cached_input_tokens": 0,
+      "output_tokens": 354,
+      "estimated_cost_usd": 0.0009531
+    },
+    {
+      "request_id": "responses-5fef64d4b72bf668",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 218,
+      "cached_input_tokens": 0,
+      "output_tokens": 113,
+      "estimated_cost_usd": 0.00018485
+    },
+    {
+      "request_id": "responses-608c426130495f9c",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 3312,
+      "cached_input_tokens": 0,
+      "output_tokens": 421,
+      "estimated_cost_usd": 0.00118865
+    },
+    {
+      "request_id": "responses-843a6ae23e20a3b3",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 212,
+      "cached_input_tokens": 0,
+      "output_tokens": 88,
+      "estimated_cost_usd": 0.0001524
+    },
+    {
+      "request_id": "responses-ab7e442239d8d885",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 1742,
+      "cached_input_tokens": 0,
+      "output_tokens": 383,
+      "estimated_cost_usd": 0.00082715
+    },
+    {
+      "request_id": "responses-b8398b352d03d9e8",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 2435,
+      "cached_input_tokens": 0,
+      "output_tokens": 366,
+      "estimated_cost_usd": 0.0009445
+    },
+    {
+      "request_id": "responses-d6611f5859d1deda",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "input_tokens": 229,
+      "cached_input_tokens": 0,
+      "output_tokens": 106,
+      "estimated_cost_usd": 0.0001783
+    }
+  ]
+}
