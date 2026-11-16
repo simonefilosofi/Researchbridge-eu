@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "as_of": "2026-11-16",
+  "purpose": "Two synthetic lexical-gap development probes written after freezing the pilot corpus and before running these queries. Expected leads are provisional, not independent expert judgments. No corpus changes or retrieval tuning for these probes.",
+  "cases": [
+    {
+      "id": "P01",
+      "kind": "retrieval",
+      "scenario": "A researcher seeks comparable work on explainable segmentation of paediatric brain tumours; the request uses different vocabulary from the known source.",
+      "query": "Explainable delineation of childhood intracranial malignancies from medical scans",
+      "expected_candidate_ids": ["101152004"],
+      "known_distractor_ids": []
+    },
+    {
+      "id": "P02",
+      "kind": "retrieval",
+      "scenario": "A researcher seeks an investigative lead for independent CNS tumour cohorts and validation; availability, independence and ownership remain unknown.",
+      "query": "Independent collections of brain cancer cases with imaging and tissue measurements to test an algorithm at several hospitals",
+      "expected_candidate_ids": ["101306931"],
+      "known_distractor_ids": ["101318856"]
+    }
+  ]
+}

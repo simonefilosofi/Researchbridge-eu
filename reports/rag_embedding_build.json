@@ -1,0 +1,21 @@
+{
+  "initial": {
+    "model": "text-embedding-3-small",
+    "corpus_fingerprint": "23b76c630625f33db5ee86f5d8f4fbe9fb957baa646c7c3c76572e67edcba499",
+    "passages": 477,
+    "new_embeddings": 477,
+    "dimensions": 1536,
+    "api_input_tokens": 105090,
+    "processing_seconds_excluding_network": 0.283
+  },
+  "unchanged_cache_replay": {
+    "model": "text-embedding-3-small",
+    "corpus_fingerprint": "23b76c630625f33db5ee86f5d8f4fbe9fb957baa646c7c3c76572e67edcba499",
+    "passages": 477,
+    "new_embeddings": 0,
+    "dimensions": 1536,
+    "api_input_tokens": 0,
+    "processing_seconds_excluding_network": 0.007
+  },
+  "transport": "Real OpenAI responses captured through the permitted curl HTTP client; normal Python client could not connect from this workspace."
+}
