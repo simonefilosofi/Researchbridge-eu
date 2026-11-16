@@ -1,0 +1,23 @@
+{
+  "ror_latest_release_id": 23500708,
+  "ror_latest_release_doi": "10.5281/zenodo.23500708",
+  "ror_matches_retained_archive_checksum": true,
+  "initial_concept_endpoint_attempt": "DNS resolution failed; documented search endpoint succeeded on retry",
+  "cordis_initial_head": [
+    "HTTP/2 200 ",
+    "content-type: application/zip",
+    "content-length: 38336525",
+    "last-modified: Tue, 10 Nov 2026 13:11:43 GMT",
+    "etag: \"6af3180f-248f80d\""
+  ],
+  "cordis_conditional_head": [
+    "HTTP/2 304 ",
+    "last-modified: Tue, 10 Nov 2026 13:11:43 GMT",
+    "etag: \"6af3180f-248f80d\""
+  ],
+  "cordis_conditional_get": [
+    "HTTP/2 304 ",
+    "last-modified: Tue, 10 Nov 2026 13:11:43 GMT",
+    "etag: \"6af3180f-248f80d\""
+  ]
+}

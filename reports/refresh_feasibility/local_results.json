@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "environment": "local isolated temporary SQLite database",
+  "real_input_counts": {
+    "institutions": 5887,
+    "projects": 82813
+  },
+  "timings": {
+    "initial_load_seconds": 1.403,
+    "unchanged_replay_seconds": 1.188,
+    "single_changed_record_seconds": 0.0
+  },
+  "unchanged_replay_keeps_same_payloads_and_counts": true,
+  "unchanged_replay_sql_changes_including_success_marker": 1,
+  "synthetic_single_change_sql_changes_including_success_marker": 2,
+  "synthetic_changed_record_applied": true,
+  "invalid_record_preserves_data_and_last_success": true,
+  "synthetic_interruption_rolls_back_upsert_and_last_success": true,
+  "sqlite_integrity": "ok",
+  "database_bytes": 335851520,
+  "not_tested": [
+    "A future real source release",
+    "Production snapshot switching",
+    "Deleted/merged records and changed participation relations",
+    "Embedding/search-index refresh",
+    "OS scheduling or hosted operation",
+    "OpenAIRE API ingestion",
+    "Real-world accuracy of upstream information"
+  ],
+  "elapsed_seconds": 8.403
+}
