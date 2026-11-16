@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ResearchBridge EU: local datasets and generated runtime state
+/data/raw/
+/data/processed/
+/runtime/
+.DS_Store
