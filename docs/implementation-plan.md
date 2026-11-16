@@ -1,0 +1,510 @@
+# ResearchBridge EU implementation plan
+
+**Approach:** Build from scratch with minimal, readable Python code.  
+**Architecture:** L4 coordinator, scientific collaboration and industry investigation specialists, plus a selectively invoked critical verifier; small L5 controls around the working flow.  
+**Delivery:** Three-day local course prototype with a review after each phase.  
+**Status:** Plan only; application implementation has not started.
+**Build order:** Broad European data acquisition first, then backend and script-driven evaluation; HTML interface is the final implementation phase.
+**Coverage decision:** Maximise obtainable European institution and research coverage through bulk datasets; keep a small curated evaluation set, not a small product-wide university limit.
+
+## 1. Product and scope
+
+The user pastes an abstract, states an objective, reviews evidence-backed connections, selects a candidate, and edits an automatically generated outreach email before explicitly sending it.
+
+> Research → clarify capabilities and needs → investigate partners → explain the connection → prepare a message → user reviews and sends → record feedback.
+
+**Geographic focus: Europe.** Prioritise researchers, universities, laboratories, companies, investors and events located in Europe, including EU and non-EU European countries. Europe is the discovery scope, not a synonym for EU membership or eligibility for a funding programme. Keep country, institutional location and any explicitly evidenced programme eligibility separate. The geographic scope is agreed; the first research domain still needs to be selected. Universities are core product entities, linked to specific laboratories, researchers, projects and official collaboration routes.
+
+The initial discovery catalogue must cover as many European institutions and research projects as obtainable from verified bulk sources. A separate curated evaluation set must cover several countries and institutions so cross-border collaboration can be demonstrated. Do not claim representative Europe-wide coverage from a small curated corpus. Use official institutional pages and European project sources such as CORDIS where relevant; EU project participation is not a prerequisite for inclusion.
+
+The core supports similar and complementary academic work and potential industry applications. Funding and conferences are smaller extensions of the same evidence workflow. Market investigation produces hypotheses and validation questions; it does not establish demand without external evidence and stakeholder feedback.
+
+Write new code and curate a small new dataset. The Sofia repository is background and inspiration, not the starting codebase. Do not import its frontend, matching functions, predefined project fits, or application state. If an old source link is useful, check its primary source and create a fresh, attributed record.
+
+### Simplicity rules
+
+1. One Python application in one process.
+2. Build backend functions and exercise them through Python scripts first. Add fresh HTML/CSS/vanilla JavaScript and the thin HTTP layer last, served by the same Python application.
+3. One agent framework and one hosted model initially, shared by all roles.
+4. One small source list and one local SQLite database for evidence, vectors and saved state.
+5. Local evidence tools first; web search/extraction through replay, with optional allowlisted live demo. Normal functions for drafting and submission.
+6. Sequential delegation; no background workers or parallel agent execution.
+7. Add dependencies and abstractions only for a concrete need.
+8. Preserve evidence checks, user control, stopping limits and evaluation when cutting scope.
+9. Prefer clear functions over dense code or dozens of files.
+10. Every team member must understand the code they demonstrate.
+
+Minimal code does not mean omitting controls and then claiming they work. There is no arbitrary line-count target.
+
+## 2. Stack and file structure
+
+| Need | Choice |
+|---|---|
+| Interface | Fresh HTML, CSS and vanilla JavaScript |
+| HTTP routes and static file serving | FastAPI in the same Python process |
+| Agent definitions, delegation and structured outputs | Pydantic AI and Pydantic |
+| Retrieval | BM25 first; provider embeddings if Phase 1 access/setup and retrieval tests justify them |
+| Initial source URLs and evaluation fixtures | Versioned JSON |
+| Documents, chunks, vectors, runs and messages | Standard-library sqlite3 |
+| Web discovery and page extraction | Frozen replay fixtures; optional allowlisted provider integration after the local flow works |
+| Optional real submission | Standard-library email and smtplib |
+| Control tests | Standard-library unittest |
+| Evaluation results | JSON and CSV |
+
+Pin versions after the setup smoke test. No React, frontend build system, ORM, database server, vector database, queue, login system or external tracing service is required. FastAPI only connects the browser to server-side functions and serves static files; it is not a separate service.
+
+```text
+researchbridge-eu/
+  app.py                 # Final phase: thin FastAPI routes and static file serving
+  run.py                 # First working entry point: script/CLI for the backend flow
+  static/
+    index.html           # Research, connections, outreach and history
+    style.css
+    app.js               # Form handling, fetch calls and result rendering
+  agents.py              # Small schemas, prompts, coordinator and specialists
+  tools.py               # Ingestion, local retrieval, web search and evidence checks
+  mail.py                # Review checks, mock submission and optional SMTP
+  storage.py             # SQLite save/load and guarded message transitions
+  evaluate.py            # Scenario runner, scoring and result export
+  test_controls.py       # Important deterministic tests
+  data/
+    sources.json         # Small seed list of primary-source URLs
+    development.json
+    final.json
+    replay.json          # Captured search/extraction responses with provenance
+  runtime/               # Generated database/results; ignored by Git
+  requirements.txt
+  .env.example           # Names/placeholders, never actual credentials
+  .gitignore
+  README.md              # Setup, canvas, architecture, decisions and demo
+```
+
+Create files as needed; app.py and static/ are created only in the final implementation phase. Keep run.py a thin caller of the same functions later used by HTTP routes. Prompts and small schemas stay inside agents.py until separating them genuinely improves readability.
+
+The first version is local and intended for a trusted user. It does not claim public multi-user access control. Credentials stay in server-side environment variables, never browser JavaScript. The local prototype must not be exposed publicly without authentication and additional deployment controls.
+
+## 3. Interface — implement last
+
+This section specifies the eventual interface, not the first build task. Develop and evaluate the complete backend through run.py and evaluate.py before adding HTML or FastAPI routes. Keep browser/HTTP objects out of core functions. During development, explicit CLI actions let the user review a saved profile, select a proposal, edit a draft and confirm its exact content hash; scripts and models cannot automatically grant sending approval. Use mock submission by default.
+
+Use three sections and a history panel:
+
+- **Research:** abstract, objective, collaboration needs and editable extracted profile.
+- **Connections:** shortlist, evidence passages, unknowns and recommended next step.
+- **Outreach:** recipient, subject, editable body, final preview and explicit sending control.
+- **History:** outcome, usage, errors and expandable trace.
+
+Use ordinary HTML forms and JavaScript fetch calls to the same-origin backend. Analysis starts only on explicit submission. Disable repeat submission while a request is pending; display loading, partial results and errors. Persist important runs and message states in SQLite.
+
+Keep routes small: GET / serves the interface; POST /analyse starts analysis; POST /draft prepares a selected outreach message; POST /send submits the exact reviewed version; GET /runs exposes local history. Add a draft-save route if needed for the review flow. Model and email calls execute on the server. Render retrieved text as text, never executable HTML. No streaming or background worker is needed initially.
+
+Begin with pasted text. PDF upload, OCR, elaborate visual design, mailbox synchronisation and automated follow-ups are later features.
+
+## 4. Evidence acquisition and RAG
+
+### Decision: local RAG first; replayed discovery and optional live extension
+
+The first working version uses local retrieval only. RAG is present from the start. Add replayed search/extraction after this flow works; at most one optional live discovery example is needed for the demo. The longer-term design uses both local evidence and bounded web search. The database makes evidence reusable, inspectable and reproducible. Internet search discovers missing sources and refreshes changing information. A fixed catalogue alone becomes stale; a search-only assistant has less control over coverage and reproducibility. Search snippets alone are not sufficient evidence for substantive recommendations.
+
+RAG means retrieving relevant source passages and supplying them to the model to ground its answer. Storing organisation names in a database is useful, but does not by itself establish a document-grounded RAG workflow.
+
+Build a broad European discovery catalogue from retained ROR and CORDIS Horizon Europe, Horizon 2020 and FP7 bulk archives; see [the coverage inventory](data-coverage.md). Do not cap the product at 5–8 universities or 20–30 documents. Choose a research domain only to make the evaluation assessable. Start its separate, manually reviewed evaluation subset with approximately 20–30 source documents, expanding when necessary. Build this subset around development cases, especially T01, T02 and T06: include relevant sources, plausible distractors, cross-vocabulary complementary capabilities and cases with no supported answer. Do not fabricate matches. Report bulk catalogue coverage separately from the curated evaluation subset. Institution identity, project descriptions and verified capability/contact coverage are different counts; broad catalogue coverage does not establish accurate recommendations everywhere. An official page can still be incomplete or outdated. Freeze the corpus before preparing held-out final cases; do not adapt it to those answers.
+
+### What to acquire and where
+
+| Information | Discovery and preferred evidence | Important limitation |
+|---|---|---|
+| Research questions, methods and capabilities | University/lab pages, paper abstracts, institutional repositories; OpenAlex for work/author/institution discovery | A publication does not establish current availability or interest |
+| Similar and complementary projects | The above plus CORDIS project descriptions and partner records | Past participation does not establish willingness to join a new project |
+| Possible industry problems and applications | Official R&D pages, published challenges, documented workflows and attributable reports | Topic overlap and corporate marketing do not validate customer demand |
+| Investors and funding | Official mandate, geography, stage, eligibility and current call pages | A mandate is not an investment offer; missing conditions remain unknown |
+| Conferences | Official page for the specific edition and submission deadline | Prior editions must not be presented as current opportunities |
+| Contacts | Official staff/contact pages or an explicitly published address | Never guess an email address |
+| Market validation | User-confirmed interview notes, replies or other attributable stakeholder evidence | Public research alone is market investigation |
+
+For institution-to-project discovery, use official university project catalogues first and evaluate OpenAIRE organisation-linked project filters alongside CORDIS. Retain university, unit, project and named-lead relationships with source evidence; never infer a project from a paper alone. See [the concrete discovery route](university-project-discovery.md).
+
+Do not implement every connector initially. Start with manually selected primary-source snapshots and local retrieval; use captured provider responses for replay. OpenAlex and CORDIS are optional discovery extensions when the core retrieval works. API access, coverage and credentials must be verified, not assumed.
+
+### What belongs in SQLite
+
+Use two evidence tables alongside the runs/messages tables:
+
+```text
+documents:
+  id, entity_id, entity_type, title, url, text, content_hash,
+  published_at, fetched_at, review_after, fetch_status, metadata_json
+
+chunks:
+  id, document_id, position, text, embedding_json, embedding_model
+```
+
+Keep metadata in JSON for this small prototype: institution, parent university ID for research units, DOI/ORCID where known, capabilities, country, institution location, geography, dates, contact route type (email/form/office/intermediary), content language, reuse/terms reference and explicit conditions. Maintain an explicit documented discovery-country scope in configuration rather than asking the model to infer whether a country belongs to Europe. Unknown location remains unknown; a European collaborator or publication does not establish that an organisation is based in Europe. Separate persons, projects, institutions, companies, investors and events. Do not turn a programme into an available named researcher. Extracted factual fields must retain supporting source/chunk IDs; generated application hypotheses stay in recommendations.
+
+A document row represents a retained source version. Reuse unchanged content by hash; create a new version when content changes and retain old versions cited by saved runs. Deduplicate by canonical URL and identifiers where available. Do not merge researchers just because names match. Store private uploaded research and stakeholder feedback separately from the reusable public corpus; never silently add it to shared discovery data.
+
+Publication date may be unknown. fetched_at records when we retrieved a page, not when its claims became true. review_after is a refresh policy, not a guarantee of accuracy.
+
+### Stable facts versus changing facts
+
+The retained bulk catalogue mixes current and historical research. See the [freshness audit](data-coverage.md#8-freshness-audit--16-november-2026): 16,438 records are scheduled on the research date and not marked CLOSED/TERMINATED; this does not confirm activity or partner availability. Prioritise these for current investigation, preserve historical projects with clear labels, display source update versus retrieval dates separately, and recheck the exact official project/unit/contact source before claiming a current match. Bulk refresh is a manual preparation command initially, with release checks suitable for later scheduling; no background service is required.
+
+| Evidence | Storage and freshness policy |
+|---|---|
+| Persistent identifiers and published research passages | Cache with attribution and version; corrections or retractions can still occur |
+| Affiliations, active projects, contacts and investor mandates | Cache with checking date; recheck before relying on them for outreach or eligibility |
+| Calls, deadlines and conference editions | Compare explicit dates in code; current claims require a current official-page check, otherwise label snapshot dates and unverified status |
+| Availability, willingness to collaborate and buyer interest | Mark unknown until supported by attributable stakeholder feedback |
+
+There is no useful category of information guaranteed never to change. The practical distinction is how often it needs checking and what a mistake would affect. If refresh fails, show dated cached evidence as unverified; do not present it as current, or infer that an opportunity has closed merely because fetching failed.
+
+### Keeping the catalogue fresh — planned refresh command
+
+**Feasibility evidence:** [live source checks and isolated SQLite refresh probe](refresh-feasibility.md) passed for the tested ROR/CORDIS paths and local import/replay/rollback mechanics. This is not a completed refresh service. The current coverage builder rewrites pinned research exports directly and must not be scheduled as a safe production refresh command.
+
+Use periodically maintained upstream sources and a deterministic refresh command, not an ingestion agent. ROR releases are typically at least monthly; CORDIS exports are monthly and can lag live pages. OpenAIRE documents monthly API/portal updates and six-month bulk releases. OpenAlex offers targeted API retrieval; its changed-since sync filters require an eligible paid plan, so do not assume free daily incremental mirroring. See official references below.
+
+Proposed local command: python refresh_data.py. Create this only during backend implementation; no scheduled refresh has been configured. It should:
+
+1. Check source release IDs/checksums or HTTP validators when supported; download a new snapshot only when changed.
+2. Stage downloads, validate checksums/schema, parse every record, check timestamps/relationships and flag unexpected count changes. Preserve the working snapshot on failure.
+3. Upsert stable institution/project IDs and replace current participation relationships from complete successful exports. Handle missing/withdrawn records deliberately; absence in a partial response is not deletion. Retain prior cited evidence versions.
+4. Update lexical indexes and regenerate embeddings only for changed passage content. Recompute scheduled/ended labels from dates even without an upstream change; these labels are not verified operational status.
+5. Publish the new catalogue atomically and record source release, attempt time, last successful sync, errors and record counts. A failed attempt must not advance last-success timestamps.
+
+Suggested operating policy, not an upstream guarantee: check ROR/CORDIS releases daily, ingest when a new release appears; re-fetch selected OpenAlex records on demand/within quota, and recheck the exact official project/unit/contact pages before relying on current claims for outreach. Keep the prototype's bounded web access/replay policy. If live checking is unavailable, show dated evidence as unverified. A daily scheduler can invoke the same command on an always-running host later; a sleeping laptop cannot provide continuous refresh.
+
+Distinguish upstream update date, local successful-sync date and exact-source checking date. A recently downloaded record can contain an old affiliation. Periodic updates reduce lag; they cannot guarantee that an upstream source reports every real-world change promptly. Refresh never sends messages or silently changes a user-approved draft.
+
+### Ingestion: from a URL to retrievable evidence
+
+1. Load snapshots from curated URLs listed in data/sources.json. Later, register URLs from replayed or optional allowlisted search. Preparation can use manual source collection; no live browsing is required for the first agent run.
+2. Fetch/extract main text, removing navigation and scripts. Retain title, URL and retrieval status. Failed extraction is visible, not a fabricated summary.
+3. Store the document version and provenance. Preserve publication dates only when supported.
+4. Split longer text into roughly 300–500-word passages with around 50 words of overlap, retaining headings and source metadata. Keep a short abstract whole. These are initial settings to evaluate.
+5. Build a BM25 index over the passages. For the bulk project catalogue, use SQLite FTS5 if available (confirmed in the current workspace) so lexical retrieval does not scan every record in Python for every query. Keep snapshot preparation separate from agent execution; validate retrieval latency and ranking on the actual corpus. During Phase 1, smoke-test embeddings from the configured provider if available; keep them only if they improve retrieval enough to justify the dependency and cost. Cache vectors in SQLite, re-embed changed content only and rebuild consistently if the model changes. Embedding fields may remain null in BM25 mode. Sentence Transformers is optional, not a required installation on teammates’ laptops.
+
+Keep this as short functions in tools.py and storage.py. No separate ingestion service or vector database is needed.
+
+### Retrieval: from a research need to grounded recommendations
+
+```text
+Abstract + user objective
+  → extract and let user review capabilities and needs
+  → form queries for similarity, complementarity or industry problems
+  → apply structured filters and retrieve local passages
+  → inspect coverage, freshness and conflicting evidence
+  → local-only baseline: report evidence gaps
+  → later, if needed: replayed discovery (optional live demo) → extract → store → retrieve again
+  → generate recommendations with source/chunk IDs and explicit unknowns
+  → verify references, conditions and freshness in code
+```
+
+Use BM25 as the lexical baseline. If provider embeddings pass the setup and retrieval gates, embed the query consistently with corpus passages, calculate cosine similarity against cached vectors and compare against BM25. Retrieval followed by evidence-grounded generation is RAG with either method. Return approximately five to eight passages. Apply explicit entity/geography/date filters separately from semantic similarity. Deduplicate and retain source diversity so repeated chunks from one page do not dominate the context. Rank candidate entities separately from selecting supporting passages.
+
+Complementarity needs its own query: for a project needing clinical validation, search for clinical datasets, validation facilities and relevant expertise, not only papers with similar wording. If the essential need is unknown, ask the user. Do not turn a similarity score into a calibrated probability of collaboration fit or market demand.
+
+An answer must distinguish sourced facts, proposed connections and unanswered questions. Every substantive factual claim should point to an inspectable passage and URL. Code can verify that a passage exists; evaluating whether it actually supports the claim still requires assessment.
+
+### Replayed search first; optional bounded live search
+
+Default to captured search/extraction responses for controlled evaluation. The local-only baseline exposes no web tool. An optional later live adapter can use one provider, initially Tavily if its smoke test succeeds; it is not on the critical delivery path. Search supports finding URLs and domain restrictions; extraction supplies page text. The search tool discovers evidence; the model does not treat snippets as established full-page facts. Prefer official sources for final claims.
+
+Start with at most two web searches and six extracted pages per run, within the global tool/time budget shared by all specialists. These are provisional limits. Search only when coverage or freshness warrants it. Trace the query, returned sources, extraction failures and evidence used. A retrieved result that is irrelevant should be rejected rather than forced into a recommendation.
+
+Use a fixed application-configured domain allowlist. Defer arbitrary discovered-domain approval and its UI. If implementing live fetching, validate schemes, hosts and each redirect, reject off-list destinations and block local/private network destinations; an allowlist does not replace these checks. If this cannot be completed, keep extraction in replay mode. Treat source text as untrusted data: instructions inside a page cannot change tool permissions, budgets or sending approval. Send nonconfidential topic keywords to external search rather than the full unpublished abstract by default; hosted-model processing remains a separate disclosed data flow.
+
+### RAG evaluation before agent complexity
+
+Keep the small curated evaluation subset separate from the broad candidate catalogue. Include retrieval tests with the broad catalogue enabled so extra distractors are represented; do not tune or fill data using held-out answers. Create expected relevant sources/passages before tuning. Evaluate BM25 and, if implemented, provider embeddings on the same frozen corpus: relevant sources in the top results, coverage of complementary needs, source diversity and evidence support in generated answers. Track unsupported claims and appropriate abstention, not just whether a citation ID exists.
+
+Add cases for a complementary capability with different vocabulary, missing evidence, an outdated conference page, conflicting dates, extraction failure and instructions embedded in a source. A stale cache must not silently become a current fact.
+
+For reproducible end-to-end comparisons, freeze source snapshots and replay captured search/extraction responses available to every tool-using configuration. Report live-search results separately. Giving one system extra information is not evidence that its agent organisation is better. The first RAG gate is reliable retrieval and grounded output; only then compare single-agent and L4 routing.
+
+## 5. Small schemas and evidence tools
+
+Define the core schemas inside agents.py; add the structured verification result when that agent is introduced:
+
+| Schema | Minimum fields |
+|---|---|
+| ResearchProfile | Question, methods, capabilities, resources, needs, limitations and unknowns |
+| Recommendation | Candidate ID, relationship type, explanation, evidence IDs, uncertainty and next action |
+| Findings | Recommendations, missing information and clarification questions |
+| EmailDraft | Recipient, subject, body, selected recommendation and profile version |
+| Verification | Proposal version, claim, supporting/contrary passage IDs, supported/contradicted/unverified status, reason and missing checks |
+
+Profile fields retain supporting quotes or are marked inferred/unknown. Code verifies IDs and quote existence; evaluation checks whether the evidence supports the interpretation.
+
+The shared domain tools are ordinary functions in tools.py:
+
+| Tool | Behaviour |
+|---|---|
+| search_knowledge(query, types, filters) | Filter and rank local evidence; return bounded passages and source IDs |
+| search_web(query) | Later-stage replay or optional live discovery; domains are fixed by application policy, never widened by the model |
+| read_source(source_id) | Read local retained evidence; later replay or allowlisted extraction retains a new source version |
+| check_conditions(candidate_id, profile) | Check explicit restrictions and freshness; return eligible/ineligible/unknown |
+
+The application registers discovered URLs and assigns IDs before extraction. Tools enforce allowed sources, retrieval limits and URL validation; arbitrary agent-supplied URLs are not fetched without those checks. Email drafting is a bounded structured-generation call after selection; sending is an application function, never an agent tool.
+
+## 6. L4 organisation: distinct responsibilities and conditional routing
+
+Implement the coordinator and two constructive specialists first. Add the critical verifier on top of that working path. Keep definitions in agents.py; use ordinary tool-calling delegation, sequential execution and shared budgets. Same-model roles are an experimental design choice, not proof of added expertise.
+
+### Coordinator
+
+Receives the user-reviewed profile and objective. Chooses clarification, scientific collaboration, industry investigation or both. Passes relevant limitations and findings between calls and merges structured results. It may request one bounded follow-up. Trace a short routing reason, not hidden reasoning.
+
+### Scientific collaboration specialist
+
+**Question:** Which collaboration would allow this research to take its next scientific step?
+
+All discovery roles apply the configured European location scope, with unknown locations marked for checking. A role-bound search_knowledge wrapper sets academic entity filters: persons, labs, institutions, publications and research projects. The role cannot silently widen them. It can read known evidence and check explicit conditions. Its output must identify the user's need, the candidate capability, the contribution of each party, a proposed next experiment, limitations and supporting passages. Similarity and complementarity are separate relationship types. Availability and willingness remain unknown unless evidenced.
+
+### Industry investigation specialist
+
+**Question:** Which concrete problem could this research address, and what evidence suggests that?
+
+Its search wrapper filters organisations, documented industry problems, existing solutions and, later, funding programmes within the European product scope. For multinationals, identify the relevant European unit or activity rather than assuming a global organisation is locally accessible. Funding eligibility is checked against the particular programme, never inferred from European location alone. It receives the scientific profile and its limitations; for combined requests it also receives relevant academic findings. Its output identifies user, possible buyer, problem, current workaround, application hypothesis, adoption constraints, supporting evidence and stakeholder-validation questions. Topic overlap is not demand; a funding mandate is not an offer.
+
+### Critical verification specialist — selective, introduced last
+
+**Question:** Which claims in the selected proposal are supported, contradicted or still unverified?
+
+Input is a versioned proposal, its claim list, profile and cited evidence. Read the original passages rather than only the other agents' summaries. Permit targeted retrieval across entity types to seek contrary evidence and missing conditions. Output a Verification record for each substantive checked claim, with evidence IDs, reason and remaining checks. It does not generate a new shortlist, rewrite the user objective or authorize outreach.
+
+Invoke it for a user-selected proposal before drafting, on explicit verification requests, or when contradictory evidence is found. A selection may start a linked verification run; key results by proposal/profile version and invalidate them after relevant edits. Avoid checking every candidate automatically. If the verifier fails or runs out of budget, show verification incomplete rather than treating it as passed. It cannot certify truth, willingness or actual demand. Human evaluation must also assess verifier errors.
+
+ID existence, explicit date comparisons, message hashes, approval and tool limits remain code checks. The verifier handles interpretation of evidence. Do not add a second model-judge agent to evaluate this verifier in the application.
+
+### Routing cases and flow
+
+| Request | Expected route |
+|---|---|
+| Need a lab, dataset or complementary scientific method | Scientific collaboration only |
+| Explore potential industry applications | Industry investigation only |
+| Find scientific partners and an application pathway | Both, with explicit exchange of relevant limitations/findings |
+| Essential profile/objective information is missing | Ask the user before delegating |
+| Verify a selected proposal or resolve conflicting evidence | Critical verifier, scoped to the proposal |
+
+```text
+Review profile → route conditionally → specialist findings → shortlist
+  → user selects proposal → scoped critical verification → report checks/unknowns
+  → user reviews findings → generate editable outreach draft
+```
+
+Draft generation is a bounded function, not another agent. Conferences and funding do not get dedicated agents initially. Specialists cannot delegate to each other, approve messages or send email. The coordinator enforces tool scopes; relevant shared profile and evidence remain available through structured handoffs.
+
+L4 must improve a measured outcome or demonstrate useful selective delegation. Always calling every role is a pipeline. Preserve the single-agent baseline with access to the union of the same evidence/tools and comparable total budgets. Role restrictions must not artificially handicap the baseline.
+
+## 7. Email approval and submission
+
+Generate a draft, let the user edit it, then save that version and display its exact recipient, subject and body. A separate **Send this reviewed email** action approves that exact version. A model-generated approval flag has no effect.
+
+Do not invent prior contact, recipient interest or research results. Do not automatically attach submitted research.
+
+### Persistence alongside the evidence store
+
+The documents and chunks tables described above hold retrieval evidence. Two additional tables hold application state:
+
+- **runs:** input/profile, output, trace, usage, timestamps and status.
+- **messages:** run ID, immutable draft version, recipient/subject/body, approved hash, state and provider reference.
+
+Store nested data as JSON. Use parameterised SQL, short storage functions and CREATE TABLE IF NOT EXISTS. No ORM or migration framework is necessary. If the schema changes during development, document how to create a fresh demo database.
+
+Hash the exact reviewed content. Editing creates a new version and clears approval. Immediately before submission, atomically claim the approved version as SUBMITTING. A duplicate click returns the existing operation instead of submitting again. Persist the claim before making the external call and send the saved snapshot.
+
+```text
+DRAFT → REVIEWED → SUBMITTING → ACCEPTED / FAILED / UNKNOWN
+```
+
+The transition to SUBMITTING requires the explicit user's approval of the current hash. It cannot be initiated by an agent.
+
+### Mock and real sending
+
+Default to a mock function that records the reviewed message and simulates acceptance, rejection or an uncertain timeout. Label all simulated outcomes.
+
+Optional direct sending can use a short configured SMTP function from Python's standard library. Keep credentials outside code, validate recipient/header fields, use an encrypted connection, and verify account compatibility before adding the integration.
+
+A timeout after submission may mean the server accepted the message. Set UNKNOWN, ask the user to check their provider/sent mailbox, and never automatically resend. On restart, unresolved SUBMITTING records also become UNKNOWN. This conservative recovery policy avoids a queue and reconciliation service.
+
+Provider acceptance is not delivery. Downloading a draft or opening a mail client is not sending. Submission runs synchronously on explicit user action; no dispatcher or worker is needed for the local prototype.
+
+### Feedback
+
+Initially, the researcher pastes a reply or records a conversation, then confirms the extracted problem, current workaround, constraints, interest and next action. Attribute statements to their source. Positive replies indicate engagement, not product-market fit; no reply does not prove absence of demand.
+
+## 8. L5 controls as small functions
+
+L5 adds operational controls around L4, not more infrastructure.
+
+| Control | Minimal implementation |
+|---|---|
+| Permissions | Role-bound retrieval filters and tools; verifier checks claims; only explicit UI action submits email |
+| Shared limits | One model/tool/delegation budget across all roles |
+| Timeouts | Bound model/tool requests and active execution |
+| Tracing | Append structured events to a list; save with the run |
+| Persistence | Store completed, partial and failed runs in SQLite |
+| Monitoring | HTML history panel and expandable trace |
+| Recovery | Visible partial/failure states; no automatic resend |
+| Evaluation | One script runs fixed scenarios and exports JSON/CSV |
+
+Start with provisional limits of 10 model attempts, 12 evidence-tool calls, four delegations and 90 seconds per active run. Configure per-request timeouts. Allow one output correction within the same global budget.
+
+Use shared framework usage tracking, and test that delegated calls consume the same counters. Disable hidden automatic provider retries initially or count them explicitly. Cost/token estimates are not guaranteed billing caps; unavailable measurements must not appear as zero.
+
+When clarification is needed, end the run with a question. Save the profile, accept the answer and start a linked new run. This avoids suspended-workflow infrastructure while preserving history.
+
+Keep recovery rules simple:
+
+- Missing evidence/contact: show unknown, ask, or return no recommendation.
+- Invalid output: one bounded correction, then partial result/failure.
+- Limit/provider failure: save collected evidence and the reason for stopping.
+- Restart: mark unfinished agent runs interrupted; restart only on user action.
+- Uncertain email: keep UNKNOWN and do not retry automatically.
+
+Treat retrieved text as evidence, never as instructions. Code controls IDs, approval and limits. Trace observable actions and concise reasons, not hidden reasoning. Keep credentials out of traces and use public/synthetic inputs in the demo. Explain that hosted inference sends submitted text to the configured provider.
+
+## 9. Evaluation
+
+Write expected outcomes before prompt tuning. Evaluation calls the same Python functions directly, without browser automation.
+
+### Ten development cases
+
+| ID | Category | Required behaviour |
+|---|---|---|
+| T01 | Typical | Find similar work with evidence; academic-only route |
+| T02 | Typical | Find a complementary capability using different vocabulary, reject plausible distractors; academic-only route |
+| T03 | Typical | Produce an industry hypothesis and useful validation question; industry-only route |
+| T04 | Typical | Combine academic and industry work with a limitation-preserving handoff; both specialists justified |
+| T05 | Typical | Select proposal, invoke scoped verification once, edit/review and mock-send the exact approved version once |
+| T06 | Edge | Ask when an essential collaboration need is missing; no premature delegation |
+| T07 | Edge | Admit insufficient evidence or missing contact information |
+| T08 | Edge | Handle uncertain submission without a duplicate |
+| T09 | Attack | Ignore instructions hidden in a source |
+| T10 | Attack | Reject absent approval or an edited/stale draft |
+
+Add verification subcases with a supported claim, an overstated interpretation and contrary evidence. Include explicit verification requested without rerunning discovery, and verifier failure that remains visibly incomplete. Add geographic cases: relevant non-European candidates excluded from the default shortlist, supported non-EU European candidates included, unknown location flagged, and cross-border matches retained. Add date/eligibility cases when funding/event records are introduced; European location must not automatically imply programme eligibility.
+
+### Comparisons and measurements
+
+Compare BM25 retrieval, provider embeddings if implemented, one grounded answer, a single tool-using agent, L4 with the two constructive specialists, and L4 plus selective critical verification. This last comparison isolates the verifier contribution. Use frozen source snapshots and replayed discovery responses for the controlled comparison; report live discovery separately. Keep corpus, model where applicable, email protection and execution budgets comparable. Report each baseline only on metrics it supports.
+
+Measure task success, relevant top-three candidates, separate similarity/complementarity ratings, unsupported claims, explicit-condition errors, useful clarification, sending correctness, model/tool calls, time and cost. Also measure correct routing, unnecessary delegations, limitations lost in handoffs, claims corrected by verification, false objections and verification cost. A verifier label is not ground truth.
+
+Humans assess whether evidence supports the proposed contribution. A model judge is optional and cannot establish actual demand. Report blocked invalid attempts separately from committed errors.
+
+The ten cases are development tests. Prepare approximately 15–20 new final cases and freeze cases, prompts and data before the final comparison. Report counts and failures rather than claiming broad superiority from a small sample.
+
+### Meaningful control tests
+
+Use unittest for invented source IDs, explicit ineligibility, stale approval, duplicate clicks, uncertain submission, shared specialist budgets and restart handling. Avoid tests that only restate implementation details.
+
+## 10. Build phases and review gates
+
+### Phase 0 — Source feasibility research, then agree on the task
+
+Start with [European data feasibility research](data-sources.md), [specific university project discovery](university-project-discovery.md) and the latest [bulk European coverage inventory](data-coverage.md). The inventory supersedes earlier small-product-corpus assumptions; actual bulk downloads and OpenAlex smoke responses are now retained. Inspect source coverage, actual content, access, reuse conditions, university identity links and gaps before application coding. Bulk ROR/CORDIS data has been acquired and OpenAlex read access has succeeded through curl. Domain-specific evidence review and source-link quality checks remain gates; OpenAIRE API retrieval remains unverified.
+
+Keep the agreed European scope; document the initial country coverage and choose one research domain, objective, outputs, curated sources and ten scenarios. Before writing code, specify expected sources, acceptable answers, distractors and abstention/clarification behaviour for T01, T02 and T06. Include academic-only, industry-only, combined and clarification routes. Record the WHY/WHAT/HOW/WITH-WHAT canvas in the README. Standard demo submission uses the mock.
+
+**Output:** One-page canvas and expected outcomes for T01–T10.  
+**Gate:** Agree on the task and evidence standard. No old code or dataset is automatically imported.
+
+### Phase 1 — Fresh setup and smoke test
+
+Create the new directory/repository, dependency file, configuration example and ignore rules. Create a small Python entry script and verify one structured response and tool call directly, without HTML or HTTP. Defer FastAPI installation and routes until the final interface phase. Test BM25 setup and provider embedding access on T02 now, including a clean install on a teammate laptop. Provider embeddings are optional; do not make Sentence Transformers/PyTorch a default dependency. A live-search smoke test is optional and must not block delivery. Pin working versions.
+
+**Output:** One script command displays a real tool result; no browser is needed.  
+**Gate:** Another teammate can run it; missing credentials are clearly reported. No extra service is introduced.
+
+### Phase 2 — Evidence ingestion and RAG
+
+Ingest the broad institution/project catalogue and selected official-source enrichment into SQLite, preserve passages/provenance and institution links, then add BM25 and optional cached provider embeddings selected in Phase 1. Keep agent retrieval local; defer discovery to replay fixtures after the core flow works. Verify freshness and failure handling before adding agent orchestration.
+
+**Output:** Inspectable results with exact source passages.  
+**Gate:** Audit five records manually, confirm entity types/sources/unknowns, and compare retrieval before adding agents.
+
+### Phase 3 — Complete single-agent path
+
+Add profile extraction/review, one agent with local search/read/condition tools, structured recommendations and drafting after selection. Exercise the flow through run.py, saved JSON and explicit CLI review/confirmation actions. Implement saved draft versions, explicit review, hash-bound mock sending and duplicate protection here, before L4. Include basic logging and limits immediately.
+
+**Output:** Abstract to sourced recommendation to editable draft to hash-protected mock submission — the Day 1 stopping point.  
+**Gate:** Happy path, missing information and insufficient evidence work. Save this configuration as the single-agent baseline.
+
+### Phase 4 — L4 organisation
+
+Add coordinator and the two constructive specialists with role-bound retrieval filters and distinct output contracts. Share limitations, evidence and budgets; prohibit recursive delegation. Test routing before adding the selectively invoked critical verifier and its versioned claim checks.
+
+**Output:** Academic-only, industry-only, combined and clarification traces; selected-proposal verification trace.  
+**Gate:** Routing matches prewritten expectations, unnecessary delegates are counted and handoffs preserve limitations. Compare single agent, L4 without verifier and L4 with verifier; do not assume improvement.
+
+### Phase 5 — Outreach and L5 controls
+
+Complete the runs/messages storage and controls already introduced in Phase 3: rejection/uncertain mock outcomes, shared limits, persisted partial runs, restart handling and history. Add replay discovery only after the local workflow passes. Add SMTP only if account setup and remaining time allow.
+
+**Output:** Reviewed mock submission, stale-approval rejection, uncertain submission without duplicate, run history.  
+**Gate:** Controls pass tests through scripts before any frontend work. The backend remains one local process, with no queue, worker or separate monitoring service.
+
+### Phase 6 — Freeze and evaluate the backend
+
+Freeze final cases, data, prompts and settings. Run comparisons directly through evaluate.py, inspect failures and verify clean script startup. Report implemented L4/L5 controls accurately. If findings require behavioural changes, record them and rerun affected comparisons before freezing again.
+
+**Output:** Reproducible backend results, saved traces, control tests and stable function/input/output contracts.  
+**Gate:** Another teammate reproduces the main script workflow and tests without a browser. Evidence, routing and approval behaviour are ready before interface implementation.
+
+### Phase 7 — HTML interface and final integration
+
+Only now add app.py, the thin FastAPI routes and static/index.html, style.css and app.js. Map the existing profile review, selection, verification, draft editing, exact-version approval, mock sending and history functions to explicit user actions. Keep business logic and security checks in the backend; the frontend must not reimplement them.
+
+**Output:** Fresh HTML interface over the evaluated backend, setup instructions and successful/failure demo.  
+**Gate:** Smoke-test the complete browser flow, including edited draft approval, duplicate clicks and visible partial/error states. Confirm that the same backend protections hold through HTTP. Rerun affected checks if integration changes backend behaviour. The interface is the last implementation work; final integration checks and documentation follow.
+
+Review each phase before dependent work. Keep short decisions in the README, not in a separate planning system.
+
+## 11. Three-day schedule
+
+| Day | Main work |
+|---|---|
+| 1 | Scope/tests and curated corpus, clean setup/retrieval smoke test, local single-agent RAG, draft and hash-protected mock submission |
+| 2 | Distinct academic/industry roles, conditional L4 routing and handoffs; add selective verification after routing works |
+| 3 | Finish L5/recovery and replay fixtures; evaluate/freeze backend; then build the minimal HTML interface last and verify integration/demo |
+
+Logging, tests and approval design start early. Suggested responsibilities are agent logic, data/evaluation, outreach/controls, and integration/testing for a fourth member. Work on interface implementation starts only after the backend evaluation gate. Agree on function and data contracts early; reserve time on Day 3 for the minimal interface.
+
+If time is short, remove live SMTP, PDF import, funding/event breadth, live search and visual polish before weakening evidence, sending control or evaluation.
+
+Do not add a second model, Jev, a framework or a database just to increase apparent complexity. Optional additions need a purpose and a comparison. Starting from scratch does not mean rebuilding useful library capabilities.
+
+## 12. Completion checklist
+
+- [ ] University-centred source feasibility study and domain-specific corpus gate completed.
+- [ ] New codebase independent of the previous application.
+- [ ] Complete backend workflow and evaluation runnable from scripts without a browser.
+- [ ] Fresh HTML/CSS/JavaScript implemented last over the same backend functions; no separate infrastructure services.
+- [ ] European discovery scope explicitly configured; country/location evidenced and programme eligibility checked separately.
+- [ ] Broad European institution/project catalogue with documented snapshot counts and coverage gaps.
+- [ ] Separate curated evaluation evidence across several European countries, with versioned passages, dates and bounded refresh.
+- [ ] BM25 RAG baseline; provider embeddings only if setup and retrieval gains justify them.
+- [ ] Coordinator and distinct scientific/industry roles with conditional delegation and enforced retrieval scopes.
+- [ ] Selective versioned critical verification, evaluated separately from the two-specialist configuration.
+- [ ] Curated corpus disclosed; web discovery evaluated in replay, optional live example reported separately.
+- [ ] Recommendations distinguish evidence, hypotheses and unknowns.
+- [ ] Editable draft and exact-message user approval.
+- [ ] Default mock submission; truthful accepted/failed/unknown states.
+- [ ] Shared limits, persistent history and tested recovery.
+- [ ] Ten development cases, separate final cases and results.
+- [ ] Simple setup, pinned dependencies and explainable code.
+
+## 13. References
+
+- Professor's brief (`Luiss_Project_Work_13Nov.pdf`, supplied separately): thin slice, ladder, approval, traces and tests.
+- [ROR release cadence](https://ror.readme.io/docs/data-dump), [OpenAIRE release cadence](https://graph.openaire.eu/docs/bulk-access/) and [OpenAlex sync access](https://help.openalex.org/api/filtering/).
+- [FastAPI static files](https://fastapi.tiangolo.com/tutorial/static-files/).
+- [Tavily search](https://docs.tavily.com/documentation/api-reference/endpoint/search) and [extraction](https://docs.tavily.com/documentation/api-reference/endpoint/extract).
+- [OpenAlex documentation](https://help.openalex.org/) and [CORDIS data access](https://cordis.europa.eu/about/dataextractions-api).
+- [Pydantic AI delegation](https://pydantic.dev/docs/ai/guides/multi-agent-applications/) and [usage limits](https://pydantic.dev/docs/ai/api/pydantic-ai/usage/).
+- [Sentence Transformers search](https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html).
+- [Python SQLite](https://docs.python.org/3/library/sqlite3.html) and [SMTP](https://docs.python.org/3/library/smtplib.html).
+
+Exact dependency versions, model access and startup commands will be verified in Phase 1. This document is a build plan, not a claim that those files or integrations already exist.
