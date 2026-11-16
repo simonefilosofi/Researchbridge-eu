@@ -4,7 +4,7 @@ An agentic AI service connecting European university research with scientific co
 
 ## Project status
 
-Data research, broad source collection and refresh feasibility experiments are complete. A persistent SQLite catalogue and BM25 project search are implemented and smoke-tested. A 250-project semantic RAG pilot with cached OpenAI embeddings and structured generation is implemented and experimentally evaluated. A revised workflow separates request clarification from source-ID selection and fixes the observed routing/citation failures on the reused development cases. Independent factual-support and generalisation gates are not yet satisfied; specialist agents and the HTML interface remain pending. The interface is the final implementation phase.
+Data research, broad source collection and refresh feasibility experiments are complete. A persistent SQLite catalogue and BM25 project search are implemented and smoke-tested. A 250-project semantic RAG pilot with cached OpenAI embeddings and structured generation is implemented and experimentally evaluated. A revised workflow separates request clarification from source-ID selection and fixes the observed routing/citation failures on the reused development cases. Independent factual-support and generalisation gates are not yet satisfied; a bounded scientific investigator is now implemented. Its tool/citation controls work, and the explicit-profile path is ready for review; free-text extraction and independent proposal-quality evaluation remain open; industry investigation, coordination and the HTML interface remain pending. The interface is the final implementation phase.
 
 An isolated query-adapter training experiment is complete: one of 40 project-disjoint synthetic test queries improved, while BM25 already achieved the same top-one score. The adapter remains disabled; see the experiment report for limitations.
 
@@ -31,6 +31,7 @@ runtime/    Local SQLite database; excluded from Git
 - [Retrieval development evaluation](docs/retrieval-evaluation.md)
 - [Semantic RAG pilot, commands and actual results](docs/rag-pilot.md)
 - [Embedding adapter training experiment](docs/embedding-adaptation.md)
+- [Scientific collaboration agent and development checks](docs/scientific-agent.md)
 
 ## Run the existing scripts
 
