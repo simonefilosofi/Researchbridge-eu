@@ -1,0 +1,106 @@
+{
+  "research_date": "2026-11-16",
+  "status": "Manually derived discovery seeds, not API responses or full source snapshots. Reuse and ingestion checks pending.",
+  "projects": [
+    {
+      "local_id": "luiss-collage",
+      "title": "COLLAGE",
+      "university": "Luiss",
+      "country": "IT",
+      "scientific_lead": "Vincenzo Lomonaco",
+      "unit": "Department of AI, Data and Decision Science",
+      "external_ids": {
+        "FIS": "FIS2023-03382"
+      },
+      "summary": "Reusable, adaptive AI; an associated research task concerns dynamic selection of AI models.",
+      "start_date": null,
+      "end_date": null,
+      "sources": [
+        {
+          "url": "https://www.luiss.it/en/research/competitive-research/research-projects/fis",
+          "supports": [
+            "project identity",
+            "lead",
+            "research focus"
+          ],
+          "excerpt": "Scientific Leader: Vincenzo Lomonaco"
+        },
+        {
+          "url": "https://www.luiss.it/en/university/bandi/call-applications-award-1-research-grant-entitled-development-continuous-routing-methodologies-automatic-selection-foundational-ai-models-collage-project-fis2023-03382-cup-i53c2500056",
+          "supports": [
+            "FIS identifier",
+            "unit",
+            "research task"
+          ],
+          "excerpt": "automatic and dynamic selection of AI models"
+        }
+      ],
+      "unknowns": [
+        "Project start and end dates",
+        "Resource access",
+        "Willingness to collaborate"
+      ],
+      "date_warning": "Call dates belong to recruitment, not the project schedule."
+    },
+    {
+      "local_id": "luiss-ai-comp",
+      "title": "Artificial Intelligence and Competition",
+      "acronym": "AI-Comp",
+      "university": "Luiss",
+      "country": "IT",
+      "university_role": "coordinator and host",
+      "external_ids": {
+        "EC_grant": "101098332",
+        "DOI": "10.3030/101098332"
+      },
+      "scientific_lead": null,
+      "summary": "Research into market effects of pricing algorithms and recommender systems.",
+      "start_date": "2023-11-01",
+      "end_date": "2028-10-31",
+      "sources": [
+        {
+          "url": "https://cordis.europa.eu/project/id/101098332",
+          "supports": [
+            "identity",
+            "institution role",
+            "schedule",
+            "research focus"
+          ],
+          "excerpt": "Grant agreement ID: 101098332"
+        }
+      ],
+      "unknowns": [
+        "Scientific lead in this extracted record",
+        "Current operational status beyond published schedule",
+        "Willingness to collaborate"
+      ]
+    },
+    {
+      "local_id": "luiss-codybe",
+      "title": "Collective dynamics in networks beyond pairwise interactions",
+      "acronym": "CODYBE",
+      "university": "Luiss",
+      "country": "IT",
+      "scientific_lead": "Federico Battiston",
+      "summary": "Mathematical modelling of higher-order interactions in complex networks.",
+      "start_date": null,
+      "end_date": null,
+      "sources": [
+        {
+          "url": "https://www.luiss.it/en/research/competitive-research/research-projects/fis",
+          "supports": [
+            "identity",
+            "lead",
+            "research focus"
+          ],
+          "excerpt": "Scientific Leader: Federico Battiston"
+        }
+      ],
+      "unknowns": [
+        "Project dates",
+        "Specific accessible resources",
+        "Willingness to collaborate"
+      ]
+    }
+  ]
+}

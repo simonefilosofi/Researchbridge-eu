@@ -1,0 +1,170 @@
+{
+  "research_date": "2026-11-16",
+  "scope_policy": "Active ROR records with any location tagged continent EU (Europe, not EU membership), or in an EU27 country. AM/AZ/GE/KZ/TR outside that rule retained in a separate review inventory. CORDIS uses the resulting country set; country-level matching is less precise than location-level matching.",
+  "ror": {
+    "release": "10.5281/zenodo.23500708",
+    "global_source_records": 146716,
+    "active_europe_research_organisations": 50450,
+    "active_europe_education_institutions": 5887,
+    "education_country_or_territory_count": 49,
+    "education_by_country": {
+      "AD": 2,
+      "AL": 35,
+      "AT": 104,
+      "AX": 1,
+      "BA": 27,
+      "BE": 92,
+      "BG": 58,
+      "BY": 54,
+      "CH": 166,
+      "CY": 50,
+      "CZ": 108,
+      "DE": 618,
+      "DK": 57,
+      "EE": 27,
+      "ES": 223,
+      "FI": 50,
+      "FO": 1,
+      "FR": 504,
+      "GB": 599,
+      "GI": 1,
+      "GR": 64,
+      "HR": 62,
+      "HU": 74,
+      "IE": 43,
+      "IS": 10,
+      "IT": 261,
+      "LI": 3,
+      "LT": 40,
+      "LU": 10,
+      "LV": 45,
+      "MC": 1,
+      "MD": 22,
+      "ME": 7,
+      "MK": 22,
+      "MT": 11,
+      "NL": 132,
+      "NO": 69,
+      "PL": 325,
+      "PT": 415,
+      "RO": 109,
+      "RS": 48,
+      "RU": 834,
+      "SE": 67,
+      "SI": 67,
+      "SJ": 1,
+      "SK": 48,
+      "SM": 1,
+      "UA": 307,
+      "XK": 12
+    },
+    "extended_review_organisations": 1167,
+    "warning": "Education type includes universities and similar organisations. These are identity records, not individually verified universities or evidenced collaboration capabilities."
+  },
+  "programmes": {
+    "horizon_europe": {
+      "source_project_rows": 24419,
+      "projects_with_european_participant": 23872,
+      "projects_with_european_higher_education_participant": 18927,
+      "unique_european_hes_organisation_ids": 1754,
+      "european_participation_rows": 141428,
+      "higher_education_participation_rows": 48840,
+      "participation_rows_with_ror_name_match_candidate": 33614,
+      "projects_with_objective": 23872,
+      "schedule_overlaps_research_date": 15807,
+      "schedule_overlaps_and_not_closed_or_terminated": 15432,
+      "latest_record_update": "2026-11-04 16:50:11",
+      "oldest_record_update": "2022-06-17 10:31:42",
+      "records_updated_since_2026_01_01": 14520,
+      "source_project_file_timestamp": "2026-11-05",
+      "validated_update_dates": 23872,
+      "status_counts": {
+        "SIGNED": 21469,
+        "CLOSED": 1343,
+        "TERMINATED": 1060
+      },
+      "warning": "HES is a higher/secondary education category, not a verified count of universities. Name matches are unverified candidates. A date overlap is not confirmation of active operation or collaboration availability."
+    },
+    "horizon_2020": {
+      "source_project_rows": 35389,
+      "projects_with_european_participant": 34384,
+      "projects_with_european_higher_education_participant": 22689,
+      "unique_european_hes_organisation_ids": 1667,
+      "european_participation_rows": 168312,
+      "higher_education_participation_rows": 54360,
+      "participation_rows_with_ror_name_match_candidate": 36214,
+      "projects_with_objective": 34384,
+      "schedule_overlaps_research_date": 1013,
+      "schedule_overlaps_and_not_closed_or_terminated": 1006,
+      "latest_record_update": "2026-11-03 14:19:51",
+      "oldest_record_update": "2017-09-11 10:25:16",
+      "records_updated_since_2026_01_01": 2848,
+      "source_project_file_timestamp": "2026-11-05",
+      "validated_update_dates": 34384,
+      "status_counts": {
+        "CLOSED": 30079,
+        "SIGNED": 2199,
+        "TERMINATED": 2106
+      },
+      "warning": "HES is a higher/secondary education category, not a verified count of universities. Name matches are unverified candidates. A date overlap is not confirmation of active operation or collaboration availability."
+    },
+    "fp7": {
+      "source_project_rows": 25785,
+      "projects_with_european_participant": 24557,
+      "projects_with_european_higher_education_participant": 19002,
+      "unique_european_hes_organisation_ids": 1690,
+      "european_participation_rows": 131596,
+      "higher_education_participation_rows": 47670,
+      "participation_rows_with_ror_name_match_candidate": 29703,
+      "projects_with_objective": 24555,
+      "schedule_overlaps_research_date": 0,
+      "schedule_overlaps_and_not_closed_or_terminated": 0,
+      "latest_record_update": "2024-09-12 12:05:31",
+      "oldest_record_update": "2014-06-04 16:58:36",
+      "records_updated_since_2026_01_01": 0,
+      "source_project_file_timestamp": "2024-12-23",
+      "validated_update_dates": 24557,
+      "status_counts": {
+        "CLOSED": 23623,
+        "SIGNED": 746,
+        "TERMINATED": 177,
+        "": 11
+      },
+      "warning": "HES is a higher/secondary education category, not a verified count of universities. Name matches are unverified candidates. A date overlap is not confirmation of active operation or collaboration availability."
+    }
+  },
+  "combined": {
+    "unique_project_ids": 82813,
+    "unique_european_hes_organisation_ids": 2482,
+    "unique_projects_with_european_higher_education_participant": 60618
+  },
+  "retained_archives": [
+    {
+      "file": "cordis-h2020.zip",
+      "bytes": 55260681,
+      "sha256": "8d4baffe558b7d0a74fc538f6ddf857147aab3895cf8032fb76ca4c5ce7df0fe"
+    },
+    {
+      "file": "cordis-fp7.zip",
+      "bytes": 32953397,
+      "sha256": "886ee47973584971259db3ab3de76feb4d95c9b13fbe41241b85e5bfc97113a6"
+    },
+    {
+      "file": "cordis-horizon.zip",
+      "bytes": 38336525,
+      "sha256": "69dc223a80864d0e6a695b3d4344a74da226a93727da564a677edcd3ed5d3f33"
+    },
+    {
+      "file": "ror-v2.15.zip",
+      "bytes": 39263398,
+      "sha256": "7a7bf58d5ac18436ed98daf5da906913761d54869edf86d405e51966609dd133"
+    }
+  ],
+  "verification": {
+    "unique_project_ids": 82813,
+    "all_exported_update_dates_parse_as_datetimes": true,
+    "dangling_exported_participations": 0,
+    "UK_and_EL_normalised": true,
+    "project_counts_unchanged_after_parser_fix": true
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-11-16",
+  "programme_audit": {
+    "horizon_europe": {
+      "projects_with_european_participant": 23872,
+      "source_project_file_timestamp": "2026-11-05",
+      "latest_record_update": "2026-11-04 16:50:11",
+      "oldest_record_update": "2022-06-17 10:31:42",
+      "records_updated_since_2026_01_01": 14520,
+      "schedule_overlaps_and_not_closed_or_terminated": 15432,
+      "validated_update_dates": 23872
+    },
+    "horizon_2020": {
+      "projects_with_european_participant": 34384,
+      "source_project_file_timestamp": "2026-11-05",
+      "latest_record_update": "2026-11-03 14:19:51",
+      "oldest_record_update": "2017-09-11 10:25:16",
+      "records_updated_since_2026_01_01": 2848,
+      "schedule_overlaps_and_not_closed_or_terminated": 1006,
+      "validated_update_dates": 34384
+    },
+    "fp7": {
+      "projects_with_european_participant": 24557,
+      "source_project_file_timestamp": "2024-12-23",
+      "latest_record_update": "2024-09-12 12:05:31",
+      "oldest_record_update": "2014-06-04 16:58:36",
+      "records_updated_since_2026_01_01": 0,
+      "schedule_overlaps_and_not_closed_or_terminated": 0,
+      "validated_update_dates": 24557
+    }
+  },
+  "scheduled_not_closed_or_terminated_total": 16438,
+  "live_spot_checks": [
+    {
+      "project_id": "101098332",
+      "snapshot_update": "2025-01-03",
+      "live_page_update": "2025-01-03",
+      "result": "Same displayed update date; not a guarantee that every field is unchanged."
+    },
+    {
+      "project_id": "101314093",
+      "snapshot_update": "2026-09-17",
+      "live_page_update": "2026-11-07",
+      "result": "Live page carries a newer update date; snapshot must not be presented as fully current."
+    }
+  ],
+  "parser_correction": "Free-text CSV quoting shifted fields under standard csv.DictReader. Rebuilt using validated quoted field boundaries and record starts; all 82,813 exported update dates now parse. Identity/project totals unchanged.",
+  "warning": "Archive timestamps, record updates, scheduled activity and verified current availability are distinct. No claim of verified active collaboration opportunities."
+}

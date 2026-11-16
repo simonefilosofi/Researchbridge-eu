@@ -1,0 +1,34 @@
+{
+  "collected_on": "2026-11-16",
+  "note": "CORDIS download URLs can change in place. SHA-256 identifies the exact retained archive; future downloads may differ. ROR is pinned to a version DOI. Access/reuse details and corpus scope are documented in docs/.",
+  "archives": [
+    {
+      "path": "raw/cordis-h2020.zip",
+      "source_page": "https://data.europa.eu/data/datasets/cordish2020projects",
+      "download_url": "https://cordis.europa.eu/data/cordis-h2020projects-csv.zip",
+      "bytes": 55260681,
+      "sha256": "8d4baffe558b7d0a74fc538f6ddf857147aab3895cf8032fb76ca4c5ce7df0fe"
+    },
+    {
+      "path": "raw/cordis-fp7.zip",
+      "source_page": "https://data.europa.eu/data/datasets/cordisfp7projects",
+      "download_url": "https://cordis.europa.eu/data/cordis-fp7projects-csv.zip",
+      "bytes": 32953397,
+      "sha256": "886ee47973584971259db3ab3de76feb4d95c9b13fbe41241b85e5bfc97113a6"
+    },
+    {
+      "path": "raw/cordis-horizon.zip",
+      "source_page": "https://data.europa.eu/data/datasets/cordis-eu-research-projects-under-horizon-europe-2021-2027",
+      "download_url": "https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip",
+      "bytes": 38336525,
+      "sha256": "69dc223a80864d0e6a695b3d4344a74da226a93727da564a677edcd3ed5d3f33"
+    },
+    {
+      "path": "raw/ror-v2.15.zip",
+      "source_page": "https://doi.org/10.5281/zenodo.23500708",
+      "download_url": "https://zenodo.org/api/records/23500708/files/v2.15-2026-10-20-ror-data.zip/content",
+      "bytes": 39263398,
+      "sha256": "7a7bf58d5ac18436ed98daf5da906913761d54869edf86d405e51966609dd133"
+    }
+  ]
+}
