@@ -8,6 +8,7 @@ import unittest
 
 from scripts.build_database import build_database, PROGRAMMES
 from scripts.search_projects import search_projects
+from scripts.read_project import read_project
 
 
 class RetrievalTests(unittest.TestCase):
@@ -70,6 +71,21 @@ class RetrievalTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(self.db.read_bytes()).digest(), before)
         with self.assertRaises(ValueError):
             self.search('the and research')
+
+    def test_read_full_objective_with_attributed_evidence(self):
+        result = read_project('P1', self.db)
+        self.assertEqual(result['evidence'][0]['id'], 'project:P1:objective')
+        self.assertEqual(result['evidence'][0]['text'], self.rows[0]['objective'])
+        self.assertEqual(result['evidence'][0]['source_url'], self.rows[0]['source_url'])
+        self.assertFalse(result['source_checked_live'])
+        self.assertTrue(result['participants'])
+
+    def test_read_unknown_or_injected_id_fails_without_changing_database(self):
+        before = hashlib.sha256(self.db.read_bytes()).digest()
+        for project_id in ['missing', "P1' OR 1=1 --"]:
+            with self.assertRaises(ValueError):
+                read_project(project_id, self.db)
+        self.assertEqual(hashlib.sha256(self.db.read_bytes()).digest(), before)
 
     def test_failed_rebuild_keeps_previous_database(self):
         before = hashlib.sha256(self.db.read_bytes()).digest()
