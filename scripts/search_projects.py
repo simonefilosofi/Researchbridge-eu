@@ -8,7 +8,10 @@ import re
 import sqlite3
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_DB = ROOT / 'runtime' / 'researchbridge.db'
+try:
+    from .evidence_paths import CATALOGUE as DEFAULT_DB
+except ImportError:
+    from evidence_paths import CATALOGUE as DEFAULT_DB
 STOPWORDS = set('a an and are as at be by can find for from help i in is it me my of on or our project research that the this to want we with'.split())
 
 

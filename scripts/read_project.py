@@ -6,7 +6,10 @@ from pathlib import Path
 import sqlite3
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_DB = ROOT / 'runtime' / 'researchbridge.db'
+try:
+    from .evidence_paths import CATALOGUE as DEFAULT_DB
+except ImportError:
+    from evidence_paths import CATALOGUE as DEFAULT_DB
 
 
 def read_project(project_id, db_path=DEFAULT_DB):

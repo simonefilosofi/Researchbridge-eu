@@ -15,8 +15,10 @@ except ImportError:
     from openai_client import embed, load_environment, normalise, structured_response
 
 ROOT=Path(__file__).resolve().parent.parent
-DEFAULT_DB=ROOT/'runtime/rag_pilot.db'
-DEFAULT_CACHE=ROOT/'runtime/rag_embeddings.db'
+try:
+    from .evidence_paths import PILOT as DEFAULT_DB, EMBEDDINGS as DEFAULT_CACHE
+except ImportError:
+    from evidence_paths import PILOT as DEFAULT_DB, EMBEDDINGS as DEFAULT_CACHE
 
 
 def object_schema(properties):
@@ -89,6 +91,8 @@ def content_key(text):
 
 
 def index_embeddings(db_path=DEFAULT_DB,cache_path=DEFAULT_CACHE,batch_size=16):
+    if 'evidence_snapshots' in Path(cache_path).resolve().parts:
+        raise ValueError('Published snapshot caches are immutable. Use refresh_data.py --force --rebuild.')
     model=load_environment()['embedding_model']
     rows,fingerprint,_=passages(db_path)
     if not 1<=batch_size<=32:
@@ -141,7 +145,7 @@ def retrieve(query,method='semantic',db_path=DEFAULT_DB,cache_path=DEFAULT_CACHE
                 cached=conn.execute('SELECT vector_json FROM embeddings WHERE model=? AND content_hash=?',
                                     (model,content_key(document_text(row)))).fetchone()
                 if cached is None:
-                    raise RuntimeError('Pilot embedding cache is incomplete; run rag_pilot.py index first.')
+                    raise RuntimeError('Pilot embedding cache is incomplete. Rebuild published evidence with refresh_data.py --force --rebuild, or index the initial legacy pilot before the first refresh.')
                 vectors.append((row['id'],normalise(json.loads(cached[0]))))
         q_vectors,usage,_=embed([query],model,timeout=timeout);q=q_vectors[0]
         if any(len(v)!=len(q) for _,v in vectors):
