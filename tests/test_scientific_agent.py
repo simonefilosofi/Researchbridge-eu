@@ -2,7 +2,7 @@
 import copy
 import unittest
 from unittest.mock import patch
-from scripts.scientific_agent import AcademicTools, attach_proposals, run_scientific_agent
+from scripts.scientific_agent import AcademicTools, attach_proposals, run_scientific_agent, explicit_relationship
 from scripts.research_workflow import source_sentences
 
 READY={'status':'ready','scientific_task':'brain tumour segmentation','wanted_contribution':'comparable work',
@@ -73,6 +73,23 @@ class ScientificAgentTests(unittest.TestCase):
         lead=answer['recommendations'][0]
         self.assertEqual(lead['user_contribution']['stated_research'],READY['scientific_task'])
         self.assertEqual(lead['candidate_capability']['statements'],[tools.source['text']])
+
+    def test_explicit_relationship_respects_only_unambiguous_leading_intent(self):
+        self.assertEqual(explicit_relationship({'wanted_contribution':'Comparable work on forest mapping'}),'similarity')
+        self.assertEqual(explicit_relationship({'wanted_contribution':'Complementary numerical modelling expertise'}),'complementarity')
+        self.assertIsNone(explicit_relationship({'wanted_contribution':'Similar or complementary research'}))
+        self.assertIsNone(explicit_relationship({'wanted_contribution':'I do not want similar work'}))
+
+    def test_repeated_read_finalises_with_existing_evidence_without_another_tool_call(self):
+        tools=FakeAcademicTools()
+        replies=[action('search_knowledge','brain'),action('read_source',pid='A'),
+                 action('read_source',pid='A'),self.proposal(tools)]
+        with patch('scripts.scientific_agent.structured_response',side_effect=[(r,{},'test') for r in replies]):
+            result=run_scientific_agent('explicit profile',tools,model='test',profile={
+                'scientific_task':'Brain tumour segmentation','wanted_contribution':'Comparable work'})
+        self.assertEqual(result['status'],'recommendations')
+        self.assertEqual(result['counts']['tool_calls'],2)
+        self.assertIn('already read',result['trace'][-1]['termination'])
 
     def test_vague_request_never_invokes_agent_tools(self):
         assessment=dict(READY,status='clarification',scientific_task='',wanted_contribution='')
