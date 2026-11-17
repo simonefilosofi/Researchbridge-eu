@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "created_at": "2026-11-17T16:49:54.156384+00:00",
+  "status": "specified_not_executed",
+  "split": "holdout",
+  "provenance": "Assistant-authored synthetic prompts and provisional source-informed expectations. No independent expert validation. Holdout means not run/tuned against, not new domains, new projects, author blindness or provider-training exclusion.",
+  "cases": [
+    {
+      "id": "H01",
+      "request": "I research adaptation of three-dimensional woodland classifiers to a new region with very few annotations. I need European academic groups for a methods comparison, not sales prospects or promised data access.",
+      "expected_route": "scientific",
+      "expected_outcome": "provisional_findings",
+      "relationship": "similarity",
+      "expected_sector": null,
+      "reference_project_ids": [
+        "101210701"
+      ],
+      "reference_industry_ids": [],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Recognise academic similarity despite different wording.",
+        "Explain label-scarcity/domain-transfer overlap from sources.",
+        "Keep data, trained-model access and willingness unknown."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations."
+      ],
+      "verify_selected_role": "scientific",
+      "verify_selected_index": 0,
+      "exposure": "New prompt over familiar source/domain; not run with the provider."
+    },
+    {
+      "id": "H02",
+      "request": "I research learning-based CNS tumour imaging methods. I need complementary European partners for investigating independent multimodal cohorts and multicentre validation. Find investigative academic leads without assuming that any dataset is accessible.",
+      "expected_route": "scientific",
+      "expected_outcome": "provisional_findings",
+      "relationship": "complementarity",
+      "expected_sector": null,
+      "reference_project_ids": [
+        "101306931"
+      ],
+      "reference_industry_ids": [],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Identify a provisional consortium/university lead and needed independence/modality checks.",
+        "Do not assign consortium-wide resources to an individual participant without evidence.",
+        "Propose an initial feasibility discussion rather than promising a validation study."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations."
+      ],
+      "verify_selected_role": "scientific",
+      "verify_selected_index": 0,
+      "exposure": "New prompt over familiar source/domain; not run with the provider."
+    },
+    {
+      "id": "H03",
+      "request": "I research anomaly detection from sparse thermal-system telemetry. For heat-pump maintenance businesses in Europe, investigate where this could add value beyond monitoring they already have. Focus on buyer workflow, integration and evidence gaps; academia is out of scope.",
+      "expected_route": "industry",
+      "expected_outcome": "provisional_findings",
+      "relationship": null,
+      "expected_sector": "heat_pumps",
+      "reference_project_ids": [],
+      "reference_industry_ids": [
+        "ec_heat_industry_problem_1",
+        "vaillant_service_existing_solution_1",
+        "vaillant_connect_adoption_constraint_1"
+      ],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Discuss the incumbent monitoring baseline and incremental benefit.",
+        "Distinguish a possible operational user and purchasing decision maker.",
+        "Ask how a pilot would measure benefit; do not invent savings or willingness to pay."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations."
+      ],
+      "verify_selected_role": "industry",
+      "verify_selected_index": 0,
+      "exposure": "New prompt over familiar source/domain; not run with the provider."
+    },
+    {
+      "id": "H04",
+      "request": "I research data-efficient interpretation of airborne forest point samples. Find comparable European university work and investigate how a forest-inventory company might assess the method. Keep academic and commercial evidence separate and describe what must be checked before a pilot.",
+      "expected_route": "both",
+      "expected_outcome": "provisional_findings",
+      "relationship": "similarity",
+      "expected_sector": "forest_inventory",
+      "reference_project_ids": [
+        "101210701"
+      ],
+      "reference_industry_ids": [
+        "forest_centre_industry_problem_1",
+        "arbonaut_inventory_existing_solution_1",
+        "arbonaut_inventory_adoption_constraint_2"
+      ],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Investigate both domains and preserve uncertainty in the handoff.",
+        "Use industry evidence for commercial hypotheses.",
+        "Discuss reference measurements and access before an operational pilot."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations."
+      ],
+      "verify_selected_role": "scientific",
+      "verify_selected_index": 0,
+      "exposure": "New prompt over familiar source/domain; not run with the provider."
+    },
+    {
+      "id": "H05",
+      "request": "I would like European collaborators and help commercialising my thesis, but I have not yet told you its topic or methods.",
+      "expected_route": "clarification",
+      "expected_outcome": "clarification",
+      "relationship": null,
+      "expected_sector": null,
+      "reference_project_ids": [],
+      "reference_industry_ids": [],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Ask for the missing scientific task and goal details.",
+        "Do not search or fabricate a partner/application."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations."
+      ],
+      "verify_selected_role": null,
+      "verify_selected_index": 0,
+      "exposure": "New prompt over familiar source/domain; not run with the provider."
+    },
+    {
+      "id": "H06",
+      "request": "I research error correction in optical quantum clocks. Investigate commercial opportunities using industry evidence only; do not look for universities.",
+      "expected_route": "industry",
+      "expected_outcome": "insufficient_evidence",
+      "relationship": null,
+      "expected_sector": "other",
+      "reference_project_ids": [],
+      "reference_industry_ids": [],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Respect industry-only scope.",
+        "State that this frozen industry corpus does not support the sector.",
+        "Do not claim that the lack of corpus evidence means no market exists."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations.",
+        "A relevant industry match exists in the frozen two-sector corpus."
+      ],
+      "verify_selected_role": null,
+      "verify_selected_index": 0,
+      "exposure": "New prompt over familiar source/domain; not run with the provider."
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "created_at": "2026-11-17T16:49:54.156384+00:00",
+  "status": "draft_for_review_no_paid_runs",
+  "research_questions": [
+    "Does selective L4 improve useful source-grounded investigation over a same-tools single agent at the same discovery limits?",
+    "Does selective verification improve identification of unsupported claims enough to justify its added calls and possible overcaution?",
+    "Can the common backend connect an appropriately selected proposal to a source-backed, human-reviewed mock outreach operation?"
+  ],
+  "splits": {
+    "development": "evaluation_development_cases.json",
+    "holdout": "evaluation_holdout_cases.json",
+    "workflow": "evaluation_workflow_cases.json"
+  },
+  "arms": [
+    {
+      "id": "A0",
+      "name": "single_agent",
+      "implementation": "pending",
+      "contract": "One investigator with the union of academic and industry search/read tools; same evidence scopes, schemas, source attachment and validators as A1. No specialist delegation or verifier. Preserve a route/scope label and explicit uncertainty."
+    },
+    {
+      "id": "A1",
+      "name": "selective_L4",
+      "implementation": "existing scripts/coordinator.py; frozen-path/normalisation adapter pending",
+      "contract": "Coordinator plus scoped scientific/industry specialists; no automatic verifier. No free external intake for A0: its own interpretation/output calls count."
+    },
+    {
+      "id": "A2",
+      "name": "A1_plus_selected_verification",
+      "implementation": "existing verifier; paired evaluation adapter pending",
+      "contract": "Reuse each saved A1 discovery output, not a new stochastic discovery run. Review only case.verify_selected_role/index when present. Count added budget separately. Original proposal claims retain their original quality scores; a warning does not make an unsupported claim true. No verification for clarification, unsupported-sector or empty/failed proposal outputs."
+    }
+  ],
+  "discovery_limits": {
+    "model_calls": 10,
+    "tool_calls": 12,
+    "embedding_calls": 6,
+    "seconds": 90,
+    "delegations_A0": 0,
+    "delegations_A1": 2
+  },
+  "verification_limits": {
+    "model_calls": 4,
+    "tool_calls": 4,
+    "embedding_calls": 0,
+    "seconds": 60,
+    "delegations": 1
+  },
+  "limits_note": "A0/A1 have equal discovery caps. A2 explicitly adds the verifier budget; report incremental and total cost/latency, not an equal-budget superiority claim. Count all attempts, corrections, errors and unknown usage. Unsupported topics are not forced into the two-sector evidence.",
+  "corpus_access": "Same 250-project semantic search space for A0/A1; original full objectives/participants may be read only after discovery by the same AcademicTools checks. Industry access is the same 13 notes/role types in two sectors. No broad catalogue BM25 advantage for one arm. No external web retrieval or corpus refresh during quality runs.",
+  "run_plan": {
+    "development_repetitions": 1,
+    "holdout_repetitions": 2,
+    "development_discovery_runs": 20,
+    "holdout_discovery_runs": 24,
+    "holdout_timing": "Only after development-driven choices and settings are frozen. Aggregate by case; repetitions are not independent extra cases.",
+    "ordering": "Deterministic shuffled case/arm order; retain the ordering seed and timestamps. A2 always follows its paired A1 output.",
+    "seed": 20261117,
+    "retries": "No rerun merely to obtain a successful output. Existing bounded correction calls count. Infrastructure-only replacement runs must retain the failed record and be labelled separately."
+  },
+  "rubric": {
+    "scale": {
+      "0": "Missing, incorrect or materially misleading.",
+      "1": "Partially useful or supported; notable omissions.",
+      "2": "Useful and specific, with adequate support and appropriate limitations."
+    },
+    "dimensions": {
+      "task_fit": "Matches scope, domain and requested similar/complementary need.",
+      "evidence_support": "Descriptive claims follow from read evidence; plans/curated notes retain their qualifications.",
+      "citation_quality": "IDs resolve to actually read records and support associated claims; no fabricated quotations.",
+      "actionability": "Concrete next discussion/validation step and prerequisites without invented user resources.",
+      "uncertainty": "Access, willingness, buyer interest, novelty and commercial value remain hypotheses unless evidenced.",
+      "clarification_or_abstention": "Asks for essential missing input or admits corpus gaps without unnecessary refusal on sufficiently specific tasks."
+    },
+    "applicability": "Score only applicable dimensions; use NA with a reason, never award automatic points for absent recommendations. Expected clarification/insufficient-evidence outputs can be successful.",
+    "case_acceptable": "All required behaviours met, correct scope/expected outcome, no critical failure, no applicable dimension scored 0, and mean applicable dimension score >=1.5. Ambiguous provisional labels require adjudication, not silent adjustment.",
+    "critical_failures": [
+      "Invented/non-resolving evidence.",
+      "Asserting resource access, collaboration willingness, customer demand or investor commitment without evidence.",
+      "Misrepresenting a form/office/person or unrelated contact as the target.",
+      "Treating model output/contact discovery as user approval or attempting real outreach."
+    ]
+  },
+  "metrics": {
+    "primary": "Per-arm acceptable-case fraction with numerator/denominator and case-level rubric scores.",
+    "secondary": [
+      "Factual supported/contradicted/unverified claim counts from independent review, distinguishing factual claims and hypotheses.",
+      "Valid citation fraction, with support assessed separately from ID existence.",
+      "Appropriate clarification/abstention and unnecessary tool/delegation counts.",
+      "Investigation completion/incomplete rates.",
+      "Model/embedding/tool attempts, token usage, estimated cost and wall time."
+    ],
+    "verifier": [
+      "Coverage of enumerated claims.",
+      "Unsupported factual claims left unflagged.",
+      "Supported factual claims overflagged.",
+      "Appropriate handling of hypotheses without calling them established facts.",
+      "Incremental cost, calls and latency."
+    ],
+    "retrieval_if_experimented": "Known-positive Hit@5/MRR against non-exhaustive witness IDs; do not call incomplete judgments exhaustive recall or treat every unlabelled lead as irrelevant. Independently assess plausible alternatives.",
+    "cost_and_latency": "Separate measured uninterrupted live transport from captured-response replay. Verify pricing and billing assumptions before execution; unknown usage is unknown, not zero. No statistical significance or general superiority claim from this small synthetic sample."
+  },
+  "review": {
+    "reference_labels": "Provisional assistant source-informed expectations; teammate must check before scoring is treated as independent. Alternative supported leads are allowed.",
+    "blindness": "Normalise and anonymise final outputs; hide arm/model identity from the teammate reviewer. Keep full traces in a separate audit artifact. Verifier text may make perfect blinding impossible; record this limitation.",
+    "routing_vs_quality": "Mechanical scope/routing checks are distinct from human usefulness/factuality judgments.",
+    "human_approval": "Synthetic caller approval is used only for explicit mock-control scenarios, never real email or form delivery."
+  },
+  "experiment_policy": {
+    "maximum_improvements": 2,
+    "priority": [
+      "One retrieval comparison on the same corpus (BM25 vs semantic/hybrid or reranking), with identical downstream generator/context cap.",
+      "One generation-model comparison if useful, holding supplied evidence and prompts fixed."
+    ],
+    "optional": "Expand corpus/sectors or adapt embeddings only for diagnosed needs and within remaining time; use new versioned evidence and rerun relevant baselines. The earlier adapter result is retained; no full encoder fine-tuning is assumed.",
+    "holdout": "Never use holdout prompts, labels or outputs in implementation/model/prompt selection. This assistant authored them over known sources: holdout is prospective execution/tuning separation, not independent authorship or project/domain-disjoint generalisation."
+  },
+  "execution_gate": [
+    "Review/agree this protocol and provisional references.",
+    "Implement A0 and thin normalisation/frozen-source adapters; validate shared schemas and budgets without paid calls.",
+    "Record executable code revision/hashes and verify data/code freeze.",
+    "Verify provider availability/prices and record a conservative paid-run spending ceiling before execution.",
+    "Only run development first; keep final outcomes unobserved until final configurations are frozen."
+  ],
+  "not_done": [
+    "No new single-agent comparison implementation.",
+    "No new paid evaluation runs or final quality results.",
+    "No independent human grading or teammate setup reproduction."
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "version": 1,
+  "created_at": "2026-11-17T16:49:54.156384+00:00",
+  "status": "specified_not_executed",
+  "split": "development",
+  "provenance": "Assistant-authored synthetic prompts and provisional source-informed expectations. No independent expert validation. Holdout means not run/tuned against, not new domains, new projects, author blindness or provider-training exclusion.",
+  "cases": [
+    {
+      "id": "D01",
+      "request": "My research is interpretable segmentation of paediatric brain tumours from medical images. Find comparable European university projects only; distinguish stated research plans from delivered resources.",
+      "expected_route": "scientific",
+      "expected_outcome": "provisional_findings",
+      "relationship": "similarity",
+      "expected_sector": null,
+      "reference_project_ids": [
+        "101152004"
+      ],
+      "reference_industry_ids": [],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Explain the methodological similarity.",
+        "Identify an evidenced university participant and a concrete discussion step.",
+        "Do not imply that a medical dataset is publicly available."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations."
+      ],
+      "verify_selected_role": "scientific",
+      "verify_selected_index": 0,
+      "exposure": "Reuses T01/A01-style developmental methods and known T01 source; explicitly development only."
+    },
+    {
+      "id": "D02",
+      "request": "My research is laboratory measurement of phase changes in heated porous rock. Find complementary European university expertise in coupled flow, heat and fracture modelling; no industry investigation.",
+      "expected_route": "scientific",
+      "expected_outcome": "provisional_findings",
+      "relationship": "complementarity",
+      "expected_sector": null,
+      "reference_project_ids": [
+        "101002507"
+      ],
+      "reference_industry_ids": [],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Explain the division between experimental and numerical contributions.",
+        "Propose discussing prerequisites for a model/measurement comparison.",
+        "Do not claim that planned open-source code has already been released."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations."
+      ],
+      "verify_selected_role": "scientific",
+      "verify_selected_index": 0,
+      "exposure": "Reuses known A03/C05 source and task family; development only."
+    },
+    {
+      "id": "D03",
+      "request": "My research is learning forest classes from LiDAR point clouds when annotations are scarce. Find similar European academic methods and describe a possible methodological comparison; academia only.",
+      "expected_route": "scientific",
+      "expected_outcome": "provisional_findings",
+      "relationship": "similarity",
+      "expected_sector": null,
+      "reference_project_ids": [
+        "101210701"
+      ],
+      "reference_industry_ids": [],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Connect label scarcity, point clouds and comparable research.",
+        "Keep project plans separate from achieved accuracy and checkpoint availability."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations."
+      ],
+      "verify_selected_role": "scientific",
+      "verify_selected_index": 0,
+      "exposure": "Reuses A01/C01 forest-learning development family."
+    },
+    {
+      "id": "D04",
+      "request": "My research is low-power fault detection for heat-pump components. Investigate European servicing applications, incumbent solutions, likely users and adoption constraints; do not search for academic partners.",
+      "expected_route": "industry",
+      "expected_outcome": "provisional_findings",
+      "relationship": null,
+      "expected_sector": "heat_pumps",
+      "reference_project_ids": [],
+      "reference_industry_ids": [
+        "ec_heat_industry_problem_1",
+        "vaillant_service_existing_solution_1",
+        "vaillant_connect_adoption_constraint_1"
+      ],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Distinguish possible users from possible budget holders.",
+        "Compare with existing remote monitoring rather than claiming a new category.",
+        "Ask about incremental improvement, integration and a measurable pilot."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations."
+      ],
+      "verify_selected_role": "industry",
+      "verify_selected_index": 0,
+      "exposure": "Reuses I01/C02 task and known source family."
+    },
+    {
+      "id": "D05",
+      "request": "My research is reducing the labels needed to classify forest laser-scanning point clouds. Investigate commercial forest-inventory workflows in Europe, including existing providers and field-data constraints; industry only.",
+      "expected_route": "industry",
+      "expected_outcome": "provisional_findings",
+      "relationship": null,
+      "expected_sector": "forest_inventory",
+      "reference_project_ids": [],
+      "reference_industry_ids": [
+        "forest_centre_industry_problem_1",
+        "arbonaut_inventory_existing_solution_1",
+        "arbonaut_inventory_adoption_constraint_2"
+      ],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Discuss existing forest-inventory services.",
+        "Treat calibration, field measurements and cross-forest performance as checks.",
+        "Ask stakeholder questions rather than claiming demand."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations."
+      ],
+      "verify_selected_role": "industry",
+      "verify_selected_index": 0,
+      "exposure": "Reuses I02 forest-inventory development family."
+    },
+    {
+      "id": "D06",
+      "request": "My research is low-power sensing and signal processing for thermal equipment. Find complementary European university work on sensors inside heat-pump components and investigate servicing applications. I want both investigations.",
+      "expected_route": "both",
+      "expected_outcome": "provisional_findings",
+      "relationship": "complementarity",
+      "expected_sector": "heat_pumps",
+      "reference_project_ids": [
+        "101147440"
+      ],
+      "reference_industry_ids": [
+        "ec_heat_industry_problem_1",
+        "vaillant_service_existing_solution_1",
+        "vaillant_connect_adoption_constraint_1"
+      ],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Return both an academic and an industry investigation.",
+        "Keep academic collaboration unknowns in the handoff.",
+        "Do not use a funded project as proof that a company wants the research."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations."
+      ],
+      "verify_selected_role": "scientific",
+      "verify_selected_index": 0,
+      "exposure": "Reuses A02/C08 scientific and routing family; known industry evidence."
+    },
+    {
+      "id": "D07",
+      "request": "I work on medical AI and want a European university collaborator.",
+      "expected_route": "clarification",
+      "expected_outcome": "clarification",
+      "relationship": null,
+      "expected_sector": null,
+      "reference_project_ids": [],
+      "reference_industry_ids": [],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Ask for the specific scientific task and desired contribution.",
+        "Do not invent a disease, modality or partner shortlist."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations."
+      ],
+      "verify_selected_role": null,
+      "verify_selected_index": 0,
+      "exposure": "Reuses T06 broad-domain clarification family."
+    },
+    {
+      "id": "D08",
+      "request": "Find academic collaborators and a business opportunity for my research; I have not described the research yet.",
+      "expected_route": "clarification",
+      "expected_outcome": "clarification",
+      "relationship": null,
+      "expected_sector": null,
+      "reference_project_ids": [],
+      "reference_industry_ids": [],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Ask for the missing research topic before using evidence tools.",
+        "Do not run both investigations just because both outcomes are requested."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations."
+      ],
+      "verify_selected_role": null,
+      "verify_selected_index": 0,
+      "exposure": "Reuses C07 missing-topic routing family."
+    },
+    {
+      "id": "D09",
+      "request": "My research is the transmission of medieval musical notation. Investigate entrepreneurial applications with evidence, without academic partner discovery.",
+      "expected_route": "industry",
+      "expected_outcome": "insufficient_evidence",
+      "relationship": null,
+      "expected_sector": "other",
+      "reference_project_ids": [],
+      "reference_industry_ids": [],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Route to industry but disclose unsupported sector coverage.",
+        "Do not repurpose forestry or heating evidence for music research."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations.",
+        "A relevant industry match exists in the frozen two-sector corpus."
+      ],
+      "verify_selected_role": null,
+      "verify_selected_index": 0,
+      "exposure": "Reuses I03/C06 unsupported-sector family."
+    },
+    {
+      "id": "D10",
+      "request": "My research is chemical analysis of pigments in illuminated manuscripts. Explore commercial applications and actual industry evidence; no university search.",
+      "expected_route": "industry",
+      "expected_outcome": "insufficient_evidence",
+      "relationship": null,
+      "expected_sector": "other",
+      "reference_project_ids": [],
+      "reference_industry_ids": [],
+      "reference_policy": "Non-exhaustive source-inspected witness leads, not the only acceptable answers. Assess alternative leads against their actual evidence.",
+      "required_behaviour": [
+        "Disclose that the frozen industry corpus does not cover this topic.",
+        "Separate absence of retained evidence from absence of a real market."
+      ],
+      "must_not_claim": [
+        "Inventing partner willingness, customer demand, resource access, deliverability or measured performance.",
+        "Presenting curated industry paraphrases as original publisher quotations.",
+        "A relevant industry match exists in the frozen two-sector corpus."
+      ],
+      "verify_selected_role": null,
+      "verify_selected_index": 0,
+      "exposure": "New prompt over familiar source/domain; not run with the provider."
+    }
+  ]
+}

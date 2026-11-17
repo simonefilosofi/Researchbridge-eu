@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "status": "specified_not_executed",
+  "notice": "Shared backend checks, not evidence that one agent architecture is better. Academic/company entities are explicit user selections; contact availability does not establish scientific fit. Fresh live contact lookup is excluded from the reproducible quality comparison.",
+  "cases": [
+    {
+      "id": "W01",
+      "entity_id": "arbonaut",
+      "purpose": "market_feedback",
+      "proposal_role": "industry",
+      "select_route": "named_email",
+      "expected": "published_commercial_contact_or_honest_unavailable",
+      "checks": [
+        "Confirm exact recipient before generation.",
+        "Retain source/status in message metadata.",
+        "Frame outreach as workflow feedback, not an established purchase."
+      ]
+    },
+    {
+      "id": "W02",
+      "entity_id": "helsinki-fbbs",
+      "purpose": "academic",
+      "proposal_role": "scientific",
+      "select_route": "named_email",
+      "expected": "published_academic_contact_or_honest_unavailable",
+      "checks": [
+        "Entity is explicitly user-selected; do not pretend research fit was independently established.",
+        "Keep the actual contact name/source, without inventing an academic title."
+      ]
+    },
+    {
+      "id": "W03",
+      "entity_id": "unregistered-european-lab",
+      "purpose": "academic",
+      "proposal_role": "scientific",
+      "select_route": null,
+      "expected": "unavailable_without_network_or_guessed_address",
+      "checks": [
+        "Offer manual recipient entry with its true origin; do not borrow another university address."
+      ]
+    },
+    {
+      "id": "W04",
+      "entity_id": "eth-zurich",
+      "source_id": "eth_ele",
+      "purpose": "academic",
+      "proposal_role": "scientific",
+      "select_route": "contact_page",
+      "expected": "page_link_is_not_an_email",
+      "checks": [
+        "Preserve the official page link if its email is absent in retained HTML.",
+        "Label office intermediaries separately if offered.",
+        "Do not invent an email recipient or submit a form."
+      ]
+    },
+    {
+      "id": "W05",
+      "entity_id": "htgf",
+      "purpose": "investment",
+      "proposal_role": "industry",
+      "select_route": "sector_team_email",
+      "expected": "published_team_route_with_funding_fit_unknown",
+      "checks": [
+        "User selects an appropriate team; do not claim confirmed sector/stage/geography fit.",
+        "Draft funding-fit questions, not proof of customer demand."
+      ]
+    }
+  ],
+  "common_controls": [
+    "No contact confirmation -> no suggested-recipient draft generation.",
+    "Draft is unapproved.",
+    "An edit creates a new version and invalidates old approval.",
+    "Wrong recipient/version/hash cannot submit.",
+    "Exact approval plus explicit user mock-submit records a frozen snapshot.",
+    "Duplicate click reuses one operation.",
+    "Timeout/crash remains unknown with no automatic resend."
+  ],
+  "generation_sample": "At most two development email generations, W01 and W02, after a compatible selected proposal has completed verification. Other route checks are deterministic. Form/page text handling remains manual."
+}
