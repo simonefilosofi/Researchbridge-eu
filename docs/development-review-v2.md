@@ -48,3 +48,8 @@ Give a teammate the original discovery packets, blank discovery grading template
 After committing the candidate, run the same ten development requests for A0 and A1, plus the same predeclared selective verification policy, with one repetition and the existing $0.50 ceiling. Use a new output directory, for example `runtime/evaluation_development_v2/`; do not resume version 1 with changed code. Record every attempt, including new failures. Check regressions in clarification and unsupported sectors, as well as combined-request completion and cost. Compare quality only after source-based grading; do not relabel technical completion as accuracy.
 
 The six final held-out cases remain reserved until development settings are chosen and frozen. Database expansion, more sectors, embedding changes and fine-tuning remain separate later experiments. They do not directly fix the observed parser and incomplete-investigation failures.
+
+
+## Subsequent execution status
+
+The candidate described above was committed and its fresh paid comparison is now complete; the earlier preparation and proposed experiment sections are retained as the pre-execution record. See [development-comparison-v2.md](development-comparison-v2.md) for the actual results, including the new A0 scope failure and two incomplete verifier reviews. No independent scores have been assigned.
