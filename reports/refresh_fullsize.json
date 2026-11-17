@@ -1,0 +1,119 @@
+{
+  "scope": "Full-size retained-source rebuild in an isolated runtime; source archives and original databases unmodified.",
+  "origin": "offline_replay",
+  "live_source_check": false,
+  "model_calls": 0,
+  "embedding_api_calls": 0,
+  "result": {
+    "status": "completed",
+    "started_at": "2026-11-17T14:21:16.821045+00:00",
+    "origin": "offline_replay",
+    "catalogue": {
+      "status": "published",
+      "archives": [
+        {
+          "key": "cordis-h2020.zip",
+          "url": "https://cordis.europa.eu/data/cordis-h2020projects-csv.zip",
+          "sha256": "8d4baffe558b7d0a74fc538f6ddf857147aab3895cf8032fb76ca4c5ce7df0fe",
+          "local_path": "evidence_snapshots/20261117T142148-f34a816c/raw/cordis-h2020.zip",
+          "release": null,
+          "md5": "71cf27a43b7c1483b5511b7af10e5329",
+          "bytes": 55260681,
+          "etag": null,
+          "last_modified": null,
+          "acquisition": "retained_offline"
+        },
+        {
+          "key": "cordis-fp7.zip",
+          "url": "https://cordis.europa.eu/data/cordis-fp7projects-csv.zip",
+          "sha256": "886ee47973584971259db3ab3de76feb4d95c9b13fbe41241b85e5bfc97113a6",
+          "local_path": "evidence_snapshots/20261117T142148-f34a816c/raw/cordis-fp7.zip",
+          "release": null,
+          "md5": "c030e33fec7977cc001e9ea96ca6dcb3",
+          "bytes": 32953397,
+          "etag": null,
+          "last_modified": null,
+          "acquisition": "retained_offline"
+        },
+        {
+          "key": "cordis-horizon.zip",
+          "url": "https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip",
+          "sha256": "69dc223a80864d0e6a695b3d4344a74da226a93727da564a677edcd3ed5d3f33",
+          "local_path": "evidence_snapshots/20261117T142148-f34a816c/raw/cordis-horizon.zip",
+          "release": null,
+          "md5": "3b184ff08690105cb8082d07eb3ce5c4",
+          "bytes": 38336525,
+          "etag": null,
+          "last_modified": null,
+          "acquisition": "retained_offline"
+        },
+        {
+          "key": "ror.zip",
+          "url": "https://zenodo.org/api/records/23500708/files/v2.15-2026-10-20-ror-data.zip/content",
+          "sha256": "7a7bf58d5ac18436ed98daf5da906913761d54869edf86d405e51966609dd133",
+          "local_path": "evidence_snapshots/20261117T142148-f34a816c/raw/ror.zip",
+          "release": "10.5281/zenodo.23500708",
+          "md5": "5522990688eb1b94811a8145e131b41e",
+          "bytes": 39263398,
+          "etag": null,
+          "last_modified": null,
+          "acquisition": "retained_offline"
+        }
+      ],
+      "changed_archives": [],
+      "published": true,
+      "snapshot_id": "20261117T142148-f34a816c",
+      "counts": {
+        "institutions": 5887,
+        "projects": 82813,
+        "participations": 441336
+      },
+      "pilot": {
+        "projects": 250,
+        "passages": 477,
+        "corpus_fingerprint": "063f17be4ad955a1dc922a92f47f85597f57ac5966008f60143d0d5f9be7f946"
+      },
+      "embeddings": {
+        "model": "text-embedding-3-small",
+        "corpus_fingerprint": "063f17be4ad955a1dc922a92f47f85597f57ac5966008f60143d0d5f9be7f946",
+        "passages": 477,
+        "new_embeddings": 0,
+        "dimensions": 1536,
+        "api_input_tokens": 0,
+        "seconds": 0.008
+      },
+      "new_embeddings": 0,
+      "budget": {
+        "limits": {
+          "model_calls": 0,
+          "tool_calls": 0,
+          "delegations": 0,
+          "embedding_calls": 0
+        },
+        "counts": {
+          "model_calls": 0,
+          "tool_calls": 0,
+          "delegations": 0,
+          "embedding_calls": 0
+        },
+        "deadline_seconds": 180,
+        "elapsed_seconds": 0.312,
+        "events": [],
+        "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap."
+      }
+    },
+    "contacts": {
+      "status": "skipped",
+      "reason": "Offline replay or explicitly disabled."
+    },
+    "last_live_success": null,
+    "finished_at": "2026-11-17T14:21:48.087668+00:00"
+  },
+  "checks": {
+    "completed": true,
+    "all_cached_embeddings_reused": true,
+    "legacy_databases_unchanged": true,
+    "live_success_not_advanced": true,
+    "complete_snapshot_published": true
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "Development controls for safe monthly refresh; synthetic changed-source cases plus actual retained full-size data and live official-source checks. Not recommendation-quality evaluation.",
+  "automated_tests": {
+    "passed": 122,
+    "refresh_tests": 17
+  },
+  "scenarios": [
+    "unchanged_archive_no_rebuild",
+    "conditional_304_validated_reuse",
+    "one_changed_passage_one_new_embedding",
+    "unchanged_full_rebuild_zero_new_embeddings",
+    "failure_before_publication_keeps_old_snapshot",
+    "provider_failure_or_missing_vector_blocks_publication",
+    "corrupt_download_or_retained_archive_refused",
+    "ROR_checksum_mismatch_refused",
+    "count_drop_guard",
+    "missing_pilot_member_requires_review",
+    "crash_after_publication_retains_complete_manifest",
+    "30_day_due_gate",
+    "offline_does_not_claim_live_checks",
+    "catalogue_success_plus_contact_failure_is_partial",
+    "concurrent_refresh_lock",
+    "published_cache_write_refused",
+    "saved_approved_message_preserved"
+  ],
+  "fullsize_report": "refresh_fullsize.json",
+  "live_check_report": "refresh_live_check.json",
+  "model_calls_in_development": 0,
+  "embedding_api_calls_in_development": 0,
+  "scheduler_enabled": false,
+  "initial_failures_fixed": [
+    "An initial embedding-phase deadline exceeded the existing RunBudget maximum; now uses the supported 180-second deadline.",
+    "Full-size replay exposed a /tmp symlink versus /private/tmp relative-path mismatch; retained-source paths are now computed from resolved directories."
+  ],
+  "limitations": [
+    "Python direct live HTTP and unattended schedule execution not exercised in the sandbox.",
+    "No upstream source changed in the live check; synthetic source edits exercise change/re-embedding behaviour.",
+    "Curated industry-note content is not rewritten automatically.",
+    "Refresh and contacts are separate component transactions.",
+    "Existing reader processes must restart to adopt a newly published snapshot.",
+    "No full-catalogue embedding expansion or new sector ingestion."
+  ]
+}

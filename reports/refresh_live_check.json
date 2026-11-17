@@ -1,0 +1,82 @@
+{
+  "scope": "Live official ROR release metadata plus full downloads of all three CORDIS archives, checked against retained SHA-256 archives.",
+  "transport": "curl fetched the actual responses; their exact metadata/ZIP bytes were replayed through production acquisition/validation/state functions in an isolated runtime. Python uninterrupted network transport not tested.",
+  "ror_release": "10.5281/zenodo.23500708",
+  "result": {
+    "status": "completed",
+    "started_at": "2026-11-17T14:28:45.930612+00:00",
+    "origin": "live",
+    "catalogue": {
+      "status": "unchanged",
+      "archives": [
+        {
+          "key": "cordis-h2020.zip",
+          "url": "https://cordis.europa.eu/data/cordis-h2020projects-csv.zip",
+          "sha256": "8d4baffe558b7d0a74fc538f6ddf857147aab3895cf8032fb76ca4c5ce7df0fe",
+          "local_path": "../../../../../Users/simonefilosofi/Desktop/Researchbridge-eu/data/raw/cordis-h2020.zip",
+          "release": null,
+          "md5": "71cf27a43b7c1483b5511b7af10e5329",
+          "bytes": 55260681,
+          "etag": "\"6af317e6-34b3609\"",
+          "last_modified": "Tue, 10 Nov 2026 13:11:02 GMT",
+          "acquisition": 200
+        },
+        {
+          "key": "cordis-fp7.zip",
+          "url": "https://cordis.europa.eu/data/cordis-fp7projects-csv.zip",
+          "sha256": "886ee47973584971259db3ab3de76feb4d95c9b13fbe41241b85e5bfc97113a6",
+          "local_path": "../../../../../Users/simonefilosofi/Desktop/Researchbridge-eu/data/raw/cordis-fp7.zip",
+          "release": null,
+          "md5": "c030e33fec7977cc001e9ea96ca6dcb3",
+          "bytes": 32953397,
+          "etag": "\"67766a2e-1f6d435\"",
+          "last_modified": "Thu, 02 Jan 2025 10:27:58 GMT",
+          "acquisition": 200
+        },
+        {
+          "key": "cordis-horizon.zip",
+          "url": "https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip",
+          "sha256": "69dc223a80864d0e6a695b3d4344a74da226a93727da564a677edcd3ed5d3f33",
+          "local_path": "../../../../../Users/simonefilosofi/Desktop/Researchbridge-eu/data/raw/cordis-horizon.zip",
+          "release": null,
+          "md5": "3b184ff08690105cb8082d07eb3ce5c4",
+          "bytes": 38336525,
+          "etag": "\"6af3180f-248f80d\"",
+          "last_modified": "Tue, 10 Nov 2026 13:11:43 GMT",
+          "acquisition": 200
+        },
+        {
+          "key": "ror.zip",
+          "url": "https://zenodo.org/api/records/23500708/files/v2.15-2026-10-20-ror-data.zip/content",
+          "sha256": "7a7bf58d5ac18436ed98daf5da906913761d54869edf86d405e51966609dd133",
+          "local_path": "../../../../../Users/simonefilosofi/Desktop/Researchbridge-eu/data/raw/ror-v2.15.zip",
+          "release": "10.5281/zenodo.23500708",
+          "expected_md5": "5522990688eb1b94811a8145e131b41e",
+          "md5": "5522990688eb1b94811a8145e131b41e",
+          "bytes": 39263398,
+          "etag": null,
+          "last_modified": null,
+          "acquisition": "publisher_checksum_match"
+        }
+      ],
+      "changed_archives": [],
+      "published": false,
+      "new_embeddings": 0
+    },
+    "contacts": {
+      "status": "skipped",
+      "reason": "Offline replay or explicitly disabled."
+    },
+    "last_live_success": "2026-11-17T14:28:47.042088+00:00",
+    "finished_at": "2026-11-17T14:28:47.042091+00:00"
+  },
+  "checks": {
+    "official_release_matches_retained": true,
+    "all_three_cordis_hashes_unchanged": true,
+    "no_publication_needed": true,
+    "no_embeddings_needed": true
+  },
+  "model_calls": 0,
+  "contacts_checked": false,
+  "scheduler_enabled": false
+}
