@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "scope": "Curated official entry points for four European entities, not automatic discovery across the full catalogue. Source metadata and role annotations are manually inspected; addresses are extracted only when present in fetched HTML.",
+  "sources": [
+    {
+      "id": "eth_ele",
+      "entity_id": "eth-zurich",
+      "entity_kind": "university",
+      "label": "ETH Ecosystems and Landscape Evolution contact page",
+      "country": "CH",
+      "url": "https://ele.ethz.ch/utils/contact.html",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "direct"
+    },
+    {
+      "id": "eth_office",
+      "entity_id": "eth-zurich",
+      "entity_kind": "university",
+      "label": "ETH Industry Relations contact page",
+      "country": "CH",
+      "url": "https://partnerships.ethz.ch/about-us/team-industry-relations.html",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "intermediary",
+      "annotations": {
+        "industryrelations@ethz.ch": {
+          "person_or_team": "ETH Industry Relations",
+          "role": "Research collaboration office",
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 30,
+          "required_text": [
+            "Industry Relations"
+          ],
+          "reason": "Institutional office for finding collaboration partners; not a direct researcher contact."
+        },
+        "fabienne.ly@sl.ethz.ch": {
+          "person_or_team": "Fabienne Ly",
+          "role": null,
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 30,
+          "required_text": [
+            "Fabienne Ly",
+            "Industry Relations"
+          ],
+          "reason": "Published contact on the industry-relations team page; an intermediary office route, not a demonstrated research partner."
+        }
+      }
+    },
+    {
+      "id": "helsinki_fbbs",
+      "entity_id": "helsinki-fbbs",
+      "entity_kind": "university",
+      "label": "University of Helsinki Forest Bioeconomy, Business and Sustainability group",
+      "country": "FI",
+      "url": "https://www.helsinki.fi/en/researchgroups/forest-bioeconomy-business-and-sustainability",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "direct",
+      "annotations": {
+        "elias.hurmekoski@helsinki.fi": {
+          "person_or_team": "Elias Hurmekoski",
+          "role": null,
+          "route_type": "direct",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 10,
+          "required_text": [
+            "Elias Hurmekoski"
+          ],
+          "reason": "Named contact published by the research group; relevance to a specific proposal still needs review."
+        }
+      }
+    },
+    {
+      "id": "arbonaut",
+      "entity_id": "arbonaut",
+      "entity_kind": "company",
+      "label": "Arbonaut official contact page",
+      "country": "FI",
+      "url": "https://arbonaut.com/contact",
+      "purposes": [
+        "market_feedback"
+      ],
+      "route_type": "general",
+      "annotations": {
+        "rim.edwards@arbonaut.com": {
+          "person_or_team": "Rim Edwards",
+          "role": "Chief Sales Officer",
+          "route_type": "direct",
+          "purposes": [
+            "market_feedback"
+          ],
+          "priority": 10,
+          "required_text": [
+            "Rim Edwards",
+            "Chief Sales Officer"
+          ],
+          "reason": "Published commercial contact; may route a feedback request, but is not established as a buyer or research partner."
+        },
+        "jussi.posio@arbonaut.com": {
+          "person_or_team": "Jussi Posio",
+          "role": "Sales & Business Development Director",
+          "route_type": "direct",
+          "purposes": [
+            "market_feedback"
+          ],
+          "priority": 20,
+          "required_text": [
+            "Jussi Posio",
+            "Sales & Business Development Director"
+          ],
+          "reason": "Published commercial contact; may route a feedback request, but is not established as a buyer or research partner."
+        },
+        "elisa.korpelainen@arbonaut.com": {
+          "person_or_team": null,
+          "role": null,
+          "route_type": "unspecified",
+          "purposes": [],
+          "priority": 90,
+          "required_text": [],
+          "reason": "HR/marketing contact excluded from market-feedback suggestions by curated policy."
+        },
+        "daria.smirnova@arbonaut.com": {
+          "person_or_team": null,
+          "role": null,
+          "route_type": "unspecified",
+          "purposes": [],
+          "priority": 90,
+          "required_text": [],
+          "reason": "HR/marketing contact excluded from market-feedback suggestions by curated policy."
+        }
+      }
+    },
+    {
+      "id": "htgf",
+      "entity_id": "htgf",
+      "entity_kind": "investor",
+      "label": "HTGF investment contacts",
+      "country": "DE",
+      "url": "https://www.htgf.de/kontakt/",
+      "purposes": [
+        "investment"
+      ],
+      "route_type": "general",
+      "annotations": {
+        "industrial-tech@htgf.de": {
+          "person_or_team": "Industrial, Climate & Deep Tech",
+          "role": "Investment sector team",
+          "route_type": "direct",
+          "purposes": [
+            "investment"
+          ],
+          "priority": 10,
+          "required_text": [
+            "Industrial"
+          ],
+          "reason": "Published sector-team contact; user must check sector, stage and geographic investment fit."
+        },
+        "lifescience@htgf.de": {
+          "person_or_team": "Life Science & Chemie",
+          "role": "Investment sector team",
+          "route_type": "direct",
+          "purposes": [
+            "investment"
+          ],
+          "priority": 10,
+          "required_text": [
+            "Life Science"
+          ],
+          "reason": "Published sector-team contact; user must check sector, stage and geographic investment fit."
+        },
+        "digital-tech@htgf.de": {
+          "person_or_team": "Digital Tech",
+          "role": "Investment sector team",
+          "route_type": "direct",
+          "purposes": [
+            "investment"
+          ],
+          "priority": 10,
+          "required_text": [
+            "Digital Tech"
+          ],
+          "reason": "Published sector-team contact; user must check sector, stage and geographic investment fit."
+        },
+        "communications@htgf.de": {
+          "person_or_team": null,
+          "role": null,
+          "route_type": "unspecified",
+          "purposes": [],
+          "priority": 90,
+          "required_text": [],
+          "reason": "Press/communications/recruitment excluded from investment suggestions by curated policy."
+        },
+        "t.jacob@htgf.de": {
+          "person_or_team": null,
+          "role": null,
+          "route_type": "unspecified",
+          "purposes": [],
+          "priority": 90,
+          "required_text": [],
+          "reason": "Press/communications/recruitment excluded from investment suggestions by curated policy."
+        },
+        "hr@htgf.de": {
+          "person_or_team": null,
+          "role": null,
+          "route_type": "unspecified",
+          "purposes": [],
+          "priority": 90,
+          "required_text": [],
+          "reason": "Press/communications/recruitment excluded from investment suggestions by curated policy."
+        }
+      }
+    }
+  ]
+}

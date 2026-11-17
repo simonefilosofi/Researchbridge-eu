@@ -176,7 +176,13 @@ class ApplicationStore:
             if old['state'] in ('SUBMITTING','ACCEPTED','UNKNOWN'):raise ValueError('Cannot edit an in-progress, accepted or uncertain operation.')
             selected=self.selection_row(c,head['selection_id']);self.assert_context(selected)
             c.execute('UPDATE messages SET recipient=?,latest_version=? WHERE id=?',(recipient,version+1,mid))
-            self.insert_version(c,mid,version+1,content,selected['context_hash'],{'edited_from_version':version})
+            metadata={'edited_from_version':version}
+            previous=json.loads(old['metadata_json'])
+            if previous.get('contact'):
+                metadata['contact']=previous['contact']
+                metadata['contact_matches_recipient']=previous['contact']['address_or_url']==recipient
+                metadata['contact_provenance_notice']='Retained original suggestion; recipient edits are user-supplied and require fresh message approval.'
+            self.insert_version(c,mid,version+1,content,selected['context_hash'],metadata)
             self.event(c,mid,'draft_edited',{'old_version':version,'new_version':version+1})
         return self.view_message(mid)
 
@@ -251,8 +257,10 @@ class ApplicationStore:
         try:self.assert_context(selected,row['context_hash']);current=True
         except ValueError:current=False
         intact=message_hash(row['recipient'],row['subject'],row['body'])==row['content_hash']
+        provenance=json.loads(row['metadata_json']).get('contact')
+        origin='published_official_page_user_confirmed' if provenance and provenance['address_or_url']==row['recipient'] else 'user_supplied_unverified'
         return dict(row,selection_id=head['selection_id'],context_current=current,content_integrity=intact,versions=versions,simulation=True,
-                    recipient_origin='user_supplied_unverified',delivery_status='not_attempted_simulation')
+                    recipient_origin=origin,delivery_status='not_attempted_simulation')
 
     def history(self):
         with self.connection() as c:
