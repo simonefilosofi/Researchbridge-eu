@@ -1,0 +1,334 @@
+{
+  "scope": "Five registered official pages for four European entities. Small source-inspected development sample, not an independent contact-discovery benchmark.",
+  "transport": "Five actual pages fetched with curl; exact HTML replayed through production extraction and persistence. Python live network transport was not exercised. Replay status retained in database; no fabricated live-current flag.",
+  "calls": {
+    "model": 0,
+    "embedding": 0,
+    "emails_sent": 0,
+    "forms_submitted": 0
+  },
+  "checks": {
+    "named_academic_email_observed": true,
+    "unextractable_eth_lab_keeps_page_route": true,
+    "office_route_labeled_intermediary": true,
+    "company_has_named_commercial_contact": true,
+    "company_hr_excluded": true,
+    "investor_has_three_sector_team_routes": true,
+    "investor_press_and_hr_excluded": true,
+    "all_suggestions_require_confirmation": true,
+    "replay_requires_recheck": true
+  },
+  "passed": 9,
+  "total": 9,
+  "runs": [
+    {
+      "entity_id": "eth-zurich",
+      "purpose": "academic",
+      "status": "checked",
+      "checks": [
+        {
+          "source_id": "eth_ele",
+          "status": "checked",
+          "origin": "replay",
+          "routes": 1,
+          "email_routes": 0
+        },
+        {
+          "source_id": "eth_office",
+          "status": "checked",
+          "origin": "replay",
+          "routes": 2,
+          "email_routes": 1
+        }
+      ],
+      "suggestions": [
+        {
+          "id": "contact-6dd4c62acf4ace731b4e8da4",
+          "contact_type": "email",
+          "address_or_url": "fabienne.ly@sl.ethz.ch",
+          "person_or_team": "Fabienne Ly",
+          "role": null,
+          "route_type": "intermediary",
+          "reason": "Published contact on the industry-relations team page; an intermediary office route, not a demonstrated research partner.",
+          "source_url": "https://partnerships.ethz.ch/about-us/team-industry-relations.html",
+          "source_hash": "0ae1779e58388d8a4e1a2878e59dec3ba85868906ee99dda4cf23aac8c6b66e6",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        },
+        {
+          "id": "contact-8026afc55e6e2a0a4572fc7a",
+          "contact_type": "contact_page",
+          "address_or_url": "https://ele.ethz.ch/utils/contact.html",
+          "person_or_team": "ETH Ecosystems and Landscape Evolution contact page",
+          "role": null,
+          "route_type": "direct",
+          "reason": "Open the official contact page; no automatic form submission or email inference.",
+          "source_url": "https://ele.ethz.ch/utils/contact.html",
+          "source_hash": "01126cd9202c1e69868b587273fd3af5cdd624f04dc1ca783e54bb649e840601",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        },
+        {
+          "id": "contact-396ca28c241e62a8a6b6e879",
+          "contact_type": "contact_page",
+          "address_or_url": "https://partnerships.ethz.ch/about-us/team-industry-relations.html",
+          "person_or_team": "ETH Industry Relations contact page",
+          "role": null,
+          "route_type": "intermediary",
+          "reason": "Open the official contact page; no automatic form submission or email inference.",
+          "source_url": "https://partnerships.ethz.ch/about-us/team-industry-relations.html",
+          "source_hash": "0ae1779e58388d8a4e1a2878e59dec3ba85868906ee99dda4cf23aac8c6b66e6",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        }
+      ]
+    },
+    {
+      "entity_id": "helsinki-fbbs",
+      "purpose": "academic",
+      "status": "checked",
+      "checks": [
+        {
+          "source_id": "helsinki_fbbs",
+          "status": "checked",
+          "origin": "replay",
+          "routes": 2,
+          "email_routes": 1
+        }
+      ],
+      "suggestions": [
+        {
+          "id": "contact-0b0725ec2b0068779a9359b8",
+          "contact_type": "email",
+          "address_or_url": "elias.hurmekoski@helsinki.fi",
+          "person_or_team": "Elias Hurmekoski",
+          "role": null,
+          "route_type": "direct",
+          "reason": "Named contact published by the research group; relevance to a specific proposal still needs review.",
+          "source_url": "https://www.helsinki.fi/en/researchgroups/forest-bioeconomy-business-and-sustainability",
+          "source_hash": "5b42481aed2c7c644336ed96d299931e2d4a84df0faa5efe0d4f10e858a7ac8b",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        },
+        {
+          "id": "contact-1d8870b71e0c3699fad6a4c8",
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.helsinki.fi/en/researchgroups/forest-bioeconomy-business-and-sustainability",
+          "person_or_team": "University of Helsinki Forest Bioeconomy, Business and Sustainability group",
+          "role": null,
+          "route_type": "direct",
+          "reason": "Open the official contact page; no automatic form submission or email inference.",
+          "source_url": "https://www.helsinki.fi/en/researchgroups/forest-bioeconomy-business-and-sustainability",
+          "source_hash": "5b42481aed2c7c644336ed96d299931e2d4a84df0faa5efe0d4f10e858a7ac8b",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        }
+      ]
+    },
+    {
+      "entity_id": "arbonaut",
+      "purpose": "market_feedback",
+      "status": "checked",
+      "checks": [
+        {
+          "source_id": "arbonaut",
+          "status": "checked",
+          "origin": "replay",
+          "routes": 7,
+          "email_routes": 6
+        }
+      ],
+      "suggestions": [
+        {
+          "id": "contact-d23c6c2ee3e913ffd7fe6232",
+          "contact_type": "email",
+          "address_or_url": "rim.edwards@arbonaut.com",
+          "person_or_team": "Rim Edwards",
+          "role": "Chief Sales Officer",
+          "route_type": "direct",
+          "reason": "Published commercial contact; may route a feedback request, but is not established as a buyer or research partner.",
+          "source_url": "https://arbonaut.com/contact",
+          "source_hash": "bb53f271411e82ddba26b82d1f8a173aa8d162e936b6b2da04eefea7a6b9b974",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        },
+        {
+          "id": "contact-2820876138028411f8b0dd07",
+          "contact_type": "email",
+          "address_or_url": "jussi.posio@arbonaut.com",
+          "person_or_team": "Jussi Posio",
+          "role": "Sales & Business Development Director",
+          "route_type": "direct",
+          "reason": "Published commercial contact; may route a feedback request, but is not established as a buyer or research partner.",
+          "source_url": "https://arbonaut.com/contact",
+          "source_hash": "bb53f271411e82ddba26b82d1f8a173aa8d162e936b6b2da04eefea7a6b9b974",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        },
+        {
+          "id": "contact-e6d06f22ee93d3d831603d1b",
+          "contact_type": "email",
+          "address_or_url": "jaya.shanmugam@arbonaut.com",
+          "person_or_team": null,
+          "role": null,
+          "route_type": "unspecified",
+          "reason": "Published address; role and relevance require user inspection.",
+          "source_url": "https://arbonaut.com/contact",
+          "source_hash": "bb53f271411e82ddba26b82d1f8a173aa8d162e936b6b2da04eefea7a6b9b974",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        },
+        {
+          "id": "contact-7a5ebcf3725701af32584f56",
+          "contact_type": "email",
+          "address_or_url": "perttu.saamanen@arbonaut.com",
+          "person_or_team": null,
+          "role": null,
+          "route_type": "unspecified",
+          "reason": "Published address; role and relevance require user inspection.",
+          "source_url": "https://arbonaut.com/contact",
+          "source_hash": "bb53f271411e82ddba26b82d1f8a173aa8d162e936b6b2da04eefea7a6b9b974",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        },
+        {
+          "id": "contact-a9af31da97fe91e28a46bfca",
+          "contact_type": "contact_page",
+          "address_or_url": "https://arbonaut.com/contact",
+          "person_or_team": "Arbonaut official contact page",
+          "role": null,
+          "route_type": "general",
+          "reason": "Open the official contact page; no automatic form submission or email inference.",
+          "source_url": "https://arbonaut.com/contact",
+          "source_hash": "bb53f271411e82ddba26b82d1f8a173aa8d162e936b6b2da04eefea7a6b9b974",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        }
+      ]
+    },
+    {
+      "entity_id": "htgf",
+      "purpose": "investment",
+      "status": "checked",
+      "checks": [
+        {
+          "source_id": "htgf",
+          "status": "checked",
+          "origin": "replay",
+          "routes": 8,
+          "email_routes": 7
+        }
+      ],
+      "suggestions": [
+        {
+          "id": "contact-0ad4340a338a781f217ada58",
+          "contact_type": "email",
+          "address_or_url": "digital-tech@htgf.de",
+          "person_or_team": "Digital Tech",
+          "role": "Investment sector team",
+          "route_type": "direct",
+          "reason": "Published sector-team contact; user must check sector, stage and geographic investment fit.",
+          "source_url": "https://www.htgf.de/kontakt/",
+          "source_hash": "0a3953e0abd4fdd5c1c583f49b4f8677731828c71bbcbb9a533525d7013497cd",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        },
+        {
+          "id": "contact-dccdabdc7e9ee9122537b483",
+          "contact_type": "email",
+          "address_or_url": "industrial-tech@htgf.de",
+          "person_or_team": "Industrial, Climate & Deep Tech",
+          "role": "Investment sector team",
+          "route_type": "direct",
+          "reason": "Published sector-team contact; user must check sector, stage and geographic investment fit.",
+          "source_url": "https://www.htgf.de/kontakt/",
+          "source_hash": "0a3953e0abd4fdd5c1c583f49b4f8677731828c71bbcbb9a533525d7013497cd",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        },
+        {
+          "id": "contact-60cbf25a589af20987745dd7",
+          "contact_type": "email",
+          "address_or_url": "lifescience@htgf.de",
+          "person_or_team": "Life Science & Chemie",
+          "role": "Investment sector team",
+          "route_type": "direct",
+          "reason": "Published sector-team contact; user must check sector, stage and geographic investment fit.",
+          "source_url": "https://www.htgf.de/kontakt/",
+          "source_hash": "0a3953e0abd4fdd5c1c583f49b4f8677731828c71bbcbb9a533525d7013497cd",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        },
+        {
+          "id": "contact-be9a085d0aa172a1b1e8cd42",
+          "contact_type": "email",
+          "address_or_url": "info@htgf.de",
+          "person_or_team": null,
+          "role": null,
+          "route_type": "unspecified",
+          "reason": "Published address; role and relevance require user inspection.",
+          "source_url": "https://www.htgf.de/kontakt/",
+          "source_hash": "0a3953e0abd4fdd5c1c583f49b4f8677731828c71bbcbb9a533525d7013497cd",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        },
+        {
+          "id": "contact-531ed54bd5913a9452645005",
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.htgf.de/kontakt/",
+          "person_or_team": "HTGF investment contacts",
+          "role": null,
+          "route_type": "general",
+          "reason": "Open the official contact page; no automatic form submission or email inference.",
+          "source_url": "https://www.htgf.de/kontakt/",
+          "source_hash": "0a3953e0abd4fdd5c1c583f49b4f8677731828c71bbcbb9a533525d7013497cd",
+          "retrieval_origin": "replay",
+          "check_status": "observed",
+          "needs_recheck": true,
+          "recipient_confirmation_required": true
+        }
+      ]
+    }
+  ],
+  "automated_tests": {
+    "passed": 105,
+    "contact_tests": 16
+  },
+  "initial_failure_fixed": "An invalid mailto value could be split into apparently valid addresses during a subsequent regex scan. Invalid mailto values are now discarded before entering extracted text; regression test passes.",
+  "limitations": [
+    "Registry seeded manually; no general search-provider integration or full-catalogue entity mapping.",
+    "Person/team labels are curated annotations retained only when supporting words are present; no automated role/identity verification.",
+    "Published contact routes do not establish deliverability, fit, willingness or customer demand.",
+    "Form-only handling is covered by a synthetic fixture; no real form submitted.",
+    "Draft confirmation can acknowledge dated/replay evidence; it is not proof of a live recheck.",
+    "Monthly refresh command and scheduler remain pending."
+  ]
+}
