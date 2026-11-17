@@ -8,7 +8,7 @@ Select one scientific recommendation or industry opportunity from a saved coordi
 
 The prompt asks for a short English first-contact message. It prohibits invented affiliations, resources, agreement to collaborate or customer demand. Unverified hypotheses must become questions or possible work; contradicted claims must not become assertions. A completed proposal review can contain unverified claims: reviewing a hypothesis does not prove it, and need not prevent an exploratory invitation.
 
-Generation creates a **DRAFT**, never an approval. The caller supplies one recipient address; its identity, current affiliation and willingness to receive outreach remain unverified. Contact discovery is not implemented. The user must inspect the proposed recipient and every sentence in the final message. Proposal verification covers enumerated proposal claims, not all claims in subsequently edited email text.
+Generation creates a **DRAFT**, never an approval. The caller supplies one recipient address; its identity, current affiliation and willingness to receive outreach remain unverified. A bounded registered-source contact path is now available; see [contact discovery](contact-discovery.md). It does not cover the full catalogue. Saved suggestions require `--contact-id` and `--confirm-contact`, with the exact suggested address. Manual recipient entry remains supported. The user must inspect the proposed recipient and every sentence in the final message. Proposal verification covers enumerated proposal claims, not all claims in subsequently edited email text.
 
 ## Saved state
 

@@ -37,6 +37,7 @@ runtime/    Local SQLite database; excluded from Git
 - [Selective coordinator and shared budgets](docs/coordinator.md)
 - [Selective proposal verifier and version binding](docs/proposal-verification.md)
 - [Editable outreach, exact-message approval, mock submission and recovery](docs/outreach.md)
+- [Official-page contact extraction, provenance and recipient confirmation](docs/contact-discovery.md)
 
 ## Run the existing scripts
 
@@ -75,4 +76,8 @@ The service investigates market potential. Actual validation requires stakeholde
 
 Selected verified proposals can now produce saved editable email drafts. Approval binds the exact recipient, subject, body and active proposal context. Atomic mock submission, duplicate handling, rejected/unknown outcomes and explicit restart recovery are implemented in a separate local application SQLite file. Coordinator CLI runs also retain their results. See [commands and limitations](docs/outreach.md). No real email delivery is connected.
 
-All 89 tests pass. One real inexpensive-model draft passed 10 predeclared edit/approval/mock-submission checks; generation cost was approximately $0.00071. These are development controls, not proof of outreach quality or market validation. Next: add source-backed contact discovery/storage and a safe monthly refresh command, then finish pilot backend evaluation and teammate reproduction. Build the HTML interface last; expand embedding coverage and sectors after the smaller version works. Contact suggestions and generated drafts never trigger sending: the user reviews the recipient and message and explicitly submits the exact approved version (mocked for the course).
+All 89 tests pass. One real inexpensive-model draft passed 10 predeclared edit/approval/mock-submission checks; generation cost was approximately $0.00071. These are development controls, not proof of outreach quality or market validation. Contact discovery/storage is now implemented for a small registry of official pages. Next: implement the safe monthly refresh command, then finish pilot backend evaluation and teammate reproduction. Build the HTML interface last; expand embedding coverage and sectors after the smaller version works. Contact suggestions and generated drafts never trigger sending: the user reviews the recipient and message and explicitly submits the exact approved version (mocked for the course).
+
+## Contact discovery milestone
+
+Five official entry pages for four European entities now support bounded contact extraction, cached source provenance, purpose filters and explicit recipient confirmation before drafting. Missing addresses remain official page links. The pilot is manually registered, not a general search across the catalogue; monthly refresh remains pending. All 105 tests pass, and nine source-inspected replay checks pass. See [usage and limitations](docs/contact-discovery.md).
