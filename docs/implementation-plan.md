@@ -532,6 +532,10 @@ Complete the runs/messages storage and controls already introduced in Phase 3: r
 
 ### Phase 6 — Freeze and evaluate the backend
 
+**Runner milestone:** Same-tools A0, frozen-path A1 and paired A2 execution, standard-token-price reservation, durable failure/interrupt records and anonymised grading exports are now implemented. All 150 tests pass, including 22 new controls. The evidence checker passes; no paid development or final run has occurred. The saved protocol’s committed-revision gate is currently unmet. See [commands, dates/scopes and limitations](evaluation-runner.md). Next: commit the reviewed snapshot, run development, then grade quality before choosing improvements. Common paid draft sampling and independent review remain pending.
+
+**Preparation milestone:** A concrete [evaluation protocol](evaluation-protocol.md), 10 development cases, six unexecuted held-out cases and five shared workflow cases are now specified. An evidence/code/settings manifest and a public-contact-only snapshot have been prepared; a read-only checker detects changed frozen artifacts. All 128 tests pass. No new model calls or architecture evaluation runs occurred. The A0 baseline and runner adapters are now implemented below; independent grading and committed executable-revision freeze remain pending; preparation is not execution readiness.
+
 **Prerequisite update:** Bounded contact discovery/storage and the safe refresh command are implemented and tested. Freeze the pilot snapshot and settings before quality evaluation; scheduler activation is not required for the controlled evaluation. Evaluate the disclosed small semantic corpus and two sectors; broader coverage can follow a successful pilot. Confirm that suggested contacts still require user selection, final message review and explicit submission.
 
 **Agreed experiment order: baseline now → targeted experiments → held-out final evaluation.** Do not postpone all measurement until coverage expansion or fine-tuning is implemented. These experiments are planned, not completed; the existing development checks are not the final benchmark.
@@ -545,7 +549,7 @@ Complete the runs/messages storage and controls already introduced in Phase 3: r
 
 **Time limit:** A defensible baseline and one well-explained experiment take priority over implementing every extension. Preserve time for the minimal HTML interface and final presentation. Negative or mixed results remain valid findings; do not force fine-tuning, more sectors or a model upgrade to succeed.
 
-Run comparisons through scripts and retained traces before the interface. Implement the final evaluation harness/protocol as the next task rather than claiming the planned `evaluate.py` already exists. Report implemented L4/L5 controls accurately and separate development diagnostics from final quality results.
+Run comparisons through scripts and retained traces before the interface. The protocol/case specifications and preparation checker now exist; the A0 baseline and development comparison harness are now implemented; run development after the committed execution gate, keeping final evaluation pending. Report implemented L4/L5 controls accurately and separate development diagnostics from final quality results.
 
 **Output:** Reproducible backend results, saved traces, control tests and stable function/input/output contracts.  
 **Gate:** Another teammate reproduces the main script workflow and tests without a browser. Evidence, routing and approval behaviour are ready before interface implementation.

@@ -39,6 +39,8 @@ runtime/    Local SQLite database; excluded from Git
 - [Editable outreach, exact-message approval, mock submission and recovery](docs/outreach.md)
 - [Official-page contact extraction, provenance and recipient confirmation](docs/contact-discovery.md)
 - [Safe monthly refresh, snapshots and scheduling configuration](docs/data-refresh.md)
+- [Pilot evaluation protocol, cases, rubric and evidence freeze](docs/evaluation-protocol.md)
+- [Single-agent baseline and development comparison runner](docs/evaluation-runner.md)
 
 ## Run the existing scripts
 
@@ -89,4 +91,12 @@ The safe refresh command checks current ROR/CORDIS releases, stages catalogue an
 
 ## Agreed evaluation sequence
 
-Measure the frozen current pilot first on development cases, then choose at most one or two targeted improvements and repeat controlled comparisons. Prioritise retrieval approaches and, if useful, one model comparison; expand projects/sectors or adapt embeddings only for a diagnosed need. Change one factor at a time and rerun relevant baselines on each expanded corpus. Reserve unseen final cases for the concluding comparison, with anonymised teammate review, cost/failure reporting and setup reproduction. Keep time for the HTML interface last. This protocol is planned; final cases, the comparison harness and final quality results are not implemented/completed yet. See [Phase 6 of the implementation plan](docs/implementation-plan.md#phase-6--freeze-and-evaluate-the-backend).
+Measure the frozen current pilot first on development cases, then choose at most one or two targeted improvements and repeat controlled comparisons. Prioritise retrieval approaches and, if useful, one model comparison; expand projects/sectors or adapt embeddings only for a diagnosed need. Change one factor at a time and rerun relevant baselines on each expanded corpus. Reserve unseen final cases for the concluding comparison, with anonymised teammate review, cost/failure reporting and setup reproduction. Keep time for the HTML interface last. The concrete protocol, development/held-out case specifications and evidence-preparation manifest are now saved; the comparison harness and final quality results remain pending. See [Phase 6 of the implementation plan](docs/implementation-plan.md#phase-6--freeze-and-evaluate-the-backend).
+
+## Evaluation preparation milestone
+
+Ten development cases, six unexecuted held-out cases and five common workflow scenarios now have explicit expectations and a 0–2 quality rubric. Evidence/model/script fingerprints and a separate public-contact-only snapshot are prepared. Run `python3 scripts/prepare_evaluation.py --check` for a read-only integrity check. All 128 tests pass; no new provider calls or architecture evaluation runs occurred. The same-tools baseline and comparison adapters are now implemented; next commit the execution snapshot, review grading, then run development. See [protocol and limits](docs/evaluation-protocol.md).
+
+## Development runner milestone
+
+The same-tools single-agent baseline, frozen L4 adapter, paired selective verification, spending ledger and anonymised grading exports are implemented. All 150 tests pass. `python3 scripts/evaluation_runner.py` performs a zero-inference-cost preflight; the current uncommitted tree prevents paid execution under the agreed protocol. No development/final quality comparison has run. See [runner commands and limitations](docs/evaluation-runner.md).
