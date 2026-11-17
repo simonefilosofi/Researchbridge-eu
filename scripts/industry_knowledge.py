@@ -22,6 +22,20 @@ TYPES=('industry_problem','existing_solution','adoption_constraint','organisatio
 SECTORS=('heat_pumps','forest_inventory','other')
 
 
+REQUIRED_EVIDENCE={'industry_problem','existing_solution','adoption_constraint'}
+
+
+def evidence_progress(knowledge):
+    """Expose incomplete reads; only suggest IDs already discovered in this run."""
+    records=list(knowledge.read.values())
+    missing=REQUIRED_EVIDENCE-{r['entity_type'] for r in records}
+    sectors={r['sector'] for r in records}
+    pending=[i for i in sorted(knowledge.known) if i not in knowledge.read
+             and knowledge.records[i]['entity_type'] in missing
+             and (not sectors or knowledge.records[i]['sector'] in sectors)]
+    return {'missing_evidence_types':sorted(missing),'discovered_unread_ids':pending}
+
+
 class IndustryKnowledge:
     def __init__(self,path=DATA,cache=CACHE,method='semantic'):
         if method not in ('semantic','bm25'):raise ValueError('Unknown industry retrieval method.')

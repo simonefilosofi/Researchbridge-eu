@@ -51,10 +51,18 @@ class OfflineAssessmentTests(unittest.TestCase):
         path=self.root/'grades.json';path.write_text(json.dumps(data))
         with self.assertRaises(ValueError):grade_historical(records,path)
 
-    def test_four_actual_historical_runs_replay_without_api_credentials(self):
+    def test_historical_prompt_drift_stops_without_live_fallback(self):
         with patch.dict(os.environ,{'OPENAI_API_KEY':''}),no_network():
             replay=replay_coordinator()
-        self.assertEqual(replay['checks_passed'],4)
+        self.assertEqual(replay['checks_passed'],2)
+        by_id={r['case_id']:r for r in replay['runs']}
+        for case in ['C01','C04']:
+            self.assertTrue(by_id[case]['matches_saved_user_facing_output'])
+        # The industry planner now includes evidence progress, so old payloads
+        # must fail exact matching rather than borrow a similar saved response.
+        for case in ['C02','C03']:
+            self.assertFalse(by_id[case]['matches_saved_user_facing_output'])
+        self.assertLess(sum(r['recorded_requests_reused'] for r in replay['runs']),25)
         self.assertEqual(replay['new_paid_calls'],0)
         self.assertFalse(replay['live_latency_measured'])
 

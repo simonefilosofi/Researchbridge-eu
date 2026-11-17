@@ -51,6 +51,22 @@ class IndustryAgentTests(unittest.TestCase):
         self.assertEqual(result['status'],'insufficient_evidence');self.assertEqual(result['findings']['opportunities'],[])
         self.assertEqual(model.call_count,1)
 
+    def test_discovered_constraint_omission_gets_one_bounded_read_opportunity(self):
+        hits=self.knowledge.search_knowledge('heat pump remote monitoring','heat_pumps')['results']
+        ids=[r['id'] for r in hits if r['entity_type']!='adoption_constraint']
+        constraint=next(r['id'] for r in hits if r['entity_type']=='adoption_constraint')
+        proposal=copy.deepcopy(self.proposal)
+        for field,kind in [('problem_ids','industry_problem'),('solution_ids','existing_solution'),('constraint_ids','adoption_constraint')]:
+            proposal['opportunities'][0][field]=[next(r['id'] for r in hits if r['entity_type']==kind)]
+        replies=[{'action':'read_source','source_ids':ids,'query':'','sector':'heat_pumps','reason':'Read relevant notes.'},
+            {'action':'finish','source_ids':[],'query':'','sector':'heat_pumps','reason':'Finish too early.'},
+            {'action':'read_source','source_ids':[constraint],'query':'','sector':'heat_pumps','reason':'Read missing constraint.'},proposal]
+        with patch('scripts.industry_agent.structured_response',side_effect=[(r,{},'test') for r in replies]) as model:
+            result=run_industry_agent('Low-power sensing','Investigate servicing',self.knowledge,model='test',max_models=4)
+        self.assertEqual(result['status'],'hypotheses');self.assertEqual(model.call_count,4)
+        self.assertIn(constraint,result['trace'][1]['completion_feedback']['discovered_unread_ids'])
+        self.assertFalse(result['findings']['opportunities'][0]['demand_validated'])
+
     def test_scope_and_budgets_stop_invalid_or_repeated_actions(self):
         reply={'action':'search_knowledge','query':'heat pump','sector':'heat_pumps','source_ids':[],'reason':'Check coverage.'}
         with patch('scripts.industry_agent.structured_response',return_value=(reply,{},'test')):

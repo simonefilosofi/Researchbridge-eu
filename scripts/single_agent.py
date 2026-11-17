@@ -5,7 +5,7 @@ try:
     from .coordinator import route_request
     from .scientific_agent import AcademicTools, FINDINGS_SCHEMA, FINDINGS_PROMPT, attach_proposals, explicit_relationship
     from .industry_agent import FINAL as INDUSTRY_SCHEMA, FINAL_PROMPT as INDUSTRY_PROMPT, attach_findings
-    from .industry_knowledge import IndustryKnowledge
+    from .industry_knowledge import IndustryKnowledge, evidence_progress
     from .research_workflow import source_sentences
     from .rag_pilot import object_schema, array_schema
     from .openai_client import structured_response, load_environment
@@ -14,7 +14,7 @@ except ImportError:
     from coordinator import route_request
     from scientific_agent import AcademicTools, FINDINGS_SCHEMA, FINDINGS_PROMPT, attach_proposals, explicit_relationship
     from industry_agent import FINAL as INDUSTRY_SCHEMA, FINAL_PROMPT as INDUSTRY_PROMPT, attach_findings
-    from industry_knowledge import IndustryKnowledge
+    from industry_knowledge import IndustryKnowledge, evidence_progress
     from research_workflow import source_sentences
     from rag_pilot import object_schema, array_schema
     from openai_client import structured_response, load_environment
@@ -30,6 +30,8 @@ Read only discovered IDs. Academic search finds project leads; read their comple
 Industry read should gather problem, existing solution, constraint and optionally organisation notes together.
 Industry sectors are heat_pumps and forest_inventory; use other for unrelated tasks and admit the coverage gap.
 You can reformulate a weak query. Do not repeat identical searches or read the same source again.
+For combined requests investigate BOTH requested roles. Check evidence_progress and unsearched_roles.
+Read relevant discovered evidence for missing industry types; do not finish after only academic research.
 Finish once sufficient evidence is read or useful options are exhausted. Reserve calls/time for final output.
 Missing access, willingness or willingness to pay belongs in unknowns, not endless search.
 Academic objectives state plans, not partner-specific resource ownership or market demand. Industry notes
@@ -86,13 +88,23 @@ def run_single_agent(request,academic=None,industry=None,budget=None,model=None)
             if intake['route']=='clarification':result['status']='clarification';return result
             academic=academic or AcademicTools();industry=industry or IndustryKnowledge()
             roles={'scientific','industry'} if intake['route']=='both' else {intake['route']}
-            seen=set();observations=[];finished=False
+            seen=set();observations=[];finished=False;searched=set();completion_feedback=False
             for _ in range(budget.limits['tool_calls']+1):
                 decision=call([{'role':'system','content':PLAN_PROMPT},{'role':'user','content':json.dumps({
                     'profile':intake,'remaining_tools':budget.limits['tool_calls']-budget.counts['tool_calls'],
-                    'observations':observations},ensure_ascii=False)}],PLAN,450)
+                    'observations':observations,'unsearched_roles':sorted(roles-searched),
+                    'evidence_progress':evidence_progress(industry) if 'industry' in roles else None},ensure_ascii=False)}],PLAN,450)
                 action=decision['action'];result['trace'].append(dict(decision,reason=decision['reason'][:300]))
-                if action=='finish':finished=True;break
+                if action=='finish':
+                    progress=evidence_progress(industry) if 'industry' in roles else {'discovered_unread_ids':[]}
+                    if (roles-searched or progress['discovered_unread_ids']) and not completion_feedback and budget.counts['tool_calls']<budget.limits['tool_calls'] and budget.counts['model_calls']+(3 if roles-searched else 2)<=budget.limits['model_calls']:
+                        completion_feedback=True
+                        feedback={'unsearched_roles':sorted(roles-searched),'industry':progress}
+                        result['trace'][-1]['completion_feedback']=feedback
+                        observations.append({'action':'completion_check','result':feedback,
+                            'instruction':'Investigate each requested role and read relevant missing evidence before finishing. If evidence is irrelevant or absent, retain a coverage gap rather than invent a recommendation.'})
+                        continue
+                    finished=True;break
                 academic_action=action in ('search_academic','read_academic')
                 industry_action=action in ('search_industry','read_industry')
                 if not academic_action and not industry_action:raise ValueError('Unknown baseline tool.')
@@ -107,7 +119,11 @@ def run_single_agent(request,academic=None,industry=None,budget=None,model=None)
                 elif action=='read_academic':observed=academic.read_source(decision['project_id'])
                 elif action=='search_industry':observed=industry.search_knowledge(decision['query'],decision['sector'],timeout=budget.timeout())
                 else:observed=industry.read_source(decision['source_ids'])
+                if action.startswith('search'):searched.add(role)
                 observations.append({'action':action,'result':observed});result['trace'][-1]['result']=observed
+                if completion_feedback and action.startswith('read') and not roles-searched and ('scientific' not in roles or academic.read) and ('industry' not in roles or not evidence_progress(industry)['missing_evidence_types']):
+                    result['trace'][-1]['termination']='Completion feedback resolved; reserve remaining model call for final findings.'
+                    finished=True;break
                 if action=='search_industry' and observed['sector']=='other' and not observed['results'] and roles=={'industry'}:
                     finished=True;break
             if not finished:raise RuntimeError('Single agent did not finish within action limit.')

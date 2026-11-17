@@ -95,6 +95,22 @@ class SingleAgentTests(unittest.TestCase):
         self.assertFalse(result['findings']['industry']['opportunities'][0]['demand_validated'])
         self.assertEqual(set(result['findings']),{'scientific','industry'})
 
+    def test_premature_finish_recovers_missing_role_within_shared_budget(self):
+        answers=[intake('both'),action('search_academic','forest'),action('read_academic',project_id='123'),
+            action('finish'),action('search_industry','heat pump',sector='heat_pumps'),
+            action('read_industry',source_ids=IDS),selection(True,True)]
+        result,a,i=self.run_script(answers)
+        self.assertEqual(result['status'],'completed');self.assertEqual(result['coverage_gaps'],[])
+        self.assertEqual(i.calls,['search','read']);self.assertEqual(result['budget']['counts']['model_calls'],7)
+        self.assertEqual(result['trace'][2]['completion_feedback']['unsearched_roles'],['industry'])
+
+    def test_completion_feedback_is_bounded_and_never_fabricates_evidence(self):
+        result,a,i=self.run_script([intake('both'),action('search_academic','forest'),
+            action('read_academic',project_id='123'),action('finish'),action('finish'),selection()])
+        self.assertEqual(result['status'],'completed');self.assertEqual(result['coverage_gaps'],['industry'])
+        self.assertEqual(i.calls,[])
+        self.assertEqual(sum('completion_feedback' in row for row in result['trace']),1)
+
     def test_unsupported_industry_stops_without_fabricated_opportunity(self):
         result,a,i=self.run_script([intake('industry'),action('search_industry','medieval notation',sector='other')])
         self.assertEqual(result['status'],'completed');self.assertEqual(result['findings']['industry']['opportunities'],[])
