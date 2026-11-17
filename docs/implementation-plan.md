@@ -3,12 +3,13 @@
 **Approach:** Build from scratch with minimal, readable Python code.  
 **Architecture:** L4 coordinator, scientific collaboration and industry investigation specialists, plus a selectively invoked critical verifier; small L5 controls around the working flow.  
 **Delivery:** Three-day local course prototype with a review after each phase.  
-**Status:** Source collection, a persistent SQLite catalogue, BM25 retrieval and a 250-project/477-passage semantic RAG pilot are implemented. Real OpenAI experiments use cached `text-embedding-3-small` and inexpensive `gpt-5.4-nano-2026-03-17`; see [pilot results](rag-pilot.md). Retrieval results are mixed. The revised two-step workflow fixes observed clarification and source-selection failures on reused development cases; relationship labels and full claim support still require work. See `scripts/research_workflow.py` and `reports/research_workflow_evaluation.json`. **Single-agent update:** A bounded scientific investigator now chooses academic searches and original-source reads and proposes contributions/next steps; see [implementation and known failures](scientific-agent.md). Source/ID controls are tested. The output contract now attaches the user task and capability evidence in code; the explicit-profile path is ready for review. Free-text clarification and independent proposal-quality evaluation remain open. **Next milestone:** editable outreach drafts and mocked, exact-version-approved submission; independent clarification, factual-support and proposal-usefulness gates remain open for final evaluation. The coordination milestone below adds control behaviour without claiming a quality advantage. BM25 remains the lexical baseline. Full-catalogue embedding and independent quality evaluation remain pending.
+**Status:** Source collection, a persistent SQLite catalogue, BM25 retrieval and a 250-project/477-passage semantic RAG pilot are implemented. Real OpenAI experiments use cached `text-embedding-3-small` and inexpensive `gpt-5.4-nano-2026-03-17`; see [pilot results](rag-pilot.md). Retrieval results are mixed. The revised two-step workflow fixes observed clarification and source-selection failures on reused development cases; relationship labels and full claim support still require work. See `scripts/research_workflow.py` and `reports/research_workflow_evaluation.json`. **Single-agent update:** A bounded scientific investigator now chooses academic searches and original-source reads and proposes contributions/next steps; see [implementation and known failures](scientific-agent.md). Source/ID controls are tested. The output contract now attaches the user task and capability evidence in code; the explicit-profile path is ready for review. Free-text clarification and independent proposal-quality evaluation remain open. **Outreach update:** Editable drafts and exact-version-approved mock submission are now implemented (see the milestone below); independent clarification, factual-support and proposal-usefulness gates remain open for final evaluation. The coordination milestone below adds control behaviour without claiming a quality advantage. BM25 remains the lexical baseline. Full-catalogue embedding and independent quality evaluation remain pending.
 **Optional adaptation experiment:** A linear query adapter over frozen OpenAI embeddings has been trained and tested on project-disjoint synthetic queries. One of 40 test ranks improved; no top-five gain and BM25 already ties its top-one result. The application remains unchanged. See [methods and limitations](embedding-adaptation.md). Full encoder fine-tuning has not been performed.
 **Acceptance update:** Five synthetic explicit-profile cases were frozen and run. Initial automated checks passed 3/5; after explicit-intent and repeated-read fixes, all 5/5 pass. Assistant content review qualifies three cases for citation coverage or data/framework prerequisites; independent review remains pending. See [acceptance results](scientific-acceptance.md).
 **Industry milestone:** A separate industry investigator and role-scoped retrieval now use 13 attributed notes from 9 primary sources in heat-pump servicing and forest inventory. Three synthetic role checks pass, including an unsupported-topic stop. Hypotheses remain unvalidated and coverage is narrow. See [implementation and limits](industry-investigation.md). The subsequent coordination milestone below adds selective routing and shared budgets; independent quality review remains required.
 **Coordination milestone:** Selective intake now invokes scientific investigation, industry investigation, both or clarification under one shared budget (10 model attempts, 12 tools, two delegations, six embedding calls, 90-second deadline). Eight synthetic routing and four integration control cases pass; one industry run correctly retains an evidence gap, and the combined run uses all ten model attempts. See [implementation, limitations and tests](coordinator.md). The selective verifier is now implemented in the next milestone below. Independent quality and fair single-agent comparisons remain pending.
-**Verification milestone:** A chosen proposal can now be reviewed against canonical retained sources, with optional targeted local search and supported/contradicted/unverified claim labels. Proposal/profile/source hashes invalidate stale reviews; no report authorises outreach. Nine provisional reference labels match, and two selected real proposals completed, with conservative/possibly unhelpful objections retained for human review. See [implementation and limitations](proposal-verification.md). Next: editable outreach drafts and mock submission with exact-message approval. Full atomic coverage, independent verifier quality and persisted version history remain pending.
+**Verification milestone:** A chosen proposal can now be reviewed against canonical retained sources, with optional targeted local search and supported/contradicted/unverified claim labels. Proposal/profile/source hashes invalidate stale reviews; no report authorises outreach. Nine provisional reference labels match, and two selected real proposals completed, with conservative/possibly unhelpful objections retained for human review. See [implementation and limitations](proposal-verification.md). Editable outreach and persisted message versions are now implemented below. Full atomic claim coverage and independent verifier quality remain pending.
+**Outreach and state milestone:** A bounded draft generator now feeds saved immutable message versions, explicit approval of recipient/subject/body hashes, atomic mock-submission claims, duplicate reuse, accepted/failed/unknown states and explicit interruption recovery. Coordinator CLI runs and drafting results are persisted. All 89 tests pass; one real low-cost draft passed 10 predeclared workflow checks after editing and approval, at an estimated $0.00071235 generation cost. See [outreach commands, evidence and limitations](outreach.md). Proposal verification does not certify every edited email sentence; recipient verification, authenticated UI approval and real email delivery are absent. **Next gate:** independent backend quality/fair single-agent comparison and teammate reproduction; then build HTML last.
 **Build order:** Broad European data acquisition first, then backend and script-driven evaluation; HTML interface is the final implementation phase.
 **Coverage decision:** Maximise obtainable European institution and research coverage through bulk datasets; keep a small curated evaluation set, not a small product-wide university limit.
 
@@ -31,7 +32,7 @@ Write new code and curate a small new dataset. The Sofia repository is backgroun
 1. One Python application in one process.
 2. Build backend functions and exercise them through Python scripts first. Add fresh HTML/CSS/vanilla JavaScript and the thin HTTP layer last, served by the same Python application.
 3. One agent framework and one hosted model initially, shared by all roles.
-4. One small source list and one local SQLite database for evidence, vectors and saved state.
+4. Small source lists and local SQLite files. Keep application history in `runtime/application.db` separately from the atomically rebuilt evidence catalogue so catalogue rebuilds cannot erase approvals; no database service.
 5. Local evidence tools first; web search/extraction through replay, with optional allowlisted live demo. Normal functions for drafting and submission.
 6. Sequential delegation; no background workers or parallel agent execution.
 7. Add dependencies and abstractions only for a concrete need.
@@ -69,7 +70,8 @@ researchbridge-eu/
   agents.py              # Small schemas, prompts, coordinator and specialists
   tools.py               # Ingestion, local retrieval, web search and evidence checks
   mail.py                # Review checks, mock submission and optional SMTP
-  storage.py             # SQLite save/load and guarded message transitions
+  application_store.py   # Implemented SQLite history and guarded message transitions
+  outreach.py            # Implemented draft/edit/review/mock-submit CLI
   evaluate.py            # Scenario runner, scoring and result export
   test_controls.py       # Important deterministic tests
   data/
@@ -462,6 +464,8 @@ Ingest the broad institution/project catalogue and selected official-source enri
 
 ### Phase 3 — Complete single-agent path
 
+**Implemented:** Source-grounded discovery plus selected verification, editable drafts and exact-message-approved mock submission are available through scripts; see [outreach](outreach.md). Independent end-to-end quality review remains part of the final backend gate.
+
 Add profile extraction/review, one agent with local search/read/condition tools, structured recommendations and drafting after selection. Exercise the flow through run.py, saved JSON and explicit CLI review/confirmation actions. Implement saved draft versions, explicit review, hash-bound mock sending and duplicate protection here, before L4. Include basic logging and limits immediately.
 
 **Output:** Abstract to sourced recommendation to editable draft to hash-protected mock submission — the Day 1 stopping point.  
@@ -475,6 +479,8 @@ Add coordinator and the two constructive specialists with role-bound retrieval f
 **Gate:** Routing matches prewritten expectations, unnecessary delegates are counted and handoffs preserve limitations. Compare single agent, L4 without verifier and L4 with verifier; do not assume improvement.
 
 ### Phase 5 — Outreach and L5 controls
+
+**Implemented core:** Persistent coordinator/drafting runs, versioned messages, shared investigation budgets, atomic submission claims, duplicate handling, rejected/unknown outcomes and explicit crash recovery. Recovery and approval are CLI caller assertions; no authenticated interface or real email transport yet. Replay web discovery remains deferred.
 
 Complete the runs/messages storage and controls already introduced in Phase 3: rejection/uncertain mock outcomes, shared limits, persisted partial runs, restart handling and history. Add replay discovery only after the local workflow passes. Add SMTP only if account setup and remaining time allow.
 
@@ -524,13 +530,13 @@ Do not add a second model, Jev, a framework or a database just to increase appar
 - [ ] Source-preserving passages, cached embeddings and semantic retrieval implemented with documented coverage/cost.
 - [ ] Complete RAG: retrieved evidence supplied to one LLM for grounded generation, citations, unknowns and clarification.
 - [ ] Fair BM25-versus-embedding retrieval and grounded-answer comparison on the same corpus.
-- [ ] Coordinator and distinct scientific/industry roles with conditional delegation and enforced retrieval scopes.
+- [x] Coordinator and distinct scientific/industry roles with conditional delegation and enforced retrieval scopes.
 - [ ] Selective versioned critical verification, evaluated separately from the two-specialist configuration.
 - [ ] Curated corpus disclosed; web discovery evaluated in replay, optional live example reported separately.
-- [ ] Recommendations distinguish evidence, hypotheses and unknowns.
-- [ ] Editable draft and exact-message user approval.
-- [ ] Default mock submission; truthful accepted/failed/unknown states.
-- [ ] Shared limits, persistent history and tested recovery.
+- [x] Recommendations distinguish evidence, hypotheses and unknowns.
+- [x] Editable draft and exact-message user approval.
+- [x] Default mock submission; truthful accepted/failed/unknown states.
+- [x] Shared limits, persistent history and tested recovery.
 - [ ] Ten development cases, separate final cases and results.
 - [ ] Simple setup, pinned dependencies and explainable code.
 
@@ -545,4 +551,4 @@ Do not add a second model, Jev, a framework or a database just to increase appar
 - [Sentence Transformers search](https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html).
 - [Python SQLite](https://docs.python.org/3/library/sqlite3.html) and [SMTP](https://docs.python.org/3/library/smtplib.html).
 
-Existing standard-library scripts and the BM25 database are implemented as recorded above. Embedding/model provider access, dependency versions and new startup commands must be verified in the next smoke test. Planned semantic retrieval, generation and multi-agent integrations are not claimed as implemented.
+Implemented backend capabilities and their development checks are recorded above. Independent quality assessment, a fair architecture comparison, teammate setup reproduction and the final HTML interface remain incomplete. Development control checks do not establish project usefulness or L4 superiority.

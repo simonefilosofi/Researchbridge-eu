@@ -36,6 +36,7 @@ runtime/    Local SQLite database; excluded from Git
 - [Industry evidence and investigator](docs/industry-investigation.md)
 - [Selective coordinator and shared budgets](docs/coordinator.md)
 - [Selective proposal verifier and version binding](docs/proposal-verification.md)
+- [Editable outreach, exact-message approval, mock submission and recovery](docs/outreach.md)
 
 ## Run the existing scripts
 
@@ -69,3 +70,9 @@ The local project folder includes the collected snapshots. `data/raw/` and `data
 Three labelled development cases now cover similarity, a complementary lead and missing-information clarification. The two retrieval queries return the expected candidate first, but one also returns a known domain-mismatched result; The semantic pilot now adds generation and clarification checks, with documented failures that must be resolved before L4. These are development diagnostics, not a final benchmark.
 
 The service investigates market potential. Actual validation requires stakeholder evidence. Email submission always requires explicit approval of the exact reviewed message; initial sending is mocked.
+
+## Outreach backend milestone
+
+Selected verified proposals can now produce saved editable email drafts. Approval binds the exact recipient, subject, body and active proposal context. Atomic mock submission, duplicate handling, rejected/unknown outcomes and explicit restart recovery are implemented in a separate local application SQLite file. Coordinator CLI runs also retain their results. See [commands and limitations](docs/outreach.md). No real email delivery is connected.
+
+All 89 tests pass. One real inexpensive-model draft passed 10 predeclared edit/approval/mock-submission checks; generation cost was approximately $0.00071. These are development controls, not proof of outreach quality or market validation. Next: finish independent backend quality/comparison checks and teammate reproduction, then build the HTML interface last.
