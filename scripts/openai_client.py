@@ -102,7 +102,13 @@ def structured_response(messages, schema, model, max_output_tokens=1800, timeout
     content=[c for item in response.get('output',[]) for c in item.get('content',[])]
     if any(c.get('type')=='refusal' for c in content):
         raise RuntimeError('The model declined the request.')
-    text=''.join(c.get('text','') for c in content if c.get('type')=='output_text')
-    if not text:
+    # Keep message boundaries: concatenating two complete JSON messages is invalid.
+    texts=[''.join(c.get('text','') for c in item.get('content',[]) if c.get('type')=='output_text')
+           for item in response.get('output',[])]
+    texts=[text for text in texts if text.strip()]
+    if not texts:
         raise ValueError('The model returned no structured text.')
-    return json.loads(text),response.get('usage',{}),response.get('model',model)
+    answer=json.loads(texts[0])
+    if any(text!=texts[0] for text in texts[1:]):
+        raise ValueError('Conflicting structured messages; no answer is selected.')
+    return answer,response.get('usage',{}),response.get('model',model)

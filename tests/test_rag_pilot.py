@@ -9,7 +9,7 @@ import unittest
 from unittest.mock import patch
 
 from scripts.prepare_rag_pilot import chunks
-from scripts.openai_client import embed, normalise, request
+from scripts.openai_client import embed, normalise, request, structured_response
 from scripts.rag_pilot import validate_answer, generate
 
 
@@ -89,6 +89,25 @@ class RagPilotTests(unittest.TestCase):
         with patch('scripts.openai_client.request',return_value=response):
             with self.assertRaises(ValueError):
                 embed(['first document','second document'],'test-model')
+
+    def test_duplicate_complete_json_messages_are_accepted_without_retry(self):
+        message={'content':[{'type':'output_text','text':'{"action":"search"}'}]}
+        response={'status':'completed','output':[message,message],'usage':{'input_tokens':5}}
+        with patch('scripts.openai_client.request',return_value=response) as provider:
+            answer,usage,_=structured_response([],{},'test')
+        self.assertEqual(answer,{'action':'search'});self.assertEqual(usage,{'input_tokens':5})
+        provider.assert_called_once()
+
+    def test_conflicting_or_invalid_messages_are_never_silently_selected(self):
+        for texts in [['{"a":1}','{"a":2}'],['{"a":1}{"a":1}'],['{"a":1}','broken']]:
+            response={'status':'completed','output':[{'content':[{'type':'output_text','text':text}]} for text in texts]}
+            with patch('scripts.openai_client.request',return_value=response):
+                with self.assertRaises(ValueError):structured_response([],{},'test')
+
+    def test_json_fragments_inside_one_message_still_parse(self):
+        response={'status':'completed','output':[{'content':[{'type':'output_text','text':'{"a":'}, {'type':'output_text','text':'1}'}]}]}
+        with patch('scripts.openai_client.request',return_value=response):
+            self.assertEqual(structured_response([],{},'test')[0],{'a':1})
 
     def test_missing_credentials_stop_before_network_request(self):
         with patch.dict(os.environ,{},clear=True),patch('scripts.openai_client.load_environment'),patch('scripts.openai_client.urllib.request.build_opener') as opener:
