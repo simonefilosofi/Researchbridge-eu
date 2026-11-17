@@ -2,7 +2,7 @@
 
 ## Status and purpose
 
-The second specialist is implemented independently of the scientific investigator. It investigates possible European applications using documented problems, existing solutions, adoption constraints and organisation leads. It outputs hypotheses and stakeholder questions, not validated demand. The coordinator, selective verifier, outreach and HTML interface remain pending.
+The second specialist is implemented independently of the scientific investigator. It investigates possible European applications using documented problems, existing solutions, adoption constraints and organisation leads. It outputs hypotheses and stakeholder questions, not validated demand. A subsequent [coordinator](coordinator.md) adds selective routing and shared limits. The selective verifier, outreach and HTML interface remain pending.
 
 The two roles differ in available evidence and required outputs. The scientific role reads funded-project objectives and academic participants. The industry role can read only its registered industry records; a vendor product page cannot be used as independent proof that customers want the proposed research.
 
@@ -46,7 +46,7 @@ Supply an explicit research task and commercial-investigation goal. The model ch
 4. Code checks evidence types, read membership and sector consistency, then attaches original curated notes with provenance. The model cannot substitute a product description for problem evidence.
 5. Code always attaches `demand_validated: false` and a standard willingness-to-pay/budget question. Contacts and possible buyers remain hypotheses; no message is sent.
 
-Defaults: eight model attempts, six tool calls, 90-second run deadline and at most one output correction, all counted within that run. Model/query requests receive the remaining timeout capped at 25 seconds. Local work is checked between operations, not preempted. Repeated searches stop; explicitly uncovered sectors stop after the first empty search. Incomplete evidence yields insufficient evidence, not an invented business opportunity. These are per-role limits; shared L4 budgets are not implemented yet.
+Defaults: eight model attempts, six tool calls, 90-second run deadline and at most one output correction, all counted within that run. Model/query requests receive the remaining timeout capped at 25 seconds. Local work is checked between operations, not preempted. Repeated searches stop; explicitly uncovered sectors stop after the first empty search. Incomplete evidence yields insufficient evidence, not an invented business opportunity. These are standalone per-role limits. During a coordinated run, the active shared budget additionally constrains all role calls; limits cannot be reset by delegation.
 
 The role requires problem, existing-solution and adoption-constraint evidence before publishing an opportunity. This conservative gate suits the two pilot sectors; it may withhold worthwhile ideas elsewhere. Insufficient corpus coverage is not evidence that a research topic has no commercial potential.
 
@@ -102,4 +102,4 @@ Assistant review retains important qualifications:
 - `reports/industry_api_usage.json`: actual usage and list-price estimate.
 - `runtime/industry_api_replay/`: local public payload/reply captures, without credentials, excluded from Git.
 
-Both constructive specialists now exist independently. Next, add a coordinator that selects scientific only, industry only, both or clarification based on the request. Freeze routing cases first and enforce a shared model/tool/delegation budget. Keep the single-agent baselines and equal evidence access for comparison. The verifier remains a separate later role; independent relevance/support review is still needed before L4 or market-validation claims.
+Both constructive specialists exist, and a subsequent [selective coordinator](coordinator.md) now chooses scientific only, industry only, both or clarification based on the request. Its routing cases were frozen before execution and its model/tool/delegation budget is shared across roles. Keep the single-agent baselines and equal evidence access for comparison. The verifier remains a separate later role; independent relevance/support review is still needed before L4 or market-validation claims.

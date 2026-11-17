@@ -57,7 +57,7 @@ Contributions and joint work are proposals for discussion, not commitments. Proj
 
 Default limits are eight model attempts including clarification/correction, four evidence-tool calls, and a 90-second run deadline. Requests receive the remaining timeout capped at 25 seconds. Deadline checks happen between operations; local SQLite work is not preempted. Failed API attempts and source/validation errors retain partial trace and publish no final findings. Tokens/cost are not a hard billing cap. Unknown API usage on a failed request is retained as unknown, not zero.
 
-No web tools, email, delegation, background work, industry sources or user-interface implementation are included. These bounds belong to one agent; shared L4 budgets are future work.
+No web tools, email, delegation, background work, industry sources or user-interface implementation are included. These are standalone bounds. A subsequent [coordinator](coordinator.md) now adds a shared budget across intake and both constructive specialists.
 
 ## Actual development checks
 

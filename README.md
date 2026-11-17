@@ -4,7 +4,7 @@ An agentic AI service connecting European university research with scientific co
 
 ## Project status
 
-Data research, broad source collection and refresh feasibility experiments are complete. A persistent SQLite catalogue and BM25 project search are implemented and smoke-tested. A 250-project semantic RAG pilot with cached OpenAI embeddings and structured generation is implemented and experimentally evaluated. A revised workflow separates request clarification from source-ID selection and fixes the observed routing/citation failures on the reused development cases. Independent factual-support and generalisation gates are not yet satisfied; a bounded scientific investigator is now implemented. A five-case regression check passes its automated criteria; assistant content review retains three qualified cases. Its tool/citation controls work, and the explicit-profile path is ready for review; free-text extraction and independent proposal-quality evaluation remain open; a separate industry investigator now works on a small two-sector evidence corpus. Coordination, selective verification, outreach and the HTML interface remain pending. The interface is the final implementation phase.
+Data research, broad source collection and refresh feasibility experiments are complete. A persistent SQLite catalogue and BM25 project search are implemented and smoke-tested. A 250-project semantic RAG pilot with cached OpenAI embeddings and structured generation is implemented and experimentally evaluated. A revised workflow separates request clarification from source-ID selection and fixes the observed routing/citation failures on the reused development cases. Independent factual-support and generalisation gates are not yet satisfied; a bounded scientific investigator is now implemented. A five-case regression check passes its automated criteria; assistant content review retains three qualified cases. Its tool/citation controls work, and the explicit-profile path is ready for review; free-text extraction and independent proposal-quality evaluation remain open; a separate industry investigator now works on a small two-sector evidence corpus. Selective coordination with shared budgets is implemented. Eight routing and four integration control checks pass; content quality and coverage gaps remain. Selective source-bound verification is now implemented for one chosen proposal, with version/hash binding. Independent quality review, outreach controls and the HTML interface remain pending. The interface is the final implementation phase.
 
 An isolated query-adapter training experiment is complete: one of 40 project-disjoint synthetic test queries improved, while BM25 already achieved the same top-one score. The adapter remains disabled; see the experiment report for limitations.
 
@@ -34,6 +34,8 @@ runtime/    Local SQLite database; excluded from Git
 - [Scientific collaboration agent and development checks](docs/scientific-agent.md)
 - [Five-case scientific-agent acceptance check](docs/scientific-acceptance.md)
 - [Industry evidence and investigator](docs/industry-investigation.md)
+- [Selective coordinator and shared budgets](docs/coordinator.md)
+- [Selective proposal verifier and version binding](docs/proposal-verification.md)
 
 ## Run the existing scripts
 
