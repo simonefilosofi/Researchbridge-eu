@@ -20,6 +20,11 @@ except ImportError:
     from search_projects import search_projects
     from read_project import read_project, DEFAULT_DB as CATALOGUE_DB
 
+try:
+    from .execution_budget import charge_tool
+except ImportError:
+    from execution_budget import charge_tool
+
 PLAN_SCHEMA=object_schema({'action':{'type':'string','enum':['search_knowledge','read_source','finish']},
     'query':{'type':'string'},'project_id':{'type':'string'},'reason':{'type':'string'}})
 FINDINGS_SCHEMA=copy.deepcopy(SELECT_SCHEMA)
@@ -68,6 +73,7 @@ class AcademicTools:
         self.known=set();self.read={}
 
     def search_knowledge(self,query,timeout=90):
+        charge_tool('scientific.search_knowledge')
         if not query.strip() or len(query)>350:raise ValueError('Search needs a focused query of 1-350 characters.')
         if self.mode=='pilot_semantic':
             result=retrieve(query,'semantic',self.pilot,self.cache,timeout=timeout)
@@ -86,6 +92,7 @@ class AcademicTools:
                 'coverage':coverage,'as_of':self.as_of,'results':hits,'embedding_usage':usage}
 
     def read_source(self,project_id):
+        charge_tool('scientific.read_source')
         if project_id not in self.known:raise ValueError('Read denied: project was not returned by this run\'s search.')
         if project_id in self.read:return self.read[project_id]
         result=read_project(project_id,self.catalogue);project=result['project']

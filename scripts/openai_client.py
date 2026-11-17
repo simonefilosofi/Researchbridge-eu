@@ -6,6 +6,11 @@ from pathlib import Path
 import urllib.error
 import urllib.request
 
+try:
+    from .execution_budget import current_budget
+except ImportError:
+    from execution_budget import current_budget
+
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_EMBEDDING_MODEL = 'text-embedding-3-small'
 DEFAULT_GENERATION_MODEL = 'gpt-5.4-nano-2026-03-17'
@@ -51,6 +56,19 @@ def request(endpoint, payload, timeout=90):
         raise RuntimeError('OpenAI connection failed or timed out. No automatic retry; successful embedding batches remain cached.') from None
 
 
+def tracked_request(endpoint,payload,timeout=90):
+    budget=current_budget()
+    if budget is None:return request(endpoint,payload,timeout=timeout)
+    kind='embedding_calls' if endpoint=='embeddings' else 'model_calls'
+    event=budget.reserve(kind,payload['model']);event['usage']=None
+    try:
+        response=request(endpoint,payload,timeout=budget.timeout(min(timeout,25)))
+    except Exception:
+        event['status']='failed';raise
+    event.update(status='completed',usage=response.get('usage'))
+    return response
+
+
 def normalise(vector):
     if not vector or any(not isinstance(x,(int,float)) or not math.isfinite(x) for x in vector):
         raise ValueError('Embedding must contain finite numeric values.')
@@ -63,7 +81,7 @@ def normalise(vector):
 def embed(texts, model, timeout=90):
     if not texts or any(not text.strip() for text in texts):
         raise ValueError('Embedding inputs must be nonempty.')
-    response = request('embeddings',{'model':model,'input':texts,'encoding_format':'float'},timeout=timeout)
+    response = tracked_request('embeddings',{'model':model,'input':texts,'encoding_format':'float'},timeout=timeout)
     rows = sorted(response.get('data',[]),key=lambda r:r['index'])
     if [r['index'] for r in rows] != list(range(len(texts))):
         raise ValueError('Embedding response indices do not match the input batch.')
@@ -78,7 +96,7 @@ def structured_response(messages, schema, model, max_output_tokens=1800, timeout
              'text':{'format':{'type':'json_schema','name':'research_connections','strict':True,'schema':schema}}}
     if model.startswith('gpt-5'):
         payload['reasoning']={'effort':'none'}
-    response=request('responses',payload,timeout=timeout)
+    response=tracked_request('responses',payload,timeout=timeout)
     if response.get('status')!='completed':
         raise RuntimeError('Model response incomplete; no recommendation is published.')
     content=[c for item in response.get('output',[]) for c in item.get('content',[])]

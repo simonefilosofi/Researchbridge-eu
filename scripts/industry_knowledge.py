@@ -10,6 +10,11 @@ try:
 except ImportError:
     from openai_client import embed, load_environment, normalise
 
+try:
+    from .execution_budget import charge_tool
+except ImportError:
+    from execution_budget import charge_tool
+
 ROOT=Path(__file__).resolve().parent.parent
 DATA=ROOT/'data/industry_evidence.json'
 CACHE=ROOT/'runtime/industry_embeddings.json'
@@ -44,6 +49,7 @@ class IndustryKnowledge:
         return {'model':model,'new_embeddings':len(missing),'records':len(self.records),'calls':cache['calls']}
 
     def search_knowledge(self,query,sector,entity_types=TYPES,timeout=25):
+        charge_tool('industry.search_knowledge')
         if sector not in SECTORS or not set(entity_types)<=set(TYPES):raise ValueError('Industry role cannot widen entity or sector scope.')
         if not query.strip() or len(query)>350:raise ValueError('Use a focused industry query of 1-350 characters.')
         candidates=[r for r in self.records.values() if r['sector']==sector and r['entity_type'] in entity_types]
@@ -82,6 +88,7 @@ class IndustryKnowledge:
                 'embedding_usage':usage,'notice':'Curated paraphrases, not verbatim web pages. Vendor descriptions and company identity do not establish demand.'}
 
     def read_source(self,source_ids):
+        charge_tool('industry.read_source')
         if not source_ids or len(source_ids)>4 or len(set(source_ids))!=len(source_ids):raise ValueError('Read 1-4 distinct discovered evidence IDs.')
         if any(i not in self.known for i in source_ids):raise ValueError('Industry read denied: ID was not returned by this run search.')
         for i in source_ids:self.read[i]=self.records[i]
