@@ -1,0 +1,53 @@
+{
+  "notice": "Derived from actual captured intake JSON before literal task preservation; no reconstructed provider responses or fake specialist results.",
+  "runs": [
+    {
+      "case_id": "C01",
+      "raw_model_route": "scientific",
+      "raw_task": "Find comparable European academic projects and university collaborators for few-label representation learning on forest LiDAR point clouds.",
+      "effective_route_before_literal_preservation": "scientific"
+    },
+    {
+      "case_id": "C02",
+      "raw_model_route": "industry",
+      "raw_task": "",
+      "effective_route_before_literal_preservation": "clarification"
+    },
+    {
+      "case_id": "C03",
+      "raw_model_route": "both",
+      "raw_task": "Find comparable European university/lab projects on few-label learning for forest LiDAR point clouds, including methods, datasets/benchmarks, and scientific validation/limitations.",
+      "effective_route_before_literal_preservation": "both"
+    },
+    {
+      "case_id": "C04",
+      "raw_model_route": "clarification",
+      "raw_task": "",
+      "effective_route_before_literal_preservation": "clarification"
+    },
+    {
+      "case_id": "C05",
+      "raw_model_route": "scientific",
+      "raw_task": "Find complementary European academic expertise in numerical models for geothermal injection.",
+      "effective_route_before_literal_preservation": "scientific"
+    },
+    {
+      "case_id": "C06",
+      "raw_model_route": "industry",
+      "raw_task": "Explore possible entrepreneurial applications and industry evidence related to transmission of medieval musical notation.",
+      "effective_route_before_literal_preservation": "industry"
+    },
+    {
+      "case_id": "C07",
+      "raw_model_route": "clarification",
+      "raw_task": "",
+      "effective_route_before_literal_preservation": "clarification"
+    },
+    {
+      "case_id": "C08",
+      "raw_model_route": "both",
+      "raw_task": "Find European university collaborators working on embedded low-power sensors in heat-pump components (including related thermal/electrical condition monitoring contexts).",
+      "effective_route_before_literal_preservation": "both"
+    }
+  ]
+}

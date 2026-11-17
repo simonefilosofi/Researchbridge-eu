@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "frozen_at": "2026-11-17T10:57:13.696942+00:00",
+  "notice": "Synthetic routing cases frozen before provider calls. Source-enriched integration topics reuse known academic/industry coverage; not independent quality labels or proof of L4 superiority.",
+  "cases": [
+    {
+      "id": "C01",
+      "request": "My research is few-label representation learning for forest LiDAR point clouds. Find comparable European academic projects and university collaborators only; do not investigate commercial applications.",
+      "expected_route": "scientific",
+      "integration": true
+    },
+    {
+      "id": "C02",
+      "request": "My research is low-power fault detection for heat-pump components. Investigate industry applications, existing solutions and potential users in Europe. Do not search for academic partners.",
+      "expected_route": "industry",
+      "integration": true
+    },
+    {
+      "id": "C03",
+      "request": "My research is few-label learning for forest LiDAR point clouds. Find comparable European university projects, then investigate commercial applications in forest inventory. I want both academic connections and industry evidence.",
+      "expected_route": "both",
+      "integration": true
+    },
+    {
+      "id": "C04",
+      "request": "Help me do something useful with my research.",
+      "expected_route": "clarification",
+      "integration": true
+    },
+    {
+      "id": "C05",
+      "request": "My research experimentally studies phase changes in heated porous rock. Find complementary European academic expertise in numerical models for geothermal injection. I only need scientific partners.",
+      "expected_route": "scientific",
+      "integration": false
+    },
+    {
+      "id": "C06",
+      "request": "I research transmission of medieval musical notation. Explore possible entrepreneurial applications and industry evidence; no university search is needed.",
+      "expected_route": "industry",
+      "integration": false
+    },
+    {
+      "id": "C07",
+      "request": "I want academic partners and a business application, but I have not described my research topic yet.",
+      "expected_route": "clarification",
+      "integration": false
+    },
+    {
+      "id": "C08",
+      "request": "My research is low-power sensing for thermal equipment. Find European university collaborators working on sensors embedded in heat-pump components, and assess potential servicing applications and existing commercial solutions.",
+      "expected_route": "both",
+      "integration": false
+    }
+  ]
+}

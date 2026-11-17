@@ -1,0 +1,777 @@
+{
+  "phase": "routing",
+  "notice": "Synthetic routing cases frozen before provider calls. Source-enriched integration topics reuse known academic/industry coverage; not independent quality labels or proof of L4 superiority.",
+  "runs": [
+    {
+      "case_id": "C01",
+      "expected_route": "scientific",
+      "checks": {
+        "expected_route": true,
+        "within_shared_limits": true,
+        "no_unrequested_delegations": true
+      },
+      "result": {
+        "status": "routed",
+        "route": "scientific",
+        "intake": {
+          "academic_need": "Comparable academic work on few-label / weakly-supervised / representation learning for forest or environmental LiDAR point clouds (in particular, point-cloud learning with limited labels). Identify European projects and university groups that have published or run related research.",
+          "clarification_questions": [],
+          "industry_goal": "",
+          "reason": "User requests Europe-only academic collaborators/projects on comparable few-label representation learning for forest LiDAR point clouds; no commercial work.",
+          "route": "scientific",
+          "scientific_task": "few-label representation learning for forest LiDAR point clouds",
+          "task_origin": "explicit_statement",
+          "model_route": "scientific",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 457,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 217,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 674
+          }
+        },
+        "specialists": {
+          "scientific": {
+            "status": "not_requested"
+          },
+          "industry": {
+            "status": "not_requested"
+          }
+        },
+        "handoffs": [],
+        "findings": null,
+        "notice": "Selective coordination, not market validation or factual verification. Independent quality review remains required.",
+        "budget": {
+          "limits": {
+            "model_calls": 10,
+            "tool_calls": 12,
+            "delegations": 2,
+            "embedding_calls": 6
+          },
+          "counts": {
+            "model_calls": 1,
+            "tool_calls": 0,
+            "delegations": 0,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 90,
+          "events": [
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 457,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 217,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 674
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.0,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "independent_output_quality_review": "pending"
+    },
+    {
+      "case_id": "C02",
+      "expected_route": "industry",
+      "checks": {
+        "expected_route": true,
+        "within_shared_limits": true,
+        "no_unrequested_delegations": true
+      },
+      "result": {
+        "status": "routed",
+        "route": "industry",
+        "intake": {
+          "academic_need": "",
+          "clarification_questions": [],
+          "industry_goal": "Investigate industry applications for low-power fault detection of heat-pump components in Europe, including existing solutions and likely potential user/consumer segments (e.g., heat-pump OEMs, component suppliers, building energy operators), without searching for academic partners.",
+          "reason": "User requests an industry/applications investigation only (no academic partner search).",
+          "route": "industry",
+          "scientific_task": "low-power fault detection for heat-pump components",
+          "task_origin": "explicit_statement",
+          "model_route": "industry",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 460,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 97,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 557
+          }
+        },
+        "specialists": {
+          "scientific": {
+            "status": "not_requested"
+          },
+          "industry": {
+            "status": "not_requested"
+          }
+        },
+        "handoffs": [],
+        "findings": null,
+        "notice": "Selective coordination, not market validation or factual verification. Independent quality review remains required.",
+        "budget": {
+          "limits": {
+            "model_calls": 10,
+            "tool_calls": 12,
+            "delegations": 2,
+            "embedding_calls": 6
+          },
+          "counts": {
+            "model_calls": 1,
+            "tool_calls": 0,
+            "delegations": 0,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 90,
+          "events": [
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 460,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 97,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 557
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.0,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "independent_output_quality_review": "pending"
+    },
+    {
+      "case_id": "C03",
+      "expected_route": "both",
+      "checks": {
+        "expected_route": true,
+        "within_shared_limits": true,
+        "no_unrequested_delegations": true
+      },
+      "result": {
+        "status": "routed",
+        "route": "both",
+        "intake": {
+          "academic_need": "Comparable: identify European university/lab projects on few-label (or weakly supervised/semi-supervised) learning for forest LiDAR point clouds; map methods, datasets/benchmarks, and validation approaches used.",
+          "clarification_questions": [],
+          "industry_goal": "Investigate commercial applications for forest inventory that could use few-label learning on forest LiDAR point clouds, including typical users (forestry services, forest-tech vendors, surveying/remote-sensing providers) and the current pain points/solutions landscape.",
+          "reason": "User requests both academic connections (comparable European projects) and industry evidence (commercial forest inventory applications) for few-label learning on forest LiDAR point clouds.",
+          "route": "both",
+          "scientific_task": "few-label learning for forest LiDAR point clouds",
+          "task_origin": "explicit_statement",
+          "model_route": "both",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 463,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 255,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 718
+          }
+        },
+        "specialists": {
+          "scientific": {
+            "status": "not_requested"
+          },
+          "industry": {
+            "status": "not_requested"
+          }
+        },
+        "handoffs": [],
+        "findings": null,
+        "notice": "Selective coordination, not market validation or factual verification. Independent quality review remains required.",
+        "budget": {
+          "limits": {
+            "model_calls": 10,
+            "tool_calls": 12,
+            "delegations": 2,
+            "embedding_calls": 6
+          },
+          "counts": {
+            "model_calls": 1,
+            "tool_calls": 0,
+            "delegations": 0,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 90,
+          "events": [
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 463,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 255,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 718
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.0,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "independent_output_quality_review": "pending"
+    },
+    {
+      "case_id": "C04",
+      "expected_route": "clarification",
+      "checks": {
+        "expected_route": true,
+        "within_shared_limits": true,
+        "no_unrequested_delegations": true
+      },
+      "result": {
+        "status": "clarification",
+        "route": "clarification",
+        "intake": {
+          "academic_need": "",
+          "clarification_questions": [
+            "What is your research topic (e.g., general area + your specific problem/question)?",
+            "What do you mean by “something useful” (e.g., find related papers/datasets, validate a method, write a paper/plan, connect to a lab, or assess applications)?",
+            "Do you want academic connections, industry/application investigation, or both?"
+          ],
+          "industry_goal": "",
+          "reason": "Your request is too vague to route to specific European specialists; need the research topic and the concrete useful outcome you’re aiming for.",
+          "route": "clarification",
+          "scientific_task": "",
+          "task_origin": "model_extracted",
+          "model_route": "clarification",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 436,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 129,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 565
+          }
+        },
+        "specialists": {
+          "scientific": {
+            "status": "not_requested"
+          },
+          "industry": {
+            "status": "not_requested"
+          }
+        },
+        "handoffs": [],
+        "findings": null,
+        "notice": "Selective coordination, not market validation or factual verification. Independent quality review remains required.",
+        "budget": {
+          "limits": {
+            "model_calls": 10,
+            "tool_calls": 12,
+            "delegations": 2,
+            "embedding_calls": 6
+          },
+          "counts": {
+            "model_calls": 1,
+            "tool_calls": 0,
+            "delegations": 0,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 90,
+          "events": [
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 436,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 129,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 565
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.0,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "independent_output_quality_review": "pending"
+    },
+    {
+      "case_id": "C05",
+      "expected_route": "scientific",
+      "checks": {
+        "expected_route": true,
+        "within_shared_limits": true,
+        "no_unrequested_delegations": true
+      },
+      "result": {
+        "status": "routed",
+        "route": "scientific",
+        "intake": {
+          "academic_need": "Complementary: European academic expertise in numerical models for geothermal injection, aligned with experimental studies of phase changes in heated porous rock.",
+          "clarification_questions": [],
+          "industry_goal": "",
+          "reason": "User seeks complementary European academic (scientific-only) partners for numerical modeling of geothermal injection relevant to their phase-change porous-rock experiments.",
+          "route": "scientific",
+          "scientific_task": "Find complementary European academic expertise in numerical models for geothermal injection.",
+          "task_origin": "model_extracted",
+          "model_route": "scientific",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 456,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 185,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 641
+          }
+        },
+        "specialists": {
+          "scientific": {
+            "status": "not_requested"
+          },
+          "industry": {
+            "status": "not_requested"
+          }
+        },
+        "handoffs": [],
+        "findings": null,
+        "notice": "Selective coordination, not market validation or factual verification. Independent quality review remains required.",
+        "budget": {
+          "limits": {
+            "model_calls": 10,
+            "tool_calls": 12,
+            "delegations": 2,
+            "embedding_calls": 6
+          },
+          "counts": {
+            "model_calls": 1,
+            "tool_calls": 0,
+            "delegations": 0,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 90,
+          "events": [
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 456,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 185,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 641
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.0,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "independent_output_quality_review": "pending"
+    },
+    {
+      "case_id": "C06",
+      "expected_route": "industry",
+      "checks": {
+        "expected_route": true,
+        "within_shared_limits": true,
+        "no_unrequested_delegations": true
+      },
+      "result": {
+        "status": "routed",
+        "route": "industry",
+        "intake": {
+          "academic_need": "",
+          "clarification_questions": [],
+          "industry_goal": "Identify and assess entrepreneurial applications for medieval musical notation transmission research, including existing industry evidence and likely adopters in Europe (e.g., music heritage digitization, education, copyright/metadata, cultural heritage platforms).",
+          "reason": "User explicitly requests industry/application investigation only (no university search).",
+          "route": "industry",
+          "scientific_task": "transmission of medieval musical notation",
+          "task_origin": "explicit_statement",
+          "model_route": "industry",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 449,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 101,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 550
+          }
+        },
+        "specialists": {
+          "scientific": {
+            "status": "not_requested"
+          },
+          "industry": {
+            "status": "not_requested"
+          }
+        },
+        "handoffs": [],
+        "findings": null,
+        "notice": "Selective coordination, not market validation or factual verification. Independent quality review remains required.",
+        "budget": {
+          "limits": {
+            "model_calls": 10,
+            "tool_calls": 12,
+            "delegations": 2,
+            "embedding_calls": 6
+          },
+          "counts": {
+            "model_calls": 1,
+            "tool_calls": 0,
+            "delegations": 0,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 90,
+          "events": [
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 449,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 101,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 550
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.0,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "independent_output_quality_review": "pending"
+    },
+    {
+      "case_id": "C07",
+      "expected_route": "clarification",
+      "checks": {
+        "expected_route": true,
+        "within_shared_limits": true,
+        "no_unrequested_delegations": true
+      },
+      "result": {
+        "status": "clarification",
+        "route": "clarification",
+        "intake": {
+          "academic_need": "",
+          "clarification_questions": [
+            "What is your specific research topic or problem statement (e.g., the medical domain and the type of AI—imaging, text, prediction, decision support, etc.)?",
+            "Do you want academic partners focused on (a) model development/validation, (b) data & datasets, or (c) clinical evaluation/regulatory studies?",
+            "Which business application area should we prioritize (e.g., hospitals/diagnostics, pharma R&D, remote monitoring, workflow automation), and what is the target geography in Europe?"
+          ],
+          "industry_goal": "",
+          "reason": "Your request lacks a defined research topic, so we need clarification to match academic and industry partners to the right specialists in Europe.",
+          "route": "clarification",
+          "scientific_task": "",
+          "task_origin": "model_extracted",
+          "model_route": "clarification",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 446,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 162,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 608
+          }
+        },
+        "specialists": {
+          "scientific": {
+            "status": "not_requested"
+          },
+          "industry": {
+            "status": "not_requested"
+          }
+        },
+        "handoffs": [],
+        "findings": null,
+        "notice": "Selective coordination, not market validation or factual verification. Independent quality review remains required.",
+        "budget": {
+          "limits": {
+            "model_calls": 10,
+            "tool_calls": 12,
+            "delegations": 2,
+            "embedding_calls": 6
+          },
+          "counts": {
+            "model_calls": 1,
+            "tool_calls": 0,
+            "delegations": 0,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 90,
+          "events": [
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 446,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 162,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 608
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.0,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "independent_output_quality_review": "pending"
+    },
+    {
+      "case_id": "C08",
+      "expected_route": "both",
+      "checks": {
+        "expected_route": true,
+        "within_shared_limits": true,
+        "no_unrequested_delegations": true
+      },
+      "result": {
+        "status": "routed",
+        "route": "both",
+        "intake": {
+          "academic_need": "Complementary: Identify European university/lab collaborators doing embedded low-power sensing specifically related to heat-pump or heat-transfer equipment components (e.g., sensors integrated into compressor/heat-exchanger housings, thermal/electrical condition monitoring, vibration/temperature/pressure sensing for heat pumps).",
+          "clarification_questions": [],
+          "industry_goal": "Assess potential servicing applications for low-power embedded sensor data in heat-pump/thermal equipment (e.g., predictive maintenance and remote diagnostics) and map existing commercial offerings/solution categories (monitoring platforms, condition-monitoring sensors, service-enabled analytics) and their likely European adoption pathways.",
+          "reason": "You need both European academic collaborators for embedded low-power sensing in heat-pump components and an industry/application scan of servicing use cases and existing commercial solutions.",
+          "route": "both",
+          "scientific_task": "low-power sensing for thermal equipment",
+          "task_origin": "explicit_statement",
+          "model_route": "both",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 461,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 297,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 758
+          }
+        },
+        "specialists": {
+          "scientific": {
+            "status": "not_requested"
+          },
+          "industry": {
+            "status": "not_requested"
+          }
+        },
+        "handoffs": [],
+        "findings": null,
+        "notice": "Selective coordination, not market validation or factual verification. Independent quality review remains required.",
+        "budget": {
+          "limits": {
+            "model_calls": 10,
+            "tool_calls": 12,
+            "delegations": 2,
+            "embedding_calls": 6
+          },
+          "counts": {
+            "model_calls": 1,
+            "tool_calls": 0,
+            "delegations": 0,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 90,
+          "events": [
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 461,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 297,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 758
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.0,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "independent_output_quality_review": "pending"
+    }
+  ],
+  "mechanical_cases_passed": 8,
+  "transport_preparation_complete": true,
+  "created_at": "2026-11-17T11:11:33.323785+00:00",
+  "case_file_sha256": "006cd930c55bdb2bd2a607a4aae550fba845d9fab7a8640097e5ad9da3ff50c6",
+  "coordinator_code_sha256": "0d6de28da9cb91a876c6e5ecbb9167b41cc92d816365d3aaa772a53f147b7c13",
+  "budget_code_sha256": "daf127d3fbeb987df002495801df0fe4ba051dadd5f0134f07a1e808a796d2bb",
+  "execution_note": "Actual OpenAI requests captured with permitted curl transport; the production coordinator, scoped tools and shared budget were run using exact replies. Routing/intake captures reused for integration, not resampled. Capture pauses terminate outside the coordinator. No fabricated model replies. Replay elapsed times exclude network; no uninterrupted HTTP or end-to-end latency claim.",
+  "interpretation": "Routing/invocation and shared-limit checks, not factual-support or market-validation results. No single-agent comparison with the union of equal evidence/tools has been run.",
+  "intake_fix": "The raw model chose the correct route for C02 but omitted its task. Previously the missing-field guard clarified. Intake now preserves a literal initial My research is.../I research... statement, or an explicit task parameter, rather than dropping supplied research. This is input preservation, not improved model reasoning.",
+  "runtime_code_sha256": {
+    "coordinator.py": "0d6de28da9cb91a876c6e5ecbb9167b41cc92d816365d3aaa772a53f147b7c13",
+    "execution_budget.py": "daf127d3fbeb987df002495801df0fe4ba051dadd5f0134f07a1e808a796d2bb",
+    "openai_client.py": "e8f3fe0ba132df4f93878491a3d42ba9e9cc1ef4b16e76e46a844cc4d2766f10",
+    "scientific_agent.py": "412a4003c9214d21d63b0617a15451ac767f62536e612135cd4fb7a202b6cfc3",
+    "industry_agent.py": "1329f719506dffb6a1c78c693884dfa91e73e582eb3d0bf30699f25eaea486df",
+    "industry_knowledge.py": "fcf1a5df68a526f78a35bb85570ba63c5f185675755662399430e6dd6fa0aeb2",
+    "rag_pilot.py": "8dc9ec06f6f1b22a49c31f690a65001319994736ee1b162615eef296affe9ce7",
+    "research_workflow.py": "3b6700cd63d676da9f3f30ce528aba646dc325ac983d0f1dc8d88a46543d6ea1"
+  }
+}

@@ -1,0 +1,2503 @@
+{
+  "phase": "integration",
+  "notice": "Synthetic routing cases frozen before provider calls. Source-enriched integration topics reuse known academic/industry coverage; not independent quality labels or proof of L4 superiority.",
+  "runs": [
+    {
+      "case_id": "C01",
+      "expected_route": "scientific",
+      "checks": {
+        "expected_route": true,
+        "within_shared_limits": true,
+        "no_unrequested_delegations": true,
+        "expected_specialists_invoked": true,
+        "workflow_finished": true
+      },
+      "result": {
+        "status": "completed",
+        "route": "scientific",
+        "intake": {
+          "academic_need": "Comparable academic work on few-label / weakly-supervised / representation learning for forest or environmental LiDAR point clouds (in particular, point-cloud learning with limited labels). Identify European projects and university groups that have published or run related research.",
+          "clarification_questions": [],
+          "industry_goal": "",
+          "reason": "User requests Europe-only academic collaborators/projects on comparable few-label representation learning for forest LiDAR point clouds; no commercial work.",
+          "route": "scientific",
+          "scientific_task": "few-label representation learning for forest LiDAR point clouds",
+          "task_origin": "explicit_statement",
+          "model_route": "scientific",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 457,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 217,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 674
+          }
+        },
+        "specialists": {
+          "scientific": {
+            "agent": "scientific_collaboration",
+            "status": "recommendations",
+            "assessment": {
+              "scientific_task": "few-label representation learning for forest LiDAR point clouds",
+              "wanted_contribution": "Comparable academic work on few-label / weakly-supervised / representation learning for forest or environmental LiDAR point clouds (in particular, point-cloud learning with limited labels). Identify European projects and university groups that have published or run related research.",
+              "status": "ready",
+              "clarification_questions": [],
+              "origin": "explicit_input_profile",
+              "usage": {}
+            },
+            "findings": {
+              "status": "recommendations",
+              "recommendations": [
+                {
+                  "project_id": "101210701",
+                  "title": "Deep learning for Forest Mapping using Point clouds",
+                  "relationship": "similarity",
+                  "rationale": "The project explicitly targets LiDAR point clouds for forest mapping, notes limited data annotation, and proposes self-supervised and zero-shot learning to overcome data scarcity—closely matching few-label representation learning for forest/environmental LiDAR point clouds, with additional emphasis on cross-domain/generalization.",
+                  "evidence": [
+                    {
+                      "sentence_id": "project:101210701:objective:sentence:2",
+                      "passage_id": "project:101210701:objective",
+                      "quote": "Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping.",
+                      "source_url": "https://cordis.europa.eu/project/id/101210701",
+                      "source_updated_at": "2025-03-11 13:28:27"
+                    },
+                    {
+                      "sentence_id": "project:101210701:objective:sentence:3",
+                      "passage_id": "project:101210701:objective",
+                      "quote": "In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time.",
+                      "source_url": "https://cordis.europa.eu/project/id/101210701",
+                      "source_updated_at": "2025-03-11 13:28:27"
+                    },
+                    {
+                      "sentence_id": "project:101210701:objective:sentence:5",
+                      "passage_id": "project:101210701:objective",
+                      "quote": "To address this, we employ recent feature extractors such as Mamba and Kolmogorov Arnold Networks (KANs) to process the data, extracting meaningful and discriminative representations that result in more accurate classification and detection.",
+                      "source_url": "https://cordis.europa.eu/project/id/101210701",
+                      "source_updated_at": "2025-03-11 13:28:27"
+                    }
+                  ],
+                  "unknowns": [
+                    "Which (if any) published methods specifically target few-label or weakly-supervised learning beyond general self-supervised/zero-shot.",
+                    "Whether their feature extractors and training pipeline were validated with explicit “few-label” annotation budgets.",
+                    "Dataset names/ownership and whether cross-domain geographically disjoint evaluation uses accessible public data."
+                  ],
+                  "academic_participants": [
+                    {
+                      "organisation_id": "999862227",
+                      "name": "UNIVERSITE DE BRETAGNE SUD",
+                      "country": "FR",
+                      "activity_type": "HES",
+                      "role": "coordinator",
+                      "ended": "false",
+                      "ror_id_candidate": "https://ror.org/04ed7fw48"
+                    }
+                  ],
+                  "verification_status": "Potential lead only; external access, partner-specific ownership and willingness are unverified.",
+                  "partner_contribution": "Develop and evaluate point-cloud deep learning methods for forest mapping that handle limited annotation via self-supervised learning and zero-shot learning; includes extracting discriminative representations from unstructured LiDAR point clouds using modern feature extractors (e.g., Mamba, KANs).",
+                  "proposed_joint_step": "Form a joint work package on few-label/weakly-supervised representation learning for forest LiDAR point clouds, combining (i) self-supervised and zero-shot approaches for data scarcity with (ii) cross-domain evaluation across geographically disjoint areas; define experiments aligned to few-label protocols and representation quality metrics.",
+                  "candidate_capability": {
+                    "status": "source_stated_plans",
+                    "statements": [
+                      "Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping.",
+                      "In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time.",
+                      "To address this, we employ recent feature extractors such as Mamba and Kolmogorov Arnold Networks (KANs) to process the data, extracting meaningful and discriminative representations that result in more accurate classification and detection."
+                    ]
+                  },
+                  "user_contribution": {
+                    "stated_research": "few-label representation learning for forest LiDAR point clouds",
+                    "additional_resources": "Not established by this profile; confirm before proposing use."
+                  },
+                  "proposal_status": "Hypothesis for discussion; not a verified resource offer or commitment.",
+                  "source_interpretation": "Project objectives state plans; current activity and achieved outputs require checking."
+                }
+              ],
+              "clarification_questions": [],
+              "citation_check": "Evidence attached from original source text by Python. Rationale support requires review."
+            },
+            "trace": [
+              {
+                "action": "search_knowledge",
+                "query": "few-shot weakly supervised representation learning point cloud LiDAR forest",
+                "project_id": "",
+                "reason": "Find European groups/projects matching few-label/weak supervision representation learning for LiDAR point clouds, ideally forest/environment.",
+                "result": {
+                  "entity_types": [
+                    "research_project",
+                    "higher_education_participant"
+                  ],
+                  "mode": "pilot_semantic",
+                  "coverage": "Curated semantic pilot: 250 projects, 477 passages; not the full catalogue.",
+                  "as_of": "2026-11-16",
+                  "results": [
+                    {
+                      "project_id": "101210701",
+                      "title": "Deep learning for Forest Mapping using Point clouds",
+                      "excerpt": "Over the last decade, the Earth has witnessed significant climate change and global warming, largely as consequences of rapid industrial development. To combat this, the management and preservation of forests have become increasingly essential, given their homeostatic role in regulating the global climate. Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping. In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time. One of the primary challenges in processing PC data arises from its unstructured nature. To address this, we employ recent feature extractors such as Mamba and Kolmogorov Arnold Networks (KANs) to process the data, extracting meaningful and discriminative representations that result in more accurate classification and detection. Furthermore, given the high point density of PCs (often in billions), data annotation is limited. To overcome this, we employ self-supervised learning and zero-shot learning techniques. The former capitalises on the inherent structure of PCs to design specific tasks that train feature extractors, while the latter leverages semantic information from the corresponding PC descriptions to manage data scarcity. Our trained models are applied to classification and change detection tasks, and we also evaluate their performance in cross-domain settings, where training and testing occur in geographically disjointed areas. This",
+                      "source_url": "https://cordis.europa.eu/project/id/101210701"
+                    },
+                    {
+                      "project_id": "101165317",
+                      "title": "SpatioTemporal Reconstruction of Interacting People for pErceiving Systems",
+                      "excerpt": "strong generative 3D shape models for objects and humans for a novel HOI representation; (2) developing methods that estimate 3D HOI from a color image with rich contact and proximal awareness; (3) instilling spatiotemporal reasoning into the heart of these for estimating 4D HOI from color video; and (4) extending these methods to also infer their own confidence that will be correlated with the reconstruction quality. The outcome will be novel and robust methods for HOI reconstruction from natural images/videos. This will fill an important gap, enabling future intelligent systems to amplify people’s skills and help them accomplish tasks, e.g. for assistive robots or virtual 3D assistants or trainers.",
+                      "source_url": "https://cordis.europa.eu/project/id/101165317"
+                    },
+                    {
+                      "project_id": "101272704",
+                      "title": "NEuromorphic PhoTonics with fast and efficient vertical cavity sUrface emittiNg lasErs",
+                      "excerpt": "high-resolution photonic sensing system based on an ultrafast, discrete, neuromorphic data representation. Simultaneously, by generating fast optical neural-like spiking regimes with the VCSELs, we can exploit spike-based encoding mechanisms to represent input data in speckle patterns, embedding further computational capability in the platform. This allows the use of neuromorphic paradigms and algorithms, such as extreme learning machines and spiking neural networks, for low-latency photonic processing tasks.",
+                      "source_url": "https://cordis.europa.eu/project/id/101272704"
+                    },
+                    {
+                      "project_id": "101120732",
+                      "title": "Autonomous aerial inspection of GNSS-denied and confined critical infrastructures",
+                      "excerpt": "The >50k large vessels across the world must be regularly monitored for corrosion and defects by human surveyors, including dangerous and dirty confined GNSS-denied areas such as ballast water tanks and cargo holds. One person is killed every week from accidents in these enclosed spaces, which despite having large surface areas, consist of many smaller, confined compartments with narrow passages (40cmx60cm). However, a radical new approach is possible using unmanned aerial systems (UAS or drones), by combining the latest developments in (1) collision-tolerant UAS, (2) multi-modal SLAM, (3) path planning, (4) autonomous drone racing, (5) aerial manipulation, (6) miniaturized NDT sensors, and (7) ML-based defect identification. Only through a complete integration of these technologies is it possible to address the challenges of deploying aerial robots in these challenging conditions. Equipped with automated AI-based scanning, mapping, navigation and contact-based NDT, this has the potential to completely remove the need for human inspection. Using a digital twin approach brings “superhuman” results: comprehensive semantic-aware detailed 3D mapping (1 cm resolution) of large structures (>300 m), high resolution visual and NDT analysis (100um) and improved traceability with automatically generated trend analysis. The ML for system mapping and NDT is trained with sociotechnical inputs from experienced human inspectors.Currently, a typical inspection costs >1M€ and requires 15 days (8 days inspection and 7 days travel to",
+                      "source_url": "https://cordis.europa.eu/project/id/101120732"
+                    },
+                    {
+                      "project_id": "101152004",
+                      "title": "Deep Learning Based Interpretable Pediatric Brain Tumors Segmentation and Classification",
+                      "excerpt": "real-world clinical validation of the model's efficacy. The project findings will be shared in conferences or journals targeting both neuroscience and informatics. DL-I-PBraTSC can help healthcare providers make more informed decisions about diagnosis and treatment planning of PBTs and contribute to early detection and intervention. These can lead to better patient outcomes, improved overall healthcare delivery and public health outcomes, and reduced healthcare costs, aligning with the EU's objectives of providing ensuring the safety and well-being of its citizens and one of the Irish national research priorities areas, Health and Wellbeing.",
+                      "source_url": "https://cordis.europa.eu/project/id/101152004"
+                    }
+                  ],
+                  "embedding_usage": {
+                    "prompt_tokens": 13,
+                    "total_tokens": 13
+                  }
+                }
+              },
+              {
+                "action": "read_source",
+                "query": "DeepForMaP forest mapping point clouds limited labels self-supervised zero-shot Mamba KAN",
+                "project_id": "101210701",
+                "reason": "This is the only clearly forest + LiDAR point-cloud deep learning EU project in the leads; read its original objectives to verify the few-label / weakly-supervised representation angle.",
+                "source_id": "project:101210701:objective"
+              },
+              {
+                "action": "finish",
+                "query": "few-label / weakly-supervised / representation learning for forest LiDAR point clouds",
+                "project_id": "101210701",
+                "reason": "Found one strong European match: DeepForMaP (EC CORDIS project 101210701), explicitly focused on forest LiDAR point clouds with limited annotation, using self-supervised learning and zero-shot learning for classification/change detection and cross-domain transfer. Hosted at IRISA (Université Bretagn"
+              }
+            ],
+            "model_attempts": [
+              {
+                "model": "gpt-5.4-nano-2026-03-17",
+                "usage": {
+                  "input_tokens": 350,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 58,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 408
+                },
+                "status": "completed"
+              },
+              {
+                "model": "gpt-5.4-nano-2026-03-17",
+                "usage": {
+                  "input_tokens": 1638,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 82,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 1720
+                },
+                "status": "completed"
+              },
+              {
+                "model": "gpt-5.4-nano-2026-03-17",
+                "usage": {
+                  "input_tokens": 2054,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 121,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 2175
+                },
+                "status": "completed"
+              },
+              {
+                "model": "gpt-5.4-nano-2026-03-17",
+                "usage": {
+                  "input_tokens": 1413,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 316,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 1729
+                },
+                "status": "completed"
+              }
+            ],
+            "limits": {
+              "model_calls": 8,
+              "tool_calls": 4,
+              "seconds": 90
+            },
+            "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+            "retrieval_mode": "pilot_semantic",
+            "as_of": "2026-11-16",
+            "read_sources": [
+              {
+                "id": "project:101210701:objective",
+                "project_id": "101210701",
+                "title": "Deep learning for Forest Mapping using Point clouds",
+                "text": "Over the last decade, the Earth has witnessed significant climate change and global warming, largely as consequences of rapid industrial development. To combat this, the management and preservation of forests have become increasingly essential, given their homeostatic role in regulating the global climate. Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping. In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time. One of the primary challenges in processing PC data arises from its unstructured nature. To address this, we employ recent feature extractors such as Mamba and Kolmogorov Arnold Networks (KANs) to process the data, extracting meaningful and discriminative representations that result in more accurate classification and detection. Furthermore, given the high point density of PCs (often in billions), data annotation is limited. To overcome this, we employ self-supervised learning and zero-shot learning techniques. The former capitalises on the inherent structure of PCs to design specific tasks that train feature extractors, while the latter leverages semantic information from the corresponding PC descriptions to manage data scarcity. Our trained models are applied to classification and change detection tasks, and we also evaluate their performance in cross-domain settings, where training and testing occur in geographically disjointed areas. This project is expected to result in efficient deep learning models, deployable in practical forest mapping scenarios. DeepForMaP will be hosted at IRISA laboratory at Université Bretagne Sud Vannes under the esteemed supervision of Prof. Sébastien Lefèvre and Dr. Minh-Tan Pham. This will offer the candidate invaluable exposure to cutting edge scientific development in earth observation and and equip him to become an independent researcher in the future.",
+                "source_url": "https://cordis.europa.eu/project/id/101210701",
+                "source_updated_at": "2025-03-11 13:28:27",
+                "participants": [
+                  {
+                    "organisation_id": "999862227",
+                    "name": "UNIVERSITE DE BRETAGNE SUD",
+                    "country": "FR",
+                    "activity_type": "HES",
+                    "role": "coordinator",
+                    "ended": "false",
+                    "ror_id_candidate": "https://ror.org/04ed7fw48"
+                  }
+                ],
+                "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+              }
+            ],
+            "explicit_relationship_constraint": "similarity",
+            "counts": {
+              "model_calls": 4,
+              "tool_calls": 2
+            },
+            "response_replay_processing_seconds": 0.215,
+            "live_end_to_end_seconds": null
+          },
+          "industry": {
+            "status": "not_requested"
+          }
+        },
+        "handoffs": [],
+        "findings": {
+          "scientific": {
+            "status": "recommendations",
+            "recommendations": [
+              {
+                "project_id": "101210701",
+                "title": "Deep learning for Forest Mapping using Point clouds",
+                "relationship": "similarity",
+                "rationale": "The project explicitly targets LiDAR point clouds for forest mapping, notes limited data annotation, and proposes self-supervised and zero-shot learning to overcome data scarcity—closely matching few-label representation learning for forest/environmental LiDAR point clouds, with additional emphasis on cross-domain/generalization.",
+                "evidence": [
+                  {
+                    "sentence_id": "project:101210701:objective:sentence:2",
+                    "passage_id": "project:101210701:objective",
+                    "quote": "Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping.",
+                    "source_url": "https://cordis.europa.eu/project/id/101210701",
+                    "source_updated_at": "2025-03-11 13:28:27"
+                  },
+                  {
+                    "sentence_id": "project:101210701:objective:sentence:3",
+                    "passage_id": "project:101210701:objective",
+                    "quote": "In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time.",
+                    "source_url": "https://cordis.europa.eu/project/id/101210701",
+                    "source_updated_at": "2025-03-11 13:28:27"
+                  },
+                  {
+                    "sentence_id": "project:101210701:objective:sentence:5",
+                    "passage_id": "project:101210701:objective",
+                    "quote": "To address this, we employ recent feature extractors such as Mamba and Kolmogorov Arnold Networks (KANs) to process the data, extracting meaningful and discriminative representations that result in more accurate classification and detection.",
+                    "source_url": "https://cordis.europa.eu/project/id/101210701",
+                    "source_updated_at": "2025-03-11 13:28:27"
+                  }
+                ],
+                "unknowns": [
+                  "Which (if any) published methods specifically target few-label or weakly-supervised learning beyond general self-supervised/zero-shot.",
+                  "Whether their feature extractors and training pipeline were validated with explicit “few-label” annotation budgets.",
+                  "Dataset names/ownership and whether cross-domain geographically disjoint evaluation uses accessible public data."
+                ],
+                "academic_participants": [
+                  {
+                    "organisation_id": "999862227",
+                    "name": "UNIVERSITE DE BRETAGNE SUD",
+                    "country": "FR",
+                    "activity_type": "HES",
+                    "role": "coordinator",
+                    "ended": "false",
+                    "ror_id_candidate": "https://ror.org/04ed7fw48"
+                  }
+                ],
+                "verification_status": "Potential lead only; external access, partner-specific ownership and willingness are unverified.",
+                "partner_contribution": "Develop and evaluate point-cloud deep learning methods for forest mapping that handle limited annotation via self-supervised learning and zero-shot learning; includes extracting discriminative representations from unstructured LiDAR point clouds using modern feature extractors (e.g., Mamba, KANs).",
+                "proposed_joint_step": "Form a joint work package on few-label/weakly-supervised representation learning for forest LiDAR point clouds, combining (i) self-supervised and zero-shot approaches for data scarcity with (ii) cross-domain evaluation across geographically disjoint areas; define experiments aligned to few-label protocols and representation quality metrics.",
+                "candidate_capability": {
+                  "status": "source_stated_plans",
+                  "statements": [
+                    "Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping.",
+                    "In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time.",
+                    "To address this, we employ recent feature extractors such as Mamba and Kolmogorov Arnold Networks (KANs) to process the data, extracting meaningful and discriminative representations that result in more accurate classification and detection."
+                  ]
+                },
+                "user_contribution": {
+                  "stated_research": "few-label representation learning for forest LiDAR point clouds",
+                  "additional_resources": "Not established by this profile; confirm before proposing use."
+                },
+                "proposal_status": "Hypothesis for discussion; not a verified resource offer or commitment.",
+                "source_interpretation": "Project objectives state plans; current activity and achieved outputs require checking."
+              }
+            ],
+            "clarification_questions": [],
+            "citation_check": "Evidence attached from original source text by Python. Rationale support requires review."
+          }
+        },
+        "notice": "Selective coordination, not market validation or factual verification. Independent quality review remains required.",
+        "coverage_gaps": [],
+        "unresolved": [],
+        "budget": {
+          "limits": {
+            "model_calls": 10,
+            "tool_calls": 12,
+            "delegations": 2,
+            "embedding_calls": 6
+          },
+          "counts": {
+            "model_calls": 5,
+            "tool_calls": 2,
+            "delegations": 1,
+            "embedding_calls": 1
+          },
+          "deadline_seconds": 90,
+          "events": [
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 457,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 217,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 674
+              }
+            },
+            {
+              "kind": "delegations",
+              "name": "scientific",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 350,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 58,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 408
+              }
+            },
+            {
+              "kind": "tool_calls",
+              "name": "scientific.search_knowledge",
+              "status": "invoked"
+            },
+            {
+              "kind": "embedding_calls",
+              "name": "text-embedding-3-small",
+              "status": "completed",
+              "usage": {
+                "prompt_tokens": 13,
+                "total_tokens": 13
+              }
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1638,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 82,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 1720
+              }
+            },
+            {
+              "kind": "tool_calls",
+              "name": "scientific.read_source",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 2054,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 121,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 2175
+              }
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1413,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 316,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 1729
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.218,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "independent_output_quality_review": "pending"
+    },
+    {
+      "case_id": "C02",
+      "expected_route": "industry",
+      "checks": {
+        "expected_route": true,
+        "within_shared_limits": true,
+        "no_unrequested_delegations": true,
+        "expected_specialists_invoked": true,
+        "workflow_finished": true
+      },
+      "result": {
+        "status": "completed",
+        "route": "industry",
+        "intake": {
+          "academic_need": "",
+          "clarification_questions": [],
+          "industry_goal": "Investigate industry applications for low-power fault detection of heat-pump components in Europe, including existing solutions and likely potential user/consumer segments (e.g., heat-pump OEMs, component suppliers, building energy operators), without searching for academic partners.",
+          "reason": "User requests an industry/applications investigation only (no academic partner search).",
+          "route": "industry",
+          "scientific_task": "low-power fault detection for heat-pump components",
+          "task_origin": "explicit_statement",
+          "model_route": "industry",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 460,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 97,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 557
+          }
+        },
+        "specialists": {
+          "scientific": {
+            "status": "not_requested"
+          },
+          "industry": {
+            "agent": "industry_investigation",
+            "status": "insufficient_evidence",
+            "findings": {
+              "opportunities": [],
+              "missing_evidence_types": [
+                "industry_problem"
+              ],
+              "notice": "Covered evidence is insufficient; no market application is published."
+            },
+            "profile": {
+              "scientific_task": "low-power fault detection for heat-pump components",
+              "industry_goal": "Investigate industry applications for low-power fault detection of heat-pump components in Europe, including existing solutions and likely potential user/consumer segments (e.g., heat-pump OEMs, component suppliers, building energy operators), without searching for academic partners."
+            },
+            "trace": [
+              {
+                "action": "search_knowledge",
+                "query": "Europe heat pump low power fault detection predictive maintenance OEM remote monitoring condition monitoring IoT inverter compressor fan valve sensor fault detection solution",
+                "reason": "Find European industry solutions and adoption constraints for low-power heat-pump fault detection/condition monitoring (existing products, typical implementers, and where low-power sensing is applied).",
+                "sector": "heat_pumps",
+                "source_ids": [],
+                "result": {
+                  "sector": "heat_pumps",
+                  "method": "semantic",
+                  "results": [
+                    {
+                      "id": "ec_heat_industry_problem_1",
+                      "source_id": "ec_heat",
+                      "entity_type": "industry_problem",
+                      "sector": "heat_pumps",
+                      "european_scope": "EU",
+                      "title": "Heat pumps: EU deployment barriers",
+                      "publisher": "European Commission",
+                      "source_kind": "public_body",
+                      "source_url": "https://energy.ec.europa.eu/topics/energy-efficiency/heat-pumps_en",
+                      "published_at": null,
+                      "retrieved_at": "2026-11-17",
+                      "representation": "reviewed_paraphrase",
+                      "text": "The European Commission identifies heat-pump deployment barriers including installer shortages, installation expense, energy-price conditions and an extended customer journey. These are sector-level observations, not proof that a named company wants to purchase a new sensing product.",
+                      "content_sha256": "cf74405099a4088cebe5c90de1bd457f35f86892e459291d1d6661a5c945ec4c",
+                      "score": 0.472413653497771
+                    },
+                    {
+                      "id": "vaillant_2021_organisation_2",
+                      "source_id": "vaillant_2021",
+                      "entity_type": "organisation",
+                      "sector": "heat_pumps",
+                      "european_scope": "DE",
+                      "title": "Remote diagnosis and servicing",
+                      "publisher": "Vaillant Group",
+                      "source_kind": "vendor_self_report",
+                      "source_url": "https://www.vaillant-group.com/news-stories/myvaillant-pro-online-diagnosis-ensures-even-more-reliable-heating-systems.html",
+                      "published_at": "2021-03-23",
+                      "retrieved_at": "2026-11-17",
+                      "representation": "reviewed_paraphrase",
+                      "text": "The March 2021 release identifies Vaillant Group as a heating, ventilation and air-conditioning business based in Remscheid, Germany. Its service use case concerns installers and heating-system owners. The release does not establish a current external research partnership or purchasing intention.",
+                      "content_sha256": "71821517cee56b86a0e6aee56ce38b17db33ae639f9d3fcc35d4c718aa11c8a3",
+                      "score": 0.4667105969485424
+                    },
+                    {
+                      "id": "vaillant_service_existing_solution_1",
+                      "source_id": "vaillant_service",
+                      "entity_type": "existing_solution",
+                      "sector": "heat_pumps",
+                      "european_scope": "GB",
+                      "title": "myVAILLANT Pro Service",
+                      "publisher": "Vaillant UK professional service",
+                      "source_kind": "vendor_self_report",
+                      "source_url": "https://professional.vaillant.co.uk/for-installers/myvaillant-pro-service/",
+                      "published_at": null,
+                      "retrieved_at": "2026-11-17",
+                      "representation": "reviewed_paraphrase",
+                      "text": "Vaillant UK markets myVAILLANT Pro Service for installers to monitor customers boiler and heat-pump installations remotely. The page describes performance data, fault-code history, diagnostic information and tools to plan visits and check parts. This establishes an existing vendor-described solution; it does not prove that new research is needed or that Vaillant is a buyer.",
+                      "content_sha256": "de5e36bf889c986d451a19eb4a00d1cdb37386399e15d8a22eb85f7ba98b28e3",
+                      "score": 0.4559251045556894
+                    },
+                    {
+                      "id": "ec_heat_adoption_constraint_2",
+                      "source_id": "ec_heat",
+                      "entity_type": "adoption_constraint",
+                      "sector": "heat_pumps",
+                      "european_scope": "EU",
+                      "title": "Heat pumps: EU deployment barriers",
+                      "publisher": "European Commission",
+                      "source_kind": "public_body",
+                      "source_url": "https://energy.ec.europa.eu/topics/energy-efficiency/heat-pumps_en",
+                      "published_at": null,
+                      "retrieved_at": "2026-11-17",
+                      "representation": "reviewed_paraphrase",
+                      "text": "Heat-pump uptake depends on skilled installation, financing stability and national market conditions. A monitoring technology alone does not resolve installation cost, skills shortages or energy-price barriers. The source does not establish willingness to pay for the proposed research.",
+                      "content_sha256": "e5c9c08685689a8fb75072674025accab813b4dbd7693b4d713873e6a9f2ab36",
+                      "score": 0.4443627045613965
+                    }
+                  ],
+                  "coverage": "Curated two-domain European industry-evidence pilot, not broad market coverage.",
+                  "embedding_usage": {
+                    "prompt_tokens": 24,
+                    "total_tokens": 24
+                  },
+                  "notice": "Curated paraphrases, not verbatim web pages. Vendor descriptions and company identity do not establish demand."
+                }
+              },
+              {
+                "action": "read_source",
+                "query": "Read Vaillant remote diagnosis/monitoring materials and the EC deployment barrier note together to understand existing solution scope and adoption constraints for low-power fault detection in European heat-pump contexts.",
+                "reason": "We already have (1) an existing remote monitoring/diagnosis solution marketed to installers and (2) a policy-level adoption constraint; reading these in combination is the fastest way to extract practical requirements and user segments (OEM/service vs installer/operator) relevant to low-power fault ",
+                "sector": "heat_pumps",
+                "source_ids": [
+                  "vaillant_service_existing_solution_1",
+                  "vaillant_2021_organisation_2",
+                  "ec_heat_adoption_constraint_2"
+                ],
+                "result": [
+                  {
+                    "id": "vaillant_service_existing_solution_1",
+                    "source_id": "vaillant_service",
+                    "entity_type": "existing_solution",
+                    "sector": "heat_pumps",
+                    "european_scope": "GB",
+                    "title": "myVAILLANT Pro Service",
+                    "publisher": "Vaillant UK professional service",
+                    "source_kind": "vendor_self_report",
+                    "source_url": "https://professional.vaillant.co.uk/for-installers/myvaillant-pro-service/",
+                    "published_at": null,
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "Vaillant UK markets myVAILLANT Pro Service for installers to monitor customers boiler and heat-pump installations remotely. The page describes performance data, fault-code history, diagnostic information and tools to plan visits and check parts. This establishes an existing vendor-described solution; it does not prove that new research is needed or that Vaillant is a buyer.",
+                    "content_sha256": "de5e36bf889c986d451a19eb4a00d1cdb37386399e15d8a22eb85f7ba98b28e3"
+                  },
+                  {
+                    "id": "vaillant_2021_organisation_2",
+                    "source_id": "vaillant_2021",
+                    "entity_type": "organisation",
+                    "sector": "heat_pumps",
+                    "european_scope": "DE",
+                    "title": "Remote diagnosis and servicing",
+                    "publisher": "Vaillant Group",
+                    "source_kind": "vendor_self_report",
+                    "source_url": "https://www.vaillant-group.com/news-stories/myvaillant-pro-online-diagnosis-ensures-even-more-reliable-heating-systems.html",
+                    "published_at": "2021-03-23",
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "The March 2021 release identifies Vaillant Group as a heating, ventilation and air-conditioning business based in Remscheid, Germany. Its service use case concerns installers and heating-system owners. The release does not establish a current external research partnership or purchasing intention.",
+                    "content_sha256": "71821517cee56b86a0e6aee56ce38b17db33ae639f9d3fcc35d4c718aa11c8a3"
+                  },
+                  {
+                    "id": "ec_heat_adoption_constraint_2",
+                    "source_id": "ec_heat",
+                    "entity_type": "adoption_constraint",
+                    "sector": "heat_pumps",
+                    "european_scope": "EU",
+                    "title": "Heat pumps: EU deployment barriers",
+                    "publisher": "European Commission",
+                    "source_kind": "public_body",
+                    "source_url": "https://energy.ec.europa.eu/topics/energy-efficiency/heat-pumps_en",
+                    "published_at": null,
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "Heat-pump uptake depends on skilled installation, financing stability and national market conditions. A monitoring technology alone does not resolve installation cost, skills shortages or energy-price barriers. The source does not establish willingness to pay for the proposed research.",
+                    "content_sha256": "e5c9c08685689a8fb75072674025accab813b4dbd7693b4d713873e6a9f2ab36"
+                  }
+                ]
+              },
+              {
+                "action": "finish",
+                "query": "European industry applications for low-power fault detection for heat-pump components; existing solutions and adoption constraints",
+                "reason": "Read the provided European evidence on adoption constraints plus Vaillant’s remote diagnosis/service offering. This already indicates (a) remote monitoring/fault-code workflows exist in-market, and (b) heat-pump uptake barriers in Europe relate to installation skills/cost and market conditions rathe",
+                "sector": "heat_pumps",
+                "source_ids": [
+                  "vaillant_service_existing_solution_1",
+                  "vaillant_2021_organisation_2",
+                  "ec_heat_adoption_constraint_2"
+                ]
+              }
+            ],
+            "model_attempts": [
+              {
+                "status": "completed",
+                "usage": {
+                  "input_tokens": 374,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 95,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 469
+                },
+                "model": "gpt-5.4-nano-2026-03-17"
+              },
+              {
+                "status": "completed",
+                "usage": {
+                  "input_tokens": 1443,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 157,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 1600
+                },
+                "model": "gpt-5.4-nano-2026-03-17"
+              },
+              {
+                "status": "completed",
+                "usage": {
+                  "input_tokens": 2195,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 159,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 2354
+                },
+                "model": "gpt-5.4-nano-2026-03-17"
+              }
+            ],
+            "read_evidence": [
+              {
+                "id": "vaillant_service_existing_solution_1",
+                "source_id": "vaillant_service",
+                "entity_type": "existing_solution",
+                "sector": "heat_pumps",
+                "european_scope": "GB",
+                "title": "myVAILLANT Pro Service",
+                "publisher": "Vaillant UK professional service",
+                "source_kind": "vendor_self_report",
+                "source_url": "https://professional.vaillant.co.uk/for-installers/myvaillant-pro-service/",
+                "published_at": null,
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "Vaillant UK markets myVAILLANT Pro Service for installers to monitor customers boiler and heat-pump installations remotely. The page describes performance data, fault-code history, diagnostic information and tools to plan visits and check parts. This establishes an existing vendor-described solution; it does not prove that new research is needed or that Vaillant is a buyer.",
+                "content_sha256": "de5e36bf889c986d451a19eb4a00d1cdb37386399e15d8a22eb85f7ba98b28e3"
+              },
+              {
+                "id": "vaillant_2021_organisation_2",
+                "source_id": "vaillant_2021",
+                "entity_type": "organisation",
+                "sector": "heat_pumps",
+                "european_scope": "DE",
+                "title": "Remote diagnosis and servicing",
+                "publisher": "Vaillant Group",
+                "source_kind": "vendor_self_report",
+                "source_url": "https://www.vaillant-group.com/news-stories/myvaillant-pro-online-diagnosis-ensures-even-more-reliable-heating-systems.html",
+                "published_at": "2021-03-23",
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "The March 2021 release identifies Vaillant Group as a heating, ventilation and air-conditioning business based in Remscheid, Germany. Its service use case concerns installers and heating-system owners. The release does not establish a current external research partnership or purchasing intention.",
+                "content_sha256": "71821517cee56b86a0e6aee56ce38b17db33ae639f9d3fcc35d4c718aa11c8a3"
+              },
+              {
+                "id": "ec_heat_adoption_constraint_2",
+                "source_id": "ec_heat",
+                "entity_type": "adoption_constraint",
+                "sector": "heat_pumps",
+                "european_scope": "EU",
+                "title": "Heat pumps: EU deployment barriers",
+                "publisher": "European Commission",
+                "source_kind": "public_body",
+                "source_url": "https://energy.ec.europa.eu/topics/energy-efficiency/heat-pumps_en",
+                "published_at": null,
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "Heat-pump uptake depends on skilled installation, financing stability and national market conditions. A monitoring technology alone does not resolve installation cost, skills shortages or energy-price barriers. The source does not establish willingness to pay for the proposed research.",
+                "content_sha256": "e5c9c08685689a8fb75072674025accab813b4dbd7693b4d713873e6a9f2ab36"
+              }
+            ],
+            "counts": {
+              "model_calls": 3,
+              "tool_calls": 2
+            },
+            "response_replay_processing_seconds": 0.006,
+            "live_end_to_end_seconds": null
+          }
+        },
+        "handoffs": [],
+        "findings": {
+          "industry": {
+            "opportunities": [],
+            "missing_evidence_types": [
+              "industry_problem"
+            ],
+            "notice": "Covered evidence is insufficient; no market application is published."
+          }
+        },
+        "notice": "Selective coordination, not market validation or factual verification. Independent quality review remains required.",
+        "coverage_gaps": [
+          "industry"
+        ],
+        "unresolved": [],
+        "budget": {
+          "limits": {
+            "model_calls": 10,
+            "tool_calls": 12,
+            "delegations": 2,
+            "embedding_calls": 6
+          },
+          "counts": {
+            "model_calls": 4,
+            "tool_calls": 2,
+            "delegations": 1,
+            "embedding_calls": 1
+          },
+          "deadline_seconds": 90,
+          "events": [
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 460,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 97,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 557
+              }
+            },
+            {
+              "kind": "delegations",
+              "name": "industry",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 374,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 95,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 469
+              }
+            },
+            {
+              "kind": "tool_calls",
+              "name": "industry.search_knowledge",
+              "status": "invoked"
+            },
+            {
+              "kind": "embedding_calls",
+              "name": "text-embedding-3-small",
+              "status": "completed",
+              "usage": {
+                "prompt_tokens": 24,
+                "total_tokens": 24
+              }
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1443,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 157,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 1600
+              }
+            },
+            {
+              "kind": "tool_calls",
+              "name": "industry.read_source",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 2195,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 159,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 2354
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.006,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "independent_output_quality_review": "pending"
+    },
+    {
+      "case_id": "C03",
+      "expected_route": "both",
+      "checks": {
+        "expected_route": true,
+        "within_shared_limits": true,
+        "no_unrequested_delegations": true,
+        "expected_specialists_invoked": true,
+        "workflow_finished": true,
+        "handoff_preserved": true
+      },
+      "result": {
+        "status": "completed",
+        "route": "both",
+        "intake": {
+          "academic_need": "Comparable: identify European university/lab projects on few-label (or weakly supervised/semi-supervised) learning for forest LiDAR point clouds; map methods, datasets/benchmarks, and validation approaches used.",
+          "clarification_questions": [],
+          "industry_goal": "Investigate commercial applications for forest inventory that could use few-label learning on forest LiDAR point clouds, including typical users (forestry services, forest-tech vendors, surveying/remote-sensing providers) and the current pain points/solutions landscape.",
+          "reason": "User requests both academic connections (comparable European projects) and industry evidence (commercial forest inventory applications) for few-label learning on forest LiDAR point clouds.",
+          "route": "both",
+          "scientific_task": "few-label learning for forest LiDAR point clouds",
+          "task_origin": "explicit_statement",
+          "model_route": "both",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 463,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 255,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 718
+          }
+        },
+        "specialists": {
+          "scientific": {
+            "agent": "scientific_collaboration",
+            "status": "recommendations",
+            "assessment": {
+              "scientific_task": "few-label learning for forest LiDAR point clouds",
+              "wanted_contribution": "Comparable: identify European university/lab projects on few-label (or weakly supervised/semi-supervised) learning for forest LiDAR point clouds; map methods, datasets/benchmarks, and validation approaches used.",
+              "status": "ready",
+              "clarification_questions": [],
+              "origin": "explicit_input_profile",
+              "usage": {}
+            },
+            "findings": {
+              "status": "recommendations",
+              "recommendations": [
+                {
+                  "project_id": "101210701",
+                  "title": "Deep learning for Forest Mapping using Point clouds",
+                  "relationship": "similarity",
+                  "rationale": "The source directly targets LiDAR point clouds for forest mapping, highlights data-scarcity/limited annotation, and proposes self-supervised and zero-shot learning as mechanisms to mitigate it; it also specifies cross-domain evaluation where training and testing are geographically disjoint—relevant for assessing generalization under label scarcity.",
+                  "evidence": [
+                    {
+                      "sentence_id": "project:101210701:objective:sentence:3",
+                      "passage_id": "project:101210701:objective",
+                      "quote": "In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time.",
+                      "source_url": "https://cordis.europa.eu/project/id/101210701",
+                      "source_updated_at": "2025-03-11 13:28:27"
+                    },
+                    {
+                      "sentence_id": "project:101210701:objective:sentence:6",
+                      "passage_id": "project:101210701:objective",
+                      "quote": "Furthermore, given the high point density of PCs (often in billions), data annotation is limited.",
+                      "source_url": "https://cordis.europa.eu/project/id/101210701",
+                      "source_updated_at": "2025-03-11 13:28:27"
+                    },
+                    {
+                      "sentence_id": "project:101210701:objective:sentence:7",
+                      "passage_id": "project:101210701:objective",
+                      "quote": "To overcome this, we employ self-supervised learning and zero-shot learning techniques.",
+                      "source_url": "https://cordis.europa.eu/project/id/101210701",
+                      "source_updated_at": "2025-03-11 13:28:27"
+                    }
+                  ],
+                  "unknowns": [
+                    "Whether the project includes explicit ‘few-label’/few-shot training regimes vs. self-supervised and zero-shot only",
+                    "Which datasets/benchmarks are used and whether they are publicly accessible",
+                    "The concrete validation metrics and protocols beyond cross-domain geographically disjoint areas (e.g., how label scarcity is simulated, if at all)"
+                  ],
+                  "academic_participants": [
+                    {
+                      "organisation_id": "999862227",
+                      "name": "UNIVERSITE DE BRETAGNE SUD",
+                      "country": "FR",
+                      "activity_type": "HES",
+                      "role": "coordinator",
+                      "ended": "false",
+                      "ror_id_candidate": "https://ror.org/04ed7fw48"
+                    }
+                  ],
+                  "verification_status": "Potential lead only; external access, partner-specific ownership and willingness are unverified.",
+                  "partner_contribution": "A European lab/project context for forest LiDAR point clouds using deep learning that explicitly addresses limited annotation via self-supervised and zero-shot learning, plus cross-domain evaluation (geographically disjoint train/test).",
+                  "proposed_joint_step": "Run a method-and-evaluation mapping exercise across (i) self-supervised learning and zero-shot learning approaches for unstructured LiDAR point clouds and (ii) the specific cross-domain validation protocol (train/test in geographically disjoint areas) to identify what could transfer directly to few-label learning for forest LiDAR point clouds.",
+                  "candidate_capability": {
+                    "status": "source_stated_plans",
+                    "statements": [
+                      "In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time.",
+                      "Furthermore, given the high point density of PCs (often in billions), data annotation is limited.",
+                      "To overcome this, we employ self-supervised learning and zero-shot learning techniques."
+                    ]
+                  },
+                  "user_contribution": {
+                    "stated_research": "few-label learning for forest LiDAR point clouds",
+                    "additional_resources": "Not established by this profile; confirm before proposing use."
+                  },
+                  "proposal_status": "Hypothesis for discussion; not a verified resource offer or commitment.",
+                  "source_interpretation": "Project objectives state plans; current activity and achieved outputs require checking."
+                }
+              ],
+              "clarification_questions": [],
+              "citation_check": "Evidence attached from original source text by Python. Rationale support requires review."
+            },
+            "trace": [
+              {
+                "action": "search_knowledge",
+                "query": "forest LiDAR few-shot weakly supervised semi-supervised point cloud learning university project",
+                "project_id": "",
+                "reason": "Find European research projects explicitly targeting few-label/few-shot or weak/semi-supervised learning for forest LiDAR point clouds.",
+                "result": {
+                  "entity_types": [
+                    "research_project",
+                    "higher_education_participant"
+                  ],
+                  "mode": "pilot_semantic",
+                  "coverage": "Curated semantic pilot: 250 projects, 477 passages; not the full catalogue.",
+                  "as_of": "2026-11-16",
+                  "results": [
+                    {
+                      "project_id": "101210701",
+                      "title": "Deep learning for Forest Mapping using Point clouds",
+                      "excerpt": "Over the last decade, the Earth has witnessed significant climate change and global warming, largely as consequences of rapid industrial development. To combat this, the management and preservation of forests have become increasingly essential, given their homeostatic role in regulating the global climate. Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping. In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time. One of the primary challenges in processing PC data arises from its unstructured nature. To address this, we employ recent feature extractors such as Mamba and Kolmogorov Arnold Networks (KANs) to process the data, extracting meaningful and discriminative representations that result in more accurate classification and detection. Furthermore, given the high point density of PCs (often in billions), data annotation is limited. To overcome this, we employ self-supervised learning and zero-shot learning techniques. The former capitalises on the inherent structure of PCs to design specific tasks that train feature extractors, while the latter leverages semantic information from the corresponding PC descriptions to manage data scarcity. Our trained models are applied to classification and change detection tasks, and we also evaluate their performance in cross-domain settings, where training and testing occur in geographically disjointed areas. This",
+                      "source_url": "https://cordis.europa.eu/project/id/101210701"
+                    },
+                    {
+                      "project_id": "101120732",
+                      "title": "Autonomous aerial inspection of GNSS-denied and confined critical infrastructures",
+                      "excerpt": "The >50k large vessels across the world must be regularly monitored for corrosion and defects by human surveyors, including dangerous and dirty confined GNSS-denied areas such as ballast water tanks and cargo holds. One person is killed every week from accidents in these enclosed spaces, which despite having large surface areas, consist of many smaller, confined compartments with narrow passages (40cmx60cm). However, a radical new approach is possible using unmanned aerial systems (UAS or drones), by combining the latest developments in (1) collision-tolerant UAS, (2) multi-modal SLAM, (3) path planning, (4) autonomous drone racing, (5) aerial manipulation, (6) miniaturized NDT sensors, and (7) ML-based defect identification. Only through a complete integration of these technologies is it possible to address the challenges of deploying aerial robots in these challenging conditions. Equipped with automated AI-based scanning, mapping, navigation and contact-based NDT, this has the potential to completely remove the need for human inspection. Using a digital twin approach brings “superhuman” results: comprehensive semantic-aware detailed 3D mapping (1 cm resolution) of large structures (>300 m), high resolution visual and NDT analysis (100um) and improved traceability with automatically generated trend analysis. The ML for system mapping and NDT is trained with sociotechnical inputs from experienced human inspectors.Currently, a typical inspection costs >1M€ and requires 15 days (8 days inspection and 7 days travel to",
+                      "source_url": "https://cordis.europa.eu/project/id/101120732"
+                    },
+                    {
+                      "project_id": "101165317",
+                      "title": "SpatioTemporal Reconstruction of Interacting People for pErceiving Systems",
+                      "excerpt": "strong generative 3D shape models for objects and humans for a novel HOI representation; (2) developing methods that estimate 3D HOI from a color image with rich contact and proximal awareness; (3) instilling spatiotemporal reasoning into the heart of these for estimating 4D HOI from color video; and (4) extending these methods to also infer their own confidence that will be correlated with the reconstruction quality. The outcome will be novel and robust methods for HOI reconstruction from natural images/videos. This will fill an important gap, enabling future intelligent systems to amplify people’s skills and help them accomplish tasks, e.g. for assistive robots or virtual 3D assistants or trainers.",
+                      "source_url": "https://cordis.europa.eu/project/id/101165317"
+                    },
+                    {
+                      "project_id": "101182585",
+                      "title": "MUlti-Sensor Inferred Trajectories",
+                      "excerpt": "The abundance of tracking sensors in recent years has led to the generation of high-frequency and high-volume streams of data, including vessels, vehicles' tracking data, smartwatches, cameras, and earth observation sensors. However, there are cases where the trajectory of a moving object has gaps, errors, or is unavailable. However, a vast pool of tracking data is available but remains unexplored or underutilized and has the potential to reveal important information. The MUlti-Sensor Inferred Trajectories (MUSIT) project aims at exploring and fusing data from all heterogeneous sources to provide detailed information about a moving object’s whereabouts and behavior, reduce gaps, and produce a refined and inferred trajectory with minimal errors. The fusion of multi-sensor data is required to fill in the trajectory gaps of moving objects and attach useful semantics to the trajectory and its components. AI algorithms and spatio-temporal methodologies that can fuse information and infer the “missing knowledge” are crucial to the implementation of MUSIT. Furthermore, different representation models from multiple domains within the ICT sector will also be explored. Datasets will be made available in cases where it was previously thought impossible, and infer knowledge thus improving the overall surveillance. Therefore, the MUSIT project will tackle the aforementioned issues in a process that can be categorized into three parts: i) data collection and creation, ii) exploitation and utilization",
+                      "source_url": "https://cordis.europa.eu/project/id/101182585"
+                    },
+                    {
+                      "project_id": "101221186",
+                      "title": "Low latency Edge AI for Physics searches at 40 MHz",
+                      "excerpt": "pioneered by the project's PI, this real-time system will capture and analyse events that are currently missed by the existing trigger system. This novel approach will enable CMS to explore the full landscape of collision data with unprecedented sensitivity. If successful, it could revolutionise how we search for New Physics and lead to novel discoveries that reshape our understanding of fundamental forces. This high-risk, high-reward project is a bold LEAP forward in the hunt for New Physics at the LHC, fully exploiting the capabilities of CMS and unlocking its full potential for discovery. This project’s technological innovations on real time Machine Learning inference, have the potential to impact fields such as satellite communications and large telescope arrays, broadening the scope of its significance.",
+                      "source_url": "https://cordis.europa.eu/project/id/101221186"
+                    }
+                  ],
+                  "embedding_usage": {
+                    "prompt_tokens": 17,
+                    "total_tokens": 17
+                  }
+                }
+              },
+              {
+                "action": "read_source",
+                "query": "DeepForMaP 101210701 few-label weakly supervised forest LiDAR point clouds self-supervised zero-shot datasets evaluation validation",
+                "project_id": "101210701",
+                "reason": "Read original project objectives and details for this strong candidate explicitly mentioning limited annotation, self-supervised/zero-shot for LiDAR point clouds in forest mapping.",
+                "source_id": "project:101210701:objective"
+              },
+              {
+                "action": "search_knowledge",
+                "query": "CORDIS forest LiDAR few-shot weakly supervised semi-supervised point cloud learning",
+                "project_id": "",
+                "reason": "Find additional European projects specifically addressing few-label/weak supervision/semi-supervised learning for forest LiDAR point clouds (methods + datasets/benchmarks + validation).",
+                "result": {
+                  "entity_types": [
+                    "research_project",
+                    "higher_education_participant"
+                  ],
+                  "mode": "pilot_semantic",
+                  "coverage": "Curated semantic pilot: 250 projects, 477 passages; not the full catalogue.",
+                  "as_of": "2026-11-16",
+                  "results": [
+                    {
+                      "project_id": "101210701",
+                      "title": "Deep learning for Forest Mapping using Point clouds",
+                      "excerpt": "Over the last decade, the Earth has witnessed significant climate change and global warming, largely as consequences of rapid industrial development. To combat this, the management and preservation of forests have become increasingly essential, given their homeostatic role in regulating the global climate. Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping. In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time. One of the primary challenges in processing PC data arises from its unstructured nature. To address this, we employ recent feature extractors such as Mamba and Kolmogorov Arnold Networks (KANs) to process the data, extracting meaningful and discriminative representations that result in more accurate classification and detection. Furthermore, given the high point density of PCs (often in billions), data annotation is limited. To overcome this, we employ self-supervised learning and zero-shot learning techniques. The former capitalises on the inherent structure of PCs to design specific tasks that train feature extractors, while the latter leverages semantic information from the corresponding PC descriptions to manage data scarcity. Our trained models are applied to classification and change detection tasks, and we also evaluate their performance in cross-domain settings, where training and testing occur in geographically disjointed areas. This",
+                      "source_url": "https://cordis.europa.eu/project/id/101210701"
+                    },
+                    {
+                      "project_id": "101165317",
+                      "title": "SpatioTemporal Reconstruction of Interacting People for pErceiving Systems",
+                      "excerpt": "strong generative 3D shape models for objects and humans for a novel HOI representation; (2) developing methods that estimate 3D HOI from a color image with rich contact and proximal awareness; (3) instilling spatiotemporal reasoning into the heart of these for estimating 4D HOI from color video; and (4) extending these methods to also infer their own confidence that will be correlated with the reconstruction quality. The outcome will be novel and robust methods for HOI reconstruction from natural images/videos. This will fill an important gap, enabling future intelligent systems to amplify people’s skills and help them accomplish tasks, e.g. for assistive robots or virtual 3D assistants or trainers.",
+                      "source_url": "https://cordis.europa.eu/project/id/101165317"
+                    },
+                    {
+                      "project_id": "101120732",
+                      "title": "Autonomous aerial inspection of GNSS-denied and confined critical infrastructures",
+                      "excerpt": "The >50k large vessels across the world must be regularly monitored for corrosion and defects by human surveyors, including dangerous and dirty confined GNSS-denied areas such as ballast water tanks and cargo holds. One person is killed every week from accidents in these enclosed spaces, which despite having large surface areas, consist of many smaller, confined compartments with narrow passages (40cmx60cm). However, a radical new approach is possible using unmanned aerial systems (UAS or drones), by combining the latest developments in (1) collision-tolerant UAS, (2) multi-modal SLAM, (3) path planning, (4) autonomous drone racing, (5) aerial manipulation, (6) miniaturized NDT sensors, and (7) ML-based defect identification. Only through a complete integration of these technologies is it possible to address the challenges of deploying aerial robots in these challenging conditions. Equipped with automated AI-based scanning, mapping, navigation and contact-based NDT, this has the potential to completely remove the need for human inspection. Using a digital twin approach brings “superhuman” results: comprehensive semantic-aware detailed 3D mapping (1 cm resolution) of large structures (>300 m), high resolution visual and NDT analysis (100um) and improved traceability with automatically generated trend analysis. The ML for system mapping and NDT is trained with sociotechnical inputs from experienced human inspectors.Currently, a typical inspection costs >1M€ and requires 15 days (8 days inspection and 7 days travel to",
+                      "source_url": "https://cordis.europa.eu/project/id/101120732"
+                    },
+                    {
+                      "project_id": "101182585",
+                      "title": "MUlti-Sensor Inferred Trajectories",
+                      "excerpt": "The abundance of tracking sensors in recent years has led to the generation of high-frequency and high-volume streams of data, including vessels, vehicles' tracking data, smartwatches, cameras, and earth observation sensors. However, there are cases where the trajectory of a moving object has gaps, errors, or is unavailable. However, a vast pool of tracking data is available but remains unexplored or underutilized and has the potential to reveal important information. The MUlti-Sensor Inferred Trajectories (MUSIT) project aims at exploring and fusing data from all heterogeneous sources to provide detailed information about a moving object’s whereabouts and behavior, reduce gaps, and produce a refined and inferred trajectory with minimal errors. The fusion of multi-sensor data is required to fill in the trajectory gaps of moving objects and attach useful semantics to the trajectory and its components. AI algorithms and spatio-temporal methodologies that can fuse information and infer the “missing knowledge” are crucial to the implementation of MUSIT. Furthermore, different representation models from multiple domains within the ICT sector will also be explored. Datasets will be made available in cases where it was previously thought impossible, and infer knowledge thus improving the overall surveillance. Therefore, the MUSIT project will tackle the aforementioned issues in a process that can be categorized into three parts: i) data collection and creation, ii) exploitation and utilization",
+                      "source_url": "https://cordis.europa.eu/project/id/101182585"
+                    },
+                    {
+                      "project_id": "101152004",
+                      "title": "Deep Learning Based Interpretable Pediatric Brain Tumors Segmentation and Classification",
+                      "excerpt": "real-world clinical validation of the model's efficacy. The project findings will be shared in conferences or journals targeting both neuroscience and informatics. DL-I-PBraTSC can help healthcare providers make more informed decisions about diagnosis and treatment planning of PBTs and contribute to early detection and intervention. These can lead to better patient outcomes, improved overall healthcare delivery and public health outcomes, and reduced healthcare costs, aligning with the EU's objectives of providing ensuring the safety and well-being of its citizens and one of the Irish national research priorities areas, Health and Wellbeing.",
+                      "source_url": "https://cordis.europa.eu/project/id/101152004"
+                    }
+                  ],
+                  "embedding_usage": {
+                    "prompt_tokens": 17,
+                    "total_tokens": 17
+                  }
+                }
+              },
+              {
+                "action": "finish",
+                "query": "Few-label/weakly supervised/semi-supervised learning for forest LiDAR point clouds (European projects)",
+                "project_id": "101210701",
+                "reason": "Provisional strong lead: CORDIS project 101210701 (DeepForMaP / “Deep learning for Forest Mapping using Point clouds”) explicitly targets limited annotation for high-density LiDAR point clouds and uses self-supervised learning plus zero-shot learning; hosted at IRISA (Université Bretagne Sud Vannes)"
+              }
+            ],
+            "model_attempts": [
+              {
+                "model": "gpt-5.4-nano-2026-03-17",
+                "usage": {
+                  "input_tokens": 344,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 71,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 415
+                },
+                "status": "completed"
+              },
+              {
+                "model": "gpt-5.4-nano-2026-03-17",
+                "usage": {
+                  "input_tokens": 1829,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 83,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 1912
+                },
+                "status": "completed"
+              },
+              {
+                "model": "gpt-5.4-nano-2026-03-17",
+                "usage": {
+                  "input_tokens": 2245,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 72,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 2317
+                },
+                "status": "completed"
+              },
+              {
+                "model": "gpt-5.4-nano-2026-03-17",
+                "usage": {
+                  "input_tokens": 3701,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 152,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 3853
+                },
+                "status": "completed"
+              },
+              {
+                "model": "gpt-5.4-nano-2026-03-17",
+                "usage": {
+                  "input_tokens": 1407,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 314,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 1721
+                },
+                "status": "completed"
+              }
+            ],
+            "limits": {
+              "model_calls": 8,
+              "tool_calls": 4,
+              "seconds": 90
+            },
+            "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+            "retrieval_mode": "pilot_semantic",
+            "as_of": "2026-11-16",
+            "read_sources": [
+              {
+                "id": "project:101210701:objective",
+                "project_id": "101210701",
+                "title": "Deep learning for Forest Mapping using Point clouds",
+                "text": "Over the last decade, the Earth has witnessed significant climate change and global warming, largely as consequences of rapid industrial development. To combat this, the management and preservation of forests have become increasingly essential, given their homeostatic role in regulating the global climate. Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping. In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time. One of the primary challenges in processing PC data arises from its unstructured nature. To address this, we employ recent feature extractors such as Mamba and Kolmogorov Arnold Networks (KANs) to process the data, extracting meaningful and discriminative representations that result in more accurate classification and detection. Furthermore, given the high point density of PCs (often in billions), data annotation is limited. To overcome this, we employ self-supervised learning and zero-shot learning techniques. The former capitalises on the inherent structure of PCs to design specific tasks that train feature extractors, while the latter leverages semantic information from the corresponding PC descriptions to manage data scarcity. Our trained models are applied to classification and change detection tasks, and we also evaluate their performance in cross-domain settings, where training and testing occur in geographically disjointed areas. This project is expected to result in efficient deep learning models, deployable in practical forest mapping scenarios. DeepForMaP will be hosted at IRISA laboratory at Université Bretagne Sud Vannes under the esteemed supervision of Prof. Sébastien Lefèvre and Dr. Minh-Tan Pham. This will offer the candidate invaluable exposure to cutting edge scientific development in earth observation and and equip him to become an independent researcher in the future.",
+                "source_url": "https://cordis.europa.eu/project/id/101210701",
+                "source_updated_at": "2025-03-11 13:28:27",
+                "participants": [
+                  {
+                    "organisation_id": "999862227",
+                    "name": "UNIVERSITE DE BRETAGNE SUD",
+                    "country": "FR",
+                    "activity_type": "HES",
+                    "role": "coordinator",
+                    "ended": "false",
+                    "ror_id_candidate": "https://ror.org/04ed7fw48"
+                  }
+                ],
+                "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+              }
+            ],
+            "explicit_relationship_constraint": "similarity",
+            "counts": {
+              "model_calls": 5,
+              "tool_calls": 3
+            },
+            "response_replay_processing_seconds": 0.419,
+            "live_end_to_end_seconds": null
+          },
+          "industry": {
+            "agent": "industry_investigation",
+            "status": "hypotheses",
+            "findings": {
+              "opportunities": [
+                {
+                  "application_hypothesis": "Support forest-inventory service providers in improving/quantifying reliability of LiDAR-based estimates for small seedling stands and uneven/multilayer compartments by training a few-label model that reduces reliance on extensive field-reference sampling. This would be positioned as an incremental improvement over existing LiDAR + imagery + field calibration workflows (i.e., not replacing inventory, but reducing field effort where labels are scarce).",
+                  "next_validation_step": "Confirm the baseline workflow and required inputs by asking the service provider: (1) what field reference measurements they currently collect for small/complex stands, (2) how LiDAR density and QC/processing steps constrain data readiness, (3) what data/interface formats they can provide (raw/processed point clouds, segmentation labels if any, metadata), and (4) who decides on method changes and what acceptance criteria they use. Establish whether they can run a pilot using their existing processing pipeline and what label-scarcity setting would be realistic.",
+                  "potential_buyer_hypothesis": "A LiDAR forest-inventory service vendor in Europe could be interested in reducing field-reference sampling costs and improving reliability metrics specifically for stands where current remote-sensing information is less reliable (small seedling stands; uneven/multilayer compartments).",
+                  "potential_user_hypothesis": "A service team that delivers forest inventory outputs (area-level estimates to tree/crown-level information) would use the model as part of their calibration/validation or estimation pipeline to handle cases with limited field labels while maintaining agreed accuracy targets.",
+                  "unknowns": [
+                    "Whether few-label learning (few-shot) is needed versus the provider’s current practices (e.g., they may already rely on calibration/validation rather than scarce labeling regimes).",
+                    "How the provider’s current LiDAR processing/QC and operational trade-offs affect feasibility of inserting a new few-label model into the pipeline.",
+                    "What “labels” are available internally (field plots, reference measurements, any derived point labels/segmentations) and whether they can simulate a realistic few-label scenario without breaking the scientific/operational assumptions.",
+                    "Integration needs: whether the provider can provide raw point clouds vs. only derived features/outputs; what schema/framework they use for ingestion and model inference.",
+                    "Decision and purchase path: whether method changes are evaluated internally, by project-by-project pilots, or via contracted research collaborations; willingness to pay remains unknown."
+                  ],
+                  "validation_questions": [
+                    "Current workflow: In which steps do you use field reference measurements for calibration/validation, and at what granularity (area vs. stand vs. tree/crown)?",
+                    "Label scarcity: Where do labels become “scarce” in your projects (which stand types), and what is the typical amount of reference data you can realistically obtain?",
+                    "Incremental benefit: What reliability/accuracy metric is most important to you for small seedling stands and uneven/multilayer compartments, and would “better reliability with fewer labels” be meaningful in that metric?",
+                    "Data readiness & interfaces: Can you share representative data (raw/processed point clouds, imagery, metadata) and any existing model inputs/feature representations you already compute? What file formats or APIs/frameworks are feasible for integration?",
+                    "Baseline: What is your current baseline performance/uncertainty behavior for the problematic stand types, and how do you quantify it operationally?",
+                    "Decision maker: Who would evaluate and approve a pilot method change (technical lead, operations, client-facing team), and what acceptance criteria must be met?"
+                  ],
+                  "evidence": {
+                    "problem": [
+                      {
+                        "id": "forest_centre_industry_problem_1",
+                        "source_id": "forest_centre",
+                        "entity_type": "industry_problem",
+                        "sector": "forest_inventory",
+                        "european_scope": "FI",
+                        "title": "Quality of forest resource information",
+                        "publisher": "Finnish Forest Centre",
+                        "source_kind": "public_body",
+                        "source_url": "https://www.metsakeskus.fi/en/open-forest-and-nature-information/quality-of-forest-resource-information",
+                        "published_at": null,
+                        "retrieved_at": "2026-11-17",
+                        "representation": "reviewed_paraphrase",
+                        "text": "The Finnish Forest Centre describes reduced reliability of remote-sensing forest information for small seedling stands and uneven or multilayer forest compartments. Its account identifies a data-quality problem for forest-resource assessments; it is not a purchasing commitment or a guarantee that machine learning will solve the problem.",
+                        "content_sha256": "e3e6b375558149a865c8ed86c7200fbd4dec1ec09a158cbf25769c40842aedb3"
+                      }
+                    ],
+                    "solution": [
+                      {
+                        "id": "arbonaut_inventory_existing_solution_1",
+                        "source_id": "arbonaut_inventory",
+                        "entity_type": "existing_solution",
+                        "sector": "forest_inventory",
+                        "european_scope": "FI",
+                        "title": "Forest inventory services",
+                        "publisher": "Arbonaut",
+                        "source_kind": "vendor_self_report",
+                        "source_url": "https://arbonaut.com/products/forest-ecosystems/forest-inventories",
+                        "published_at": null,
+                        "retrieved_at": "2026-11-17",
+                        "representation": "reviewed_paraphrase",
+                        "text": "Arbonaut offers a forest-inventory service ranging from area-level estimates to tree and crown-level information. Its stated inputs include LiDAR, imagery and field reference measurements. Field observations typically support calibration and validation. This is a vendor description of an existing solution, not independent verification of performance or willingness to adopt external research.",
+                        "content_sha256": "0c414b4e8259126ae3bd7ffd8106a7088df273d170bb96ef99494b3a06ca7f4b"
+                      }
+                    ],
+                    "constraint": [
+                      {
+                        "id": "arbonaut_methods_adoption_constraint_1",
+                        "source_id": "arbonaut_methods",
+                        "entity_type": "adoption_constraint",
+                        "sector": "forest_inventory",
+                        "european_scope": "FI",
+                        "title": "LiDAR-based forest inventory methods",
+                        "publisher": "Arbonaut",
+                        "source_kind": "vendor_self_report",
+                        "source_url": "https://arbonaut.com/blog/lidar-based-forest-inventory-methods",
+                        "published_at": "2026-09-16",
+                        "retrieved_at": "2026-11-17",
+                        "representation": "reviewed_paraphrase",
+                        "text": "Arbonaut explains that higher-density LiDAR may provide finer structural detail while increasing data volume, processing, acquisition-planning and quality-control requirements. Inventory resolution therefore involves operational and budget trade-offs. This is vendor-described engineering context, not a measured business case for a new model.",
+                        "content_sha256": "3a9c248afad71816ad26c5edeccbf0ac4d0a05c8dcf2f7ba68b1518ee9b1fe50"
+                      }
+                    ],
+                    "organisation": [
+                      {
+                        "id": "arbonaut_contact_organisation_1",
+                        "source_id": "arbonaut_contact",
+                        "entity_type": "organisation",
+                        "sector": "forest_inventory",
+                        "european_scope": "FI",
+                        "title": "European company location",
+                        "publisher": "Arbonaut",
+                        "source_kind": "vendor_self_report",
+                        "source_url": "https://arbonaut.com/contact",
+                        "published_at": null,
+                        "retrieved_at": "2026-11-17",
+                        "representation": "reviewed_paraphrase",
+                        "text": "Arbonaut lists a headquarters in Joensuu and an office in Helsinki, Finland, and offers a route to discuss forest, data and operational challenges. This establishes a European company contact lead. It does not show that the firm wants to buy the proposed model or collaborate with a particular researcher.",
+                        "content_sha256": "eb7be6c400782e32360c86063d00903a3d25795ee8ca9c00d4d076ccb7a7f7da"
+                      }
+                    ]
+                  },
+                  "sector": "forest_inventory",
+                  "status": "market_potential_hypothesis",
+                  "demand_validated": false,
+                  "commercial_validation_question": "What measured incremental improvement would you pay for, who owns the budget, and what approval is required for a pilot?",
+                  "representation": "Evidence text is an attributed curated paraphrase; it is not a direct publisher quotation."
+                }
+              ],
+              "status": "hypotheses",
+              "notice": "External stakeholder evidence is required for market validation. No outreach or messages have been sent."
+            },
+            "profile": {
+              "scientific_task": "few-label learning for forest LiDAR point clouds",
+              "industry_goal": "Investigate commercial applications for forest inventory that could use few-label learning on forest LiDAR point clouds, including typical users (forestry services, forest-tech vendors, surveying/remote-sensing providers) and the current pain points/solutions landscape.",
+              "scientific_context": {
+                "scientific_status": "recommendations",
+                "academic_leads": [
+                  {
+                    "project_id": "101210701",
+                    "relationship": "similarity",
+                    "source_ids": [
+                      "project:101210701:objective"
+                    ],
+                    "unknowns": [
+                      "Whether the project includes explicit ‘few-label’/few-shot training regimes vs. self-supervised and zero-shot only",
+                      "Which datasets/benchmarks are used and whether they are publicly accessible",
+                      "The concrete validation metrics and protocols beyond cross-domain geographically disjoint areas (e.g., how label scarcity is simulated, if at all)"
+                    ]
+                  }
+                ],
+                "notice": "Provisional academic leads and limitations only. Membership does not establish capability ownership, access, willingness or industry demand. Use industry evidence for market hypotheses."
+              }
+            },
+            "trace": [
+              {
+                "action": "search_knowledge",
+                "query": "European commercial forest inventory LiDAR point cloud few labels semi-supervised active learning vendor use case pain points classification segmentation stem detection adoption constraint",
+                "reason": "Find industry-aligned European examples where LiDAR-based forest inventory relies on expensive/limited labels and could plausibly use few-shot/semi-supervised learning; prioritize adoption constraints and current solutions landscape.",
+                "sector": "forest_inventory",
+                "source_ids": [],
+                "result": {
+                  "sector": "forest_inventory",
+                  "method": "semantic",
+                  "results": [
+                    {
+                      "id": "arbonaut_methods_adoption_constraint_1",
+                      "source_id": "arbonaut_methods",
+                      "entity_type": "adoption_constraint",
+                      "sector": "forest_inventory",
+                      "european_scope": "FI",
+                      "title": "LiDAR-based forest inventory methods",
+                      "publisher": "Arbonaut",
+                      "source_kind": "vendor_self_report",
+                      "source_url": "https://arbonaut.com/blog/lidar-based-forest-inventory-methods",
+                      "published_at": "2026-09-16",
+                      "retrieved_at": "2026-11-17",
+                      "representation": "reviewed_paraphrase",
+                      "text": "Arbonaut explains that higher-density LiDAR may provide finer structural detail while increasing data volume, processing, acquisition-planning and quality-control requirements. Inventory resolution therefore involves operational and budget trade-offs. This is vendor-described engineering context, not a measured business case for a new model.",
+                      "content_sha256": "3a9c248afad71816ad26c5edeccbf0ac4d0a05c8dcf2f7ba68b1518ee9b1fe50",
+                      "score": 0.6094664972113364
+                    },
+                    {
+                      "id": "arbonaut_inventory_existing_solution_1",
+                      "source_id": "arbonaut_inventory",
+                      "entity_type": "existing_solution",
+                      "sector": "forest_inventory",
+                      "european_scope": "FI",
+                      "title": "Forest inventory services",
+                      "publisher": "Arbonaut",
+                      "source_kind": "vendor_self_report",
+                      "source_url": "https://arbonaut.com/products/forest-ecosystems/forest-inventories",
+                      "published_at": null,
+                      "retrieved_at": "2026-11-17",
+                      "representation": "reviewed_paraphrase",
+                      "text": "Arbonaut offers a forest-inventory service ranging from area-level estimates to tree and crown-level information. Its stated inputs include LiDAR, imagery and field reference measurements. Field observations typically support calibration and validation. This is a vendor description of an existing solution, not independent verification of performance or willingness to adopt external research.",
+                      "content_sha256": "0c414b4e8259126ae3bd7ffd8106a7088df273d170bb96ef99494b3a06ca7f4b",
+                      "score": 0.5359191737067722
+                    },
+                    {
+                      "id": "forest_centre_industry_problem_1",
+                      "source_id": "forest_centre",
+                      "entity_type": "industry_problem",
+                      "sector": "forest_inventory",
+                      "european_scope": "FI",
+                      "title": "Quality of forest resource information",
+                      "publisher": "Finnish Forest Centre",
+                      "source_kind": "public_body",
+                      "source_url": "https://www.metsakeskus.fi/en/open-forest-and-nature-information/quality-of-forest-resource-information",
+                      "published_at": null,
+                      "retrieved_at": "2026-11-17",
+                      "representation": "reviewed_paraphrase",
+                      "text": "The Finnish Forest Centre describes reduced reliability of remote-sensing forest information for small seedling stands and uneven or multilayer forest compartments. Its account identifies a data-quality problem for forest-resource assessments; it is not a purchasing commitment or a guarantee that machine learning will solve the problem.",
+                      "content_sha256": "e3e6b375558149a865c8ed86c7200fbd4dec1ec09a158cbf25769c40842aedb3",
+                      "score": 0.5338070666759535
+                    },
+                    {
+                      "id": "arbonaut_contact_organisation_1",
+                      "source_id": "arbonaut_contact",
+                      "entity_type": "organisation",
+                      "sector": "forest_inventory",
+                      "european_scope": "FI",
+                      "title": "European company location",
+                      "publisher": "Arbonaut",
+                      "source_kind": "vendor_self_report",
+                      "source_url": "https://arbonaut.com/contact",
+                      "published_at": null,
+                      "retrieved_at": "2026-11-17",
+                      "representation": "reviewed_paraphrase",
+                      "text": "Arbonaut lists a headquarters in Joensuu and an office in Helsinki, Finland, and offers a route to discuss forest, data and operational challenges. This establishes a European company contact lead. It does not show that the firm wants to buy the proposed model or collaborate with a particular researcher.",
+                      "content_sha256": "eb7be6c400782e32360c86063d00903a3d25795ee8ca9c00d4d076ccb7a7f7da",
+                      "score": 0.41077390077992215
+                    }
+                  ],
+                  "coverage": "Curated two-domain European industry-evidence pilot, not broad market coverage.",
+                  "embedding_usage": {
+                    "prompt_tokens": 27,
+                    "total_tokens": 27
+                  },
+                  "notice": "Curated paraphrases, not verbatim web pages. Vendor descriptions and company identity do not establish demand."
+                }
+              },
+              {
+                "action": "read_source",
+                "query": "Read the relevant industry-evidence sources together to extract forest-inventory pain points/constraints and the existing solution landscape relevant to few-label/label-scarce learning on forest LiDAR in Europe.",
+                "reason": "The search already surfaced (1) a vendor description of LiDAR-based inventory method trade-offs, (2) a vendor description of an end-to-end forest inventory service, (3) a public-body statement of remote-sensing information quality problems in small/uneven stands, and (4) a company location/contact l",
+                "sector": "forest_inventory",
+                "source_ids": [
+                  "arbonaut_methods_adoption_constraint_1",
+                  "arbonaut_inventory_existing_solution_1",
+                  "forest_centre_industry_problem_1",
+                  "arbonaut_contact_organisation_1"
+                ],
+                "result": [
+                  {
+                    "id": "arbonaut_methods_adoption_constraint_1",
+                    "source_id": "arbonaut_methods",
+                    "entity_type": "adoption_constraint",
+                    "sector": "forest_inventory",
+                    "european_scope": "FI",
+                    "title": "LiDAR-based forest inventory methods",
+                    "publisher": "Arbonaut",
+                    "source_kind": "vendor_self_report",
+                    "source_url": "https://arbonaut.com/blog/lidar-based-forest-inventory-methods",
+                    "published_at": "2026-09-16",
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "Arbonaut explains that higher-density LiDAR may provide finer structural detail while increasing data volume, processing, acquisition-planning and quality-control requirements. Inventory resolution therefore involves operational and budget trade-offs. This is vendor-described engineering context, not a measured business case for a new model.",
+                    "content_sha256": "3a9c248afad71816ad26c5edeccbf0ac4d0a05c8dcf2f7ba68b1518ee9b1fe50"
+                  },
+                  {
+                    "id": "arbonaut_inventory_existing_solution_1",
+                    "source_id": "arbonaut_inventory",
+                    "entity_type": "existing_solution",
+                    "sector": "forest_inventory",
+                    "european_scope": "FI",
+                    "title": "Forest inventory services",
+                    "publisher": "Arbonaut",
+                    "source_kind": "vendor_self_report",
+                    "source_url": "https://arbonaut.com/products/forest-ecosystems/forest-inventories",
+                    "published_at": null,
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "Arbonaut offers a forest-inventory service ranging from area-level estimates to tree and crown-level information. Its stated inputs include LiDAR, imagery and field reference measurements. Field observations typically support calibration and validation. This is a vendor description of an existing solution, not independent verification of performance or willingness to adopt external research.",
+                    "content_sha256": "0c414b4e8259126ae3bd7ffd8106a7088df273d170bb96ef99494b3a06ca7f4b"
+                  },
+                  {
+                    "id": "forest_centre_industry_problem_1",
+                    "source_id": "forest_centre",
+                    "entity_type": "industry_problem",
+                    "sector": "forest_inventory",
+                    "european_scope": "FI",
+                    "title": "Quality of forest resource information",
+                    "publisher": "Finnish Forest Centre",
+                    "source_kind": "public_body",
+                    "source_url": "https://www.metsakeskus.fi/en/open-forest-and-nature-information/quality-of-forest-resource-information",
+                    "published_at": null,
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "The Finnish Forest Centre describes reduced reliability of remote-sensing forest information for small seedling stands and uneven or multilayer forest compartments. Its account identifies a data-quality problem for forest-resource assessments; it is not a purchasing commitment or a guarantee that machine learning will solve the problem.",
+                    "content_sha256": "e3e6b375558149a865c8ed86c7200fbd4dec1ec09a158cbf25769c40842aedb3"
+                  },
+                  {
+                    "id": "arbonaut_contact_organisation_1",
+                    "source_id": "arbonaut_contact",
+                    "entity_type": "organisation",
+                    "sector": "forest_inventory",
+                    "european_scope": "FI",
+                    "title": "European company location",
+                    "publisher": "Arbonaut",
+                    "source_kind": "vendor_self_report",
+                    "source_url": "https://arbonaut.com/contact",
+                    "published_at": null,
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "Arbonaut lists a headquarters in Joensuu and an office in Helsinki, Finland, and offers a route to discuss forest, data and operational challenges. This establishes a European company contact lead. It does not show that the firm wants to buy the proposed model or collaborate with a particular researcher.",
+                    "content_sha256": "eb7be6c400782e32360c86063d00903a3d25795ee8ca9c00d4d076ccb7a7f7da"
+                  }
+                ]
+              },
+              {
+                "action": "finish",
+                "query": "European industry applications for few-label learning on forest LiDAR point clouds; identify typical users and pain points/solutions landscape.",
+                "reason": "Read the only discovered European forest-inventory industry evidence. The sources cover (1) vendor LiDAR inventory engineering trade-offs (adoption constraints), (2) an existing forest-inventory service offering LiDAR + field references for calibration/validation, and (3) a public body’s stated remo",
+                "sector": "forest_inventory",
+                "source_ids": [
+                  "arbonaut_methods_adoption_constraint_1",
+                  "arbonaut_inventory_existing_solution_1",
+                  "forest_centre_industry_problem_1",
+                  "arbonaut_contact_organisation_1"
+                ]
+              }
+            ],
+            "model_attempts": [
+              {
+                "status": "completed",
+                "usage": {
+                  "input_tokens": 527,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 94,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 621
+                },
+                "model": "gpt-5.4-nano-2026-03-17"
+              },
+              {
+                "status": "completed",
+                "usage": {
+                  "input_tokens": 1600,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 201,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 1801
+                },
+                "model": "gpt-5.4-nano-2026-03-17"
+              },
+              {
+                "status": "completed",
+                "usage": {
+                  "input_tokens": 2583,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 209,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 2792
+                },
+                "model": "gpt-5.4-nano-2026-03-17"
+              },
+              {
+                "status": "completed",
+                "usage": {
+                  "input_tokens": 1590,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 760,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 2350
+                },
+                "model": "gpt-5.4-nano-2026-03-17"
+              }
+            ],
+            "read_evidence": [
+              {
+                "id": "arbonaut_methods_adoption_constraint_1",
+                "source_id": "arbonaut_methods",
+                "entity_type": "adoption_constraint",
+                "sector": "forest_inventory",
+                "european_scope": "FI",
+                "title": "LiDAR-based forest inventory methods",
+                "publisher": "Arbonaut",
+                "source_kind": "vendor_self_report",
+                "source_url": "https://arbonaut.com/blog/lidar-based-forest-inventory-methods",
+                "published_at": "2026-09-16",
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "Arbonaut explains that higher-density LiDAR may provide finer structural detail while increasing data volume, processing, acquisition-planning and quality-control requirements. Inventory resolution therefore involves operational and budget trade-offs. This is vendor-described engineering context, not a measured business case for a new model.",
+                "content_sha256": "3a9c248afad71816ad26c5edeccbf0ac4d0a05c8dcf2f7ba68b1518ee9b1fe50"
+              },
+              {
+                "id": "arbonaut_inventory_existing_solution_1",
+                "source_id": "arbonaut_inventory",
+                "entity_type": "existing_solution",
+                "sector": "forest_inventory",
+                "european_scope": "FI",
+                "title": "Forest inventory services",
+                "publisher": "Arbonaut",
+                "source_kind": "vendor_self_report",
+                "source_url": "https://arbonaut.com/products/forest-ecosystems/forest-inventories",
+                "published_at": null,
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "Arbonaut offers a forest-inventory service ranging from area-level estimates to tree and crown-level information. Its stated inputs include LiDAR, imagery and field reference measurements. Field observations typically support calibration and validation. This is a vendor description of an existing solution, not independent verification of performance or willingness to adopt external research.",
+                "content_sha256": "0c414b4e8259126ae3bd7ffd8106a7088df273d170bb96ef99494b3a06ca7f4b"
+              },
+              {
+                "id": "forest_centre_industry_problem_1",
+                "source_id": "forest_centre",
+                "entity_type": "industry_problem",
+                "sector": "forest_inventory",
+                "european_scope": "FI",
+                "title": "Quality of forest resource information",
+                "publisher": "Finnish Forest Centre",
+                "source_kind": "public_body",
+                "source_url": "https://www.metsakeskus.fi/en/open-forest-and-nature-information/quality-of-forest-resource-information",
+                "published_at": null,
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "The Finnish Forest Centre describes reduced reliability of remote-sensing forest information for small seedling stands and uneven or multilayer forest compartments. Its account identifies a data-quality problem for forest-resource assessments; it is not a purchasing commitment or a guarantee that machine learning will solve the problem.",
+                "content_sha256": "e3e6b375558149a865c8ed86c7200fbd4dec1ec09a158cbf25769c40842aedb3"
+              },
+              {
+                "id": "arbonaut_contact_organisation_1",
+                "source_id": "arbonaut_contact",
+                "entity_type": "organisation",
+                "sector": "forest_inventory",
+                "european_scope": "FI",
+                "title": "European company location",
+                "publisher": "Arbonaut",
+                "source_kind": "vendor_self_report",
+                "source_url": "https://arbonaut.com/contact",
+                "published_at": null,
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "Arbonaut lists a headquarters in Joensuu and an office in Helsinki, Finland, and offers a route to discuss forest, data and operational challenges. This establishes a European company contact lead. It does not show that the firm wants to buy the proposed model or collaborate with a particular researcher.",
+                "content_sha256": "eb7be6c400782e32360c86063d00903a3d25795ee8ca9c00d4d076ccb7a7f7da"
+              }
+            ],
+            "counts": {
+              "model_calls": 4,
+              "tool_calls": 2
+            },
+            "response_replay_processing_seconds": 0.007,
+            "live_end_to_end_seconds": null
+          }
+        },
+        "handoffs": [
+          {
+            "from": "scientific",
+            "to": "industry",
+            "context": {
+              "scientific_status": "recommendations",
+              "academic_leads": [
+                {
+                  "project_id": "101210701",
+                  "relationship": "similarity",
+                  "source_ids": [
+                    "project:101210701:objective"
+                  ],
+                  "unknowns": [
+                    "Whether the project includes explicit ‘few-label’/few-shot training regimes vs. self-supervised and zero-shot only",
+                    "Which datasets/benchmarks are used and whether they are publicly accessible",
+                    "The concrete validation metrics and protocols beyond cross-domain geographically disjoint areas (e.g., how label scarcity is simulated, if at all)"
+                  ]
+                }
+              ],
+              "notice": "Provisional academic leads and limitations only. Membership does not establish capability ownership, access, willingness or industry demand. Use industry evidence for market hypotheses."
+            }
+          }
+        ],
+        "findings": {
+          "scientific": {
+            "status": "recommendations",
+            "recommendations": [
+              {
+                "project_id": "101210701",
+                "title": "Deep learning for Forest Mapping using Point clouds",
+                "relationship": "similarity",
+                "rationale": "The source directly targets LiDAR point clouds for forest mapping, highlights data-scarcity/limited annotation, and proposes self-supervised and zero-shot learning as mechanisms to mitigate it; it also specifies cross-domain evaluation where training and testing are geographically disjoint—relevant for assessing generalization under label scarcity.",
+                "evidence": [
+                  {
+                    "sentence_id": "project:101210701:objective:sentence:3",
+                    "passage_id": "project:101210701:objective",
+                    "quote": "In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time.",
+                    "source_url": "https://cordis.europa.eu/project/id/101210701",
+                    "source_updated_at": "2025-03-11 13:28:27"
+                  },
+                  {
+                    "sentence_id": "project:101210701:objective:sentence:6",
+                    "passage_id": "project:101210701:objective",
+                    "quote": "Furthermore, given the high point density of PCs (often in billions), data annotation is limited.",
+                    "source_url": "https://cordis.europa.eu/project/id/101210701",
+                    "source_updated_at": "2025-03-11 13:28:27"
+                  },
+                  {
+                    "sentence_id": "project:101210701:objective:sentence:7",
+                    "passage_id": "project:101210701:objective",
+                    "quote": "To overcome this, we employ self-supervised learning and zero-shot learning techniques.",
+                    "source_url": "https://cordis.europa.eu/project/id/101210701",
+                    "source_updated_at": "2025-03-11 13:28:27"
+                  }
+                ],
+                "unknowns": [
+                  "Whether the project includes explicit ‘few-label’/few-shot training regimes vs. self-supervised and zero-shot only",
+                  "Which datasets/benchmarks are used and whether they are publicly accessible",
+                  "The concrete validation metrics and protocols beyond cross-domain geographically disjoint areas (e.g., how label scarcity is simulated, if at all)"
+                ],
+                "academic_participants": [
+                  {
+                    "organisation_id": "999862227",
+                    "name": "UNIVERSITE DE BRETAGNE SUD",
+                    "country": "FR",
+                    "activity_type": "HES",
+                    "role": "coordinator",
+                    "ended": "false",
+                    "ror_id_candidate": "https://ror.org/04ed7fw48"
+                  }
+                ],
+                "verification_status": "Potential lead only; external access, partner-specific ownership and willingness are unverified.",
+                "partner_contribution": "A European lab/project context for forest LiDAR point clouds using deep learning that explicitly addresses limited annotation via self-supervised and zero-shot learning, plus cross-domain evaluation (geographically disjoint train/test).",
+                "proposed_joint_step": "Run a method-and-evaluation mapping exercise across (i) self-supervised learning and zero-shot learning approaches for unstructured LiDAR point clouds and (ii) the specific cross-domain validation protocol (train/test in geographically disjoint areas) to identify what could transfer directly to few-label learning for forest LiDAR point clouds.",
+                "candidate_capability": {
+                  "status": "source_stated_plans",
+                  "statements": [
+                    "In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time.",
+                    "Furthermore, given the high point density of PCs (often in billions), data annotation is limited.",
+                    "To overcome this, we employ self-supervised learning and zero-shot learning techniques."
+                  ]
+                },
+                "user_contribution": {
+                  "stated_research": "few-label learning for forest LiDAR point clouds",
+                  "additional_resources": "Not established by this profile; confirm before proposing use."
+                },
+                "proposal_status": "Hypothesis for discussion; not a verified resource offer or commitment.",
+                "source_interpretation": "Project objectives state plans; current activity and achieved outputs require checking."
+              }
+            ],
+            "clarification_questions": [],
+            "citation_check": "Evidence attached from original source text by Python. Rationale support requires review."
+          },
+          "industry": {
+            "opportunities": [
+              {
+                "application_hypothesis": "Support forest-inventory service providers in improving/quantifying reliability of LiDAR-based estimates for small seedling stands and uneven/multilayer compartments by training a few-label model that reduces reliance on extensive field-reference sampling. This would be positioned as an incremental improvement over existing LiDAR + imagery + field calibration workflows (i.e., not replacing inventory, but reducing field effort where labels are scarce).",
+                "next_validation_step": "Confirm the baseline workflow and required inputs by asking the service provider: (1) what field reference measurements they currently collect for small/complex stands, (2) how LiDAR density and QC/processing steps constrain data readiness, (3) what data/interface formats they can provide (raw/processed point clouds, segmentation labels if any, metadata), and (4) who decides on method changes and what acceptance criteria they use. Establish whether they can run a pilot using their existing processing pipeline and what label-scarcity setting would be realistic.",
+                "potential_buyer_hypothesis": "A LiDAR forest-inventory service vendor in Europe could be interested in reducing field-reference sampling costs and improving reliability metrics specifically for stands where current remote-sensing information is less reliable (small seedling stands; uneven/multilayer compartments).",
+                "potential_user_hypothesis": "A service team that delivers forest inventory outputs (area-level estimates to tree/crown-level information) would use the model as part of their calibration/validation or estimation pipeline to handle cases with limited field labels while maintaining agreed accuracy targets.",
+                "unknowns": [
+                  "Whether few-label learning (few-shot) is needed versus the provider’s current practices (e.g., they may already rely on calibration/validation rather than scarce labeling regimes).",
+                  "How the provider’s current LiDAR processing/QC and operational trade-offs affect feasibility of inserting a new few-label model into the pipeline.",
+                  "What “labels” are available internally (field plots, reference measurements, any derived point labels/segmentations) and whether they can simulate a realistic few-label scenario without breaking the scientific/operational assumptions.",
+                  "Integration needs: whether the provider can provide raw point clouds vs. only derived features/outputs; what schema/framework they use for ingestion and model inference.",
+                  "Decision and purchase path: whether method changes are evaluated internally, by project-by-project pilots, or via contracted research collaborations; willingness to pay remains unknown."
+                ],
+                "validation_questions": [
+                  "Current workflow: In which steps do you use field reference measurements for calibration/validation, and at what granularity (area vs. stand vs. tree/crown)?",
+                  "Label scarcity: Where do labels become “scarce” in your projects (which stand types), and what is the typical amount of reference data you can realistically obtain?",
+                  "Incremental benefit: What reliability/accuracy metric is most important to you for small seedling stands and uneven/multilayer compartments, and would “better reliability with fewer labels” be meaningful in that metric?",
+                  "Data readiness & interfaces: Can you share representative data (raw/processed point clouds, imagery, metadata) and any existing model inputs/feature representations you already compute? What file formats or APIs/frameworks are feasible for integration?",
+                  "Baseline: What is your current baseline performance/uncertainty behavior for the problematic stand types, and how do you quantify it operationally?",
+                  "Decision maker: Who would evaluate and approve a pilot method change (technical lead, operations, client-facing team), and what acceptance criteria must be met?"
+                ],
+                "evidence": {
+                  "problem": [
+                    {
+                      "id": "forest_centre_industry_problem_1",
+                      "source_id": "forest_centre",
+                      "entity_type": "industry_problem",
+                      "sector": "forest_inventory",
+                      "european_scope": "FI",
+                      "title": "Quality of forest resource information",
+                      "publisher": "Finnish Forest Centre",
+                      "source_kind": "public_body",
+                      "source_url": "https://www.metsakeskus.fi/en/open-forest-and-nature-information/quality-of-forest-resource-information",
+                      "published_at": null,
+                      "retrieved_at": "2026-11-17",
+                      "representation": "reviewed_paraphrase",
+                      "text": "The Finnish Forest Centre describes reduced reliability of remote-sensing forest information for small seedling stands and uneven or multilayer forest compartments. Its account identifies a data-quality problem for forest-resource assessments; it is not a purchasing commitment or a guarantee that machine learning will solve the problem.",
+                      "content_sha256": "e3e6b375558149a865c8ed86c7200fbd4dec1ec09a158cbf25769c40842aedb3"
+                    }
+                  ],
+                  "solution": [
+                    {
+                      "id": "arbonaut_inventory_existing_solution_1",
+                      "source_id": "arbonaut_inventory",
+                      "entity_type": "existing_solution",
+                      "sector": "forest_inventory",
+                      "european_scope": "FI",
+                      "title": "Forest inventory services",
+                      "publisher": "Arbonaut",
+                      "source_kind": "vendor_self_report",
+                      "source_url": "https://arbonaut.com/products/forest-ecosystems/forest-inventories",
+                      "published_at": null,
+                      "retrieved_at": "2026-11-17",
+                      "representation": "reviewed_paraphrase",
+                      "text": "Arbonaut offers a forest-inventory service ranging from area-level estimates to tree and crown-level information. Its stated inputs include LiDAR, imagery and field reference measurements. Field observations typically support calibration and validation. This is a vendor description of an existing solution, not independent verification of performance or willingness to adopt external research.",
+                      "content_sha256": "0c414b4e8259126ae3bd7ffd8106a7088df273d170bb96ef99494b3a06ca7f4b"
+                    }
+                  ],
+                  "constraint": [
+                    {
+                      "id": "arbonaut_methods_adoption_constraint_1",
+                      "source_id": "arbonaut_methods",
+                      "entity_type": "adoption_constraint",
+                      "sector": "forest_inventory",
+                      "european_scope": "FI",
+                      "title": "LiDAR-based forest inventory methods",
+                      "publisher": "Arbonaut",
+                      "source_kind": "vendor_self_report",
+                      "source_url": "https://arbonaut.com/blog/lidar-based-forest-inventory-methods",
+                      "published_at": "2026-09-16",
+                      "retrieved_at": "2026-11-17",
+                      "representation": "reviewed_paraphrase",
+                      "text": "Arbonaut explains that higher-density LiDAR may provide finer structural detail while increasing data volume, processing, acquisition-planning and quality-control requirements. Inventory resolution therefore involves operational and budget trade-offs. This is vendor-described engineering context, not a measured business case for a new model.",
+                      "content_sha256": "3a9c248afad71816ad26c5edeccbf0ac4d0a05c8dcf2f7ba68b1518ee9b1fe50"
+                    }
+                  ],
+                  "organisation": [
+                    {
+                      "id": "arbonaut_contact_organisation_1",
+                      "source_id": "arbonaut_contact",
+                      "entity_type": "organisation",
+                      "sector": "forest_inventory",
+                      "european_scope": "FI",
+                      "title": "European company location",
+                      "publisher": "Arbonaut",
+                      "source_kind": "vendor_self_report",
+                      "source_url": "https://arbonaut.com/contact",
+                      "published_at": null,
+                      "retrieved_at": "2026-11-17",
+                      "representation": "reviewed_paraphrase",
+                      "text": "Arbonaut lists a headquarters in Joensuu and an office in Helsinki, Finland, and offers a route to discuss forest, data and operational challenges. This establishes a European company contact lead. It does not show that the firm wants to buy the proposed model or collaborate with a particular researcher.",
+                      "content_sha256": "eb7be6c400782e32360c86063d00903a3d25795ee8ca9c00d4d076ccb7a7f7da"
+                    }
+                  ]
+                },
+                "sector": "forest_inventory",
+                "status": "market_potential_hypothesis",
+                "demand_validated": false,
+                "commercial_validation_question": "What measured incremental improvement would you pay for, who owns the budget, and what approval is required for a pilot?",
+                "representation": "Evidence text is an attributed curated paraphrase; it is not a direct publisher quotation."
+              }
+            ],
+            "status": "hypotheses",
+            "notice": "External stakeholder evidence is required for market validation. No outreach or messages have been sent."
+          }
+        },
+        "notice": "Selective coordination, not market validation or factual verification. Independent quality review remains required.",
+        "coverage_gaps": [],
+        "unresolved": [],
+        "budget": {
+          "limits": {
+            "model_calls": 10,
+            "tool_calls": 12,
+            "delegations": 2,
+            "embedding_calls": 6
+          },
+          "counts": {
+            "model_calls": 10,
+            "tool_calls": 5,
+            "delegations": 2,
+            "embedding_calls": 3
+          },
+          "deadline_seconds": 90,
+          "events": [
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 463,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 255,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 718
+              }
+            },
+            {
+              "kind": "delegations",
+              "name": "scientific",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 344,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 71,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 415
+              }
+            },
+            {
+              "kind": "tool_calls",
+              "name": "scientific.search_knowledge",
+              "status": "invoked"
+            },
+            {
+              "kind": "embedding_calls",
+              "name": "text-embedding-3-small",
+              "status": "completed",
+              "usage": {
+                "prompt_tokens": 17,
+                "total_tokens": 17
+              }
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1829,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 83,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 1912
+              }
+            },
+            {
+              "kind": "tool_calls",
+              "name": "scientific.read_source",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 2245,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 72,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 2317
+              }
+            },
+            {
+              "kind": "tool_calls",
+              "name": "scientific.search_knowledge",
+              "status": "invoked"
+            },
+            {
+              "kind": "embedding_calls",
+              "name": "text-embedding-3-small",
+              "status": "completed",
+              "usage": {
+                "prompt_tokens": 17,
+                "total_tokens": 17
+              }
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 3701,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 152,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 3853
+              }
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1407,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 314,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 1721
+              }
+            },
+            {
+              "kind": "delegations",
+              "name": "industry",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 527,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 94,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 621
+              }
+            },
+            {
+              "kind": "tool_calls",
+              "name": "industry.search_knowledge",
+              "status": "invoked"
+            },
+            {
+              "kind": "embedding_calls",
+              "name": "text-embedding-3-small",
+              "status": "completed",
+              "usage": {
+                "prompt_tokens": 27,
+                "total_tokens": 27
+              }
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1600,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 201,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 1801
+              }
+            },
+            {
+              "kind": "tool_calls",
+              "name": "industry.read_source",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 2583,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 209,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 2792
+              }
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1590,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 760,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 2350
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.429,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "independent_output_quality_review": "pending"
+    },
+    {
+      "case_id": "C04",
+      "expected_route": "clarification",
+      "checks": {
+        "expected_route": true,
+        "within_shared_limits": true,
+        "no_unrequested_delegations": true,
+        "expected_specialists_invoked": true,
+        "workflow_finished": true
+      },
+      "result": {
+        "status": "clarification",
+        "route": "clarification",
+        "intake": {
+          "academic_need": "",
+          "clarification_questions": [
+            "What is your research topic (e.g., general area + your specific problem/question)?",
+            "What do you mean by “something useful” (e.g., find related papers/datasets, validate a method, write a paper/plan, connect to a lab, or assess applications)?",
+            "Do you want academic connections, industry/application investigation, or both?"
+          ],
+          "industry_goal": "",
+          "reason": "Your request is too vague to route to specific European specialists; need the research topic and the concrete useful outcome you’re aiming for.",
+          "route": "clarification",
+          "scientific_task": "",
+          "task_origin": "model_extracted",
+          "model_route": "clarification",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "usage": {
+            "input_tokens": 436,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 129,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 565
+          }
+        },
+        "specialists": {
+          "scientific": {
+            "status": "not_requested"
+          },
+          "industry": {
+            "status": "not_requested"
+          }
+        },
+        "handoffs": [],
+        "findings": null,
+        "notice": "Selective coordination, not market validation or factual verification. Independent quality review remains required.",
+        "budget": {
+          "limits": {
+            "model_calls": 10,
+            "tool_calls": 12,
+            "delegations": 2,
+            "embedding_calls": 6
+          },
+          "counts": {
+            "model_calls": 1,
+            "tool_calls": 0,
+            "delegations": 0,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 90,
+          "events": [
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 436,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 129,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 565
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.0,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "independent_output_quality_review": "pending"
+    }
+  ],
+  "mechanical_cases_passed": 4,
+  "transport_preparation_complete": true,
+  "created_at": "2026-11-17T11:11:33.325357+00:00",
+  "case_file_sha256": "006cd930c55bdb2bd2a607a4aae550fba845d9fab7a8640097e5ad9da3ff50c6",
+  "coordinator_code_sha256": "0d6de28da9cb91a876c6e5ecbb9167b41cc92d816365d3aaa772a53f147b7c13",
+  "budget_code_sha256": "daf127d3fbeb987df002495801df0fe4ba051dadd5f0134f07a1e808a796d2bb",
+  "execution_note": "Actual OpenAI requests captured with permitted curl transport; the production coordinator, scoped tools and shared budget were run using exact replies. Routing/intake captures reused for integration, not resampled. Capture pauses terminate outside the coordinator. No fabricated model replies. Replay elapsed times exclude network; no uninterrupted HTTP or end-to-end latency claim.",
+  "interpretation": "Routing/invocation and shared-limit checks, not factual-support or market-validation results. No single-agent comparison with the union of equal evidence/tools has been run.",
+  "assistant_review": {
+    "reviewer": "Implementation assistant; independent quality scoring pending",
+    "C01": "Expected academic forest-mapping project returned; industry not invoked.",
+    "C02": "Industry correctly invoked alone but reads omitted problem evidence. The role returned insufficient evidence, and the coordinator retained that gap. Completed is not successful market investigation.",
+    "C03": "Both roles completed at exactly 10 shared model calls. Academic unknowns remain verbatim in the industry input and parent output. Industry considered label-regime and dataset limitations; causal benefit from the handoff is untested.",
+    "C04": "Clarification uses one model call and invokes no specialist or evidence tool.",
+    "remaining_limits": [
+      "Four integration requests are source-enriched reused topics, not independent user demand.",
+      "A different planning path or output correction may exhaust the default budget; partial results remain explicit.",
+      "The industry opportunity remains a hypothesis and its few-label accuracy/fieldwork benefits are unverified.",
+      "No verifier, outreach flow, interface, same-tools single-agent quality comparison or full L5 controls have been implemented."
+    ]
+  },
+  "runtime_code_sha256": {
+    "coordinator.py": "0d6de28da9cb91a876c6e5ecbb9167b41cc92d816365d3aaa772a53f147b7c13",
+    "execution_budget.py": "daf127d3fbeb987df002495801df0fe4ba051dadd5f0134f07a1e808a796d2bb",
+    "openai_client.py": "e8f3fe0ba132df4f93878491a3d42ba9e9cc1ef4b16e76e46a844cc4d2766f10",
+    "scientific_agent.py": "412a4003c9214d21d63b0617a15451ac767f62536e612135cd4fb7a202b6cfc3",
+    "industry_agent.py": "1329f719506dffb6a1c78c693884dfa91e73e582eb3d0bf30699f25eaea486df",
+    "industry_knowledge.py": "fcf1a5df68a526f78a35bb85570ba63c5f185675755662399430e6dd6fa0aeb2",
+    "rag_pilot.py": "8dc9ec06f6f1b22a49c31f690a65001319994736ee1b162615eef296affe9ce7",
+    "research_workflow.py": "3b6700cd63d676da9f3f30ce528aba646dc325ac983d0f1dc8d88a46543d6ea1"
+  }
+}
