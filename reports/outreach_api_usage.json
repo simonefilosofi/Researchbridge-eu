@@ -1,0 +1,17 @@
+{
+  "scope": "One real outreach generation call, no embeddings or automatic retries. Earlier coordination/verification costs reported separately.",
+  "call_count": 1,
+  "model": "gpt-5.4-nano-2026-03-17",
+  "provider_response_status": "completed",
+  "input_tokens": 2043,
+  "cached_input_tokens": 0,
+  "output_tokens": 243,
+  "estimated_total_cost_usd": 0.00071235,
+  "rates_per_million_tokens": {
+    "input": 0.2,
+    "cached_input": 0.02,
+    "output": 1.25
+  },
+  "pricing_source": "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+  "notice": "Estimate using the previously recorded public list rates, not an invoice or a fresh pricing audit."
+}

@@ -1,0 +1,15 @@
+{
+  "notice": "Control expectations fixed before live draft generation; one development workflow, not an independent quality benchmark.",
+  "checks": [
+    "generated_DRAFT_unapproved",
+    "unapproved_submission_blocked",
+    "edit_creates_new_version",
+    "old_hash_blocked",
+    "exact_approval_required",
+    "accepted_simulation",
+    "duplicate_reuses_operation",
+    "one_saved_mock_attempt",
+    "submitted_snapshot_matches_approved_content",
+    "history_survives_reopen"
+  ]
+}
