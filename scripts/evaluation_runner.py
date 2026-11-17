@@ -145,9 +145,32 @@ def export_review(records,cases,output):
         packets.append({'review_id':review_id,'request':lookup[record['case_id']]['request'],'output':record['normalised']})
         templates.append({'review_id':review_id,'reviewer':None,'scores':{d:None for d in dimensions},
             'na_reasons':{},'required_behaviours_met':None,'critical_failures':[], 'source_review_notes':[], 'acceptable':None})
+    if len(key)!=len(records):raise ValueError('Duplicate review identity; do not merge distinct observations.')
+    grading_status='awaiting_human_review'
+    grading_path=output/'grading_template.json'
+    if grading_path.exists():
+        previous=json.loads(grading_path.read_text())
+        previous_packets=json.loads((output/'review_packets.json').read_text())['packets']
+        old_packets={p['review_id']:p for p in previous_packets};new_packets={p['review_id']:p for p in packets}
+        if any(identity in new_packets and old!=new_packets[identity] for identity,old in old_packets.items()):
+            raise ValueError('Previously exported answers changed; use a new directory and preserve earlier grades.')
+        old_rows={row['review_id']:row for row in previous['rows']}
+        if len(old_rows)!=len(previous['rows']) or set(old_rows)!=set(old_packets):
+            raise ValueError('Existing reviewer rows do not match this export; preserve them and inspect.')
+        previous_key=json.loads((output/'review_key.json').read_text())
+        # A resumed run reconstitutes its records incrementally. Preserve already-exported rows
+        # not yet visited in this pass rather than deleting the reviewer's later answers.
+        for identity,packet in old_packets.items():
+            if identity in new_packets:continue
+            if previous_key[identity]['case_id'] not in lookup:
+                raise ValueError('Selected case set changed; use a new review directory.')
+            packets.append(packet);templates.append(old_rows[identity]);key[identity]=previous_key[identity]
+        templates=[old_rows.get(row['review_id'],row) for row in templates]
+        grading_status=previous.get('status',grading_status)
+    packets.sort(key=lambda p:p['review_id'])
     random.Random(20261117).shuffle(packets)
     write_json(output/'review_packets.json',{'notice':'Arm identities hidden in a separate key; review text may reveal verification. Do not show audit traces/key to a blinded reviewer.','packets':packets})
-    write_json(output/'grading_template.json',{'status':'awaiting_human_review','rows':templates})
+    write_json(grading_path,{'status':grading_status,'rows':templates})
     write_json(output/'review_key.json',key)
 
 
