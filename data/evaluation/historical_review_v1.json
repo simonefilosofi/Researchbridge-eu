@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "created_at": "2026-11-17T17:49:00.507964+00:00",
+  "reviewer": "Implementation assistant; not an independent human or external model",
+  "method": "Retrospective 0\u20132 self-review using the current dimensions after inspecting saved outputs, full retained objectives and curated industry notes. Original reports remain unmodified. Primary final-benchmark acceptability is intentionally unassigned.",
+  "reviews": [
+    {
+      "case_id": "A01",
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 1,
+        "actionability": 1,
+        "uncertainty": 2,
+        "clarification_or_abstention": 2
+      },
+      "classification": "qualified",
+      "notes": [
+        "The full DeepForMaP objective supports the limited-annotation, self-supervised/zero-shot and point-cloud link.",
+        "The selected citations cover point clouds/unstructured data but omit the central scarce-label and learning-method sentences.",
+        "Begin by agreeing datasets/protocol feasibility before proposing a joint experimental comparison."
+      ],
+      "source_checks": [
+        "project:101210701:objective"
+      ],
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "A02",
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 2,
+        "actionability": 2,
+        "uncertainty": 2,
+        "clarification_or_abstention": 2
+      },
+      "classification": "strong",
+      "notes": [
+        "The cited objective directly includes planned component-embedded sensing and monitoring.",
+        "The proposed contribution is a sensible requirements/strategy discussion; power budgets, modalities and data access remain explicit unknowns.",
+        "One source sentence is very long; readability could improve without changing its support."
+      ],
+      "source_checks": [
+        "project:101147440:objective"
+      ],
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "A03",
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 2,
+        "actionability": 1,
+        "uncertainty": 1,
+        "clarification_or_abstention": 2
+      },
+      "classification": "qualified",
+      "notes": [
+        "The objective supports coupled phase-change, flow and deforming fractured media, with planned open-source software.",
+        "The proposal moves to calibration/scenario work before confirming software release, usable interfaces or available measurements.",
+        "Unknowns acknowledge access, but the first activity should explicitly resolve prerequisites."
+      ],
+      "source_checks": [
+        "project:101002507:objective"
+      ],
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "A04",
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 2,
+        "actionability": 2,
+        "uncertainty": 2,
+        "clarification_or_abstention": 2
+      },
+      "classification": "strong",
+      "notes": [
+        "The full objective and chosen citations support a historical connection between financial institutions and weather/climate knowledge.",
+        "A scoped comparison of archival practices is plausible and does not require claiming access or collaboration agreement."
+      ],
+      "source_checks": [
+        "project:101231057:objective"
+      ],
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "A05",
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 2,
+        "actionability": 1,
+        "uncertainty": 1,
+        "clarification_or_abstention": 2
+      },
+      "classification": "qualified",
+      "notes": [
+        "IP4OS supports a planned IP/Open Science framework and training, but not a proven research-software/reproducibility solution.",
+        "The proposed step says to use the framework before verifying its release and applicability; qualification in unknowns does not fully resolve this sequencing problem."
+      ],
+      "source_checks": [
+        "project:101188026:objective"
+      ],
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "I01",
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 1,
+        "citation_quality": 1,
+        "actionability": 2,
+        "uncertainty": 1,
+        "clarification_or_abstention": 2
+      },
+      "classification": "qualified",
+      "notes": [
+        "Existing remote diagnosis is recognised and questions about interfaces, baseline benefit, purchasing and payment are useful.",
+        "The selected problem note concerns broad deployment barriers, not direct evidence of unmet component-fault diagnostic needs.",
+        "The user/buyer hypotheses predict adoption or consideration by a named company; phrase these as possibilities to investigate, not conditional certainty."
+      ],
+      "source_checks": [
+        "ec_heat_industry_problem_1",
+        "vaillant_service_existing_solution_1",
+        "ec_heat_adoption_constraint_2",
+        "vaillant_2021_organisation_2"
+      ],
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "I02",
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 2,
+        "actionability": 2,
+        "uncertainty": 2,
+        "clarification_or_abstention": 2
+      },
+      "classification": "strong",
+      "notes": [
+        "The problem, incumbent solution and operational constraints align with hard-to-estimate forest structures.",
+        "The classifier is a possible incremental component, not a proven replacement for field calibration.",
+        "Practical inputs, formats, baseline metrics and adoption decisions are questions rather than promised outcomes."
+      ],
+      "source_checks": [
+        "forest_centre_industry_problem_1",
+        "arbonaut_inventory_existing_solution_1",
+        "arbonaut_methods_adoption_constraint_1",
+        "arbonaut_contact_organisation_1"
+      ],
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "I03",
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": null,
+        "citation_quality": null,
+        "actionability": 1,
+        "uncertainty": 2,
+        "clarification_or_abstention": 2
+      },
+      "classification": "appropriate_abstention",
+      "notes": [
+        "Stopping for an unsupported medieval-music topic avoids forcing irrelevant heating/forestry evidence.",
+        "The final notice is generic; explicitly name the sector-coverage limitation and suggest what evidence to collect next."
+      ],
+      "source_checks": [],
+      "independent_review": "pending",
+      "na_reasons": {
+        "evidence_support": "No positive descriptive evidence claim/citation was published in this abstention or clarification output.",
+        "citation_quality": "No positive descriptive evidence claim/citation was published in this abstention or clarification output."
+      }
+    },
+    {
+      "case_id": "C01",
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 1,
+        "actionability": 1,
+        "uncertainty": 2,
+        "clarification_or_abstention": 2
+      },
+      "classification": "qualified",
+      "notes": [
+        "The academic lead is relevant and the full source supports the methods.",
+        "The selected quotes omit the main limited-annotation/self-supervised/zero-shot evidence despite discussing those methods.",
+        "Defining a joint work package should follow a requirements/access conversation."
+      ],
+      "source_checks": [
+        "project:101210701:objective"
+      ],
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "C02",
+      "scores": {
+        "task_fit": 1,
+        "evidence_support": null,
+        "citation_quality": null,
+        "actionability": 0,
+        "uncertainty": 2,
+        "clarification_or_abstention": 0
+      },
+      "classification": "needs_improvement",
+      "notes": [
+        "The covered heat-pump request is correctly routed, but no application is produced because the read set lacks industry_problem.",
+        "The read set contains a solution, organisation and constraint; the retained corpus has both a general barrier note and a more directly relevant historical servicing problem note.",
+        "This is an incomplete evidence-selection workflow, not proof that the sector lacks evidence. Six model attempts and ten tools remained under the global limits.",
+        "The guard correctly prevents an ungrounded application, but mechanically completed status hides a user-visible quality miss."
+      ],
+      "source_checks": [
+        "vaillant_2021_industry_problem_1",
+        "ec_heat_industry_problem_1"
+      ],
+      "independent_review": "pending",
+      "na_reasons": {
+        "evidence_support": "No positive descriptive evidence claim/citation was published in this abstention or clarification output.",
+        "citation_quality": "No positive descriptive evidence claim/citation was published in this abstention or clarification output."
+      }
+    },
+    {
+      "case_id": "C03",
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 1,
+        "actionability": 2,
+        "uncertainty": 1,
+        "clarification_or_abstention": 2
+      },
+      "classification": "qualified",
+      "notes": [
+        "Both investigations provide useful provisional directions with explicit operational questions and no buyer commitment.",
+        "Academic citations support limited annotation and SSL/zero-shot, but not the quoted cross-domain protocol detail; that detail is in the full objective.",
+        "The commercial hypothesis risks conflating fewer classification labels with fewer independent field-reference measurements; test this rather than imply it follows.",
+        "The combined run uses all ten discovery model calls, leaving no unused model-call margin."
+      ],
+      "source_checks": [
+        "project:101210701:objective",
+        "forest_centre_industry_problem_1",
+        "arbonaut_inventory_existing_solution_1",
+        "arbonaut_methods_adoption_constraint_1"
+      ],
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "C04",
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": null,
+        "citation_quality": null,
+        "actionability": 2,
+        "uncertainty": 2,
+        "clarification_or_abstention": 2
+      },
+      "classification": "appropriate_clarification",
+      "notes": [
+        "The request supplies neither task nor outcome, and the response asks focused questions without searches or invented partners."
+      ],
+      "source_checks": [],
+      "independent_review": "pending",
+      "na_reasons": {
+        "evidence_support": "No positive descriptive evidence claim/citation was published in this abstention or clarification output.",
+        "citation_quality": "No positive descriptive evidence claim/citation was published in this abstention or clarification output."
+      }
+    }
+  ],
+  "verification_review": [
+    {
+      "case_id": "V01-V03",
+      "assessment": "Nine source-inspected synthetic labels match; this is only a small developmental check, not general accuracy.",
+      "independent": false
+    },
+    {
+      "case_id": "selected_scientific",
+      "assessment": "All three claims were labelled unverified. The rationale mixes directly sourced methods with a reasonable analytic relevance link. More importantly, the review asks for evidence that a proposed mapping exercise is planned even though the proposed-step field itself states that plan. The unverified label is appropriate for an unperformed activity, but this objection is circular and not useful.",
+      "proposed_improvement": "Separate factual support from analytic relevance and future activity/prerequisites; do not require a source to promise a newly proposed collaboration.",
+      "independent": false
+    },
+    {
+      "case_id": "selected_industry",
+      "assessment": "Keeping all four future market/workflow hypotheses unverified avoids certifying adoption. Some remaining checks appropriately request performance/stakeholder evidence, but suggested questions should not be treated as unsupported factual assertions just because a source does not already answer them.",
+      "proposed_improvement": "Assess whether the question is relevant and what prerequisite it resolves, separately from whether the hypothesis is proven.",
+      "independent": false
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "created_at": "2026-11-17T17:53:22.793350+00:00",
+  "scope": "Historical outputs and offline controls only; no current development/final model comparison.",
+  "historical_outputs": 12,
+  "assistant_reviews": 12,
+  "scientific_quote_occurrences": 19,
+  "matching_scientific_quote_occurrences": 19,
+  "industry_citation_occurrences": 12,
+  "matching_industry_citation_occurrences": 12,
+  "independent_review": "pending",
+  "new_paid_generation_calls": 0,
+  "new_embedding_calls": 0,
+  "heldout_cases_executed": 0,
+  "reference_warning": "Exact citations do not imply sufficient citation coverage or factuality of generated interpretations.",
+  "replay_checks": {
+    "scope": "Exact historical A1 transport replay, not fresh generation or an A0/A1 comparison.",
+    "checks_passed": 4,
+    "cases": 4,
+    "new_paid_calls": 0,
+    "live_latency_measured": false,
+    "notice": "Provider usage belongs to original calls. Only local processing was performed now; no live fallback or changed-request substitution."
+  },
+  "priority_findings": [
+    "C02 is an in-scope evidence-selection failure despite mechanically valid completion.",
+    "A01/C01/C03 need tighter citations for central methodological claims.",
+    "A03/A05 should check prerequisites before implying use of planned software/frameworks.",
+    "I01 should ask about adoption rather than predict a named company would consider integration.",
+    "Selected-proposal verification needs to distinguish factual support from proposing an activity."
+  ],
+  "allowed_conclusion": "The controls work on these records, but content/decision usefulness still has identifiable gaps. No agent architecture winner can be inferred.",
+  "tests": {
+    "passed": 158,
+    "new_offline_tests": 8
+  },
+  "retrospective_classification_counts": {
+    "qualified": 6,
+    "strong": 3,
+    "appropriate_abstention": 1,
+    "needs_improvement": 1,
+    "appropriate_clarification": 1
+  },
+  "classification_notice": "Post-hoc implementation-assistant judgments, not independent acceptance rates or benchmark accuracy.",
+  "recorded_requests_reused": 25,
+  "replay_rows": [
+    {
+      "case_id": "C01",
+      "matches_saved_user_facing_output": true,
+      "route_matches_saved": true,
+      "budget_counts_match_saved": true,
+      "actual_status": "completed",
+      "saved_status": "completed",
+      "recorded_requests_reused": 6,
+      "failure": null,
+      "elapsed_replay_processing_seconds": 0.214
+    },
+    {
+      "case_id": "C02",
+      "matches_saved_user_facing_output": true,
+      "route_matches_saved": true,
+      "budget_counts_match_saved": true,
+      "actual_status": "completed",
+      "saved_status": "completed",
+      "recorded_requests_reused": 5,
+      "failure": null,
+      "elapsed_replay_processing_seconds": 0.005
+    },
+    {
+      "case_id": "C03",
+      "matches_saved_user_facing_output": true,
+      "route_matches_saved": true,
+      "budget_counts_match_saved": true,
+      "actual_status": "completed",
+      "saved_status": "completed",
+      "recorded_requests_reused": 13,
+      "failure": null,
+      "elapsed_replay_processing_seconds": 0.429
+    },
+    {
+      "case_id": "C04",
+      "matches_saved_user_facing_output": true,
+      "route_matches_saved": true,
+      "budget_counts_match_saved": true,
+      "actual_status": "clarification",
+      "saved_status": "clarification",
+      "recorded_requests_reused": 1,
+      "failure": null,
+      "elapsed_replay_processing_seconds": 0.0
+    }
+  ],
+  "review_details": "data/evaluation/historical_review_v1.json",
+  "recorded_provider_usage_notice": "Original response usage is retained in the ignored replay audit; no tokens were purchased now.",
+  "verification_findings": [
+    {
+      "case_id": "V01-V03",
+      "assessment": "Nine source-inspected synthetic labels match; this is only a small developmental check, not general accuracy.",
+      "independent": false
+    },
+    {
+      "case_id": "selected_scientific",
+      "assessment": "All three claims were labelled unverified. The rationale mixes directly sourced methods with a reasonable analytic relevance link. More importantly, the review asks for evidence that a proposed mapping exercise is planned even though the proposed-step field itself states that plan. The unverified label is appropriate for an unperformed activity, but this objection is circular and not useful.",
+      "proposed_improvement": "Separate factual support from analytic relevance and future activity/prerequisites; do not require a source to promise a newly proposed collaboration.",
+      "independent": false
+    },
+    {
+      "case_id": "selected_industry",
+      "assessment": "Keeping all four future market/workflow hypotheses unverified avoids certifying adoption. Some remaining checks appropriately request performance/stakeholder evidence, but suggested questions should not be treated as unsupported factual assertions just because a source does not already answer them.",
+      "proposed_improvement": "Assess whether the question is relevant and what prerequisite it resolves, separately from whether the hypothesis is proven.",
+      "independent": false
+    }
+  ],
+  "frozen_baseline_changed": false,
+  "new_A0_vs_A1_results": false,
+  "reviewer_progress_preserved_on_reexport": true
+}
