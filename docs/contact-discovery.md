@@ -27,7 +27,7 @@ A failed recheck retains earlier evidence but marks it failed/needs-recheck; it 
 
 Use `discover` to check the chosen entity when preparing outreach, then inspect and confirm a current suggestion. Drafting itself does not silently perform network requests or replace an existing recipient. A caller may explicitly confirm dated/replay evidence, whose status remains in saved provenance; this is not a live-source check. A future interface must display source/status before confirmation. Alternatively, a user can enter a corrected recipient manually, with its origin labelled user-supplied.
 
-Monthly scheduled refresh is still pending. The safe refresh milestone will reuse this bounded checking function, preserve working snapshots and update changed evidence without modifying reviewed messages.
+The [safe refresh command](data-refresh.md) now reuses this bounded checking function and preserves messages. It checks the registry separately from staged catalogue publication, exposing partial outcomes. Monthly automatic invocation is not installed.
 
 ## Commands
 

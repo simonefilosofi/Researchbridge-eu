@@ -38,6 +38,7 @@ runtime/    Local SQLite database; excluded from Git
 - [Selective proposal verifier and version binding](docs/proposal-verification.md)
 - [Editable outreach, exact-message approval, mock submission and recovery](docs/outreach.md)
 - [Official-page contact extraction, provenance and recipient confirmation](docs/contact-discovery.md)
+- [Safe monthly refresh, snapshots and scheduling configuration](docs/data-refresh.md)
 
 ## Run the existing scripts
 
@@ -76,8 +77,16 @@ The service investigates market potential. Actual validation requires stakeholde
 
 Selected verified proposals can now produce saved editable email drafts. Approval binds the exact recipient, subject, body and active proposal context. Atomic mock submission, duplicate handling, rejected/unknown outcomes and explicit restart recovery are implemented in a separate local application SQLite file. Coordinator CLI runs also retain their results. See [commands and limitations](docs/outreach.md). No real email delivery is connected.
 
-All 89 tests pass. One real inexpensive-model draft passed 10 predeclared edit/approval/mock-submission checks; generation cost was approximately $0.00071. These are development controls, not proof of outreach quality or market validation. Contact discovery/storage is now implemented for a small registry of official pages. Next: implement the safe monthly refresh command, then finish pilot backend evaluation and teammate reproduction. Build the HTML interface last; expand embedding coverage and sectors after the smaller version works. Contact suggestions and generated drafts never trigger sending: the user reviews the recipient and message and explicitly submits the exact approved version (mocked for the course).
+All 89 tests pass. One real inexpensive-model draft passed 10 predeclared edit/approval/mock-submission checks; generation cost was approximately $0.00071. These are development controls, not proof of outreach quality or market validation. Contact discovery/storage is now implemented for a small registry of official pages. The safe monthly refresh command is now implemented; next, freeze the pilot for backend evaluation and teammate reproduction. Build the HTML interface last; expand embedding coverage and sectors after the smaller version works. Contact suggestions and generated drafts never trigger sending: the user reviews the recipient and message and explicitly submits the exact approved version (mocked for the course).
 
 ## Contact discovery milestone
 
-Five official entry pages for four European entities now support bounded contact extraction, cached source provenance, purpose filters and explicit recipient confirmation before drafting. Missing addresses remain official page links. The pilot is manually registered, not a general search across the catalogue; monthly refresh remains pending. All 105 tests pass, and nine source-inspected replay checks pass. See [usage and limitations](docs/contact-discovery.md).
+Five official entry pages for four European entities now support bounded contact extraction, cached source provenance, purpose filters and explicit recipient confirmation before drafting. Missing addresses remain official page links. The pilot is manually registered, not a general search across the catalogue; the safe refresh command is now implemented, while schedule activation remains pending. All 105 tests pass, and nine source-inspected replay checks pass. See [usage and limitations](docs/contact-discovery.md).
+
+## Refresh milestone
+
+The safe refresh command checks current ROR/CORDIS releases, stages catalogue and existing-pilot updates, reuses cached vectors, and publishes a matching catalogue/pilot/cache snapshot. Registered contact checks record partial failures separately and do not modify reviewed messages. All 122 tests pass. A full-size rebuild reused all 477 cached passage embeddings; current live archive checks found no changes. No scheduler is installed; see [commands, the 30-day gate and generated configuration](docs/data-refresh.md).
+
+## Agreed evaluation sequence
+
+Measure the frozen current pilot first on development cases, then choose at most one or two targeted improvements and repeat controlled comparisons. Prioritise retrieval approaches and, if useful, one model comparison; expand projects/sectors or adapt embeddings only for a diagnosed need. Change one factor at a time and rerun relevant baselines on each expanded corpus. Reserve unseen final cases for the concluding comparison, with anonymised teammate review, cost/failure reporting and setup reproduction. Keep time for the HTML interface last. This protocol is planned; final cases, the comparison harness and final quality results are not implemented/completed yet. See [Phase 6 of the implementation plan](docs/implementation-plan.md#phase-6--freeze-and-evaluate-the-backend).
