@@ -9,7 +9,7 @@
 **Industry milestone:** A separate industry investigator and role-scoped retrieval now use 13 attributed notes from 9 primary sources in heat-pump servicing and forest inventory. Three synthetic role checks pass, including an unsupported-topic stop. Hypotheses remain unvalidated and coverage is narrow. See [implementation and limits](industry-investigation.md). The subsequent coordination milestone below adds selective routing and shared budgets; independent quality review remains required.
 **Coordination milestone:** Selective intake now invokes scientific investigation, industry investigation, both or clarification under one shared budget (10 model attempts, 12 tools, two delegations, six embedding calls, 90-second deadline). Eight synthetic routing and four integration control cases pass; one industry run correctly retains an evidence gap, and the combined run uses all ten model attempts. See [implementation, limitations and tests](coordinator.md). The selective verifier is now implemented in the next milestone below. Independent quality and fair single-agent comparisons remain pending.
 **Verification milestone:** A chosen proposal can now be reviewed against canonical retained sources, with optional targeted local search and supported/contradicted/unverified claim labels. Proposal/profile/source hashes invalidate stale reviews; no report authorises outreach. Nine provisional reference labels match, and two selected real proposals completed, with conservative/possibly unhelpful objections retained for human review. See [implementation and limitations](proposal-verification.md). Editable outreach and persisted message versions are now implemented below. Full atomic claim coverage and independent verifier quality remain pending.
-**Outreach and state milestone:** A bounded draft generator now feeds saved immutable message versions, explicit approval of recipient/subject/body hashes, atomic mock-submission claims, duplicate reuse, accepted/failed/unknown states and explicit interruption recovery. Coordinator CLI runs and drafting results are persisted. All 89 tests pass; one real low-cost draft passed 10 predeclared workflow checks after editing and approval, at an estimated $0.00071235 generation cost. See [outreach commands, evidence and limitations](outreach.md). Proposal verification does not certify every edited email sentence; recipient verification, authenticated UI approval and real email delivery are absent. **Next gate:** independent backend quality/fair single-agent comparison and teammate reproduction; then build HTML last.
+**Outreach and state milestone:** A bounded draft generator now feeds saved immutable message versions, explicit approval of recipient/subject/body hashes, atomic mock-submission claims, duplicate reuse, accepted/failed/unknown states and explicit interruption recovery. Coordinator CLI runs and drafting results are persisted. All 89 tests pass; one real low-cost draft passed 10 predeclared workflow checks after editing and approval, at an estimated $0.00071235 generation cost. See [outreach commands, evidence and limitations](outreach.md). Proposal verification does not certify every edited email sentence; recipient verification, authenticated UI approval and real email delivery are absent. **Next work:** add source-backed contact routes and a safe monthly refresh command, evaluate the current small pilot and reproduce setup on a teammate’s machine, then build HTML last. Broader embedding and sector coverage can follow the working pilot.
 **Build order:** Broad European data acquisition first, then backend and script-driven evaluation; HTML interface is the final implementation phase.
 **Coverage decision:** Maximise obtainable European institution and research coverage through bulk datasets; keep a small curated evaluation set, not a small product-wide university limit.
 
@@ -117,6 +117,12 @@ RAG means retrieving relevant source passages and supplying them to the model to
 
 Build a broad European discovery catalogue from retained ROR and CORDIS Horizon Europe, Horizon 2020 and FP7 bulk archives; see [the coverage inventory](data-coverage.md). Do not cap the product at 5–8 universities or 20–30 documents. Choose a research domain only to make the evaluation assessable. Start its separate, manually reviewed evaluation subset with approximately 20–30 source documents, expanding when necessary. Build this subset around development cases, especially T01, T02 and T06: include relevant sources, plausible distractors, cross-vocabulary complementary capabilities and cases with no supported answer. Do not fabricate matches. Report bulk catalogue coverage separately from the curated evaluation subset. Institution identity, project descriptions and verified capability/contact coverage are different counts; broad catalogue coverage does not establish accurate recommendations everywhere. An official page can still be incomplete or outdated. Freeze the corpus before preparing held-out final cases; do not adapt it to those answers.
 
+### Agreed pilot scope and expansion order
+
+Keep the existing 250-project semantic pilot and two industry sectors while completing and evaluating the first useful workflow. Full-catalogue embeddings and additional sectors are later expansion work, not prerequisites for evaluating the disclosed pilot. Retain full-catalogue BM25 and clearly distinguish its coverage from semantic coverage. New sectors need attributable problem, existing-solution and adoption evidence plus development checks, not only company names. Do not add sources to fit held-out final answers.
+
+Before final backend evaluation, complete source-backed contact discovery/storage and the safe refresh command described below. Neither capability is implemented yet. A monthly scheduler is a deployment configuration over that command, not a new agent or service; do not claim a scheduled refresh until it is configured and exercised.
+
 ### What to acquire and where
 
 | Information | Discovery and preferred evidence | Important limitation |
@@ -133,9 +139,40 @@ For institution-to-project discovery, use official university project catalogues
 
 Do not implement every connector initially. Start with manually selected primary-source snapshots and local retrieval; use captured provider responses for replay. OpenAlex and CORDIS are optional discovery extensions when the core retrieval works. API access, coverage and credentials must be verified, not assumed.
 
+### Source-backed contact discovery — next implementation milestone
+
+After a user selects a recommendation, use a bounded discovery step to find relevant official pages and extract published contact routes. Cache routes against stable entity IDs; reuse them when appropriate and recheck the selected route when preparing outreach. Search results locate candidate pages; the official page itself must support the address, role and relationship. Never guess an email from a name or domain. Follow the bounded URL/fetch policy; if an official page cannot be inspected, report the route as unverified or unavailable rather than inventing one.
+
+| Target | Preferred route | Explicit fallback |
+|---|---|---|
+| Academic collaborator | Relevant researcher’s current official profile or lab contact | Project coordinator, department, research collaboration or technology-transfer office |
+| Company | Relevant operational, R&D, innovation or partnership contact | Official company form or general contact inbox |
+| Investor | Relevant investment team or published pitch/submission route | Official fund form or general contact inbox |
+
+Rank relevance to the outreach purpose, not merely whether an email was found. Distinguish a named person, lab/team, institutional office and intermediary; display a reason for each suggestion. A general university inbox is a last resort, not an equivalent substitute for a relevant lab. Office routes are legitimate when their published remit fits. Preserve form-only routes and intermediary requirements; never fabricate a direct address for an anonymous profile. If no suitable route exists, allow the user to supply one and label its origin accurately. Published contact details do not prove deliverability, permission, interest or willingness to collaborate.
+
+Add a small contacts table, with exact final schema chosen during implementation:
+
+```text
+contacts:
+  id, entity_id, person_or_team, role,
+  contact_type (email/form), address_or_url,
+  route_type (direct/intermediary/general),
+  source_url, source_document_id, source_excerpt,
+  retrieved_at, last_checked_at, check_status
+```
+
+Unknown names, roles and publication dates remain null. Do not identify a current project lead solely from historical consortium membership. Extracted routes remain source-backed structured facts; the model can explain or rank their relevance but cannot manufacture addresses. Seed a few official-page examples for the pilot, including a lab/person, an office fallback, a company, an investor and a form-only/no-contact case. Exercise extraction and failure handling on retained replay pages; report any live checks separately. Initial discovery must remain bounded, rather than crawling every university in the catalogue.
+
+Companies and potential users are contacted to investigate operational problems and adoption. Investor outreach investigates funding fit and commercialisation feedback; investment interest is not customer-demand validation. Contact support for investors does not imply a broad investor matching engine has been implemented.
+
+**Human-in-the-loop requirement:** Suggest a contact with its source and checking date → user confirms or corrects the recipient → generate a draft → user reviews and edits → explicitly approve the exact saved recipient/subject/body → separate user-initiated submission. Discovering a contact, generating text or refreshing data must never send a message. Recipient changes invalidate approval. The course implementation retains mock submission; real delivery remains optional and requires an explicit user send action. For form-only routes, prepare copyable text and the official form link; do not automatically submit the form. Persist the selected contact provenance with the message; a changed suggested route must not silently replace the reviewed recipient.
+
+**Gate:** A selected academic and industry proposal each lead to an appropriate source-backed contact route or an explicit missing-contact result; stale/failed checks remain visible, fallback types are honest, and edited recipients cannot reuse old approval. Keep the existing duplicate/timeout/recovery controls.
+
 ### What belongs in SQLite
 
-Use two evidence tables alongside the runs/messages tables:
+Use evidence tables in the catalogue alongside a small contacts table; retain runs/messages in the separate application database. This conceptual schema does not imply all enrichment tables are already implemented:
 
 ```text
 documents:
@@ -179,7 +216,7 @@ Proposed local command: python refresh_data.py. Create this only during backend 
 4. Update lexical indexes and regenerate embeddings only for changed passage content. Recompute scheduled/ended labels from dates even without an upstream change; these labels are not verified operational status.
 5. Publish the new catalogue atomically and record source release, attempt time, last successful sync, errors and record counts. A failed attempt must not advance last-success timestamps.
 
-Suggested operating policy, not an upstream guarantee: check ROR/CORDIS releases daily, ingest when a new release appears; re-fetch selected OpenAlex records on demand/within quota, and recheck the exact official project/unit/contact pages before relying on current claims for outreach. Keep the prototype's bounded web access/replay policy. If live checking is unavailable, show dated evidence as unverified. A daily scheduler can invoke the same command on an always-running host later; a sleeping laptop cannot provide continuous refresh.
+Agreed initial operating policy, not an upstream guarantee: run the safe catalogue/evidence refresh monthly (approximately every 30 days), ingesting only new upstream releases or changed content. Monthly checks do not guarantee monthly upstream publication. Check the retained contact set during that refresh, and additionally recheck a selected contact’s exact official page when preparing its outreach draft; re-fetch selected OpenAlex records only on demand/within quota. Contacts discovered on demand are cached with source and checking dates. Keep bounded web access/replay and visible stale/failed statuses. If live checking is unavailable, present dated evidence as unverified and require the user to review the route. Configure the same command in an operating-system scheduler only after its tests pass; provide a manual catch-up command for a sleeping/offline laptop. Monthly refresh automation is pending, not configured.
 
 Distinguish upstream update date, local successful-sync date and exact-source checking date. A recently downloaded record can contain an old affiliation. Periodic updates reduce lag; they cannot guarantee that an upstream source reports every real-world change promptly. Refresh never sends messages or silently changes a user-approved draft.
 
@@ -489,6 +526,8 @@ Complete the runs/messages storage and controls already introduced in Phase 3: r
 
 ### Phase 6 — Freeze and evaluate the backend
 
+**Prerequisite update:** Implement and check the bounded contact-discovery/storage path and safe monthly refresh command above. Evaluate the disclosed small semantic corpus and two sectors; broader coverage can follow a successful pilot. Confirm that suggested contacts still require user selection, final message review and explicit submission.
+
 Freeze final cases, data, prompts and settings. Run comparisons directly through evaluate.py, inspect failures and verify clean script startup. Report implemented L4/L5 controls accurately. If findings require behavioural changes, record them and rerun affected comparisons before freezing again.
 
 **Output:** Reproducible backend results, saved traces, control tests and stable function/input/output contracts.  
@@ -534,6 +573,8 @@ Do not add a second model, Jev, a framework or a database just to increase appar
 - [ ] Selective versioned critical verification, evaluated separately from the two-specialist configuration.
 - [ ] Curated corpus disclosed; web discovery evaluated in replay, optional live example reported separately.
 - [x] Recommendations distinguish evidence, hypotheses and unknowns.
+- [ ] Source-backed academic/company/investor contact routes, explicit fallback/form handling and recipient confirmation.
+- [ ] Safe monthly refresh command tested; selected contact checks recorded; scheduler configuration disclosed separately.
 - [x] Editable draft and exact-message user approval.
 - [x] Default mock submission; truthful accepted/failed/unknown states.
 - [x] Shared limits, persistent history and tested recovery.
