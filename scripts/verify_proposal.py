@@ -186,6 +186,7 @@ def verification_is_current(report,packet,sources=None):
     try:
         validate_packet(packet)
         if report['status']!='completed' or report['packet_hash']!=digest(packet):return False
+        if not isinstance(report['source_hashes'],dict) or not set(packet['source_refs']).issubset(report['source_hashes']):return False
         sources=sources or VerificationSources(report['source_hashes'])
         return all(digest(sources.canonical(ref))==value for ref,value in report['source_hashes'].items())
     except (ValueError,RuntimeError,OSError,KeyError,sqlite3.Error):return False

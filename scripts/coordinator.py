@@ -134,7 +134,16 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('request');p.add_argument('--task')
     p.add_argument('--route-only',action='store_true');p.add_argument('--academic-mode',choices=('pilot_semantic','catalogue_bm25'),default='pilot_semantic')
     p.add_argument('--industry-method',choices=('semantic','bm25'),default='semantic');p.add_argument('--output',type=Path)
-    a=p.parse_args();result=run_coordinator(a.request,a.task,route_only=a.route_only,academic_mode=a.academic_mode,industry_method=a.industry_method)
+    p.add_argument('--db',type=Path,help='Application history database; defaults to runtime/application.db.')
+    a=p.parse_args()
+    try:
+        from .application_store import ApplicationStore, DEFAULT_DB
+    except ImportError:
+        from application_store import ApplicationStore, DEFAULT_DB
+    store=ApplicationStore(a.db or DEFAULT_DB)
+    run_id,result=store.execute_run('coordination',{'request':a.request,'explicit_task':a.task},
+        lambda:run_coordinator(a.request,a.task,route_only=a.route_only,academic_mode=a.academic_mode,industry_method=a.industry_method))
+    result['application_run_id']=run_id
     if a.output:a.output.parent.mkdir(parents=True,exist_ok=True);a.output.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(result,ensure_ascii=False,indent=2))
     if result['status'] in ('incomplete','partial'):p.exit(1,'Coordinated run incomplete; inspect preserved role results and budget.\n')
