@@ -1,0 +1,48 @@
+{
+  "created_at": "2026-11-17T17:19:00.934382+00:00",
+  "scope": "Implementation/control validation and zero-inference-cost preflight, not a measured model-quality comparison.",
+  "automated_tests": {
+    "passed": 150,
+    "new_single_agent_and_runner_tests": 22
+  },
+  "checks": {
+    "original_evidence_fingerprints_match": true,
+    "same_model_ids_recorded": true,
+    "same_frozen_pilot_date_for_both_arms": true,
+    "original_L4_source_unchanged": true,
+    "single_agent_delegation_budget_zero": true,
+    "A2_reuses_A1_parent_without_rerunning_discovery": true,
+    "reserved_cost_before_network_and_unknown_usage_blocks_retries": true,
+    "interrupted_runs_not_automatically_repeated": true,
+    "heldout_execution_disabled": true,
+    "quality_grades_left_for_human": true
+  },
+  "preflight_status": "commit_required_before_paid_run",
+  "remaining_gate": "Commit the reviewed implementation and protocol before paid runs, as specified in evaluation_protocol.json execution_gate.",
+  "same_tools_contract": "A0 shares intake, AcademicTools, IndustryKnowledge and source validators. One combined planner/final response, no specialist calls. Same overall discovery caps; existing A1 per-specialist caps retained.",
+  "verification_adapter": "Targeted academic verification search is restricted to frozen pilot BM25, with retained industry notes; source widening is disabled for this controlled comparison.",
+  "date_adjustment": "The initial preparation date was 2026-11-17 but AcademicTools requires the pilot construction date. Runtime uses 2026-11-16 for both arms; recorded before any paid evaluation run.",
+  "provider_metadata": {
+    "read_only_metadata_requests": 1,
+    "visible_model": "gpt-5.4-nano-2026-03-17",
+    "notice": "Catalogue visibility is not a successful Responses request. Current official model page marks this snapshot deprecated; no substitute selected."
+  },
+  "paid_generation_calls": 0,
+  "embedding_calls": 0,
+  "development_evaluation_runs": 0,
+  "holdout_evaluation_runs": 0,
+  "pricing": {
+    "checked_at": "2026-11-17",
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+      "https://developers.openai.com/api/docs/models/text-embedding-3-small"
+    ],
+    "notice": "Standard public USD token rates, not an invoice/account-specific billing promise. Model availability must be checked; no automatic substitution."
+  },
+  "limitations": [
+    "22 new tests use mocked provider replies; they establish controls and contracts, not LLM usefulness.",
+    "Independent quality grading and full workflow sampling remain pending.",
+    "No unattended or uninterrupted live paid comparison has been run.",
+    "Committed execution gate is currently unmet; no git commit made by the agent."
+  ]
+}
