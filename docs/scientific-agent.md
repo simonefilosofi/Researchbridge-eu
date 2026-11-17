@@ -50,7 +50,7 @@ The model selects a JSON action; ordinary Python functions enforce dispatch. Thi
 1. Accept an explicit scientific task/need, or extract and clarify a free-text request.
 2. `search_knowledge(query)` returns bounded academic project leads. The role cannot request industry entities, web fetching or messaging.
 3. `read_source(project_id)` accepts only a project found by that run. It checks scheduled status and a non-ended HES participation, then loads the full stored objective and European academic participation records. European scope comes from the provenance and filtering of the retained catalogue; unknown capabilities remain unverified.
-4. The model can refine its query or finish. Identical repeated actions stop the run. Search excerpts are not enough to support a final proposal: only read objectives can be cited.
+4. The model can refine its query or finish. Repeated identical searches stop the run. A repeated read of an already retained original finalises from that evidence without another tool call. Search excerpts are not enough to support a final proposal: only read objectives can be cited.
 5. Generate at most two proposals with a relationship, rationale, proposed partner contribution, joint next step and unknowns. Python attaches the user's stated research and exact source-stated capability sentences; the model does not author those factual fields. The output schema restricts project and sentence IDs to the read context. Python attaches exact source quotations, URLs, dates and participants. One bounded output correction is allowed.
 
 Contributions and joint work are proposals for discussion, not commitments. Project objectives describe stated plans. Consortium membership does not establish partner-specific dataset ownership. Rationale and capability support require semantic review even when citations are valid.
@@ -106,6 +106,8 @@ python3 scripts/evaluate_scientific_agent.py --output runtime/scientific_agent_n
 ```
 
 The evaluator makes paid API calls and returns a nonzero exit code for incomplete technical execution. Inspect the saved task/relationship checks too: a completed clarification can still be the wrong behaviour for a specific request. A passing technical run is not a passing quality benchmark.
+
+A subsequent [five-case acceptance check](scientific-acceptance.md) adds two regression fixes: an output constraint for unambiguous leading user intent and full read objectives in planning, with safe finalisation on repeated reads. All automated checks pass after those fixes; assistant review retains three qualifications and independent review remains pending.
 
 ## Next gate
 
