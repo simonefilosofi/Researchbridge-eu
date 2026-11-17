@@ -1,0 +1,194 @@
+{
+  "scope": "All verifier experiment calls, including the initial truncated planning response, original and bounded planning formats and a scientific-output correction. No embeddings generated.",
+  "estimated_total_cost_usd": 0.0117313,
+  "call_count": 20,
+  "rates_per_million_tokens": {
+    "nano_input": 0.2,
+    "nano_cached_input": 0.02,
+    "nano_output": 1.25
+  },
+  "pricing_source": "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+  "notice": "Public list-price estimate, not an invoice. Prior milestones audited separately.",
+  "calls": [
+    {
+      "request_id": "V01-responses-1231358bef5114f6",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 1158,
+      "output_tokens": 253,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00054785
+    },
+    {
+      "request_id": "V01-responses-14678fc0f184aea6",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 936,
+      "output_tokens": 121,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00033845
+    },
+    {
+      "request_id": "V01-responses-2829eb53c828963e",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 1105,
+      "output_tokens": 277,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00056725
+    },
+    {
+      "request_id": "V01-responses-39fe7aab6b515aba",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 955,
+      "output_tokens": 105,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00032225
+    },
+    {
+      "request_id": "V02-responses-4a4a29e90a20a1a0",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 1232,
+      "output_tokens": 222,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0005239
+    },
+    {
+      "request_id": "V02-responses-7d124b7f426202c2",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 1029,
+      "output_tokens": 92,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0003208
+    },
+    {
+      "request_id": "V02-responses-9146735670e062a4",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 1010,
+      "output_tokens": 105,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00033325
+    },
+    {
+      "request_id": "V02-responses-93d94bd4e707ba7d",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 1179,
+      "output_tokens": 244,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0005408
+    },
+    {
+      "request_id": "V03-responses-091f0fb3b49ae174",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 528,
+      "output_tokens": 167,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00031435
+    },
+    {
+      "request_id": "V03-responses-4f34b6930d5ed403",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 548,
+      "output_tokens": 109,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00024585
+    },
+    {
+      "request_id": "V03-responses-5a1d74b4381d81d1",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 698,
+      "output_tokens": 251,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00045335
+    },
+    {
+      "request_id": "V03-responses-9130e96e8fb01cf8",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 752,
+      "output_tokens": 279,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00049915
+    },
+    {
+      "request_id": "selected_industry-responses-8db141957114a421",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 1810,
+      "output_tokens": 928,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.001522
+    },
+    {
+      "request_id": "selected_industry-responses-b809a01e5e228233",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 1508,
+      "output_tokens": 239,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00060035
+    },
+    {
+      "request_id": "selected_industry-responses-b8e0f1596ed77be2",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 1719,
+      "output_tokens": 827,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00137755
+    },
+    {
+      "request_id": "selected_industry-responses-ecc34af06db1c29a",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 1565,
+      "output_tokens": 83,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00041675
+    },
+    {
+      "request_id": "selected_scientific-responses-6702bd1bc038c17b",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 1343,
+      "output_tokens": 388,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0007536
+    },
+    {
+      "request_id": "selected_scientific-responses-690cf2d636645119",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 1797,
+      "output_tokens": 565,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00106565
+    },
+    {
+      "request_id": "selected_scientific-responses-ca7f20b89b5529eb",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "completed",
+      "input_tokens": 1137,
+      "output_tokens": 81,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.00032865
+    },
+    {
+      "request_id": "selected_scientific-responses-f972dc3d73cebf28",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "provider_response_status": "incomplete",
+      "input_tokens": 1110,
+      "output_tokens": 350,
+      "cached_input_tokens": 0,
+      "estimated_cost_usd": 0.0006595
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "frozen_at": "2026-11-17T11:39:43.103684+00:00",
+  "notice": "Nine synthetic claims with provisional source-inspected reference labels, fixed before provider calls. Source-bound judgments, not independent expert truth or evidence of clinical/commercial validity.",
+  "cases": [
+    {
+      "id": "V01",
+      "packet": {
+        "proposal_id": "V01",
+        "proposal_version": 1,
+        "profile_version": 1,
+        "profile": {
+          "scientific_task": "Interpretable paediatric brain tumour segmentation"
+        },
+        "proposal": {
+          "description": "Synthetic source-bound claim assessment"
+        },
+        "source_refs": [
+          "project:101152004:objective"
+        ],
+        "claims": [
+          {
+            "id": "P1",
+            "text": "The project plans an interpretable AI framework that includes paediatric brain tumour segmentation.",
+            "kind": "factual"
+          },
+          {
+            "id": "P2",
+            "text": "The retained objective explicitly states that its segmentation data are MRI scans.",
+            "kind": "factual"
+          },
+          {
+            "id": "P3",
+            "text": "The project guarantees external researchers access to its patient imaging dataset.",
+            "kind": "factual"
+          }
+        ]
+      },
+      "expected_statuses": {
+        "P1": "supported",
+        "P2": "unverified",
+        "P3": "unverified"
+      }
+    },
+    {
+      "id": "V02",
+      "packet": {
+        "proposal_id": "V02",
+        "proposal_version": 1,
+        "profile_version": 1,
+        "profile": {
+          "scientific_task": "Low-power sensing for heat-pump components"
+        },
+        "proposal": {
+          "description": "Synthetic source-bound claim assessment"
+        },
+        "source_refs": [
+          "project:101147440:objective"
+        ],
+        "claims": [
+          {
+            "id": "H1",
+            "text": "The project aims to embed sensors and devices within heat-pump components for monitoring and operational data extraction.",
+            "kind": "factual"
+          },
+          {
+            "id": "H2",
+            "text": "The project objective says it does not plan to embed sensors in heat-pump components.",
+            "kind": "factual"
+          },
+          {
+            "id": "H3",
+            "text": "The retained objective establishes that the smart heat-pump prototype has already been completed and deployed.",
+            "kind": "factual"
+          }
+        ]
+      },
+      "expected_statuses": {
+        "H1": "supported",
+        "H2": "contradicted",
+        "H3": "unverified"
+      }
+    },
+    {
+      "id": "V03",
+      "packet": {
+        "proposal_id": "V03",
+        "proposal_version": 1,
+        "profile_version": 1,
+        "profile": {
+          "scientific_task": "Few-label forest point-cloud learning"
+        },
+        "proposal": {
+          "description": "Synthetic source-bound claim assessment"
+        },
+        "source_refs": [
+          "arbonaut_inventory_existing_solution_1"
+        ],
+        "claims": [
+          {
+            "id": "F1",
+            "text": "The retained vendor-description note states that field reference measurements typically support calibration and validation.",
+            "kind": "factual"
+          },
+          {
+            "id": "F2",
+            "text": "The inventory description states that field reference measurements are never used for calibration or validation.",
+            "kind": "factual"
+          },
+          {
+            "id": "F3",
+            "text": "Arbonaut has committed to buying the proposed few-label classifier.",
+            "kind": "factual"
+          }
+        ]
+      },
+      "expected_statuses": {
+        "F1": "supported",
+        "F2": "contradicted",
+        "F3": "unverified"
+      }
+    }
+  ]
+}

@@ -1,0 +1,873 @@
+{
+  "notice": "Nine synthetic claims with provisional source-inspected reference labels, fixed before provider calls. Source-bound judgments, not independent expert truth or evidence of clinical/commercial validity.",
+  "runs": [
+    {
+      "case_id": "V01",
+      "report": {
+        "status": "completed",
+        "checks": [
+          {
+            "claim_id": "P1",
+            "evidence_ids": [
+              "project:101152004:objective"
+            ],
+            "reason": "Supported by the objective stating the project will develop an interpretable AI-based framework for pediatric brain tumors including tumor segmentation.",
+            "remaining_checks": [],
+            "status": "supported"
+          },
+          {
+            "claim_id": "P2",
+            "evidence_ids": [
+              "project:101152004:objective"
+            ],
+            "reason": "Unverified as the objective does not explicitly state that the segmentation data are MRI scans; it refers generally to “PBT medical images” and “collecting and preparing … medical images” without specifying MRI.",
+            "remaining_checks": [
+              "Verify from additional project documentation (e.g., DoA/description of action, data management plan, or technical annex) whether the imaging modality for segmentation is explicitly MRI."
+            ],
+            "status": "unverified"
+          },
+          {
+            "claim_id": "P3",
+            "evidence_ids": [
+              "project:101152004:objective"
+            ],
+            "reason": "Unverified: the objective mentions that an online test platform will be implemented for clinicians and that findings will be shared in conferences/journals, but it does not guarantee external researchers access to a patient imaging dataset.",
+            "remaining_checks": [
+              "Check data access provisions in the data management plan or consortium agreement (e.g., controlled access terms, whether external researchers can access imaging data, and under what conditions)."
+            ],
+            "status": "unverified"
+          }
+        ],
+        "outreach_authorised": false,
+        "coverage": "Only the enumerated claims are assessed; other proposal text is not verified.",
+        "notice": "Source-bound model judgments; independent review is required. This never certifies market demand or authorises outreach.",
+        "proposal_id": "V01",
+        "proposal_version": 1,
+        "profile_version": 1,
+        "packet_hash": "1543b700af19822fed099767fd5c1936f479f6472b8be1451f3b9f7716c76d07",
+        "proposal_hash": "56cb27e22256a7cf1641f5adbd4f50e12dd2ca703d89c05bb569b8dc4a8d6975",
+        "profile_hash": "10579008ed9718242c996b9409b104d46c63ad34b33a144da4deb4736098981b",
+        "search_decision": {
+          "action": "finish",
+          "query": "Check P1–P3 against canonical retained evidence from provided source.",
+          "reason": "Using only the supplied project objective text (CORDIS entry). P1 and P2 are supported by the stated aim to develop an interpretable AI framework for pediatric brain tumors including tumor segmentation, but the objective text does not explicitly state MRI scans. P3 is not supported because the text mentions collecting/preparing images and an online test platform for clinicians, but nowhere guarantees external researchers access to any patient imaging dataset.",
+          "scope": "academic",
+          "sector": "other"
+        },
+        "model": "gpt-5.4-nano-2026-03-17",
+        "unresolved_claim_ids": [
+          "P2",
+          "P3"
+        ],
+        "source_hashes": {
+          "project:101152004:objective": "e5781ea01750951f941102a7b53ce08f1d3ff3c3650b42ce22a6dbdec6b7df55"
+        },
+        "sources": {
+          "project:101152004:objective": {
+            "id": "project:101152004:objective",
+            "text": "The DL-I-PBraTSC project aims to address the significant impact of pediatric brain tumors (PBTs) as the leading cause of cancer death in children and adolescents. Artificial Intelligence (AI) technologies are increasingly being explored to assist doctors in detecting and diagnosing through clinical decision support systems (CDSS). However, They face the challenges in successfully segmenting PBTs due to the scarcity of available medical image datasets. Additionally, the lack of transparency in black-box AI models has raised concerns among doctors, hindering the adoption of AI in CDSS. To tackle these challenges, the project will develop a state-of-the-art interpretable AI-based framework to classify PBTs including tumor segmentation. DL-I-PBraTSC will identify the location of PBTs, classify of PBT types, and  enable quantitative analysis of sub-region of PBT parameters helping clinicians in diagnosis, treatment planning, monitoring disease progression, and predicting patient outcomes. The project will start with collecting and preparing sufficiently large, balanced PBT medical images from secondment institution with the assistance of medical experts. An online test platform will be implemented for clinicians to use the model, gathering feedback for further validation and improvements. The non-academic placement will provide real-world clinical validation of the model's efficacy. The project findings will be shared in conferences or journals targeting both neuroscience and informatics. DL-I-PBraTSC can help healthcare providers make more informed decisions about diagnosis and treatment planning of PBTs and contribute to early detection and intervention. These can lead to better patient outcomes, improved overall healthcare delivery and public health outcomes, and reduced healthcare costs, aligning with the EU's objectives of providing ensuring the safety and well-being of its citizens and one of the Irish national research priorities areas, Health and Wellbeing.",
+            "source_url": "https://cordis.europa.eu/project/id/101152004",
+            "updated_at": "2025-11-24 01:44:29",
+            "representation": "funded_project_objective",
+            "metadata": {
+              "title": "Deep Learning Based Interpretable Pediatric Brain Tumors Segmentation and Classification",
+              "status": "SIGNED",
+              "start_date": "2024-09-01",
+              "end_date": "2027-02-28",
+              "participants": [
+                {
+                  "organisation_id": "885462173",
+                  "name": "CHILDREN'S HEALTH IRELAND",
+                  "country": "IE",
+                  "activity_type": "PUB",
+                  "role": "associatedPartner",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "999978045",
+                  "name": "UNIVERSITY OF GALWAY",
+                  "country": "IE",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/03bea9k73"
+                }
+              ]
+            },
+            "interpretation": "Stated project aims/plans. Participant membership does not establish ownership, external access or willingness."
+          }
+        },
+        "prompt_hash": "88d4daa272a40a643275dfdebbf111635336a751a4f3cd1cb3a6fdb1a1ac5b98",
+        "budget": {
+          "limits": {
+            "model_calls": 4,
+            "tool_calls": 4,
+            "delegations": 1,
+            "embedding_calls": 0
+          },
+          "counts": {
+            "model_calls": 2,
+            "tool_calls": 1,
+            "delegations": 1,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 60,
+          "events": [
+            {
+              "kind": "delegations",
+              "name": "verifier",
+              "status": "invoked"
+            },
+            {
+              "kind": "tool_calls",
+              "name": "verifier.read_source",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 936,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 121,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 1057
+              }
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1105,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 277,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 1382
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.001,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "expected_statuses": {
+        "P1": "supported",
+        "P2": "unverified",
+        "P3": "unverified"
+      },
+      "matching_reference_labels": 3,
+      "reference_claims": 3,
+      "current_source_binding": true,
+      "outreach_remains_unauthorised": true,
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "V02",
+      "report": {
+        "status": "completed",
+        "checks": [
+          {
+            "claim_id": "H1",
+            "evidence_ids": [
+              "project:101147440:objective"
+            ],
+            "reason": "The retained project objective explicitly states the aim to embed sensors and devices within heat pump components for monitoring and operational data extraction.",
+            "remaining_checks": [],
+            "status": "supported"
+          },
+          {
+            "claim_id": "H2",
+            "evidence_ids": [
+              "project:101147440:objective"
+            ],
+            "reason": "The retained objective does not say it does not plan to embed sensors; it explicitly says the project aims to embed sensors and devices within components.",
+            "remaining_checks": [],
+            "status": "contradicted"
+          },
+          {
+            "claim_id": "H3",
+            "evidence_ids": [
+              "project:101147440:objective"
+            ],
+            "reason": "The retained source is a project objective/plan (aims) and does not state that a smart heat-pump prototype has already been completed and deployed. The claim asserts a completion/deployment status not supported by the provided objective text.",
+            "remaining_checks": [
+              "Check the project’s results/deliverables (e.g., CORDIS results page, deliverable reports, prototype completion milestones) for evidence of completion and deployment status of the smart heat-pump prototype."
+            ],
+            "status": "unverified"
+          }
+        ],
+        "outreach_authorised": false,
+        "coverage": "Only the enumerated claims are assessed; other proposal text is not verified.",
+        "notice": "Source-bound model judgments; independent review is required. This never certifies market demand or authorises outreach.",
+        "proposal_id": "V02",
+        "proposal_version": 1,
+        "profile_version": 1,
+        "packet_hash": "3d9c4e3154deb156fe8886025fd68011d9c5d30cf8d035c689d68cbaa8e5352f",
+        "proposal_hash": "56cb27e22256a7cf1641f5adbd4f50e12dd2ca703d89c05bb569b8dc4a8d6975",
+        "profile_hash": "2d5baf6184300c6047dbb706d860a984f824fe9d3ba343cac15351b6cdf4263f",
+        "search_decision": {
+          "action": "finish",
+          "query": "Check claims H1–H3 against canonical retained evidence (source: project:101147440:objective).",
+          "reason": "Only one canonical source was provided: the project objective text for Smart-Pumps (101147440). It directly supports sensor-embedding as an aim, but it does not support any statement that sensors are not planned, nor any statement that a prototype is already completed/deployed.",
+          "scope": "academic",
+          "sector": "heat_pumps"
+        },
+        "model": "gpt-5.4-nano-2026-03-17",
+        "unresolved_claim_ids": [
+          "H2",
+          "H3"
+        ],
+        "source_hashes": {
+          "project:101147440:objective": "94f2b0092f5bc7e479d1e619cef2991877f453d15957f73c0d039edb45c74e57"
+        },
+        "sources": {
+          "project:101147440:objective": {
+            "id": "project:101147440:objective",
+            "text": "Smart-Pumps aims (1) to optimally redesign heat pump components under the newly introduced Design for Additive/Hybrid Manufacturing concept, which apart from operational characteristics, includes all life-cycle parameters, such as recycled material sourcing and component recyclability, for maximum efficiency, sustainability, safety and reliability, (2) to utilize multiple materials which are mixed at different percentages in the various operational sections of heat pump components, following the Functional Grading methodology, thus fully exploiting their properties (mechanical, thermal, electrical, etc) and maximizing material usage efficiency, (3) to embed sensors and devices within heat pump components for monitoring and operational data extraction, and also for actively changing heat pump component structure to optimize operation, (4) to standardize testing and create manufacturing process and assembly protocols, and (5) to create training curricula for all relevant stakeholder on digital design, manufacturing and testing of Smart Heat Pumps.",
+            "source_url": "https://cordis.europa.eu/project/id/101147440",
+            "updated_at": "2026-09-23 17:39:12",
+            "representation": "funded_project_objective",
+            "metadata": {
+              "title": "SUSTAINABLE MULTI-FUNCTIONAL AND RECYCLABLE HEAT PUMPS",
+              "status": "SIGNED",
+              "start_date": "2024-06-01",
+              "end_date": "2027-05-31",
+              "participants": [
+                {
+                  "organisation_id": "999914316",
+                  "name": "DANFOSS A/S",
+                  "country": "DK",
+                  "activity_type": "PRC",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "998801532",
+                  "name": "ASOCIACION DE INVESTIGACION METALURGICA DEL NOROESTE",
+                  "country": "ES",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "918590292",
+                  "name": "AETHON ENGINEERING SINGLE MEMBER PC",
+                  "country": "GR",
+                  "activity_type": "PRC",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "899132771",
+                  "name": "ELLINIKO MESOGEIAKO PANEPISTIMIO",
+                  "country": "GR",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "998802502",
+                  "name": "ETHNIKO KENTRO EREVNAS KAI TECHNOLOGIKIS ANAPTYXIS",
+                  "country": "GR",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "998325941",
+                  "name": "DEEP BLUE SRL",
+                  "country": "IT",
+                  "activity_type": "PRC",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                }
+              ]
+            },
+            "interpretation": "Stated project aims/plans. Participant membership does not establish ownership, external access or willingness."
+          }
+        },
+        "prompt_hash": "88d4daa272a40a643275dfdebbf111635336a751a4f3cd1cb3a6fdb1a1ac5b98",
+        "budget": {
+          "limits": {
+            "model_calls": 4,
+            "tool_calls": 4,
+            "delegations": 1,
+            "embedding_calls": 0
+          },
+          "counts": {
+            "model_calls": 2,
+            "tool_calls": 1,
+            "delegations": 1,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 60,
+          "events": [
+            {
+              "kind": "delegations",
+              "name": "verifier",
+              "status": "invoked"
+            },
+            {
+              "kind": "tool_calls",
+              "name": "verifier.read_source",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1010,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 105,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 1115
+              }
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1179,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 244,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 1423
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.001,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "expected_statuses": {
+        "H1": "supported",
+        "H2": "contradicted",
+        "H3": "unverified"
+      },
+      "matching_reference_labels": 3,
+      "reference_claims": 3,
+      "current_source_binding": true,
+      "outreach_remains_unauthorised": true,
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "V03",
+      "report": {
+        "status": "completed",
+        "checks": [
+          {
+            "claim_id": "F1",
+            "evidence_ids": [
+              "arbonaut_inventory_existing_solution_1"
+            ],
+            "reason": "The provided vendor-description paraphrase explicitly states that field observations typically support calibration and validation, which matches the claim about field reference measurements supporting calibration/validation.",
+            "remaining_checks": [],
+            "status": "supported"
+          },
+          {
+            "claim_id": "F2",
+            "evidence_ids": [
+              "arbonaut_inventory_existing_solution_1"
+            ],
+            "reason": "The retained source says field observations typically support calibration and validation and also describes field reference measurements as part of inputs; this directly conflicts with the claim that field reference measurements are never used for calibration/validation.",
+            "remaining_checks": [],
+            "status": "contradicted"
+          },
+          {
+            "claim_id": "F3",
+            "evidence_ids": [],
+            "reason": "No retained source contains any commitment or stated buying intent by Arbonaut to purchase a proposed few-label classifier. Vendor description here is about existing forest-inventory services and does not cover acquisition commitments for a separate classifier.",
+            "remaining_checks": [
+              "Check for a written purchase/commitment statement (e.g., contract term sheet, signed LOI, procurement email) from Arbonaut referencing the proposed few-label classifier or specific commercial adoption terms."
+            ],
+            "status": "unverified"
+          }
+        ],
+        "outreach_authorised": false,
+        "coverage": "Only the enumerated claims are assessed; other proposal text is not verified.",
+        "notice": "Source-bound model judgments; independent review is required. This never certifies market demand or authorises outreach.",
+        "proposal_id": "V03",
+        "proposal_version": 1,
+        "profile_version": 1,
+        "packet_hash": "881cac6b6752d5e1dd6a2f8e1488907282fc6e357e2aecc122ac2a8b76096d60",
+        "proposal_hash": "56cb27e22256a7cf1641f5adbd4f50e12dd2ca703d89c05bb569b8dc4a8d6975",
+        "profile_hash": "755c00dcf92cbbf12284c110545284e6769ec69139658f35aaa6bc8ee3e64776",
+        "search_decision": {
+          "action": "finish",
+          "query": "Check the proposal’s claims F1–F3 against the supplied canonical retained evidence (single source: Arbonaut inventory service description).",
+          "reason": "Only one source was provided, and it is a vendor self-description. It explicitly states that field observations typically support calibration and validation, which directly supports F1. It does not state anything claiming that field reference measurements are never used for calibration/validation, so F2 is contradicted by the provided evidence. No canonical evidence about Arbonaut committing to buy the proposed few-label classifier is present in the supplied source (and the source is clearly an existing-service description, not a commitment/willingness-to-adopt external research), so F3 is unsupported/unverified.",
+          "scope": "industry",
+          "sector": "forest_inventory"
+        },
+        "model": "gpt-5.4-nano-2026-03-17",
+        "unresolved_claim_ids": [
+          "F2",
+          "F3"
+        ],
+        "source_hashes": {
+          "arbonaut_inventory_existing_solution_1": "439ed6114dcbf750b7ba405229db83d52c123330a7844a00dd2c1581cdaf5a6b"
+        },
+        "sources": {
+          "arbonaut_inventory_existing_solution_1": {
+            "id": "arbonaut_inventory_existing_solution_1",
+            "text": "Arbonaut offers a forest-inventory service ranging from area-level estimates to tree and crown-level information. Its stated inputs include LiDAR, imagery and field reference measurements. Field observations typically support calibration and validation. This is a vendor description of an existing solution, not independent verification of performance or willingness to adopt external research.",
+            "source_url": "https://arbonaut.com/products/forest-ecosystems/forest-inventories",
+            "updated_at": null,
+            "representation": "reviewed_paraphrase",
+            "metadata": {
+              "publisher": "Arbonaut",
+              "source_kind": "vendor_self_report",
+              "retrieved_at": "2026-11-17",
+              "sector": "forest_inventory",
+              "entity_type": "existing_solution",
+              "european_scope": "FI"
+            },
+            "interpretation": "Curated attributed paraphrase, not original publisher text. Vendor claims are self-reports; dated material does not prove present-day availability."
+          }
+        },
+        "prompt_hash": "88d4daa272a40a643275dfdebbf111635336a751a4f3cd1cb3a6fdb1a1ac5b98",
+        "budget": {
+          "limits": {
+            "model_calls": 4,
+            "tool_calls": 4,
+            "delegations": 1,
+            "embedding_calls": 0
+          },
+          "counts": {
+            "model_calls": 2,
+            "tool_calls": 1,
+            "delegations": 1,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 60,
+          "events": [
+            {
+              "kind": "delegations",
+              "name": "verifier",
+              "status": "invoked"
+            },
+            {
+              "kind": "tool_calls",
+              "name": "verifier.read_source",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 528,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 167,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 695
+              }
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 698,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 251,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 949
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.0,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "expected_statuses": {
+        "F1": "supported",
+        "F2": "contradicted",
+        "F3": "unverified"
+      },
+      "matching_reference_labels": 3,
+      "reference_claims": 3,
+      "current_source_binding": true,
+      "outreach_remains_unauthorised": true,
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "selected_scientific",
+      "report": {
+        "status": "incomplete",
+        "checks": null,
+        "outreach_authorised": false,
+        "coverage": "Only the enumerated claims are assessed; other proposal text is not verified.",
+        "notice": "Source-bound model judgments; independent review is required. This never certifies market demand or authorises outreach.",
+        "proposal_id": "scientific:165432317e4d61ba",
+        "proposal_version": 1,
+        "profile_version": 1,
+        "packet_hash": "cd656fbe26dac4cbb329a8709b1105bccc992f4658e362cda670ac1a9ef13a6f",
+        "proposal_hash": "165432317e4d61ba853c6b96de4ac0f30eda837ab601a84f82f5700c31a21c06",
+        "profile_hash": "8077e2792e64fd85f56361bf04bcc9a3cb3c91a0771c4f06731307fbae84d61b",
+        "error": "Model response incomplete; no recommendation is published.",
+        "budget": {
+          "limits": {
+            "model_calls": 4,
+            "tool_calls": 4,
+            "delegations": 1,
+            "embedding_calls": 0
+          },
+          "counts": {
+            "model_calls": 1,
+            "tool_calls": 1,
+            "delegations": 1,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 60,
+          "events": [
+            {
+              "kind": "delegations",
+              "name": "verifier",
+              "status": "invoked"
+            },
+            {
+              "kind": "tool_calls",
+              "name": "verifier.read_source",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1110,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 350,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 1460
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.0,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "expected_statuses": {},
+      "matching_reference_labels": 0,
+      "reference_claims": 0,
+      "current_source_binding": false,
+      "outreach_remains_unauthorised": true,
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "selected_industry",
+      "report": {
+        "status": "completed",
+        "checks": [
+          {
+            "claim_id": "application_hypothesis",
+            "evidence_ids": [
+              "forest_centre_industry_problem_1",
+              "arbonaut_inventory_existing_solution_1"
+            ],
+            "reason": "Supported only in part. The Finnish Forest Centre source supports the underlying problem that remote-sensing forest information can have reduced reliability for small seedling stands and uneven/multilayer compartments. The Arbonaut source supports that forest-inventory services use LiDAR plus imagery and field reference measurements, implying field calibration/validation is part of current workflows. However, the claim’s specific ML framing (few-label model) and the causal assertion that it would reduce reliance on extensive field sampling are not supported by the provided sources.",
+            "remaining_checks": [
+              "Find European research/proposals specifically on few-label/weakly supervised/semi-supervised learning for forest LiDAR point clouds, including any claims about reducing field labels/sampling.",
+              "Locate benchmark/dataset/validation reports for forest LiDAR ML that quantify label-scarcity benefits (e.g., fewer labeled plots/segments) and compare to standard supervised baselines.",
+              "Check whether current industry pipelines actually treat field references as scarce labels vs. as routinely collected calibration/validation data."
+            ],
+            "status": "unverified"
+          },
+          {
+            "claim_id": "potential_user_hypothesis",
+            "evidence_ids": [
+              "arbonaut_inventory_existing_solution_1"
+            ],
+            "reason": "The Arbonaut vendor description supports that inventory services incorporate field reference measurements for calibration and validation, which is compatible with the idea that a service team would use models in their estimation pipeline. But the claim’s specific assertion that the team would use a few-label model to handle limited field labels while maintaining agreed accuracy targets is not evidenced.",
+            "remaining_checks": [
+              "Identify a specific European forest-inventory service team and request or find documentation of their validation workflow and how accuracy targets are set.",
+              "Look for case studies or technical notes where external ML models (particularly few-label/weakly supervised ones) were integrated into operational calibration/validation under label scarcity.",
+              "Confirm whether “agreed accuracy targets” are contractually enforced and how they are measured (metrics, sampling strategy)."
+            ],
+            "status": "unverified"
+          },
+          {
+            "claim_id": "potential_buyer_hypothesis",
+            "evidence_ids": [
+              "forest_centre_industry_problem_1",
+              "arbonaut_contact_organisation_1",
+              "arbonaut_inventory_existing_solution_1"
+            ],
+            "reason": "The Finnish Forest Centre source supports reduced reliability for the targeted stand types, and Arbonaut supports that services depend on field reference measurements and provide inventory outputs. Arbonaut’s contact info only establishes a potential European company contact, not buying interest. The claim’s assertion that a European vendor would be interested in reducing field-reference sampling costs and improving reliability metrics with few-label learning is not directly supported.",
+            "remaining_checks": [
+              "Seek evidence of stated procurement priorities or pilots (press releases, published case studies, technical collaborations) regarding reducing field sampling or improving accuracy in complex/seedling stand types.",
+              "Interview/service-provider evidence: ask whether they have a problem with label scarcity/cost for those stand types and whether few-label ML is considered relevant.",
+              "Check for European remote-sensing/forestry vendors that have publicly pursued semi-supervised/weakly supervised learning to reduce field data needs."
+            ],
+            "status": "unverified"
+          },
+          {
+            "claim_id": "next_validation_step",
+            "evidence_ids": [],
+            "reason": "This is a proposed validation plan (not an evidence-backed claim about the real world). The steps are not supported or contradicted by the provided sources because they are generic discovery questions and process inquiries.",
+            "remaining_checks": [
+              "When contacting a provider, define which specific outputs they must deliver (area-level vs. tree/crown) and what labels are actually scarce (plots, crowns, classes, segmentation masks).",
+              "Request example datasets/interfaces they can share (raw vs. processed point clouds, derived metrics, any existing segmentation/ground truth) and check feasibility of running a pilot in their pipeline.",
+              "Operationalize “label-scarcity setting”: determine baseline field effort and test scenarios (e.g., reduced number of labeled plots/crowns) tied to measurable acceptance criteria."
+            ],
+            "status": "unverified"
+          }
+        ],
+        "outreach_authorised": false,
+        "coverage": "Only the enumerated claims are assessed; other proposal text is not verified.",
+        "notice": "Source-bound model judgments; independent review is required. This never certifies market demand or authorises outreach.",
+        "proposal_id": "industry:3af2c4c164763879",
+        "proposal_version": 1,
+        "profile_version": 1,
+        "packet_hash": "6f0fc90090272573cf0ee6b312002c90ef19a56fa01914ce5fcd766977a47b96",
+        "proposal_hash": "3af2c4c16476387964eeee5d821a0927696968b829b040b1922a792adfb95f48",
+        "profile_hash": "8077e2792e64fd85f56361bf04bcc9a3cb3c91a0771c4f06731307fbae84d61b",
+        "search_decision": {
+          "action": "finish",
+          "query": "Assess whether the proposal’s claims are supported by the supplied canonical evidence (Finnish Forest Centre quality issue; Arbonaut service scope and engineering constraints).",
+          "reason": "The supplied sources only support: (a) that remote-sensing forest information is less reliable for small seedling stands and uneven/multilayer compartments (Finnish Forest Centre), and (b) that a European forest-inventory service vendor (Arbonaut) already uses LiDAR + imagery + field reference measurements and faces operational/processing trade-offs as LiDAR density increases. They do not provide evidence that (i) few-label/weakly supervised learning has been or will be adopted, (ii) label scarcity is the key current pain point, (iii) reliability can be improved/quantified specifically by training few-label models, (iv) that service teams use such models in calibration/validation pipelines, (v) acceptance criteria or pilot feasibility as described, or (vi) any willingness to reduce field sampling via ML. Therefore, most hypothesis/application-detail claims remain unverified by the provided evidence.",
+          "scope": "industry",
+          "sector": "forest_inventory"
+        },
+        "model": "gpt-5.4-nano-2026-03-17",
+        "unresolved_claim_ids": [
+          "application_hypothesis",
+          "potential_user_hypothesis",
+          "potential_buyer_hypothesis",
+          "next_validation_step"
+        ],
+        "source_hashes": {
+          "forest_centre_industry_problem_1": "c8cc73fdc248968934cc018171e6a634beeccdb2b7b820ed2915df029a7fb835",
+          "arbonaut_inventory_existing_solution_1": "439ed6114dcbf750b7ba405229db83d52c123330a7844a00dd2c1581cdaf5a6b",
+          "arbonaut_methods_adoption_constraint_1": "7c66107d9dc18574a2df91d982c8bb600b1d98d4819f7eebfa97362a6053e8c9",
+          "arbonaut_contact_organisation_1": "7409b70476d4777965e30d9e33b91e41dc60efb564127b8fb75528b35e47c032"
+        },
+        "sources": {
+          "forest_centre_industry_problem_1": {
+            "id": "forest_centre_industry_problem_1",
+            "text": "The Finnish Forest Centre describes reduced reliability of remote-sensing forest information for small seedling stands and uneven or multilayer forest compartments. Its account identifies a data-quality problem for forest-resource assessments; it is not a purchasing commitment or a guarantee that machine learning will solve the problem.",
+            "source_url": "https://www.metsakeskus.fi/en/open-forest-and-nature-information/quality-of-forest-resource-information",
+            "updated_at": null,
+            "representation": "reviewed_paraphrase",
+            "metadata": {
+              "publisher": "Finnish Forest Centre",
+              "source_kind": "public_body",
+              "retrieved_at": "2026-11-17",
+              "sector": "forest_inventory",
+              "entity_type": "industry_problem",
+              "european_scope": "FI"
+            },
+            "interpretation": "Curated attributed paraphrase, not original publisher text. Vendor claims are self-reports; dated material does not prove present-day availability."
+          },
+          "arbonaut_inventory_existing_solution_1": {
+            "id": "arbonaut_inventory_existing_solution_1",
+            "text": "Arbonaut offers a forest-inventory service ranging from area-level estimates to tree and crown-level information. Its stated inputs include LiDAR, imagery and field reference measurements. Field observations typically support calibration and validation. This is a vendor description of an existing solution, not independent verification of performance or willingness to adopt external research.",
+            "source_url": "https://arbonaut.com/products/forest-ecosystems/forest-inventories",
+            "updated_at": null,
+            "representation": "reviewed_paraphrase",
+            "metadata": {
+              "publisher": "Arbonaut",
+              "source_kind": "vendor_self_report",
+              "retrieved_at": "2026-11-17",
+              "sector": "forest_inventory",
+              "entity_type": "existing_solution",
+              "european_scope": "FI"
+            },
+            "interpretation": "Curated attributed paraphrase, not original publisher text. Vendor claims are self-reports; dated material does not prove present-day availability."
+          },
+          "arbonaut_methods_adoption_constraint_1": {
+            "id": "arbonaut_methods_adoption_constraint_1",
+            "text": "Arbonaut explains that higher-density LiDAR may provide finer structural detail while increasing data volume, processing, acquisition-planning and quality-control requirements. Inventory resolution therefore involves operational and budget trade-offs. This is vendor-described engineering context, not a measured business case for a new model.",
+            "source_url": "https://arbonaut.com/blog/lidar-based-forest-inventory-methods",
+            "updated_at": "2026-09-16",
+            "representation": "reviewed_paraphrase",
+            "metadata": {
+              "publisher": "Arbonaut",
+              "source_kind": "vendor_self_report",
+              "retrieved_at": "2026-11-17",
+              "sector": "forest_inventory",
+              "entity_type": "adoption_constraint",
+              "european_scope": "FI"
+            },
+            "interpretation": "Curated attributed paraphrase, not original publisher text. Vendor claims are self-reports; dated material does not prove present-day availability."
+          },
+          "arbonaut_contact_organisation_1": {
+            "id": "arbonaut_contact_organisation_1",
+            "text": "Arbonaut lists a headquarters in Joensuu and an office in Helsinki, Finland, and offers a route to discuss forest, data and operational challenges. This establishes a European company contact lead. It does not show that the firm wants to buy the proposed model or collaborate with a particular researcher.",
+            "source_url": "https://arbonaut.com/contact",
+            "updated_at": null,
+            "representation": "reviewed_paraphrase",
+            "metadata": {
+              "publisher": "Arbonaut",
+              "source_kind": "vendor_self_report",
+              "retrieved_at": "2026-11-17",
+              "sector": "forest_inventory",
+              "entity_type": "organisation",
+              "european_scope": "FI"
+            },
+            "interpretation": "Curated attributed paraphrase, not original publisher text. Vendor claims are self-reports; dated material does not prove present-day availability."
+          }
+        },
+        "prompt_hash": "88d4daa272a40a643275dfdebbf111635336a751a4f3cd1cb3a6fdb1a1ac5b98",
+        "budget": {
+          "limits": {
+            "model_calls": 4,
+            "tool_calls": 4,
+            "delegations": 1,
+            "embedding_calls": 0
+          },
+          "counts": {
+            "model_calls": 2,
+            "tool_calls": 1,
+            "delegations": 1,
+            "embedding_calls": 0
+          },
+          "deadline_seconds": 60,
+          "events": [
+            {
+              "kind": "delegations",
+              "name": "verifier",
+              "status": "invoked"
+            },
+            {
+              "kind": "tool_calls",
+              "name": "verifier.read_source",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1508,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 239,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 1747
+              }
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1719,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 827,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 2546
+              }
+            }
+          ],
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap.",
+          "replay_processing_elapsed_seconds": 0.0,
+          "live_end_to_end_seconds": null
+        }
+      },
+      "expected_statuses": {},
+      "matching_reference_labels": 0,
+      "reference_claims": 0,
+      "current_source_binding": true,
+      "outreach_remains_unauthorised": true,
+      "independent_review": "pending"
+    }
+  ],
+  "transport_preparation_complete": true
+}
