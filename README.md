@@ -41,6 +41,7 @@ runtime/    Local SQLite database; excluded from Git
 - [Safe monthly refresh, snapshots and scheduling configuration](docs/data-refresh.md)
 - [Pilot evaluation protocol, cases, rubric and evidence freeze](docs/evaluation-protocol.md)
 - [Single-agent baseline and development comparison runner](docs/evaluation-runner.md)
+- [Offline historical assessment without API credit](docs/offline-assessment.md)
 
 ## Run the existing scripts
 
@@ -100,3 +101,7 @@ Ten development cases, six unexecuted held-out cases and five common workflow sc
 ## Development runner milestone
 
 The same-tools single-agent baseline, frozen L4 adapter, paired selective verification, spending ledger and anonymised grading exports are implemented. All 150 tests pass. `python3 scripts/evaluation_runner.py` performs a zero-inference-cost preflight; the current uncommitted tree prevents paid execution under the agreed protocol. No development/final quality comparison has run. See [runner commands and limitations](docs/evaluation-runner.md).
+
+## Offline assessment milestone
+
+With no API credit, twelve historical outputs were reviewed retrospectively against retained sources, and four coordinator runs replayed exactly using 25 recorded responses with HTTP blocked. All 158 tests pass; no new generation, embeddings or held-out evaluation occurred. Exact evidence links match, but missing problem evidence, incomplete citation coverage and premature use of planned outputs remain quality issues. A public-source packet and blank teammate grading template are available under `runtime/offline_review_v1/`. See [results and limitations](docs/offline-assessment.md). The matched architecture comparison and independent grading remain pending; this is not a new benchmark win.
