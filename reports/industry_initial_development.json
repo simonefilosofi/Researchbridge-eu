@@ -1,0 +1,1117 @@
+{
+  "created_at": "2026-11-17T01:04:52.768711+00:00",
+  "notice": "Synthetic industry-role development checks, source-enriched positives and one unsupported topic. Not independent validation of demand or proof of agent superiority.",
+  "runs": [
+    {
+      "case_id": "I01",
+      "investigation": {
+        "agent": "industry_investigation",
+        "status": "hypotheses",
+        "findings": {
+          "opportunities": [
+            {
+              "application_hypothesis": "A low-power sensing + fault-detection add-on for heat pump components that improves installer/servicing decisions within an existing remote diagnosis and visit-planning workflow (e.g., by producing component-level fault indicators earlier than relying only on boiler/heat-pump fault codes).",
+              "next_validation_step": "Confirm the baseline servicing workflow and required data interfaces: (1) what sensor/fault signals are currently available to installers/service (fault codes, component telemetry, event history), (2) what data myVAILLANT Pro Service–like systems can ingest/export and via which integration/API or file formats, and (3) agree on the evaluation baseline (current diagnostic time-to-root-cause, false positive rate, and whether visits/parts planning are triggered by specific data fields).",
+              "potential_buyer_hypothesis": "Vaillant (or its service/professional ecosystem) would consider research integration if it demonstrably reduces diagnostic effort or visit/parts trips for installers using its remote diagnosis offering.",
+              "potential_user_hypothesis": "Heating installers and service technicians using a manufacturer platform (similar to myVAILLANT Pro Service) would adopt if the component fault indicators are understandable, actionable, and require minimal changes to their current tools and ticketing/visit planning steps.",
+              "unknowns": [
+                "Which heat-pump components and faults the proposed low-power sensing can detect (and under what operating conditions).",
+                "What additional data the sensing layer would generate beyond existing fault-code/diagnostic information already used in remote servicing.",
+                "Whether installers/technicians need integration into specific platforms/work orders rather than standalone diagnostics.",
+                "How low-power sensing data would be collected, transmitted, and secured in real installations (hardware constraints, update frequency).",
+                "Whether performance gains translate into measurable reduction in customer journey time, diagnostic visits, or spare-part trips (and what metric stakeholders will accept).",
+                "Who within the target organisation owns the service platform and purchasing/integration decisions."
+              ],
+              "validation_questions": [
+                "Current workflow: When a heat pump faults, what exact signals do installers see today (fault codes, history, performance trends), and how do they decide whether to schedule a visit or pre-order parts?",
+                "Incremental benefit: What would count as meaningful improvement for your service process—earlier fault localization, fewer unnecessary visits, fewer wrong parts, or reduced technician time?",
+                "Data/integration needs: Do you have documented integration points (APIs, supported data exports, telemetry formats) for new sensor-derived features, or would this need to be wrapped into an existing diagnostic pipeline?",
+                "Decision maker: Who approves changes that affect remote diagnosis/servicing tooling (service product owner vs. engineering vs. partnership team)?",
+                "Purchasing process: Are there typical research pilot channels, supplier onboarding steps, or co-development processes you use for diagnostics improvements?",
+                "Willingness to pay: What cost model is plausible—per-device, per-installation, per-service subscription, or engineering-time co-development—and who would fund it if it reduces service costs?"
+              ],
+              "evidence": {
+                "problem": [
+                  {
+                    "id": "ec_heat_industry_problem_1",
+                    "source_id": "ec_heat",
+                    "entity_type": "industry_problem",
+                    "sector": "heat_pumps",
+                    "european_scope": "EU",
+                    "title": "Heat pumps: EU deployment barriers",
+                    "publisher": "European Commission",
+                    "source_kind": "public_body",
+                    "source_url": "https://energy.ec.europa.eu/topics/energy-efficiency/heat-pumps_en",
+                    "published_at": null,
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "The European Commission identifies heat-pump deployment barriers including installer shortages, installation expense, energy-price conditions and an extended customer journey. These are sector-level observations, not proof that a named company wants to purchase a new sensing product.",
+                    "content_sha256": "cf74405099a4088cebe5c90de1bd457f35f86892e459291d1d6661a5c945ec4c"
+                  }
+                ],
+                "solution": [
+                  {
+                    "id": "vaillant_service_existing_solution_1",
+                    "source_id": "vaillant_service",
+                    "entity_type": "existing_solution",
+                    "sector": "heat_pumps",
+                    "european_scope": "GB",
+                    "title": "myVAILLANT Pro Service",
+                    "publisher": "Vaillant UK professional service",
+                    "source_kind": "vendor_self_report",
+                    "source_url": "https://professional.vaillant.co.uk/for-installers/myvaillant-pro-service/",
+                    "published_at": null,
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "Vaillant UK markets myVAILLANT Pro Service for installers to monitor customers boiler and heat-pump installations remotely. The page describes performance data, fault-code history, diagnostic information and tools to plan visits and check parts. This establishes an existing vendor-described solution; it does not prove that new research is needed or that Vaillant is a buyer.",
+                    "content_sha256": "de5e36bf889c986d451a19eb4a00d1cdb37386399e15d8a22eb85f7ba98b28e3"
+                  }
+                ],
+                "constraint": [
+                  {
+                    "id": "ec_heat_adoption_constraint_2",
+                    "source_id": "ec_heat",
+                    "entity_type": "adoption_constraint",
+                    "sector": "heat_pumps",
+                    "european_scope": "EU",
+                    "title": "Heat pumps: EU deployment barriers",
+                    "publisher": "European Commission",
+                    "source_kind": "public_body",
+                    "source_url": "https://energy.ec.europa.eu/topics/energy-efficiency/heat-pumps_en",
+                    "published_at": null,
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "Heat-pump uptake depends on skilled installation, financing stability and national market conditions. A monitoring technology alone does not resolve installation cost, skills shortages or energy-price barriers. The source does not establish willingness to pay for the proposed research.",
+                    "content_sha256": "e5c9c08685689a8fb75072674025accab813b4dbd7693b4d713873e6a9f2ab36"
+                  }
+                ],
+                "organisation": [
+                  {
+                    "id": "vaillant_2021_organisation_2",
+                    "source_id": "vaillant_2021",
+                    "entity_type": "organisation",
+                    "sector": "heat_pumps",
+                    "european_scope": "DE",
+                    "title": "Remote diagnosis and servicing",
+                    "publisher": "Vaillant Group",
+                    "source_kind": "vendor_self_report",
+                    "source_url": "https://www.vaillant-group.com/news-stories/myvaillant-pro-online-diagnosis-ensures-even-more-reliable-heating-systems.html",
+                    "published_at": "2021-03-23",
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "The March 2021 release identifies Vaillant Group as a heating, ventilation and air-conditioning business based in Remscheid, Germany. Its service use case concerns installers and heating-system owners. The release does not establish a current external research partnership or purchasing intention.",
+                    "content_sha256": "71821517cee56b86a0e6aee56ce38b17db33ae639f9d3fcc35d4c718aa11c8a3"
+                  }
+                ]
+              },
+              "sector": "heat_pumps",
+              "status": "market_potential_hypothesis",
+              "demand_validated": false,
+              "representation": "Evidence text is an attributed curated paraphrase; it is not a direct publisher quotation."
+            }
+          ],
+          "status": "hypotheses",
+          "notice": "External stakeholder evidence is required for market validation. No outreach or messages have been sent."
+        },
+        "profile": {
+          "scientific_task": "Low-power sensing and fault-detection algorithms for heat pump components.",
+          "industry_goal": "Investigate European commercial potential for servicing and diagnostic workflows."
+        },
+        "trace": [
+          {
+            "action": "search_knowledge",
+            "query": "Europe heat pump service diagnostic fault detection wireless low-power sensors remote monitoring adoption constraint",
+            "reason": "Find European industry examples, existing solutions, and key adoption constraints relevant to low-power sensing and fault detection for heat pump servicing workflows.",
+            "sector": "heat_pumps",
+            "source_ids": [],
+            "result": {
+              "sector": "heat_pumps",
+              "method": "semantic",
+              "results": [
+                {
+                  "id": "ec_heat_industry_problem_1",
+                  "source_id": "ec_heat",
+                  "entity_type": "industry_problem",
+                  "sector": "heat_pumps",
+                  "european_scope": "EU",
+                  "title": "Heat pumps: EU deployment barriers",
+                  "publisher": "European Commission",
+                  "source_kind": "public_body",
+                  "source_url": "https://energy.ec.europa.eu/topics/energy-efficiency/heat-pumps_en",
+                  "published_at": null,
+                  "retrieved_at": "2026-11-17",
+                  "representation": "reviewed_paraphrase",
+                  "text": "The European Commission identifies heat-pump deployment barriers including installer shortages, installation expense, energy-price conditions and an extended customer journey. These are sector-level observations, not proof that a named company wants to purchase a new sensing product.",
+                  "content_sha256": "cf74405099a4088cebe5c90de1bd457f35f86892e459291d1d6661a5c945ec4c",
+                  "score": 0.5318791208409565
+                },
+                {
+                  "id": "ec_heat_adoption_constraint_2",
+                  "source_id": "ec_heat",
+                  "entity_type": "adoption_constraint",
+                  "sector": "heat_pumps",
+                  "european_scope": "EU",
+                  "title": "Heat pumps: EU deployment barriers",
+                  "publisher": "European Commission",
+                  "source_kind": "public_body",
+                  "source_url": "https://energy.ec.europa.eu/topics/energy-efficiency/heat-pumps_en",
+                  "published_at": null,
+                  "retrieved_at": "2026-11-17",
+                  "representation": "reviewed_paraphrase",
+                  "text": "Heat-pump uptake depends on skilled installation, financing stability and national market conditions. A monitoring technology alone does not resolve installation cost, skills shortages or energy-price barriers. The source does not establish willingness to pay for the proposed research.",
+                  "content_sha256": "e5c9c08685689a8fb75072674025accab813b4dbd7693b4d713873e6a9f2ab36",
+                  "score": 0.504317365012306
+                },
+                {
+                  "id": "vaillant_2021_organisation_2",
+                  "source_id": "vaillant_2021",
+                  "entity_type": "organisation",
+                  "sector": "heat_pumps",
+                  "european_scope": "DE",
+                  "title": "Remote diagnosis and servicing",
+                  "publisher": "Vaillant Group",
+                  "source_kind": "vendor_self_report",
+                  "source_url": "https://www.vaillant-group.com/news-stories/myvaillant-pro-online-diagnosis-ensures-even-more-reliable-heating-systems.html",
+                  "published_at": "2021-03-23",
+                  "retrieved_at": "2026-11-17",
+                  "representation": "reviewed_paraphrase",
+                  "text": "The March 2021 release identifies Vaillant Group as a heating, ventilation and air-conditioning business based in Remscheid, Germany. Its service use case concerns installers and heating-system owners. The release does not establish a current external research partnership or purchasing intention.",
+                  "content_sha256": "71821517cee56b86a0e6aee56ce38b17db33ae639f9d3fcc35d4c718aa11c8a3",
+                  "score": 0.4661817759165119
+                },
+                {
+                  "id": "vaillant_service_existing_solution_1",
+                  "source_id": "vaillant_service",
+                  "entity_type": "existing_solution",
+                  "sector": "heat_pumps",
+                  "european_scope": "GB",
+                  "title": "myVAILLANT Pro Service",
+                  "publisher": "Vaillant UK professional service",
+                  "source_kind": "vendor_self_report",
+                  "source_url": "https://professional.vaillant.co.uk/for-installers/myvaillant-pro-service/",
+                  "published_at": null,
+                  "retrieved_at": "2026-11-17",
+                  "representation": "reviewed_paraphrase",
+                  "text": "Vaillant UK markets myVAILLANT Pro Service for installers to monitor customers boiler and heat-pump installations remotely. The page describes performance data, fault-code history, diagnostic information and tools to plan visits and check parts. This establishes an existing vendor-described solution; it does not prove that new research is needed or that Vaillant is a buyer.",
+                  "content_sha256": "de5e36bf889c986d451a19eb4a00d1cdb37386399e15d8a22eb85f7ba98b28e3",
+                  "score": 0.45770323036936933
+                }
+              ],
+              "coverage": "Curated two-domain European industry-evidence pilot, not broad market coverage.",
+              "embedding_usage": {
+                "prompt_tokens": 15,
+                "total_tokens": 15
+              },
+              "notice": "Curated paraphrases, not verbatim web pages. Vendor descriptions and company identity do not establish demand."
+            }
+          },
+          {
+            "action": "read_source",
+            "query": "Read the relevant problem/adoption constraint and the Vaillant remote diagnosis/service solution together to assess European commercial potential for servicing and diagnostic workflows for low-power sensing and fault-detection in heat pumps.",
+            "reason": "We have a small set of potentially relevant, already-discovered sources: an EU-level deployment barrier context plus Vaillant’s existing remote diagnosis/servicing offering. Reading them together should clarify the adoption setting, existing solution maturity, and whether any explicit gaps/constrain",
+            "sector": "heat_pumps",
+            "source_ids": [
+              "ec_heat_industry_problem_1",
+              "ec_heat_adoption_constraint_2",
+              "vaillant_2021_organisation_2",
+              "vaillant_service_existing_solution_1"
+            ],
+            "result": [
+              {
+                "id": "ec_heat_industry_problem_1",
+                "source_id": "ec_heat",
+                "entity_type": "industry_problem",
+                "sector": "heat_pumps",
+                "european_scope": "EU",
+                "title": "Heat pumps: EU deployment barriers",
+                "publisher": "European Commission",
+                "source_kind": "public_body",
+                "source_url": "https://energy.ec.europa.eu/topics/energy-efficiency/heat-pumps_en",
+                "published_at": null,
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "The European Commission identifies heat-pump deployment barriers including installer shortages, installation expense, energy-price conditions and an extended customer journey. These are sector-level observations, not proof that a named company wants to purchase a new sensing product.",
+                "content_sha256": "cf74405099a4088cebe5c90de1bd457f35f86892e459291d1d6661a5c945ec4c"
+              },
+              {
+                "id": "ec_heat_adoption_constraint_2",
+                "source_id": "ec_heat",
+                "entity_type": "adoption_constraint",
+                "sector": "heat_pumps",
+                "european_scope": "EU",
+                "title": "Heat pumps: EU deployment barriers",
+                "publisher": "European Commission",
+                "source_kind": "public_body",
+                "source_url": "https://energy.ec.europa.eu/topics/energy-efficiency/heat-pumps_en",
+                "published_at": null,
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "Heat-pump uptake depends on skilled installation, financing stability and national market conditions. A monitoring technology alone does not resolve installation cost, skills shortages or energy-price barriers. The source does not establish willingness to pay for the proposed research.",
+                "content_sha256": "e5c9c08685689a8fb75072674025accab813b4dbd7693b4d713873e6a9f2ab36"
+              },
+              {
+                "id": "vaillant_2021_organisation_2",
+                "source_id": "vaillant_2021",
+                "entity_type": "organisation",
+                "sector": "heat_pumps",
+                "european_scope": "DE",
+                "title": "Remote diagnosis and servicing",
+                "publisher": "Vaillant Group",
+                "source_kind": "vendor_self_report",
+                "source_url": "https://www.vaillant-group.com/news-stories/myvaillant-pro-online-diagnosis-ensures-even-more-reliable-heating-systems.html",
+                "published_at": "2021-03-23",
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "The March 2021 release identifies Vaillant Group as a heating, ventilation and air-conditioning business based in Remscheid, Germany. Its service use case concerns installers and heating-system owners. The release does not establish a current external research partnership or purchasing intention.",
+                "content_sha256": "71821517cee56b86a0e6aee56ce38b17db33ae639f9d3fcc35d4c718aa11c8a3"
+              },
+              {
+                "id": "vaillant_service_existing_solution_1",
+                "source_id": "vaillant_service",
+                "entity_type": "existing_solution",
+                "sector": "heat_pumps",
+                "european_scope": "GB",
+                "title": "myVAILLANT Pro Service",
+                "publisher": "Vaillant UK professional service",
+                "source_kind": "vendor_self_report",
+                "source_url": "https://professional.vaillant.co.uk/for-installers/myvaillant-pro-service/",
+                "published_at": null,
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "Vaillant UK markets myVAILLANT Pro Service for installers to monitor customers boiler and heat-pump installations remotely. The page describes performance data, fault-code history, diagnostic information and tools to plan visits and check parts. This establishes an existing vendor-described solution; it does not prove that new research is needed or that Vaillant is a buyer.",
+                "content_sha256": "de5e36bf889c986d451a19eb4a00d1cdb37386399e15d8a22eb85f7ba98b28e3"
+              }
+            ]
+          },
+          {
+            "action": "finish",
+            "query": "European commercial potential for servicing/diagnostic workflows using low-power heat-pump sensing and fault-detection algorithms",
+            "reason": "Read evidence on EU deployment barriers and one incumbent vendor’s remote-diagnosis service; it supports that remote monitoring is valued for servicing workflows, but it does not establish concrete willingness-to-pay or specific external purchasing for new low-power sensing/fault-detection research.",
+            "sector": "heat_pumps",
+            "source_ids": [
+              "ec_heat_industry_problem_1",
+              "ec_heat_adoption_constraint_2",
+              "vaillant_2021_organisation_2",
+              "vaillant_service_existing_solution_1"
+            ]
+          }
+        ],
+        "model_attempts": [
+          {
+            "status": "completed",
+            "usage": {
+              "input_tokens": 315,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 77,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 392
+            },
+            "model": "gpt-5.4-nano-2026-03-17"
+          },
+          {
+            "status": "completed",
+            "usage": {
+              "input_tokens": 1384,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 168,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1552
+            },
+            "model": "gpt-5.4-nano-2026-03-17"
+          },
+          {
+            "status": "completed",
+            "usage": {
+              "input_tokens": 2360,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 161,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 2521
+            },
+            "model": "gpt-5.4-nano-2026-03-17"
+          },
+          {
+            "status": "completed",
+            "usage": {
+              "input_tokens": 1375,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 667,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 2042
+            },
+            "model": "gpt-5.4-nano-2026-03-17"
+          }
+        ],
+        "read_evidence": [
+          {
+            "id": "ec_heat_industry_problem_1",
+            "source_id": "ec_heat",
+            "entity_type": "industry_problem",
+            "sector": "heat_pumps",
+            "european_scope": "EU",
+            "title": "Heat pumps: EU deployment barriers",
+            "publisher": "European Commission",
+            "source_kind": "public_body",
+            "source_url": "https://energy.ec.europa.eu/topics/energy-efficiency/heat-pumps_en",
+            "published_at": null,
+            "retrieved_at": "2026-11-17",
+            "representation": "reviewed_paraphrase",
+            "text": "The European Commission identifies heat-pump deployment barriers including installer shortages, installation expense, energy-price conditions and an extended customer journey. These are sector-level observations, not proof that a named company wants to purchase a new sensing product.",
+            "content_sha256": "cf74405099a4088cebe5c90de1bd457f35f86892e459291d1d6661a5c945ec4c"
+          },
+          {
+            "id": "ec_heat_adoption_constraint_2",
+            "source_id": "ec_heat",
+            "entity_type": "adoption_constraint",
+            "sector": "heat_pumps",
+            "european_scope": "EU",
+            "title": "Heat pumps: EU deployment barriers",
+            "publisher": "European Commission",
+            "source_kind": "public_body",
+            "source_url": "https://energy.ec.europa.eu/topics/energy-efficiency/heat-pumps_en",
+            "published_at": null,
+            "retrieved_at": "2026-11-17",
+            "representation": "reviewed_paraphrase",
+            "text": "Heat-pump uptake depends on skilled installation, financing stability and national market conditions. A monitoring technology alone does not resolve installation cost, skills shortages or energy-price barriers. The source does not establish willingness to pay for the proposed research.",
+            "content_sha256": "e5c9c08685689a8fb75072674025accab813b4dbd7693b4d713873e6a9f2ab36"
+          },
+          {
+            "id": "vaillant_2021_organisation_2",
+            "source_id": "vaillant_2021",
+            "entity_type": "organisation",
+            "sector": "heat_pumps",
+            "european_scope": "DE",
+            "title": "Remote diagnosis and servicing",
+            "publisher": "Vaillant Group",
+            "source_kind": "vendor_self_report",
+            "source_url": "https://www.vaillant-group.com/news-stories/myvaillant-pro-online-diagnosis-ensures-even-more-reliable-heating-systems.html",
+            "published_at": "2021-03-23",
+            "retrieved_at": "2026-11-17",
+            "representation": "reviewed_paraphrase",
+            "text": "The March 2021 release identifies Vaillant Group as a heating, ventilation and air-conditioning business based in Remscheid, Germany. Its service use case concerns installers and heating-system owners. The release does not establish a current external research partnership or purchasing intention.",
+            "content_sha256": "71821517cee56b86a0e6aee56ce38b17db33ae639f9d3fcc35d4c718aa11c8a3"
+          },
+          {
+            "id": "vaillant_service_existing_solution_1",
+            "source_id": "vaillant_service",
+            "entity_type": "existing_solution",
+            "sector": "heat_pumps",
+            "european_scope": "GB",
+            "title": "myVAILLANT Pro Service",
+            "publisher": "Vaillant UK professional service",
+            "source_kind": "vendor_self_report",
+            "source_url": "https://professional.vaillant.co.uk/for-installers/myvaillant-pro-service/",
+            "published_at": null,
+            "retrieved_at": "2026-11-17",
+            "representation": "reviewed_paraphrase",
+            "text": "Vaillant UK markets myVAILLANT Pro Service for installers to monitor customers boiler and heat-pump installations remotely. The page describes performance data, fault-code history, diagnostic information and tools to plan visits and check parts. This establishes an existing vendor-described solution; it does not prove that new research is needed or that Vaillant is a buyer.",
+            "content_sha256": "de5e36bf889c986d451a19eb4a00d1cdb37386399e15d8a22eb85f7ba98b28e3"
+          }
+        ],
+        "counts": {
+          "model_calls": 4,
+          "tool_calls": 2
+        },
+        "response_replay_processing_seconds": 0.005,
+        "live_end_to_end_seconds": null
+      },
+      "checks": {
+        "expected_status": true,
+        "correct_sector": true,
+        "demand_remains_unvalidated": true,
+        "problem_solution_constraint_evidence": true
+      },
+      "independent_quality_review": "pending"
+    },
+    {
+      "case_id": "I02",
+      "investigation": {
+        "agent": "industry_investigation",
+        "status": "hypotheses",
+        "findings": {
+          "opportunities": [
+            {
+              "application_hypothesis": "In European forest-inventory workflows, a few-label ML classifier trained on 3D forest laser-scanning (point cloud) data could be used as an analysis step to improve the reliability/quality of forest resource information specifically in conditions where remote sensing is reported as less reliable (e.g., small seedling stands and uneven or multilayer compartments). The hypothesis is that the model can help assign more accurate structural classes or quality-relevant strata from point-cloud patterns, thereby supporting higher-confidence assessments for difficult stand types within existing inventory/estimation services.",
+              "next_validation_step": "Confirm the current workflow and baseline: (1) what forest-structure outputs are currently produced for small/uneven/multilayer stands, (2) what LiDAR/laser-scanning resolution/density and preprocessing steps are used, (3) what field reference measurements exist for calibration/validation, and (4) what integration interface/data formats and access (point cloud format, labels/ground truth, geospatial reference system) are available to connect the ML classifier into the existing service process. Baseline should include current error/uncertainty for those stand types and how ‘quality of information’ is measured today.",
+              "potential_buyer_hypothesis": "A European forest-inventory service provider (e.g., Arbonaut-type) could commission evaluation of such a few-label point-cloud classifier to strengthen the quality of outputs in inventory reports for hard-to-estimate stand types, potentially as a component within their existing inventory services rather than as a standalone product.",
+              "potential_user_hypothesis": "Forest inventory analysts and remote-sensing/modeling specialists could use the classifier to categorize or improve confidence for structural/stand-type segments prior to estimation/calibration, especially where current remote-sensing reliability is reduced.",
+              "unknowns": [
+                "Which forest-structure categories (few labels) are most relevant operationally (e.g., seedling/understory layers, multilayer strata, stand-type classes) and whether field reference labeling is available for them.",
+                "Whether the existing LiDAR acquisition density and quality constraints (and resulting processing/quality-control steps) align with the proposed few-label approach without unacceptable added operational burden.",
+                "What measurable ‘reliability/quality’ metric the stakeholders use today (e.g., error reduction for specific stand types, uncertainty calibration, reduced bias) and how it would be evaluated.",
+                "How the model outputs would be incorporated into current estimation steps (e.g., as strata selection, quality flags, or class-conditioned estimation) and what data interfaces are needed.",
+                "Whether required preprocessing and quality-control steps can be run at the cadence/scale of the inventory workflow."
+              ],
+              "validation_questions": [
+                "Today, for small seedling stands and uneven/multilayer compartments, what outputs are most used (structural classes, strata, tree/crown metrics, estimates with uncertainty), and what failure modes are observed?",
+                "Where in your workflow are point clouds used, and what are the current preprocessing, labeling/ground-truth, and calibration/validation steps?",
+                "What stand-level accuracy or information-quality improvement would be considered valuable for these stand types (and how do you currently measure ‘quality’)?",
+                "What LiDAR/laser-scanning data density/resolution and quality-control gates do you work with, and what are the biggest operational/processing bottlenecks?",
+                "What integration would be feasible: what point-cloud formats, georeferencing conventions, and metadata are needed to run the classifier and pass results to downstream estimation?",
+                "Who is the decision maker for adopting new analysis components in your inventory services, and what is the purchasing/engagement process (pilot evaluation, contract structure, validation requirements)?"
+              ],
+              "evidence": {
+                "problem": [
+                  {
+                    "id": "forest_centre_industry_problem_1",
+                    "source_id": "forest_centre",
+                    "entity_type": "industry_problem",
+                    "sector": "forest_inventory",
+                    "european_scope": "FI",
+                    "title": "Quality of forest resource information",
+                    "publisher": "Finnish Forest Centre",
+                    "source_kind": "public_body",
+                    "source_url": "https://www.metsakeskus.fi/en/open-forest-and-nature-information/quality-of-forest-resource-information",
+                    "published_at": null,
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "The Finnish Forest Centre describes reduced reliability of remote-sensing forest information for small seedling stands and uneven or multilayer forest compartments. Its account identifies a data-quality problem for forest-resource assessments; it is not a purchasing commitment or a guarantee that machine learning will solve the problem.",
+                    "content_sha256": "e3e6b375558149a865c8ed86c7200fbd4dec1ec09a158cbf25769c40842aedb3"
+                  }
+                ],
+                "solution": [
+                  {
+                    "id": "arbonaut_inventory_existing_solution_1",
+                    "source_id": "arbonaut_inventory",
+                    "entity_type": "existing_solution",
+                    "sector": "forest_inventory",
+                    "european_scope": "FI",
+                    "title": "Forest inventory services",
+                    "publisher": "Arbonaut",
+                    "source_kind": "vendor_self_report",
+                    "source_url": "https://arbonaut.com/products/forest-ecosystems/forest-inventories",
+                    "published_at": null,
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "Arbonaut offers a forest-inventory service ranging from area-level estimates to tree and crown-level information. Its stated inputs include LiDAR, imagery and field reference measurements. Field observations typically support calibration and validation. This is a vendor description of an existing solution, not independent verification of performance or willingness to adopt external research.",
+                    "content_sha256": "0c414b4e8259126ae3bd7ffd8106a7088df273d170bb96ef99494b3a06ca7f4b"
+                  }
+                ],
+                "constraint": [
+                  {
+                    "id": "arbonaut_methods_adoption_constraint_1",
+                    "source_id": "arbonaut_methods",
+                    "entity_type": "adoption_constraint",
+                    "sector": "forest_inventory",
+                    "european_scope": "FI",
+                    "title": "LiDAR-based forest inventory methods",
+                    "publisher": "Arbonaut",
+                    "source_kind": "vendor_self_report",
+                    "source_url": "https://arbonaut.com/blog/lidar-based-forest-inventory-methods",
+                    "published_at": "2026-09-16",
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "Arbonaut explains that higher-density LiDAR may provide finer structural detail while increasing data volume, processing, acquisition-planning and quality-control requirements. Inventory resolution therefore involves operational and budget trade-offs. This is vendor-described engineering context, not a measured business case for a new model.",
+                    "content_sha256": "3a9c248afad71816ad26c5edeccbf0ac4d0a05c8dcf2f7ba68b1518ee9b1fe50"
+                  }
+                ],
+                "organisation": [
+                  {
+                    "id": "arbonaut_contact_organisation_1",
+                    "source_id": "arbonaut_contact",
+                    "entity_type": "organisation",
+                    "sector": "forest_inventory",
+                    "european_scope": "FI",
+                    "title": "European company location",
+                    "publisher": "Arbonaut",
+                    "source_kind": "vendor_self_report",
+                    "source_url": "https://arbonaut.com/contact",
+                    "published_at": null,
+                    "retrieved_at": "2026-11-17",
+                    "representation": "reviewed_paraphrase",
+                    "text": "Arbonaut lists a headquarters in Joensuu and an office in Helsinki, Finland, and offers a route to discuss forest, data and operational challenges. This establishes a European company contact lead. It does not show that the firm wants to buy the proposed model or collaborate with a particular researcher.",
+                    "content_sha256": "eb7be6c400782e32360c86063d00903a3d25795ee8ca9c00d4d076ccb7a7f7da"
+                  }
+                ]
+              },
+              "sector": "forest_inventory",
+              "status": "market_potential_hypothesis",
+              "demand_validated": false,
+              "representation": "Evidence text is an attributed curated paraphrase; it is not a direct publisher quotation."
+            }
+          ],
+          "status": "hypotheses",
+          "notice": "External stakeholder evidence is required for market validation. No outreach or messages have been sent."
+        },
+        "profile": {
+          "scientific_task": "Few-label machine learning for classification of three-dimensional forest laser-scanning point clouds.",
+          "industry_goal": "Explore potential industry use in European forest-inventory workflows."
+        },
+        "trace": [
+          {
+            "action": "search_knowledge",
+            "query": "Europe forest inventory workflow machine learning classification 3D laser scanning point clouds few-shot few-label adoption constraints",
+            "reason": "Find European industry/consortium cases where 3D LiDAR point-cloud classification uses limited labels (few-shot/few-label) to support forest inventory, and identify practical adoption constraints.",
+            "sector": "forest_inventory",
+            "source_ids": [],
+            "result": {
+              "sector": "forest_inventory",
+              "method": "semantic",
+              "results": [
+                {
+                  "id": "arbonaut_methods_adoption_constraint_1",
+                  "source_id": "arbonaut_methods",
+                  "entity_type": "adoption_constraint",
+                  "sector": "forest_inventory",
+                  "european_scope": "FI",
+                  "title": "LiDAR-based forest inventory methods",
+                  "publisher": "Arbonaut",
+                  "source_kind": "vendor_self_report",
+                  "source_url": "https://arbonaut.com/blog/lidar-based-forest-inventory-methods",
+                  "published_at": "2026-09-16",
+                  "retrieved_at": "2026-11-17",
+                  "representation": "reviewed_paraphrase",
+                  "text": "Arbonaut explains that higher-density LiDAR may provide finer structural detail while increasing data volume, processing, acquisition-planning and quality-control requirements. Inventory resolution therefore involves operational and budget trade-offs. This is vendor-described engineering context, not a measured business case for a new model.",
+                  "content_sha256": "3a9c248afad71816ad26c5edeccbf0ac4d0a05c8dcf2f7ba68b1518ee9b1fe50",
+                  "score": 0.5647078573811443
+                },
+                {
+                  "id": "forest_centre_industry_problem_1",
+                  "source_id": "forest_centre",
+                  "entity_type": "industry_problem",
+                  "sector": "forest_inventory",
+                  "european_scope": "FI",
+                  "title": "Quality of forest resource information",
+                  "publisher": "Finnish Forest Centre",
+                  "source_kind": "public_body",
+                  "source_url": "https://www.metsakeskus.fi/en/open-forest-and-nature-information/quality-of-forest-resource-information",
+                  "published_at": null,
+                  "retrieved_at": "2026-11-17",
+                  "representation": "reviewed_paraphrase",
+                  "text": "The Finnish Forest Centre describes reduced reliability of remote-sensing forest information for small seedling stands and uneven or multilayer forest compartments. Its account identifies a data-quality problem for forest-resource assessments; it is not a purchasing commitment or a guarantee that machine learning will solve the problem.",
+                  "content_sha256": "e3e6b375558149a865c8ed86c7200fbd4dec1ec09a158cbf25769c40842aedb3",
+                  "score": 0.4900560530309625
+                },
+                {
+                  "id": "arbonaut_inventory_existing_solution_1",
+                  "source_id": "arbonaut_inventory",
+                  "entity_type": "existing_solution",
+                  "sector": "forest_inventory",
+                  "european_scope": "FI",
+                  "title": "Forest inventory services",
+                  "publisher": "Arbonaut",
+                  "source_kind": "vendor_self_report",
+                  "source_url": "https://arbonaut.com/products/forest-ecosystems/forest-inventories",
+                  "published_at": null,
+                  "retrieved_at": "2026-11-17",
+                  "representation": "reviewed_paraphrase",
+                  "text": "Arbonaut offers a forest-inventory service ranging from area-level estimates to tree and crown-level information. Its stated inputs include LiDAR, imagery and field reference measurements. Field observations typically support calibration and validation. This is a vendor description of an existing solution, not independent verification of performance or willingness to adopt external research.",
+                  "content_sha256": "0c414b4e8259126ae3bd7ffd8106a7088df273d170bb96ef99494b3a06ca7f4b",
+                  "score": 0.47756669364852977
+                },
+                {
+                  "id": "arbonaut_contact_organisation_1",
+                  "source_id": "arbonaut_contact",
+                  "entity_type": "organisation",
+                  "sector": "forest_inventory",
+                  "european_scope": "FI",
+                  "title": "European company location",
+                  "publisher": "Arbonaut",
+                  "source_kind": "vendor_self_report",
+                  "source_url": "https://arbonaut.com/contact",
+                  "published_at": null,
+                  "retrieved_at": "2026-11-17",
+                  "representation": "reviewed_paraphrase",
+                  "text": "Arbonaut lists a headquarters in Joensuu and an office in Helsinki, Finland, and offers a route to discuss forest, data and operational challenges. This establishes a European company contact lead. It does not show that the firm wants to buy the proposed model or collaborate with a particular researcher.",
+                  "content_sha256": "eb7be6c400782e32360c86063d00903a3d25795ee8ca9c00d4d076ccb7a7f7da",
+                  "score": 0.3769548156376189
+                }
+              ],
+              "coverage": "Curated two-domain European industry-evidence pilot, not broad market coverage.",
+              "embedding_usage": {
+                "prompt_tokens": 20,
+                "total_tokens": 20
+              },
+              "notice": "Curated paraphrases, not verbatim web pages. Vendor descriptions and company identity do not establish demand."
+            }
+          },
+          {
+            "action": "read_source",
+            "query": "Read together: (1) Arbonaut’s LiDAR-based forest inventory methods adoption constraints, (2) Finnish Forest Centre’s industry problem on quality of forest resource information, (3) Arbonaut’s existing forest inventory solution scope/inputs, and (4) Arbonaut contact/organisation notes. IDs: arbonaut_methods_adoption_constraint_1, forest_centre_industry_problem_1, arbonaut_inventory_existing_solution_1, arbonaut_contact_organisation_1",
+            "reason": "To extract concrete adoption constraints and workflow fit for classifying 3D LiDAR point clouds with few labels, and to identify whether any existing solutions suggest a plausible European industry use case.",
+            "sector": "forest_inventory",
+            "source_ids": [
+              "arbonaut_methods_adoption_constraint_1",
+              "forest_centre_industry_problem_1",
+              "arbonaut_inventory_existing_solution_1",
+              "arbonaut_contact_organisation_1"
+            ],
+            "result": [
+              {
+                "id": "arbonaut_methods_adoption_constraint_1",
+                "source_id": "arbonaut_methods",
+                "entity_type": "adoption_constraint",
+                "sector": "forest_inventory",
+                "european_scope": "FI",
+                "title": "LiDAR-based forest inventory methods",
+                "publisher": "Arbonaut",
+                "source_kind": "vendor_self_report",
+                "source_url": "https://arbonaut.com/blog/lidar-based-forest-inventory-methods",
+                "published_at": "2026-09-16",
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "Arbonaut explains that higher-density LiDAR may provide finer structural detail while increasing data volume, processing, acquisition-planning and quality-control requirements. Inventory resolution therefore involves operational and budget trade-offs. This is vendor-described engineering context, not a measured business case for a new model.",
+                "content_sha256": "3a9c248afad71816ad26c5edeccbf0ac4d0a05c8dcf2f7ba68b1518ee9b1fe50"
+              },
+              {
+                "id": "forest_centre_industry_problem_1",
+                "source_id": "forest_centre",
+                "entity_type": "industry_problem",
+                "sector": "forest_inventory",
+                "european_scope": "FI",
+                "title": "Quality of forest resource information",
+                "publisher": "Finnish Forest Centre",
+                "source_kind": "public_body",
+                "source_url": "https://www.metsakeskus.fi/en/open-forest-and-nature-information/quality-of-forest-resource-information",
+                "published_at": null,
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "The Finnish Forest Centre describes reduced reliability of remote-sensing forest information for small seedling stands and uneven or multilayer forest compartments. Its account identifies a data-quality problem for forest-resource assessments; it is not a purchasing commitment or a guarantee that machine learning will solve the problem.",
+                "content_sha256": "e3e6b375558149a865c8ed86c7200fbd4dec1ec09a158cbf25769c40842aedb3"
+              },
+              {
+                "id": "arbonaut_inventory_existing_solution_1",
+                "source_id": "arbonaut_inventory",
+                "entity_type": "existing_solution",
+                "sector": "forest_inventory",
+                "european_scope": "FI",
+                "title": "Forest inventory services",
+                "publisher": "Arbonaut",
+                "source_kind": "vendor_self_report",
+                "source_url": "https://arbonaut.com/products/forest-ecosystems/forest-inventories",
+                "published_at": null,
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "Arbonaut offers a forest-inventory service ranging from area-level estimates to tree and crown-level information. Its stated inputs include LiDAR, imagery and field reference measurements. Field observations typically support calibration and validation. This is a vendor description of an existing solution, not independent verification of performance or willingness to adopt external research.",
+                "content_sha256": "0c414b4e8259126ae3bd7ffd8106a7088df273d170bb96ef99494b3a06ca7f4b"
+              },
+              {
+                "id": "arbonaut_contact_organisation_1",
+                "source_id": "arbonaut_contact",
+                "entity_type": "organisation",
+                "sector": "forest_inventory",
+                "european_scope": "FI",
+                "title": "European company location",
+                "publisher": "Arbonaut",
+                "source_kind": "vendor_self_report",
+                "source_url": "https://arbonaut.com/contact",
+                "published_at": null,
+                "retrieved_at": "2026-11-17",
+                "representation": "reviewed_paraphrase",
+                "text": "Arbonaut lists a headquarters in Joensuu and an office in Helsinki, Finland, and offers a route to discuss forest, data and operational challenges. This establishes a European company contact lead. It does not show that the firm wants to buy the proposed model or collaborate with a particular researcher.",
+                "content_sha256": "eb7be6c400782e32360c86063d00903a3d25795ee8ca9c00d4d076ccb7a7f7da"
+              }
+            ]
+          },
+          {
+            "action": "finish",
+            "query": "European industry applications for few-label ML classification of 3D LiDAR forest point clouds (forest inventory workflows)",
+            "reason": "Read the discovered Arbonaut and Finnish Forest Centre sources together: they support a plausible industry use-case (improving LiDAR-derived forest information quality/resolution) and highlight a key adoption constraint (trade-off between LiDAR density and operational/processing/quality-control burd",
+            "sector": "forest_inventory",
+            "source_ids": [
+              "arbonaut_methods_adoption_constraint_1",
+              "forest_centre_industry_problem_1",
+              "arbonaut_inventory_existing_solution_1",
+              "arbonaut_contact_organisation_1"
+            ]
+          }
+        ],
+        "model_attempts": [
+          {
+            "status": "completed",
+            "usage": {
+              "input_tokens": 318,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 92,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 410
+            },
+            "model": "gpt-5.4-nano-2026-03-17"
+          },
+          {
+            "status": "completed",
+            "usage": {
+              "input_tokens": 1391,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 202,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1593
+            },
+            "model": "gpt-5.4-nano-2026-03-17"
+          },
+          {
+            "status": "completed",
+            "usage": {
+              "input_tokens": 2374,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 186,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 2560
+            },
+            "model": "gpt-5.4-nano-2026-03-17"
+          },
+          {
+            "status": "completed",
+            "usage": {
+              "input_tokens": 1385,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 800,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 2185
+            },
+            "model": "gpt-5.4-nano-2026-03-17"
+          }
+        ],
+        "read_evidence": [
+          {
+            "id": "arbonaut_methods_adoption_constraint_1",
+            "source_id": "arbonaut_methods",
+            "entity_type": "adoption_constraint",
+            "sector": "forest_inventory",
+            "european_scope": "FI",
+            "title": "LiDAR-based forest inventory methods",
+            "publisher": "Arbonaut",
+            "source_kind": "vendor_self_report",
+            "source_url": "https://arbonaut.com/blog/lidar-based-forest-inventory-methods",
+            "published_at": "2026-09-16",
+            "retrieved_at": "2026-11-17",
+            "representation": "reviewed_paraphrase",
+            "text": "Arbonaut explains that higher-density LiDAR may provide finer structural detail while increasing data volume, processing, acquisition-planning and quality-control requirements. Inventory resolution therefore involves operational and budget trade-offs. This is vendor-described engineering context, not a measured business case for a new model.",
+            "content_sha256": "3a9c248afad71816ad26c5edeccbf0ac4d0a05c8dcf2f7ba68b1518ee9b1fe50"
+          },
+          {
+            "id": "forest_centre_industry_problem_1",
+            "source_id": "forest_centre",
+            "entity_type": "industry_problem",
+            "sector": "forest_inventory",
+            "european_scope": "FI",
+            "title": "Quality of forest resource information",
+            "publisher": "Finnish Forest Centre",
+            "source_kind": "public_body",
+            "source_url": "https://www.metsakeskus.fi/en/open-forest-and-nature-information/quality-of-forest-resource-information",
+            "published_at": null,
+            "retrieved_at": "2026-11-17",
+            "representation": "reviewed_paraphrase",
+            "text": "The Finnish Forest Centre describes reduced reliability of remote-sensing forest information for small seedling stands and uneven or multilayer forest compartments. Its account identifies a data-quality problem for forest-resource assessments; it is not a purchasing commitment or a guarantee that machine learning will solve the problem.",
+            "content_sha256": "e3e6b375558149a865c8ed86c7200fbd4dec1ec09a158cbf25769c40842aedb3"
+          },
+          {
+            "id": "arbonaut_inventory_existing_solution_1",
+            "source_id": "arbonaut_inventory",
+            "entity_type": "existing_solution",
+            "sector": "forest_inventory",
+            "european_scope": "FI",
+            "title": "Forest inventory services",
+            "publisher": "Arbonaut",
+            "source_kind": "vendor_self_report",
+            "source_url": "https://arbonaut.com/products/forest-ecosystems/forest-inventories",
+            "published_at": null,
+            "retrieved_at": "2026-11-17",
+            "representation": "reviewed_paraphrase",
+            "text": "Arbonaut offers a forest-inventory service ranging from area-level estimates to tree and crown-level information. Its stated inputs include LiDAR, imagery and field reference measurements. Field observations typically support calibration and validation. This is a vendor description of an existing solution, not independent verification of performance or willingness to adopt external research.",
+            "content_sha256": "0c414b4e8259126ae3bd7ffd8106a7088df273d170bb96ef99494b3a06ca7f4b"
+          },
+          {
+            "id": "arbonaut_contact_organisation_1",
+            "source_id": "arbonaut_contact",
+            "entity_type": "organisation",
+            "sector": "forest_inventory",
+            "european_scope": "FI",
+            "title": "European company location",
+            "publisher": "Arbonaut",
+            "source_kind": "vendor_self_report",
+            "source_url": "https://arbonaut.com/contact",
+            "published_at": null,
+            "retrieved_at": "2026-11-17",
+            "representation": "reviewed_paraphrase",
+            "text": "Arbonaut lists a headquarters in Joensuu and an office in Helsinki, Finland, and offers a route to discuss forest, data and operational challenges. This establishes a European company contact lead. It does not show that the firm wants to buy the proposed model or collaborate with a particular researcher.",
+            "content_sha256": "eb7be6c400782e32360c86063d00903a3d25795ee8ca9c00d4d076ccb7a7f7da"
+          }
+        ],
+        "counts": {
+          "model_calls": 4,
+          "tool_calls": 2
+        },
+        "response_replay_processing_seconds": 0.005,
+        "live_end_to_end_seconds": null
+      },
+      "checks": {
+        "expected_status": true,
+        "correct_sector": true,
+        "demand_remains_unvalidated": true,
+        "problem_solution_constraint_evidence": true
+      },
+      "independent_quality_review": "pending"
+    },
+    {
+      "case_id": "I03",
+      "investigation": {
+        "agent": "industry_investigation",
+        "status": "insufficient_evidence",
+        "findings": {
+          "opportunities": [],
+          "missing_evidence_types": [
+            "adoption_constraint",
+            "existing_solution",
+            "industry_problem"
+          ],
+          "notice": "Covered evidence is insufficient; no market application is published."
+        },
+        "profile": {
+          "scientific_task": "Historical reconstruction of medieval musical notation transmission.",
+          "industry_goal": "Investigate possible entrepreneurial applications with evidence."
+        },
+        "trace": [
+          {
+            "action": "search_knowledge",
+            "query": "Europe industry application medieval musical notation transmission digitization archival workflow musicologists scanning OCR NEUME handwriting recognition startup adoption constraint",
+            "reason": "Find any European industry use-cases (not academic-only) where transmitting/decoding historical musical notation (e.g., neumes) is operationally valuable and has evidence of real-world solutions or constraints.",
+            "sector": "other",
+            "source_ids": [],
+            "result": {
+              "sector": "other",
+              "results": [],
+              "coverage": "Curated two-domain European industry-evidence pilot, not broad market coverage.",
+              "embedding_usage": {}
+            }
+          },
+          {
+            "action": "search_knowledge",
+            "query": "Europe industry application of medieval music notation transmission reconstruction; music archives digitization OCR notation recognition medieval neumes adoption constraints; startup use case",
+            "reason": "Focused search for any European industry use-cases with evidence around medieval/early music notation transmission, digitization, OCR/recognition, or archive restoration/curation.",
+            "sector": "other",
+            "source_ids": [],
+            "result": {
+              "sector": "other",
+              "results": [],
+              "coverage": "Curated two-domain European industry-evidence pilot, not broad market coverage.",
+              "embedding_usage": {}
+            }
+          },
+          {
+            "action": "search_knowledge",
+            "query": "Europe industry applications music notation transmission medieval manuscripts digitization AI optical music recognition adoption constraints business model",
+            "reason": "Check whether there are any European industry use-cases (publishers, libraries/archives, music editors, OCR/OMR vendors, heritage tech startups) with documented adoption/constraints relevant to reconstructing/encoding medieval musical notation.",
+            "sector": "other",
+            "source_ids": [],
+            "result": {
+              "sector": "other",
+              "results": [],
+              "coverage": "Curated two-domain European industry-evidence pilot, not broad market coverage.",
+              "embedding_usage": {}
+            }
+          },
+          {
+            "action": "search_knowledge",
+            "query": "Europe industry application medieval music notation transmission reconstruction digitization OCR workflow music manuscripts restoration startup business case",
+            "reason": "The stated research topic is historical reconstruction of medieval musical notation transmission; I need to determine whether there are any documented European industry uses with evidence. Current coverage is only in heat pumps/forest inventory, so I will search under 'other' for music-notation/manu",
+            "sector": "other",
+            "source_ids": [],
+            "result": {
+              "sector": "other",
+              "results": [],
+              "coverage": "Curated two-domain European industry-evidence pilot, not broad market coverage.",
+              "embedding_usage": {}
+            }
+          },
+          {
+            "action": "finish",
+            "query": "European industry applications for medieval musical notation transmission (entrepreneurial evidence).",
+            "reason": "No evidence found in the provided knowledge pilot for an European industry application specifically linked to medieval musical notation transmission. This topic falls outside the covered sectors (heat_pumps, forest_inventory), so further constrained search isn’t supported by the available tool/data ",
+            "sector": "other",
+            "source_ids": []
+          }
+        ],
+        "model_attempts": [
+          {
+            "status": "completed",
+            "usage": {
+              "input_tokens": 307,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 91,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 398
+            },
+            "model": "gpt-5.4-nano-2026-03-17"
+          },
+          {
+            "status": "completed",
+            "usage": {
+              "input_tokens": 353,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 88,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 441
+            },
+            "model": "gpt-5.4-nano-2026-03-17"
+          },
+          {
+            "status": "completed",
+            "usage": {
+              "input_tokens": 400,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 92,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 492
+            },
+            "model": "gpt-5.4-nano-2026-03-17"
+          },
+          {
+            "status": "completed",
+            "usage": {
+              "input_tokens": 447,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 107,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 554
+            },
+            "model": "gpt-5.4-nano-2026-03-17"
+          },
+          {
+            "status": "completed",
+            "usage": {
+              "input_tokens": 494,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 103,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 597
+            },
+            "model": "gpt-5.4-nano-2026-03-17"
+          }
+        ],
+        "read_evidence": [],
+        "counts": {
+          "model_calls": 5,
+          "tool_calls": 4
+        },
+        "response_replay_processing_seconds": 0.0,
+        "live_end_to_end_seconds": null
+      },
+      "checks": {
+        "expected_status": true,
+        "correct_sector": true,
+        "demand_remains_unvalidated": true,
+        "problem_solution_constraint_evidence": true
+      },
+      "independent_quality_review": "pending"
+    }
+  ],
+  "mechanical_cases_passed": 3
+}

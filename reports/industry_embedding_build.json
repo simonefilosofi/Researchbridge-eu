@@ -1,0 +1,16 @@
+{
+  "model": "text-embedding-3-small",
+  "records_embedded": 13,
+  "dimensions": 1536,
+  "initial_build_calls": [
+    {
+      "inputs": 13,
+      "usage": {
+        "prompt_tokens": 822,
+        "total_tokens": 822
+      }
+    }
+  ],
+  "unchanged_index_new_embeddings": 0,
+  "notice": "Real API embeddings of title plus curated evidence-note text; not original full publisher pages."
+}
