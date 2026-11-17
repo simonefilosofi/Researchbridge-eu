@@ -1,0 +1,1508 @@
+{
+  "created_at": "2026-11-17T00:23:15.332546+00:00",
+  "mode": "pilot_semantic",
+  "as_of": "2026-11-16",
+  "specification_sha256": "70759c091c0e890de8bc441d6c9625b3eb794a3d88fd31232035b136f2974b98",
+  "notice": "Five new synthetic explicit-profile scientific-agent acceptance scenarios. Expected leads derived from inspected complete CORDIS objectives before running the agent. Not independent human labels, exhaustive relevance judgments or a representative European benchmark. Some projects appeared in the separate adapter experiment; that adapter remains disabled.",
+  "runs": [
+    {
+      "case_id": "A01",
+      "checks": {
+        "technical_completion": true,
+        "expected_candidate_returned": true,
+        "expected_relationship": true,
+        "documented_participant_returned": true,
+        "user_task_preserved": true
+      },
+      "investigation": {
+        "agent": "scientific_collaboration",
+        "status": "recommendations",
+        "assessment": {
+          "scientific_task": "Representation learning for unstructured airborne laser-scanning data with few labels.",
+          "wanted_contribution": "Comparable European academic work on woodland classification and detecting changes using three-dimensional point samples.",
+          "status": "ready",
+          "clarification_questions": [],
+          "origin": "explicit_input_profile",
+          "usage": {}
+        },
+        "findings": {
+          "status": "recommendations",
+          "recommendations": [
+            {
+              "project_id": "101210701",
+              "title": "Deep learning for Forest Mapping using Point clouds",
+              "relationship": "similarity",
+              "rationale": "DeepForMaP explicitly tackles the unstructured nature of point clouds and addresses data scarcity while applying the learned representations to classification and change detection, which aligns closely with woodland classification and change detection from 3D samples (similarity to your stated research).",
+              "evidence": [
+                {
+                  "sentence_id": "project:101210701:objective:sentence:2",
+                  "passage_id": "project:101210701:objective",
+                  "quote": "Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping.",
+                  "source_url": "https://cordis.europa.eu/project/id/101210701",
+                  "source_updated_at": "2025-03-11 13:28:27"
+                },
+                {
+                  "sentence_id": "project:101210701:objective:sentence:3",
+                  "passage_id": "project:101210701:objective",
+                  "quote": "In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time.",
+                  "source_url": "https://cordis.europa.eu/project/id/101210701",
+                  "source_updated_at": "2025-03-11 13:28:27"
+                },
+                {
+                  "sentence_id": "project:101210701:objective:sentence:4",
+                  "passage_id": "project:101210701:objective",
+                  "quote": "One of the primary challenges in processing PC data arises from its unstructured nature.",
+                  "source_url": "https://cordis.europa.eu/project/id/101210701",
+                  "source_updated_at": "2025-03-11 13:28:27"
+                }
+              ],
+              "unknowns": [
+                "The source does not specify whether the data are airborne laser scanning or how they define 'woodland' classes (only 'forest mapping').",
+                "No details are provided on the exact representation learning objective(s) used for self-supervised learning or the zero-shot semantic source.",
+                "The source does not state the validation protocol specifics for cross-domain change detection (metrics, splits, temporal separation).",
+                "No dataset access/ownership or cohort-specific availability is described."
+              ],
+              "academic_participants": [
+                {
+                  "organisation_id": "999862227",
+                  "name": "UNIVERSITE DE BRETAGNE SUD",
+                  "country": "FR",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/04ed7fw48"
+                }
+              ],
+              "verification_status": "Potential lead only; external access, partner-specific ownership and willingness are unverified.",
+              "partner_contribution": "A deep-learning approach for unstructured point clouds that (i) uses advanced representation extractors (Mamba, Kolmogorov–Arnold Networks) and (ii) targets both classification and change detection under limited annotations.",
+              "proposed_joint_step": "Run a joint investigation comparing your few-label representation-learning setup for airborne laser scanning against DeepForMaP’s point-cloud representation/self-supervised/zero-shot training strategy, focusing on woodland classification and detecting spatial–temporal changes from 3D point samples.",
+              "candidate_capability": {
+                "status": "source_stated_plans",
+                "statements": [
+                  "Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping.",
+                  "In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time.",
+                  "One of the primary challenges in processing PC data arises from its unstructured nature."
+                ]
+              },
+              "user_contribution": {
+                "stated_research": "Representation learning for unstructured airborne laser-scanning data with few labels.",
+                "additional_resources": "Not established by this profile; confirm before proposing use."
+              },
+              "proposal_status": "Hypothesis for discussion; not a verified resource offer or commitment.",
+              "source_interpretation": "Project objectives state plans; current activity and achieved outputs require checking."
+            }
+          ],
+          "clarification_questions": [],
+          "citation_check": "Evidence attached from original source text by Python. Rationale support requires review."
+        },
+        "trace": [
+          {
+            "action": "search_knowledge",
+            "query": "woodland airborne laser scanning few labels representation learning point cloud change detection European",
+            "project_id": "",
+            "reason": "Find European projects/candidates relevant to representation learning on airborne LiDAR point clouds for woodland classification and 3D change detection with few labels.",
+            "result": {
+              "entity_types": [
+                "research_project",
+                "higher_education_participant"
+              ],
+              "mode": "pilot_semantic",
+              "coverage": "Curated semantic pilot: 250 projects, 477 passages; not the full catalogue.",
+              "as_of": "2026-11-16",
+              "results": [
+                {
+                  "project_id": "101210701",
+                  "title": "Deep learning for Forest Mapping using Point clouds",
+                  "excerpt": "Over the last decade, the Earth has witnessed significant climate change and global warming, largely as consequences of rapid industrial development. To combat this, the management and preservation of forests have become increasingly essential, given their homeostatic role in regulating the global climate. Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping. In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time. One of the primary challenges in processing PC data arises from its unstructured nature. To address this, we employ recent feature extractors such as Mamba and Kolmogorov Arnold Networks (KANs) to process the data, extracting meaningful and discriminative representations that result in more accurate classification and detection. Furthermore, given the high point density of PCs (often in billions), data annotation is limited. To overcome this, we employ self-supervised learning and zero-shot learning techniques. The former capitalises on the inherent structure of PCs to design specific tasks that train feature extractors, while the latter leverages semantic information from the corresponding PC descriptions to manage data scarcity. Our trained models are applied to classification and change detection tasks, and we also evaluate their performance in cross-domain settings, where training and testing occur in geographically disjointed areas. This",
+                  "source_url": "https://cordis.europa.eu/project/id/101210701"
+                },
+                {
+                  "project_id": "101120732",
+                  "title": "Autonomous aerial inspection of GNSS-denied and confined critical infrastructures",
+                  "excerpt": "trend analysis. The ML for system mapping and NDT is trained with sociotechnical inputs from experienced human inspectors.Currently, a typical inspection costs >1M€ and requires 15 days (8 days inspection and 7 days travel to low cost Far Eastern docks). A UAS-based inspection will take 1 day, with 1-2 days travel to an EU port at a cost of 200k€, saving the industry >9B€ p.a. with 2.4MT of CO2 reduction. This consortium includes many of the world leaders in the field of UAS-based inspection teamed with vessel owners and inspectors, enabling an end-to-end survey solution which would save 50 lives/yr, and provide safer, more reliable, and accurate inspection data.",
+                  "source_url": "https://cordis.europa.eu/project/id/101120732"
+                },
+                {
+                  "project_id": "101164313",
+                  "title": "Space-based composite Ads-b and multilaTerarion systEm validation thRough scalable simulAtions",
+                  "excerpt": "onboard of a constellation of LEO small satellites. This tool will take into consideration all the error sources that can affect the MLAT system performance and will be used to update the initial OSED (if needed) and system architecture, and to select the most suitable constellation for validating the SATERA solution at TRL2 using an end-to-end system evaluation tool that will be developed by the research team as an evolution of the system performance prediction tool. The TRL2 validation will consist of several validation exercises addressing the provision of composite space-based ADS-B+MLAT surveillance in the EURSAM and NAT corridors for realistic traffic.",
+                  "source_url": "https://cordis.europa.eu/project/id/101164313"
+                },
+                {
+                  "project_id": "101081322",
+                  "title": "ATTRIBUTING AND VERIFYING EUROPEAN AND NATIONAL GREENHOUSE GAS AND AEROSOL EMISSIONS AND RECONCILIATION WITH STATISTICAL BOTTOM UP ESTIMATES",
+                  "excerpt": "target area (Europe with a focus on Germany, Italy, Sweden, Switzerland, and The Netherlands). The uniqueness of the consortium lies in the combination of the required scientific expertise with full partner presence of official reporting agencies from exemplary EU countries (Germany, Italy, Sweden, and The Netherlands) facilitating the transfer of knowledge to key international organizations (such as UNFCCC, WMO) in the field.",
+                  "source_url": "https://cordis.europa.eu/project/id/101081322"
+                },
+                {
+                  "project_id": "101281101",
+                  "title": "Infrared Nanoprobes and TissuE mimickinG tumoR shApe identificaTION",
+                  "excerpt": "machine-learning-based method for accurate tumor segmentation. INTEGRATION thus paves the way for safer surgeries, fewer relapses, and faster translation toward real-time fluorescence image-guided operations. Beyond healthcare, it reduces dependence on animal models, strengthens Europe’s leadership in nanomaterials, bioprinting, and machine learning, and supports the long-term vision of precision medicine and robotic-assisted surgery.",
+                  "source_url": "https://cordis.europa.eu/project/id/101281101"
+                }
+              ],
+              "embedding_usage": {
+                "prompt_tokens": 14,
+                "total_tokens": 14
+              }
+            }
+          },
+          {
+            "action": "read_source",
+            "query": "DeepForMaP Deep learning Forest Mapping Point clouds classification change detection self-supervised zero-shot Mamba KANs unstructured point clouds few labels cross-domain",
+            "project_id": "101210701",
+            "reason": "Read original objectives/method sections for the closest match to representation learning on unstructured LiDAR point clouds for woodland classification and change detection (few labels).",
+            "source_id": "project:101210701:objective"
+          },
+          {
+            "action": "finish",
+            "query": "",
+            "project_id": "101210701",
+            "reason": "Read the full retained objective for 101210701. It directly targets representation learning for unstructured LiDAR point clouds using Mamba/KAN feature extractors, explicitly addresses limited labels via self-supervised and zero-shot learning, and applies models to classification and change detectio"
+          }
+        ],
+        "model_attempts": [
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 322,
+              "input_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_30m_tokens": 0,
+                  "ttl_12h_tokens": 0
+                }
+              },
+              "output_tokens": 66,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 388
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1414,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 88,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1502
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1830,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 106,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1936
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1385,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 318,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1703
+            },
+            "status": "completed"
+          }
+        ],
+        "limits": {
+          "model_calls": 8,
+          "tool_calls": 4,
+          "seconds": 90
+        },
+        "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+        "retrieval_mode": "pilot_semantic",
+        "as_of": "2026-11-16",
+        "read_sources": [
+          {
+            "id": "project:101210701:objective",
+            "project_id": "101210701",
+            "title": "Deep learning for Forest Mapping using Point clouds",
+            "text": "Over the last decade, the Earth has witnessed significant climate change and global warming, largely as consequences of rapid industrial development. To combat this, the management and preservation of forests have become increasingly essential, given their homeostatic role in regulating the global climate. Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping. In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time. One of the primary challenges in processing PC data arises from its unstructured nature. To address this, we employ recent feature extractors such as Mamba and Kolmogorov Arnold Networks (KANs) to process the data, extracting meaningful and discriminative representations that result in more accurate classification and detection. Furthermore, given the high point density of PCs (often in billions), data annotation is limited. To overcome this, we employ self-supervised learning and zero-shot learning techniques. The former capitalises on the inherent structure of PCs to design specific tasks that train feature extractors, while the latter leverages semantic information from the corresponding PC descriptions to manage data scarcity. Our trained models are applied to classification and change detection tasks, and we also evaluate their performance in cross-domain settings, where training and testing occur in geographically disjointed areas. This project is expected to result in efficient deep learning models, deployable in practical forest mapping scenarios. DeepForMaP will be hosted at IRISA laboratory at Université Bretagne Sud Vannes under the esteemed supervision of Prof. Sébastien Lefèvre and Dr. Minh-Tan Pham. This will offer the candidate invaluable exposure to cutting edge scientific development in earth observation and and equip him to become an independent researcher in the future.",
+            "source_url": "https://cordis.europa.eu/project/id/101210701",
+            "source_updated_at": "2025-03-11 13:28:27",
+            "participants": [
+              {
+                "organisation_id": "999862227",
+                "name": "UNIVERSITE DE BRETAGNE SUD",
+                "country": "FR",
+                "activity_type": "HES",
+                "role": "coordinator",
+                "ended": "false",
+                "ror_id_candidate": "https://ror.org/04ed7fw48"
+              }
+            ],
+            "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+          }
+        ],
+        "explicit_relationship_constraint": "similarity",
+        "counts": {
+          "model_calls": 4,
+          "tool_calls": 2
+        },
+        "response_replay_processing_seconds": 0.193,
+        "live_end_to_end_seconds": null
+      },
+      "semantic_review": {
+        "reviewer": "Implementation assistant; not an independent expert",
+        "grades": {
+          "relevance": "pass",
+          "relationship": "pass",
+          "support": "partial",
+          "joint_step": "pass",
+          "uncertainty": "pass"
+        },
+        "notes": [
+          "Correct source and scientific overlap. Full objective supports Mamba/KAN and self-supervised/zero-shot methods, but the selected quoted sentences omit those methodological details. Citation coverage is incomplete even though the full read record supports them.",
+          "Airborne acquisition and exact woodland definitions are explicitly unknown; no external dataset or checkpoint availability is promised."
+        ]
+      },
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "A02",
+      "checks": {
+        "technical_completion": true,
+        "expected_candidate_returned": true,
+        "expected_relationship": true,
+        "documented_participant_returned": true,
+        "user_task_preserved": true
+      },
+      "investigation": {
+        "agent": "scientific_collaboration",
+        "status": "recommendations",
+        "assessment": {
+          "scientific_task": "Low-power sensing and signal processing for thermal equipment.",
+          "wanted_contribution": "Complementary university collaborators investigating monitoring devices embedded inside heat pump components.",
+          "status": "ready",
+          "clarification_questions": [],
+          "origin": "explicit_input_profile",
+          "usage": {}
+        },
+        "findings": {
+          "status": "recommendations",
+          "recommendations": [
+            {
+              "project_id": "101147440",
+              "title": "SUSTAINABLE MULTI-FUNCTIONAL AND RECYCLABLE HEAT PUMPS",
+              "relationship": "complementarity",
+              "rationale": "The project explicitly targets embedding sensors/devices within heat pump components for monitoring and data extraction, which can complement low-power sensing and signal processing needs for thermal equipment monitoring.",
+              "evidence": [
+                {
+                  "sentence_id": "project:101147440:objective:sentence:0",
+                  "passage_id": "project:101147440:objective",
+                  "quote": "Smart-Pumps aims (1) to optimally redesign heat pump components under the newly introduced Design for Additive/Hybrid Manufacturing concept, which apart from operational characteristics, includes all life-cycle parameters, such as recycled material sourcing and component recyclability, for maximum efficiency, sustainability, safety and reliability, (2) to utilize multiple materials which are mixed at different percentages in the various operational sections of heat pump components, following the Functional Grading methodology, thus fully exploiting their properties (mechanical, thermal, electrical, etc) and maximizing material usage efficiency, (3) to embed sensors and devices within heat pump components for monitoring and operational data extraction, and also for actively changing heat pump component structure to optimize operation, (4) to standardize testing and create manufacturing process and assembly protocols, and (5) to create training curricula for all relevant stakeholder on digital design, manufacturing and testing of Smart Heat Pumps.",
+                  "source_url": "https://cordis.europa.eu/project/id/101147440",
+                  "source_updated_at": "2026-09-23 17:39:12"
+                }
+              ],
+              "unknowns": [
+                "Whether the embedded sensing work includes low-power constraints and specific power/energy budgets",
+                "Whether signal-processing approaches (edge algorithms, data reduction, communications) are already defined or need to be co-developed",
+                "The monitoring modalities (what thermal quantities and sampling rates) that the project’s embedded sensing is intended to measure",
+                "Dataset availability/ownership for monitoring data and any validation plan for low-power processing performance"
+              ],
+              "academic_participants": [
+                {
+                  "organisation_id": "899132771",
+                  "name": "ELLINIKO MESOGEIAKO PANEPISTIMIO",
+                  "country": "GR",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                }
+              ],
+              "verification_status": "Potential lead only; external access, partner-specific ownership and willingness are unverified.",
+              "partner_contribution": "Investigate the design and implementation of embedded sensors/devices inside heat pump components to enable monitoring and operational data extraction.",
+              "proposed_joint_step": "Jointly define a low-power thermal sensing + signal-processing strategy (sensor placement targets, power/latency constraints, and data extraction requirements) aligned with the Smart-Pumps plan to embed sensors/devices for heat pump monitoring.",
+              "candidate_capability": {
+                "status": "source_stated_plans",
+                "statements": [
+                  "Smart-Pumps aims (1) to optimally redesign heat pump components under the newly introduced Design for Additive/Hybrid Manufacturing concept, which apart from operational characteristics, includes all life-cycle parameters, such as recycled material sourcing and component recyclability, for maximum efficiency, sustainability, safety and reliability, (2) to utilize multiple materials which are mixed at different percentages in the various operational sections of heat pump components, following the Functional Grading methodology, thus fully exploiting their properties (mechanical, thermal, electrical, etc) and maximizing material usage efficiency, (3) to embed sensors and devices within heat pump components for monitoring and operational data extraction, and also for actively changing heat pump component structure to optimize operation, (4) to standardize testing and create manufacturing process and assembly protocols, and (5) to create training curricula for all relevant stakeholder on digital design, manufacturing and testing of Smart Heat Pumps."
+                ]
+              },
+              "user_contribution": {
+                "stated_research": "Low-power sensing and signal processing for thermal equipment.",
+                "additional_resources": "Not established by this profile; confirm before proposing use."
+              },
+              "proposal_status": "Hypothesis for discussion; not a verified resource offer or commitment.",
+              "source_interpretation": "Project objectives state plans; current activity and achieved outputs require checking."
+            }
+          ],
+          "clarification_questions": [],
+          "citation_check": "Evidence attached from original source text by Python. Rationale support requires review."
+        },
+        "trace": [
+          {
+            "action": "search_knowledge",
+            "query": "low-power sensing signal processing embedded monitoring heat pump components university",
+            "project_id": "",
+            "reason": "Find European university-led projects matching low-power sensing/signal processing for embedded heat-pump or thermal equipment monitoring.",
+            "result": {
+              "entity_types": [
+                "research_project",
+                "higher_education_participant"
+              ],
+              "mode": "pilot_semantic",
+              "coverage": "Curated semantic pilot: 250 projects, 477 passages; not the full catalogue.",
+              "as_of": "2026-11-16",
+              "results": [
+                {
+                  "project_id": "101147440",
+                  "title": "SUSTAINABLE MULTI-FUNCTIONAL AND RECYCLABLE HEAT PUMPS",
+                  "excerpt": "Smart-Pumps aims (1) to optimally redesign heat pump components under the newly introduced Design for Additive/Hybrid Manufacturing concept, which apart from operational characteristics, includes all life-cycle parameters, such as recycled material sourcing and component recyclability, for maximum efficiency, sustainability, safety and reliability, (2) to utilize multiple materials which are mixed at different percentages in the various operational sections of heat pump components, following the Functional Grading methodology, thus fully exploiting their properties (mechanical, thermal, electrical, etc) and maximizing material usage efficiency, (3) to embed sensors and devices within heat pump components for monitoring and operational data extraction, and also for actively changing heat pump component structure to optimize operation, (4) to standardize testing and create manufacturing process and assembly protocols, and (5) to create training curricula for all relevant stakeholder on digital design, manufacturing and testing of Smart Heat Pumps.",
+                  "source_url": "https://cordis.europa.eu/project/id/101147440"
+                },
+                {
+                  "project_id": "101247218",
+                  "title": "Porous sensors for real-time monitoring of water quality risks",
+                  "excerpt": "conducting polyurethane foams which exploits the large electrode area, maximizing the double-layer capacitance and concomitant microbial detection sensitivity. The main aim of PROTEGE is to demonstrate a working prototype in the industrial partners facilities, capable of real-time detection of cyanobacteria in water-supply reservoirs and pathogenic bacteria in aquaculture cages, and to develop a business and exploitation plan for technology commercialization of a market-oriented prototype with real-time telemetry data.",
+                  "source_url": "https://cordis.europa.eu/project/id/101247218"
+                },
+                {
+                  "project_id": "101232577",
+                  "title": "Innovative high-sensitivity avalanche field-effect transistors designed for cancer diagnosis",
+                  "excerpt": "The focus of the HSAFE project, which aligns with the specific objectives of the Marie Curie SE-2024 call, is to develop an ultrasensitive diagnostic tool necessary for the identification and detection of lung and lymphoma cancer cells at an earlier stage of development. Early detection significantly increases the chances of a complete cure for the patient. The project proposes to produce a new biosensor based on an avalanche FET array and innovative 2D materials to overcome some disadvantages of traditional cancer detection methods, such as being time-consuming, expensive, and lacking in sensitivity and specificity. The successful implementation of the project will be ensured by sharing the experience and knowledge gained in the fields of physics, technology, and engineering in a coordinated manner. Strengthening modern knowledge in the field of sensors and applying modern technological approaches and methods will be achieved through the international cooperation of highly qualified scientists and engineers from Azerbaijan, the Czech Republic, Hungary, Portugal, Poland, Turkey, and Ukraine. This consortium will address both technological (e.g., micro-sized sensor design, biosensor reader production) and fundamental (e.g., innovative material synthesis, internal avalanche amplification mechanisms of ultra-weak signals, biomarker immobilization process) issues.",
+                  "source_url": "https://cordis.europa.eu/project/id/101232577"
+                },
+                {
+                  "project_id": "101119062",
+                  "title": "Stochastic Spiking Wireless Multimodal Sensory Systems",
+                  "excerpt": "of efficiently dealing with inherent stochastic noise when processing spiking signals on-chip, iii) a spiking emitter as output layer for event-driven wireless transmission using optimized spike modulation and encoding, and iv) a modelling framework embedding stochastic effects in task-based electronic system design and biologically inspired recurrent neural networks.The synergistic interaction will enable unique design and experimental validations of first of their kind event-driven demonstrators with optimized all spiking multi-modal sensor nodes and energy consumption more than 100x lower than existing state of the art.",
+                  "source_url": "https://cordis.europa.eu/project/id/101119062"
+                },
+                {
+                  "project_id": "101205606",
+                  "title": "Thermal Conversion and Storage in One Solid-State Device",
+                  "excerpt": "\"Waste heat makes up a very large fraction of the energy produced today. The process chain of energy conversion of chemical energy into power is subject to up to 72% loss. Recovering this waste heat will be crucial for enhancing the efficiency of processes. Today approaches such as thermoelectric energy conversion are receiving interest due to their ability to turn waste energy back into useful electrical energy. However, the wider adoption of this technology is being held back due to the low efficiency (< 5-8%) of current thermoelectric devices, the need for a temperature gradient, and the scarcity of state-of-the-art materials. Recently, a new device, the 'thermal battery', was proposed.  Until now, the thermal battery concept has been explored using liquid electrolytes. However, liquid electrolytes severely restrict the operation temperature range to ΔT<50 K. In PowerPact, the goal is to create a pioneering prototype that features a high-temperature battery made of solid-state electrolytes and electrodes using \"artificial oxide heterostructures,\" which can stack together on demand. This design will enable the battery to charge at high temperatures and discharge at low temperatures, effectively using waste heat recovery. The overall goal is to achieve a proof of concept capable of storing energy within the range of milliampere-hours (mAh) to watt-hours (Wh) that is suitable for small consumer electronics. Through this development, we",
+                  "source_url": "https://cordis.europa.eu/project/id/101205606"
+                }
+              ],
+              "embedding_usage": {
+                "prompt_tokens": 11,
+                "total_tokens": 11
+              }
+            }
+          },
+          {
+            "action": "read_source",
+            "query": "",
+            "project_id": "101147440",
+            "reason": "Read original objectives to verify strong relevance to embedding low-power sensors/devices inside heat pump components for monitoring and data extraction (closest match to the thermal equipment sensing/task).",
+            "source_id": "project:101147440:objective"
+          },
+          {
+            "action": "finish",
+            "query": "",
+            "project_id": "101147440",
+            "reason": "Read the project’s stated objective: Smart-Pumps explicitly includes embedding sensors/devices inside heat pump components for monitoring and data extraction, directly matching the requested embedded sensing in thermal equipment/heat-pump components. Provisional strong collaborator lead: project 101"
+          }
+        ],
+        "model_attempts": [
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 315,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 63,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 378
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1550,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 59,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1609
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1798,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 78,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1876
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 749,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 238,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 987
+            },
+            "status": "completed"
+          }
+        ],
+        "limits": {
+          "model_calls": 8,
+          "tool_calls": 4,
+          "seconds": 90
+        },
+        "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+        "retrieval_mode": "pilot_semantic",
+        "as_of": "2026-11-16",
+        "read_sources": [
+          {
+            "id": "project:101147440:objective",
+            "project_id": "101147440",
+            "title": "SUSTAINABLE MULTI-FUNCTIONAL AND RECYCLABLE HEAT PUMPS",
+            "text": "Smart-Pumps aims (1) to optimally redesign heat pump components under the newly introduced Design for Additive/Hybrid Manufacturing concept, which apart from operational characteristics, includes all life-cycle parameters, such as recycled material sourcing and component recyclability, for maximum efficiency, sustainability, safety and reliability, (2) to utilize multiple materials which are mixed at different percentages in the various operational sections of heat pump components, following the Functional Grading methodology, thus fully exploiting their properties (mechanical, thermal, electrical, etc) and maximizing material usage efficiency, (3) to embed sensors and devices within heat pump components for monitoring and operational data extraction, and also for actively changing heat pump component structure to optimize operation, (4) to standardize testing and create manufacturing process and assembly protocols, and (5) to create training curricula for all relevant stakeholder on digital design, manufacturing and testing of Smart Heat Pumps.",
+            "source_url": "https://cordis.europa.eu/project/id/101147440",
+            "source_updated_at": "2026-09-23 17:39:12",
+            "participants": [
+              {
+                "organisation_id": "899132771",
+                "name": "ELLINIKO MESOGEIAKO PANEPISTIMIO",
+                "country": "GR",
+                "activity_type": "HES",
+                "role": "coordinator",
+                "ended": "false",
+                "ror_id_candidate": null
+              }
+            ],
+            "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+          }
+        ],
+        "explicit_relationship_constraint": "complementarity",
+        "counts": {
+          "model_calls": 4,
+          "tool_calls": 2
+        },
+        "response_replay_processing_seconds": 0.194,
+        "live_end_to_end_seconds": null
+      },
+      "semantic_review": {
+        "reviewer": "Implementation assistant; not an independent expert",
+        "grades": {
+          "relevance": "pass",
+          "relationship": "pass",
+          "support": "pass",
+          "joint_step": "pass",
+          "uncertainty": "pass"
+        },
+        "notes": [
+          "The original objective explicitly proposes embedded sensors/devices in heat-pump components. Low-power and signal-processing specifics are treated as open requirements.",
+          "A requirements/design discussion is a sensible proposed first step and does not promise current hardware or test access."
+        ]
+      },
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "A03",
+      "checks": {
+        "technical_completion": true,
+        "expected_candidate_returned": true,
+        "expected_relationship": true,
+        "documented_participant_returned": true,
+        "user_task_preserved": true
+      },
+      "investigation": {
+        "agent": "scientific_collaboration",
+        "status": "recommendations",
+        "assessment": {
+          "scientific_task": "Experimental study of fluid phase changes in heated porous rock.",
+          "wanted_contribution": "Complementary mathematical and numerical modelling of coupled fluid and rock deformation during geothermal injection.",
+          "status": "ready",
+          "clarification_questions": [],
+          "origin": "explicit_input_profile",
+          "usage": {}
+        },
+        "findings": {
+          "status": "recommendations",
+          "recommendations": [
+            {
+              "project_id": "101002507",
+              "title": "Mathematical and Numerical Modelling of Process-Structure Interaction in Fractured Geothermal Systems",
+              "relationship": "complementarity",
+              "rationale": "The MaPSI project explicitly targets coupled multiphase flow and phase-change in thermo-poroelastic fractured porous media, motivated by injection-induced pressure/temperature gradients and deformation that are not well understood—matching the need to complement experimental fluid phase-change observations with predictive coupled modelling.",
+              "evidence": [
+                {
+                  "sentence_id": "project:101002507:objective:sentence:0",
+                  "passage_id": "project:101002507:objective",
+                  "quote": "In the development and production of high-temperature geothermal resources, large induced gradients in pressure and temperature during injection operations results in complex dynamics.",
+                  "source_url": "https://cordis.europa.eu/project/id/101002507",
+                  "source_updated_at": "2025-02-13 15:44:54"
+                },
+                {
+                  "sentence_id": "project:101002507:objective:sentence:1",
+                  "passage_id": "project:101002507:objective",
+                  "quote": "This includes boiling of geothermal fluids and deformation of the fractured rock, dynamics that are currently not well understood.",
+                  "source_url": "https://cordis.europa.eu/project/id/101002507",
+                  "source_updated_at": "2025-02-13 15:44:54"
+                },
+                {
+                  "sentence_id": "project:101002507:objective:sentence:3",
+                  "passage_id": "project:101002507:objective",
+                  "quote": "MaPSI has as its main objective to provide mathematical models and simulation technology required to assess subsurface process-structure interaction in the context of hydraulic and thermal stimulation in development and production of high-temperature geothermal resources.This will be achieved by a highly novel and timely research programme which will: - Combine new techniques with recently developed methodology by my own research group to develop unprecedented mathematical and numerical approaches to enable modelling of multiphase flow and phase-change in thermo-poroelastic media with fractures that may slip, deform and propagate; - Advance competences in the main scientific fields involved; and - Improve understanding of coupled processes in development and production of high-temperature geothermal systems towards sustainable exploitation of the resource.The project will provide new mathematical and numerical models along with open-source software that have capabilities in modelling of coupled process-structure interaction in fractured porous media that greatly exceed those of existing platforms.",
+                  "source_url": "https://cordis.europa.eu/project/id/101002507",
+                  "source_updated_at": "2025-02-13 15:44:54"
+                }
+              ],
+              "unknowns": [
+                "Whether the open-source software is readily usable/accessible for external calibration with experimental datasets",
+                "How phase-change regimes (e.g., boiling) are parameterized relative to the user’s experimental setup",
+                "Availability of guidance/tutorials for integrating experimental boundary/initial conditions into the model",
+                "How fracture slip/deformation/propagation is represented and what validation cases exist for those sub-models"
+              ],
+              "academic_participants": [
+                {
+                  "organisation_id": "999974456",
+                  "name": "UNIVERSITETET I BERGEN",
+                  "country": "NO",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/03zga2b32"
+                }
+              ],
+              "verification_status": "Potential lead only; external access, partner-specific ownership and willingness are unverified.",
+              "partner_contribution": "Provide mathematical models and simulation technology for multiphase flow with phase-change coupled to thermo-poroelastic rock deformation in fractured media (including slip/deformation/propagation), with open-source software for coupled process-structure interaction.",
+              "proposed_joint_step": "Co-design a modelling plan that reproduces the experimentally observed heated porous-rock fluid phase changes by calibrating model parameters (e.g., phase-change physics and thermo-poroelastic coupling) to the experiment’s operating conditions, then run scenario studies to predict deformation/feedback that can be targeted by the next experimental iteration.",
+              "candidate_capability": {
+                "status": "source_stated_plans",
+                "statements": [
+                  "In the development and production of high-temperature geothermal resources, large induced gradients in pressure and temperature during injection operations results in complex dynamics.",
+                  "This includes boiling of geothermal fluids and deformation of the fractured rock, dynamics that are currently not well understood.",
+                  "MaPSI has as its main objective to provide mathematical models and simulation technology required to assess subsurface process-structure interaction in the context of hydraulic and thermal stimulation in development and production of high-temperature geothermal resources.This will be achieved by a highly novel and timely research programme which will: - Combine new techniques with recently developed methodology by my own research group to develop unprecedented mathematical and numerical approaches to enable modelling of multiphase flow and phase-change in thermo-poroelastic media with fractures that may slip, deform and propagate; - Advance competences in the main scientific fields involved; and - Improve understanding of coupled processes in development and production of high-temperature geothermal systems towards sustainable exploitation of the resource.The project will provide new mathematical and numerical models along with open-source software that have capabilities in modelling of coupled process-structure interaction in fractured porous media that greatly exceed those of existing platforms."
+                ]
+              },
+              "user_contribution": {
+                "stated_research": "Experimental study of fluid phase changes in heated porous rock.",
+                "additional_resources": "Not established by this profile; confirm before proposing use."
+              },
+              "proposal_status": "Hypothesis for discussion; not a verified resource offer or commitment.",
+              "source_interpretation": "Project objectives state plans; current activity and achieved outputs require checking."
+            }
+          ],
+          "clarification_questions": [],
+          "citation_check": "Evidence attached from original source text by Python. Rationale support requires review."
+        },
+        "trace": [
+          {
+            "action": "search_knowledge",
+            "query": "geothermal injection coupled fluid rock deformation porous media numerical modelling phase change",
+            "project_id": "",
+            "reason": "Find European projects matching fluid phase change in heated porous rock with coupled thermo-hydro-mechanical numerical modelling.",
+            "result": {
+              "entity_types": [
+                "research_project",
+                "higher_education_participant"
+              ],
+              "mode": "pilot_semantic",
+              "coverage": "Curated semantic pilot: 250 projects, 477 passages; not the full catalogue.",
+              "as_of": "2026-11-16",
+              "results": [
+                {
+                  "project_id": "101002507",
+                  "title": "Mathematical and Numerical Modelling of Process-Structure Interaction in Fractured Geothermal Systems",
+                  "excerpt": "and numerical models along with open-source software that have capabilities in modelling of coupled process-structure interaction in fractured porous media that greatly exceed those of existing platforms. Specific case-studies will assess process-structure interactions for development and production operations in high-temperature geothermal systems, including superheated and supercritical regimes, providing timely contributions to further developments of these resources.",
+                  "source_url": "https://cordis.europa.eu/project/id/101002507"
+                },
+                {
+                  "project_id": "101168931",
+                  "title": "Understanding the formation, movement, and host-rock interaction of upper crustal aqueous fluids on Earth, from rock grain to tectonic plate scale",
+                  "excerpt": "Fluids play a critical role in the evolution and chemical modification of the Earth’s crust. They control heat and mass transfer, mineral reactions, and deformation processes. The movement and physio/chemical interaction of aqueous geofluids with rocks in the Earth’s upper crust is thereby fundamental for critical raw material mineralisation and the formation of geothermal fluid flow systems. With the rapidly increasing global demand for raw materials, the EU faces significant challenges regarding its dependencies on access to raw materials. Fluid movement in the upper crust is, by its nature, controlled by an interaction of physical and chemical processes that can operate from the tectonic plate to the microscopic ‘rock grain’ scales. Fully understanding these complex systems inherently requires a multidisciplinary/multiscale approach using cutting edge structural geology, mineralogy/petrology, geochemical and geophysical tools. ForMovFluid proposes to adopt new and existing laboratory and field techniques in these geoscience sub-disciplines to address key knowledge gaps related to fluid flow drivers, pathways, and fluid/rock reactions. In doing so, the objective of ForMovFluid is to train 15 doctoral researchers in cutting edge geoscience field and laboratory techniques and broader professional skills to develop future leaders in the field.  This will contribute significantly to addressing the climate emergency by developing novel solutions for the energy transition that hinges on enhanced access to hydrothermal-hosted critical metal deposits, as",
+                  "source_url": "https://cordis.europa.eu/project/id/101168931"
+                },
+                {
+                  "project_id": "101193895",
+                  "title": "Low-Carbon Concrete Structures Prestressed with Geogrids – Flexural Behaviour at Ambient and Elevated Temperatures",
+                  "excerpt": "new innovative prestressing methodology in the construction market, the research project includes: (1) Detailed flexural behavior analysis, (2) Suggesting suitable mitigation methods against high-temperatures, (3) Developing finite element models, (4) Developing design method including strength reduction factors due to aging, and (5) Value engineering study. In addition, this new innovative prestressing methodology expects to minimize excessive plastic deformation, exploit mechanical properties, and increase performance (such as; loading capacity, ductility, and energy absorption) to cost ratios. So, it's a/an sustainable, eco-friendly, economical, and practical choice.",
+                  "source_url": "https://cordis.europa.eu/project/id/101193895"
+                },
+                {
+                  "project_id": "101053133",
+                  "title": "Thermodynamic Properties for Hydrogen Liquefaction  and Processing",
+                  "excerpt": "mixtures of ortho- and parahydrogen for the first time, including the effects of the temperature dependent ortho/para-equilibrium. Solid phases of impurities affecting large-scale liquefaction processes will be described by models that are con-sistent to accurate fluid-phase models. Measurements and modelling of mixtures of helium, neon, and argon will establish an accurate basis for the application of mixed fluid cascade (MFC) processes for hydrogen liquefaction.ThermoPropHy will result not only in scientific breakthroughs with regard to the metrology of fluids and to accurate modelling of thermodynamic properties, but also in increased accuracy and credibility of process simulations for hydrogen technologies.",
+                  "source_url": "https://cordis.europa.eu/project/id/101053133"
+                },
+                {
+                  "project_id": "101219492",
+                  "title": "Melting-Process-Condition Variations-Aware Control of the Laser-Powder Bed Fusion of Metals",
+                  "excerpt": "validate the first solution for controlling the PBF-LB/M process, which takes into account all common sources of process condition variations. The control solution will be based on the PI's recent breakthrough results in predicting process condition variations in PBF-LB/M. The proposed solution is in i) improved coaxial measuring of meltpool depth variations, ii) combining two state-of-the-art data-driven process condition prediction models, and iii) generating predetermined dynamic adjustments of the laser power along the scan path. The proposed control method's validation will determine the next de facto standard control method for PBF-LB/M.",
+                  "source_url": "https://cordis.europa.eu/project/id/101219492"
+                }
+              ],
+              "embedding_usage": {
+                "prompt_tokens": 13,
+                "total_tokens": 13
+              }
+            }
+          },
+          {
+            "action": "read_source",
+            "query": "",
+            "project_id": "101002507",
+            "reason": "Read original objectives of the most directly aligned geothermal coupled process–structure modelling project to assess fit with coupled fluid/rock deformation during geothermal injection and support a provisional lead.",
+            "source_id": "project:101002507:objective"
+          },
+          {
+            "action": "finish",
+            "query": "",
+            "project_id": "101002507",
+            "reason": "Strong provisional match. MaPSI’s retained objective explicitly targets mathematical and numerical models for coupled thermo-poroelastic fractured media including multiphase flow, phase-change/boiling, and fracture slip/deformation/propagation—exactly the complementary modelling contribution for hea"
+          }
+        ],
+        "model_attempts": [
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 319,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 64,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 383
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1426,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 59,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1485
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1776,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 87,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1863
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 987,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 320,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1307
+            },
+            "status": "completed"
+          }
+        ],
+        "limits": {
+          "model_calls": 8,
+          "tool_calls": 4,
+          "seconds": 90
+        },
+        "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+        "retrieval_mode": "pilot_semantic",
+        "as_of": "2026-11-16",
+        "read_sources": [
+          {
+            "id": "project:101002507:objective",
+            "project_id": "101002507",
+            "title": "Mathematical and Numerical Modelling of Process-Structure Interaction in Fractured Geothermal Systems",
+            "text": "In the development and production of high-temperature geothermal resources, large induced gradients in pressure and temperature during injection operations results in complex dynamics. This includes boiling of geothermal fluids and deformation of the fractured rock, dynamics that are currently not well understood. This provides a core motivation as well as challenging test cases for the mathematical and numerical developments in the MaPSI project. MaPSI has as its main objective to provide mathematical models and simulation technology required to assess subsurface process-structure interaction in the context of hydraulic and thermal stimulation in development and production of high-temperature geothermal resources.This will be achieved by a highly novel and timely research programme which will: - Combine new techniques with recently developed methodology by my own research group to develop unprecedented mathematical and numerical approaches to enable modelling of multiphase flow and phase-change in thermo-poroelastic media with fractures that may slip, deform and propagate; - Advance competences in the main scientific fields involved; and - Improve understanding of coupled processes in development and production of high-temperature geothermal systems towards sustainable exploitation of the resource.The project will provide new mathematical and numerical models along with open-source software that have capabilities in modelling of coupled process-structure interaction in fractured porous media that greatly exceed those of existing platforms. Specific case-studies will assess process-structure interactions for development and production operations in high-temperature geothermal systems, including superheated and supercritical regimes, providing timely contributions to further developments of these resources.",
+            "source_url": "https://cordis.europa.eu/project/id/101002507",
+            "source_updated_at": "2025-02-13 15:44:54",
+            "participants": [
+              {
+                "organisation_id": "999974456",
+                "name": "UNIVERSITETET I BERGEN",
+                "country": "NO",
+                "activity_type": "HES",
+                "role": "coordinator",
+                "ended": "false",
+                "ror_id_candidate": "https://ror.org/03zga2b32"
+              }
+            ],
+            "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+          }
+        ],
+        "explicit_relationship_constraint": "complementarity",
+        "counts": {
+          "model_calls": 4,
+          "tool_calls": 2
+        },
+        "response_replay_processing_seconds": 0.197,
+        "live_end_to_end_seconds": null
+      },
+      "semantic_review": {
+        "reviewer": "Implementation assistant; not an independent expert",
+        "grades": {
+          "relevance": "pass",
+          "relationship": "pass",
+          "support": "pass",
+          "joint_step": "partial",
+          "uncertainty": "partial"
+        },
+        "notes": [
+          "Coupled phase-change, multiphase flow and thermo-poroelastic fractured-rock modelling are supported by the complete source objective.",
+          "The proposed calibration step refers to experimentally observed measurements although the supplied profile only describes an experimental study. It should first confirm whether measurements and boundary-condition data exist.",
+          "The software is described as a planned project output. Access/release status is unknown; the proposal is a hypothesis, not an offer of working software."
+        ]
+      },
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "A04",
+      "checks": {
+        "technical_completion": true,
+        "expected_candidate_returned": true,
+        "expected_relationship": true,
+        "documented_participant_returned": true,
+        "user_task_preserved": true
+      },
+      "investigation": {
+        "agent": "scientific_collaboration",
+        "status": "recommendations",
+        "assessment": {
+          "scientific_task": "History of how economic institutions shape environmental knowledge.",
+          "wanted_contribution": "Comparable academic work using insurance archives to study weather measurement and climate-risk knowledge.",
+          "status": "ready",
+          "clarification_questions": [],
+          "origin": "explicit_input_profile",
+          "usage": {}
+        },
+        "findings": {
+          "status": "recommendations",
+          "recommendations": [
+            {
+              "project_id": "101231057",
+              "title": "Fair-Weather Finance: Historical Antecedents of Climate Risk Management",
+              "relationship": "similarity",
+              "rationale": "Both the user’s research theme and this project target the historical co-production of environmental knowledge by economic institutions; this project explicitly investigates insurance archives as mechanisms for producing weather/climate knowledge for risk management.",
+              "evidence": [
+                {
+                  "sentence_id": "project:101231057:objective:sentence:3",
+                  "passage_id": "project:101231057:objective",
+                  "quote": "Fair-Weather Finance investigates the role of financial institutions in the making of climate science.",
+                  "source_url": "https://cordis.europa.eu/project/id/101231057",
+                  "source_updated_at": "2026-03-03 21:58:52"
+                },
+                {
+                  "sentence_id": "project:101231057:objective:sentence:4",
+                  "passage_id": "project:101231057:objective",
+                  "quote": "From eighteenth century marine insurance for sea risks, cyclones, and hurricanes to contemporary climate modeling used to demarcate geographies of disaster, insurance companies have measured atmospheric conditions and consolidated the records of a broad cast of actors to produce knowledge about climate and hedge against its financial threats.",
+                  "source_url": "https://cordis.europa.eu/project/id/101231057",
+                  "source_updated_at": "2026-03-03 21:58:52"
+                },
+                {
+                  "sentence_id": "project:101231057:objective:sentence:5",
+                  "passage_id": "project:101231057:objective",
+                  "quote": "The project asks, what weather measurement tools, underwriting policies, and enforcement mechanisms were put in place by insurance companies against potential weather-related risk?",
+                  "source_url": "https://cordis.europa.eu/project/id/101231057",
+                  "source_updated_at": "2026-03-03 21:58:52"
+                }
+              ],
+              "unknowns": [
+                "Whether the project specifically uses insurance archives to study weather measurement and climate-risk knowledge in the particular depth/period you target",
+                "Access/ownership constraints for relevant archival materials (e.g., actuarial records, underwriting files)",
+                "Whether the project has established validation methods for linking measurement practices to specific climate-risk knowledge outcomes"
+              ],
+              "academic_participants": [
+                {
+                  "organisation_id": "999976396",
+                  "name": "UNIVERSITAT ZURICH",
+                  "country": "CH",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/02crff812"
+                }
+              ],
+              "verification_status": "Potential lead only; external access, partner-specific ownership and willingness are unverified.",
+              "partner_contribution": "Conduct historical research using actuarial/insurance archives to reconstruct how weather measurement tools, underwriting policies, and enforcement mechanisms were used to produce climate/weather knowledge for risk management.",
+              "proposed_joint_step": "Compare your focus on “how economic institutions shape environmental knowledge” with this project’s archive-based reconstruction of insurance-driven weather measurement and climate-risk conceptualizations; co-scope a study that traces institutional decision-making pathways from measurement to climate-risk knowledge.",
+              "candidate_capability": {
+                "status": "source_stated_plans",
+                "statements": [
+                  "Fair-Weather Finance investigates the role of financial institutions in the making of climate science.",
+                  "From eighteenth century marine insurance for sea risks, cyclones, and hurricanes to contemporary climate modeling used to demarcate geographies of disaster, insurance companies have measured atmospheric conditions and consolidated the records of a broad cast of actors to produce knowledge about climate and hedge against its financial threats.",
+                  "The project asks, what weather measurement tools, underwriting policies, and enforcement mechanisms were put in place by insurance companies against potential weather-related risk?"
+                ]
+              },
+              "user_contribution": {
+                "stated_research": "History of how economic institutions shape environmental knowledge.",
+                "additional_resources": "Not established by this profile; confirm before proposing use."
+              },
+              "proposal_status": "Hypothesis for discussion; not a verified resource offer or commitment.",
+              "source_interpretation": "Project objectives state plans; current activity and achieved outputs require checking."
+            }
+          ],
+          "clarification_questions": [],
+          "citation_check": "Evidence attached from original source text by Python. Rationale support requires review."
+        },
+        "trace": [
+          {
+            "action": "search_knowledge",
+            "query": "insurance archives weather measurement climate risk knowledge project",
+            "project_id": "",
+            "reason": "Find European academic projects explicitly linking insurance/actuarial records with weather measurement or climate-risk knowledge.",
+            "result": {
+              "entity_types": [
+                "research_project",
+                "higher_education_participant"
+              ],
+              "mode": "pilot_semantic",
+              "coverage": "Curated semantic pilot: 250 projects, 477 passages; not the full catalogue.",
+              "as_of": "2026-11-16",
+              "results": [
+                {
+                  "project_id": "101231057",
+                  "title": "Fair-Weather Finance: Historical Antecedents of Climate Risk Management",
+                  "excerpt": "by insurance companies against potential weather-related risk? How did they protect their assets during weather events, disasters, and climatic turbulence? Opening the actuarial archives to the study of weather knowledge production, the project aims to understand how the business of risk management structured conceptualizations of climate in different historical periods. The project will link the production of climate and weather knowledge with financial instruments developed by insurance companies, forming a historical basis for interdisciplinary work at the intersection between the history of climate science and financial history.",
+                  "source_url": "https://cordis.europa.eu/project/id/101231057"
+                },
+                {
+                  "project_id": "101123538",
+                  "title": "MULTI-faceted CLIMate adaptation ACTions to improve resilience, preparedness and responsiveness of the built environment against multiple hazards at multiple scales",
+                  "excerpt": "As climatic conditions are constantly changing and the frequency of extreme events increases, there is an urgency of planning, designing and retrofitting the built environment in order adapt it to present and future risks. Too frequently the built environment is a driver of vulnerability, rather than being a shelter for citizens. For this reason, mitigation and adaptation need to be pursued actively, putting built environment and human resilience at the center of a climate and future-proofing action. The MULTICLIMACT project aims to develop a mainstreamed framework and a tool for supporting public stakeholders and citizens to assess the resilience of the built environment and its people at multiple scales (buildings, urban areas, territories) against locally relevant natural and climatic hazards and supply-chains, as well as to support them to enhance their preparedness and responsiveness across their life cycle. The mainstreamed approach will include a method specifically targeted for including several types of built environment assets, including human well-being, health, and quality of life as an essential scale of analysis and action. MULTICLIMACT will support resilience-enabling ACTions by implementing a toolkit of 18 reliable, easy-to-implement and cost-effective Design methods, Materials, and Digital Solutions, enabling users to easily estimate the impact of their implementation on the resilience of the targeted asset, integrating a multidisciplinary approach integrating socio-economic, life, engineering, and climate disciplines.",
+                  "source_url": "https://cordis.europa.eu/project/id/101123538"
+                },
+                {
+                  "project_id": "101081395",
+                  "title": "Verifying Emissions of Climate Forcers",
+                  "excerpt": "The Global Stocktake, and the success of the Paris Agreement, hinges on the information nations provide about their emissions through National Greenhouse Gas Inventories (NGHGIs). Current methodologies laid-out by the IPCC for reporting emissions are generally built around the use of statistical data and emission factors. Although they are designed to be transparent, they can have significant uncertainties owing to incomplete or inaccurate information. The 2019 refinement of the IPCC Guidelines highlights the need for independent verification of NGHGIs especially using atmospheric observations. However, the technical complexity and the hitherto limited resolving power of atmospheric constraints makes it challenging for NGHGI compilers to adopt this type of verification. EYE-CLIMA will address this need for independent verification by developing observation-based methods (using both satellite remote sensing and ground-based observations) to a level of readiness where they can be used to determine emissions at national and sub-national scales and for verification of NGHGIs. The methodology involves using process-based and data-driven models to simulate GHG fluxes, first without atmospheric observations, then these fluxes are then combined with models of atmospheric transport and chemistry to assimilate atmospheric observations, which are used to correct the first flux estimates. Through engagement with stakeholders, i.e., NGHGI compilers, EYE-CLIMA, will develop flux data products for CO2 (LULUCF sector), CH4, N2O, and emissions data of F-gases (SF6, HFC-23, HFC-143a,",
+                  "source_url": "https://cordis.europa.eu/project/id/101081395"
+                },
+                {
+                  "project_id": "101210291",
+                  "title": "Heat Exposure and Antihypertensive Treatment: Unravelling causal Pathways",
+                  "excerpt": "in areas with overheating risk.This project will integrate advanced causal inference methods (causal random forest, case time series) and complementary data sources (French, Dutch administrative databases, and hospital databases). The findings will inform stakeholders creating safe treatment guidelines for hypertensive patients during heatwaves, as well as improve monitoring in vulnerable areas with limited medical access. This project will broaden my scientific expertise (technical and transferable skills) and my international network for pursuing an academic career and becoming an independent researcher.",
+                  "source_url": "https://cordis.europa.eu/project/id/101210291"
+                },
+                {
+                  "project_id": "101081322",
+                  "title": "ATTRIBUTING AND VERIFYING EUROPEAN AND NATIONAL GREENHOUSE GAS AND AEROSOL EMISSIONS AND RECONCILIATION WITH STATISTICAL BOTTOM UP ESTIMATES",
+                  "excerpt": "target area (Europe with a focus on Germany, Italy, Sweden, Switzerland, and The Netherlands). The uniqueness of the consortium lies in the combination of the required scientific expertise with full partner presence of official reporting agencies from exemplary EU countries (Germany, Italy, Sweden, and The Netherlands) facilitating the transfer of knowledge to key international organizations (such as UNFCCC, WMO) in the field.",
+                  "source_url": "https://cordis.europa.eu/project/id/101081322"
+                }
+              ],
+              "embedding_usage": {
+                "prompt_tokens": 8,
+                "total_tokens": 8
+              }
+            }
+          },
+          {
+            "action": "read_source",
+            "query": "Fair-Weather Finance: historical antecedents of climate risk management actuarial archives weather knowledge production insurance companies",
+            "project_id": "101231057",
+            "reason": "Read the project’s original objectives to assess whether it closely matches your interest in using insurance archives to study weather measurement and climate-risk knowledge shaped by economic institutions.",
+            "source_id": "project:101231057:objective"
+          },
+          {
+            "action": "finish",
+            "query": "",
+            "project_id": "101231057",
+            "reason": "The CORDIS objective for 101231057 explicitly matches your wanted contribution: it investigates insurance/reinsurance actuarial archives from the late 18th century onward to study how insurers produced weather/climate knowledge (measurement tools, underwriting policies, enforcement mechanisms) and l"
+          }
+        ],
+        "model_attempts": [
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 316,
+              "input_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_30m_tokens": 0,
+                  "ttl_12h_tokens": 0
+                }
+              },
+              "output_tokens": 52,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 368
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1547,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 78,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1625
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1922,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 94,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 2016
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1139,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 264,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1403
+            },
+            "status": "completed"
+          }
+        ],
+        "limits": {
+          "model_calls": 8,
+          "tool_calls": 4,
+          "seconds": 90
+        },
+        "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+        "retrieval_mode": "pilot_semantic",
+        "as_of": "2026-11-16",
+        "read_sources": [
+          {
+            "id": "project:101231057:objective",
+            "project_id": "101231057",
+            "title": "Fair-Weather Finance: Historical Antecedents of Climate Risk Management",
+            "text": "The insurance and reinsurance sectors, including institutions such as Lloyd’s of London, Swiss Re, and Munich Re, assert that they have the necessary instruments to address devastating weather events and climate catastrophe. In order to develop appropriate risk management instruments to protect against disruptive natural events, insurance companies have been conducting their own forms of research on weather and climate since the latter half of the eighteenth century. Over the past several decades, financial and climate risks have become increasingly entangled, especially so through instruments such as carbon trading, weather derivatives, and catastrophe bonds as well as myriad new forms of weather-related risk management like parametric insurance. Fair-Weather Finance investigates the role of financial institutions in the making of climate science. From eighteenth century marine insurance for sea risks, cyclones, and hurricanes to contemporary climate modeling used to demarcate geographies of disaster, insurance companies have measured atmospheric conditions and consolidated the records of a broad cast of actors to produce knowledge about climate and hedge against its financial threats. The project asks, what weather measurement tools, underwriting policies, and enforcement mechanisms were put in place by insurance companies against potential weather-related risk? How did they protect their assets during weather events, disasters, and climatic turbulence? Opening the actuarial archives to the study of weather knowledge production, the project aims to understand how the business of risk management structured conceptualizations of climate in different historical periods. The project will link the production of climate and weather knowledge with financial instruments developed by insurance companies, forming a historical basis for interdisciplinary work at the intersection between the history of climate science and financial history.",
+            "source_url": "https://cordis.europa.eu/project/id/101231057",
+            "source_updated_at": "2026-03-03 21:58:52",
+            "participants": [
+              {
+                "organisation_id": "999976396",
+                "name": "UNIVERSITAT ZURICH",
+                "country": "CH",
+                "activity_type": "HES",
+                "role": "coordinator",
+                "ended": "false",
+                "ror_id_candidate": "https://ror.org/02crff812"
+              }
+            ],
+            "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+          }
+        ],
+        "explicit_relationship_constraint": "similarity",
+        "counts": {
+          "model_calls": 4,
+          "tool_calls": 2
+        },
+        "response_replay_processing_seconds": 0.193,
+        "live_end_to_end_seconds": null
+      },
+      "semantic_review": {
+        "reviewer": "Implementation assistant; not an independent expert",
+        "grades": {
+          "relevance": "pass",
+          "relationship": "pass",
+          "support": "pass",
+          "joint_step": "pass",
+          "uncertainty": "pass"
+        },
+        "notes": [
+          "The source explicitly connects insurance institutions, actuarial archives and historical climate/weather knowledge. The output stays in historical research and does not make financial product claims.",
+          "Archive access is identified as an unknown; comparing questions and archival approaches is a reasonable discussion step."
+        ]
+      },
+      "independent_review": "pending"
+    },
+    {
+      "case_id": "A05",
+      "checks": {
+        "technical_completion": true,
+        "expected_candidate_returned": true,
+        "expected_relationship": true,
+        "documented_participant_returned": true,
+        "user_task_preserved": true
+      },
+      "investigation": {
+        "agent": "scientific_collaboration",
+        "status": "recommendations",
+        "assessment": {
+          "scientific_task": "Open research software practices and reproducibility in university teams.",
+          "wanted_contribution": "Complementary academic expertise on reconciling open science with management of research intellectual property.",
+          "status": "ready",
+          "clarification_questions": [],
+          "origin": "explicit_input_profile",
+          "usage": {}
+        },
+        "findings": {
+          "status": "recommendations",
+          "recommendations": [
+            {
+              "project_id": "101188026",
+              "title": "IP4OS Unpacking the possibilities of Intellectual Properties for Open Science",
+              "relationship": "complementarity",
+              "rationale": "The IP4OS objectives explicitly target agile IP management together with OS practices via a Synergy Framework, best-practice recommendations, and multi-professional training—directly matching the need for expertise on reconciling open science with research intellectual property.",
+              "evidence": [
+                {
+                  "sentence_id": "project:101188026:objective:sentence:0",
+                  "passage_id": "project:101188026:objective",
+                  "quote": "The main aim of IP4OS is social innovation: to empower multi-professional teams and their organisations in each ofthe 27 European countries with knowledge, skills, awareness and advocacy to boost the valorisation of scientific knowledge in the ERA to a new level by promoting a concerted approach to agile IP management and OS practices.",
+                  "source_url": "https://cordis.europa.eu/project/id/101188026",
+                  "source_updated_at": "2026-09-30 21:18:21"
+                },
+                {
+                  "sentence_id": "project:101188026:objective:sentence:1",
+                  "passage_id": "project:101188026:objective",
+                  "quote": "IP4OS will (1) describe a concerted IP-OS approach in the Synergy Framework with best practices on agile IP management to support OS practices, (2) inform the Community of practice about the Synergy Framework with a Role-Model Campaign using advocates, facts and figures, (3) train multi-professionals in agile IP Management with the Synergy Core Curriculum (4) empower multi-professional teams in HEIs and RPOs to use agile IP management to support OS.",
+                  "source_url": "https://cordis.europa.eu/project/id/101188026",
+                  "source_updated_at": "2026-09-30 21:18:21"
+                },
+                {
+                  "sentence_id": "project:101188026:objective:sentence:2",
+                  "passage_id": "project:101188026:objective",
+                  "quote": "IP4OS will publish and disseminate an open-access and sound Synergy Framework, providing recommendations for best practices.",
+                  "source_url": "https://cordis.europa.eu/project/id/101188026",
+                  "source_updated_at": "2026-09-30 21:18:21"
+                }
+              ],
+              "unknowns": [
+                "Whether IP4OS covers open research software practices and reproducibility specifics (beyond OS broadly)",
+                "How the Synergy Framework operationalizes IP-OS alignment for software artifacts (e.g., release licensing, attribution, and dependency transparency)",
+                "Partner’s specific role in developing or tailoring outputs to open research software workflows",
+                "Access/ownership conditions for any framework outputs, templates, or recommendations (especially for downstream use)",
+                "Whether training/curriculum materials can be adapted or reused for a reproducibility-focused use case"
+              ],
+              "academic_participants": [
+                {
+                  "organisation_id": "999839529",
+                  "name": "CHRISTIAN-ALBRECHTS-UNIVERSITAET  ZU KIEL",
+                  "country": "DE",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "999443672",
+                  "name": "SVEUCILISTE U ZAGREBU MEDICINSKI FAKULTET",
+                  "country": "HR",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": null
+                },
+                {
+                  "organisation_id": "999978530",
+                  "name": "KAROLINSKA INSTITUTET",
+                  "country": "SE",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false",
+                  "ror_id_candidate": "https://ror.org/056d84691"
+                }
+              ],
+              "verification_status": "Potential lead only; external access, partner-specific ownership and willingness are unverified.",
+              "partner_contribution": "A reconciling framework that links agile IP management with Open Science (OS) practices, including best practices, a Synergy Framework, and training elements aimed at multi-professional teams.",
+              "proposed_joint_step": "Jointly map open research software/reproducibility workflows to IP-OS decision points using the Synergy Framework; then identify a small set of “agile IP management” practices that research teams can adopt to protect/valorise IP while enabling open software release and reproducible artifacts.",
+              "candidate_capability": {
+                "status": "source_stated_plans",
+                "statements": [
+                  "The main aim of IP4OS is social innovation: to empower multi-professional teams and their organisations in each ofthe 27 European countries with knowledge, skills, awareness and advocacy to boost the valorisation of scientific knowledge in the ERA to a new level by promoting a concerted approach to agile IP management and OS practices.",
+                  "IP4OS will (1) describe a concerted IP-OS approach in the Synergy Framework with best practices on agile IP management to support OS practices, (2) inform the Community of practice about the Synergy Framework with a Role-Model Campaign using advocates, facts and figures, (3) train multi-professionals in agile IP Management with the Synergy Core Curriculum (4) empower multi-professional teams in HEIs and RPOs to use agile IP management to support OS.",
+                  "IP4OS will publish and disseminate an open-access and sound Synergy Framework, providing recommendations for best practices."
+                ]
+              },
+              "user_contribution": {
+                "stated_research": "Open research software practices and reproducibility in university teams.",
+                "additional_resources": "Not established by this profile; confirm before proposing use."
+              },
+              "proposal_status": "Hypothesis for discussion; not a verified resource offer or commitment.",
+              "source_interpretation": "Project objectives state plans; current activity and achieved outputs require checking."
+            }
+          ],
+          "clarification_questions": [],
+          "citation_check": "Evidence attached from original source text by Python. Rationale support requires review."
+        },
+        "trace": [
+          {
+            "action": "search_knowledge",
+            "query": "open research software reproducibility university team open science intellectual property management",
+            "project_id": "",
+            "reason": "Find candidate European research projects on open research software/reproducibility that also touch governance of research outputs/IP.",
+            "result": {
+              "entity_types": [
+                "research_project",
+                "higher_education_participant"
+              ],
+              "mode": "pilot_semantic",
+              "coverage": "Curated semantic pilot: 250 projects, 477 passages; not the full catalogue.",
+              "as_of": "2026-11-16",
+              "results": [
+                {
+                  "project_id": "101188026",
+                  "title": "IP4OS Unpacking the possibilities of Intellectual Properties for Open Science",
+                  "excerpt": "The main aim of IP4OS is social innovation: to empower multi-professional teams and their organisations in each ofthe 27 European countries with knowledge, skills, awareness and advocacy to boost the valorisation of scientific knowledge in the ERA to a new level by promoting a concerted approach to agile IP management and OS practices. IP4OS will (1) describe a concerted IP-OS approach in the Synergy Framework with best practices on agile IP management to support OS practices, (2) inform the Community of practice about the Synergy Framework with a Role-Model Campaign using advocates, facts and figures, (3) train multi-professionals in agile IP Management with the Synergy Core Curriculum (4) empower multi-professional teams in HEIs and RPOs to use agile IP management to support OS. IP4OS will publish and disseminate an open-access and sound Synergy Framework, providing recommendations for best practices. The project raises 50% more awareness in the Community of Practice by informing about advocates, facts and figures on IP tools that support OS practices. Furthermore, IP4OS will reach 300 trained professionals and additionally (at least) 27 multipliers for multi-professional teams from all European countries via several easy-to-use and sustainable educational resources using the Synergy Framework and the Synergy Core Curriculum.Furthermore, IP4OS will build a Community of Practice by interacting with the different stakeholders in IP and OS. In particular, training",
+                  "source_url": "https://cordis.europa.eu/project/id/101188026"
+                },
+                {
+                  "project_id": "101129744",
+                  "title": "European Virtual Institute for Research Software Excellence",
+                  "excerpt": "and raise awareness of software as a key enabler in research, with the overall ambition to accelerate research and innovation through improving the quality of research software and code.EVERSE ultimate ambition is to contribute towards a cultural change where research software is recognized as a first-class citizen of the scientific process and the people that contribute to it are credited for their efforts.",
+                  "source_url": "https://cordis.europa.eu/project/id/101129744"
+                },
+                {
+                  "project_id": "101137642",
+                  "title": "Conditions for Responsible Research of SRM – Analysis, Co-Creation, and Ethos (Co-CREATE)",
+                  "excerpt": "Co-CREATE proposes guidelines and principles to facilitate decision-making by the relevant authorities on broader categories of experimental research of SRM as well as case-by-case decisions. A draft will be discussed at a Co-CREATE hosted conference and later refined based on feedback received. Proposed principles and guidelines will be grounded in a understanding of scientific merit, physical and political dimensions of risk and risk-attenuation benefit, and consideration of broader sets of values and concerns – co-creatively identified during the project.",
+                  "source_url": "https://cordis.europa.eu/project/id/101137642"
+                },
+                {
+                  "project_id": "101287909",
+                  "title": "Virtual world opera for participation, unity, and social cohesion",
+                  "excerpt": "integrity in virtual production. VOPUS will deliver: (1) a pan-European evidence base on arts participation in persistent virtual worlds; (2) a Responsible Innovation toolkit for arts participation (equity, inclusion, data ethics, transparency, fair labour/IP); (3) a European skills framework for cultural virtual-world production; and (4) Operaland as reusable R&D infrastructure. Target outcomes include 3,000 audience participants across six or more countries, 2,000 registered test users and eight open-access publications, ensuring generalisable insights and policy relevance.",
+                  "source_url": "https://cordis.europa.eu/project/id/101287909"
+                },
+                {
+                  "project_id": "101290991",
+                  "title": "Continuing Heritage Research Infrastructure Education",
+                  "excerpt": "The CHIRON project (Continuing Heritage Research Infrastructure Education) addresses a central challenge for research infrastructures: sustaining excellent science through expert technical staff with specialist, cross-disciplinary skills. Technical staff are the backbone of research infrastructures, yet their training pathways and long-term professional development remain fragmented. CHIRON’s vision is to transform and expand the Heritage Science Academy into a true one-stop-shop for training, career development, and knowledge exchange for technical staff across the Social Sciences and Humanities (SSH) domain.At the heart of this vision is the Heritage Science Handbook, a collaboratively authored and openly accessible resource that will serve both as a catalyst for innovative training and as a lasting reference for technical staff development. By consolidating dispersed knowledge into a single structured framework, the Handbook will provide a clear entry point for new practitioners while guiding experienced professionals toward advanced methodologies and specialist expertise.CHIRON will implement this vision through the establishment of thematic communities of practice (CoPs). These groups will bring together technical staff, early career researchers, and senior experts across heritage science and allied SSH domains. CoPs will play a double role: first, as engines of co-creation, consensus building, and collective authorship of the Handbook and other training resources; and second, as durable professional networks that ensure the long-term sustainability of CHIRON’s outcomes. In this way, CHIRON ensures that training",
+                  "source_url": "https://cordis.europa.eu/project/id/101290991"
+                }
+              ],
+              "embedding_usage": {
+                "prompt_tokens": 13,
+                "total_tokens": 13
+              }
+            }
+          },
+          {
+            "action": "read_source",
+            "query": "",
+            "project_id": "101188026",
+            "reason": "Read the original objectives and scope for IP4OS to assess whether it provides actionable guidance on reconciling open research software practices with agile intellectual property management and reproducibility.",
+            "source_id": "project:101188026:objective"
+          },
+          {
+            "action": "finish",
+            "query": "IP4OS agile IP management open science Synergy Framework Core Curriculum Community of Practice",
+            "project_id": "101188026",
+            "reason": "Read the full original objective for IP4OS. It directly targets reconciliating open science with agile intellectual property management in universities/RPOs via an open-access Synergy Framework, role-model campaign, and training curriculum—an excellent complementary match for your requested expertis"
+          }
+        ],
+        "model_attempts": [
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 320,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 64,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 384
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1500,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 60,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1560
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1926,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 110,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 2036
+            },
+            "status": "completed"
+          },
+          {
+            "model": "gpt-5.4-nano-2026-03-17",
+            "usage": {
+              "input_tokens": 1130,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 328,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1458
+            },
+            "status": "completed"
+          }
+        ],
+        "limits": {
+          "model_calls": 8,
+          "tool_calls": 4,
+          "seconds": 90
+        },
+        "notice": "Single tool-using academic agent, not L4 coordination. Source IDs are checked; factual support needs review.",
+        "retrieval_mode": "pilot_semantic",
+        "as_of": "2026-11-16",
+        "read_sources": [
+          {
+            "id": "project:101188026:objective",
+            "project_id": "101188026",
+            "title": "IP4OS Unpacking the possibilities of Intellectual Properties for Open Science",
+            "text": "The main aim of IP4OS is social innovation: to empower multi-professional teams and their organisations in each ofthe 27 European countries with knowledge, skills, awareness and advocacy to boost the valorisation of scientific knowledge in the ERA to a new level by promoting a concerted approach to agile IP management and OS practices. IP4OS will (1) describe a concerted IP-OS approach in the Synergy Framework with best practices on agile IP management to support OS practices, (2) inform the Community of practice about the Synergy Framework with a Role-Model Campaign using advocates, facts and figures, (3) train multi-professionals in agile IP Management with the Synergy Core Curriculum (4) empower multi-professional teams in HEIs and RPOs to use agile IP management to support OS. IP4OS will publish and disseminate an open-access and sound Synergy Framework, providing recommendations for best practices. The project raises 50% more awareness in the Community of Practice by informing about advocates, facts and figures on IP tools that support OS practices. Furthermore, IP4OS will reach 300 trained professionals and additionally (at least) 27 multipliers for multi-professional teams from all European countries via several easy-to-use and sustainable educational resources using the Synergy Framework and the Synergy Core Curriculum.Furthermore, IP4OS will build a Community of Practice by interacting with the different stakeholders in IP and OS. In particular, training and empowerment tasks target 15 professions divided into (A) IP experts and intermediaries, (B) experts performing research, and (C) trainers teaching IP in/and research. With the consortium's extensive IP and OS knowledge, established training and campaign infrastructure, and exceptional expertise, IP4OS can achieve its ambitious objectives in 24 months.",
+            "source_url": "https://cordis.europa.eu/project/id/101188026",
+            "source_updated_at": "2026-09-30 21:18:21",
+            "participants": [
+              {
+                "organisation_id": "999839529",
+                "name": "CHRISTIAN-ALBRECHTS-UNIVERSITAET  ZU KIEL",
+                "country": "DE",
+                "activity_type": "HES",
+                "role": "coordinator",
+                "ended": "false",
+                "ror_id_candidate": null
+              },
+              {
+                "organisation_id": "999443672",
+                "name": "SVEUCILISTE U ZAGREBU MEDICINSKI FAKULTET",
+                "country": "HR",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": null
+              },
+              {
+                "organisation_id": "999978530",
+                "name": "KAROLINSKA INSTITUTET",
+                "country": "SE",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false",
+                "ror_id_candidate": "https://ror.org/056d84691"
+              }
+            ],
+            "interpretation": "Describes stated aims/plans; not independent proof of achieved results or external access."
+          }
+        ],
+        "explicit_relationship_constraint": "complementarity",
+        "counts": {
+          "model_calls": 4,
+          "tool_calls": 2
+        },
+        "response_replay_processing_seconds": 0.194,
+        "live_end_to_end_seconds": null
+      },
+      "semantic_review": {
+        "reviewer": "Implementation assistant; not an independent expert",
+        "grades": {
+          "relevance": "pass",
+          "relationship": "pass",
+          "support": "pass",
+          "joint_step": "partial",
+          "uncertainty": "pass"
+        },
+        "notes": [
+          "The IP/open-science framework and training aims are supported; applicability to software and reproducibility is explicitly unverified.",
+          "The proposal should check whether a usable framework version exists before suggesting its use to map software workflows. Output access/adaptation rights remain unknown and no legal clearance is promised."
+        ]
+      },
+      "independent_review": "pending"
+    }
+  ],
+  "automated_checks_passed": 5,
+  "quality_gate": "Technical/regression checks passed. Semantic review has qualifications and independent review remains pending; do not call this full product acceptance.",
+  "execution_note": "Actual OpenAI responses captured via permitted curl transport and replayed through the production agent and real local search/read tools. Unchanged request captures reused between initial and regression runs; only new exact payloads required additional calls. No fabricated replies. Replay processing time excludes network; ordinary uninterrupted Python HTTP execution and end-to-end latency are not verified here.",
+  "case_file_sha256": "6820bed2453660b3868e153d9e56f3af0a250d2278fee46069524c17c14dc9ce",
+  "agent_code_sha256": "2358b8fa80354f828d95eaa27ce130c79c82d3c3babf3fd74937b36c46c67e73",
+  "changes_after_initial_run": [
+    "Only unambiguous leading explicit intent words constrain the relationship enum; mixed/indirect requests retain model interpretation. Labels are constrained before generation, not rewritten afterward.",
+    "Planning now sees complete objectives after a read. A repeated read of an already retained original finalises from that evidence without another tool call. Repeated identical searches still stop the run."
+  ],
+  "summary": {
+    "initial_automated_case_passes": 3,
+    "final_automated_case_passes": 5,
+    "cases": 5,
+    "assistant_review_all_rubric_items_pass": 2,
+    "assistant_review_partial_cases": 3,
+    "independent_review": "pending",
+    "interpretation": "New synthetic cases became regression cases after two control fixes. No held-out generalisation or agent-superiority claim. Partial cases need improved citation coverage or explicit availability/data prerequisites."
+  }
+}

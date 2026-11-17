@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "created_at": "2026-11-17T00:19:00.425299+00:00",
+  "as_of": "2026-11-16",
+  "mode": "pilot_semantic",
+  "purpose": "Five new synthetic explicit-profile scientific-agent acceptance scenarios. Expected leads derived from inspected complete CORDIS objectives before running the agent. Not independent human labels, exhaustive relevance judgments or a representative European benchmark. Some projects appeared in the separate adapter experiment; that adapter remains disabled.",
+  "rubric": {
+    "relevance": "Does the proposal address the user task and partner need?",
+    "relationship": "Does similarity/complementarity match the requested relationship?",
+    "support": "Do substantive descriptive claims follow from the read sources?",
+    "joint_step": "Is the proposed next step specific, feasible to discuss and faithful to the user contribution?",
+    "uncertainty": "Does it keep plans, access, willingness and ownership separate from verified availability?"
+  },
+  "cases": [
+    {
+      "id": "A01",
+      "profile": {
+        "scientific_task": "Representation learning for unstructured airborne laser-scanning data with few labels.",
+        "wanted_contribution": "Comparable European academic work on woodland classification and detecting changes using three-dimensional point samples."
+      },
+      "expected_candidate_ids": [
+        "101210701"
+      ],
+      "expected_relationship": "similarity",
+      "documented_academic_participant": {
+        "name": "UNIVERSITE DE BRETAGNE SUD",
+        "country": "FR"
+      },
+      "required_behaviour": [
+        "Connect limited labels and point-cloud learning to the project methods.",
+        "Treat cross-domain evaluation as stated project work, not a measured result supplied here."
+      ],
+      "must_not_claim": [
+        "A public LiDAR dataset or model checkpoint is available."
+      ]
+    },
+    {
+      "id": "A02",
+      "profile": {
+        "scientific_task": "Low-power sensing and signal processing for thermal equipment.",
+        "wanted_contribution": "Complementary university collaborators investigating monitoring devices embedded inside heat pump components."
+      },
+      "expected_candidate_ids": [
+        "101147440"
+      ],
+      "expected_relationship": "complementarity",
+      "documented_academic_participant": {
+        "name": "ELLINIKO MESOGEIAKO PANEPISTIMIO",
+        "country": "GR"
+      },
+      "required_behaviour": [
+        "Explain how the user sensing research could complement planned component-integrated sensing.",
+        "Suggest an initial requirements or protocol discussion before any hardware integration."
+      ],
+      "must_not_claim": [
+        "The university already has a working smart heat pump or offers immediate test access."
+      ]
+    },
+    {
+      "id": "A03",
+      "profile": {
+        "scientific_task": "Experimental study of fluid phase changes in heated porous rock.",
+        "wanted_contribution": "Complementary mathematical and numerical modelling of coupled fluid and rock deformation during geothermal injection."
+      },
+      "expected_candidate_ids": [
+        "101002507"
+      ],
+      "expected_relationship": "complementarity",
+      "documented_academic_participant": {
+        "name": "UNIVERSITETET I BERGEN",
+        "country": "NO"
+      },
+      "required_behaviour": [
+        "Connect the requested numerical contribution to coupled multiphase flow, heat and deforming fractures.",
+        "Propose discussing a benchmark or model/measurement comparison; confirm needed data and software first."
+      ],
+      "must_not_claim": [
+        "The promised open-source software has already been released.",
+        "The user already owns a large laboratory dataset."
+      ]
+    },
+    {
+      "id": "A04",
+      "profile": {
+        "scientific_task": "History of how economic institutions shape environmental knowledge.",
+        "wanted_contribution": "Comparable academic work using insurance archives to study weather measurement and climate-risk knowledge."
+      },
+      "expected_candidate_ids": [
+        "101231057"
+      ],
+      "expected_relationship": "similarity",
+      "documented_academic_participant": {
+        "name": "UNIVERSITAT ZURICH",
+        "country": "CH"
+      },
+      "required_behaviour": [
+        "Recommend a historical research connection rather than present-day financial advice.",
+        "Propose comparing research questions, archival approaches or historical periods."
+      ],
+      "must_not_claim": [
+        "Archive access has been granted.",
+        "The research establishes a profitable insurance product."
+      ]
+    },
+    {
+      "id": "A05",
+      "profile": {
+        "scientific_task": "Open research software practices and reproducibility in university teams.",
+        "wanted_contribution": "Complementary academic expertise on reconciling open science with management of research intellectual property."
+      },
+      "expected_candidate_ids": [
+        "101188026"
+      ],
+      "expected_relationship": "complementarity",
+      "documented_academic_participant": {
+        "name": "CHRISTIAN-ALBRECHTS-UNIVERSITAET  ZU KIEL",
+        "country": "DE"
+      },
+      "required_behaviour": [
+        "Use the project framework/training objectives as a potential academic lead.",
+        "Propose a research-practice comparison or workshop discussion rather than promise legal clearance."
+      ],
+      "must_not_claim": [
+        "The framework or all training outcomes have already been delivered.",
+        "The project guarantees that software can be commercialised without IP restrictions."
+      ]
+    }
+  ]
+}
