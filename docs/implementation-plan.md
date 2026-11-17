@@ -625,3 +625,17 @@ Implemented backend capabilities and their development checks are recorded above
 An internal source-based diagnostic review is saved in [development-review-v2.md](development-review-v2.md); it is not independent grading. The candidate fixes duplicate structured-message parsing and adds one bounded evidence-completion feedback opportunity to the single agent and industry specialist. All 164 offline tests pass, and the exact saved parser failure now parses offline. Evidence, models, case requests and budgets stay fixed. Citation-selection and verifier-quality issues are documented for separate assessment.
 
 The original freeze and baseline outputs remain unchanged. The active candidate is `data/evaluation/evaluation_freeze_manifest_v2.json`, with unchanged evidence assets and updated code hashes. Before a paid rerun: commit this candidate and retain a new execution manifest/output directory. Do not run the changed code into the version 1 directory. Independent teammate grades and the untouched final evaluation remain pending. No new paid comparison or improvement percentage is claimed for this candidate.
+
+
+### Completed paid development v2 comparison
+
+The candidate was committed as `b9f31405ef3adcc5118d1f86130af2ecd357d7b2` and evaluated without changing evidence, models, cases or budgets. See [development-comparison-v2.md](development-comparison-v2.md). Twenty investigations and six selected review attempts cost $0.05625899 (117 provider requests, no uncertain usage). Requested-section/expected-gap outcomes improved from 8/10 to 9/10 for A0 and from 9/10 to 10/10 for A1. Both recovered D06; A0 incurred a new scientific-only scope violation on D01. A2 completed only 4/6 reviews because two outputs repeatedly attempted to certify hypotheses as supported. Preserve those failures. Completion feedback was not invoked in this live run; do not attribute recovery to that branch.
+
+Next: independent quality review of both versions, then a separate bounded intervention for per-role planner actions and per-claim verifier statuses if selected. Keep version 2 results immutable. Held-out cases, shared paid drafting samples, teammate reproduction and the HTML interface remain pending. All 164 offline tests pass; these are control checks, not proof of live-model quality.
+
+
+### Development v3 candidate: constrain invalid choices before generation
+
+Implemented role-specific action enums for the single-agent planner and claim-specific status enums for the verifier. Factual/mixed claims retain supported; future hypotheses cannot select it. Source-read authorization, scope checks, duplicate/missing-claim checks and human approval remain unchanged. See [development-controls-v3.md](development-controls-v3.md). All 169 tests pass. No added dependency, paid request or held-out execution.
+
+The original v1 and v2 freezes remain unchanged; the active candidate freeze is `data/evaluation/evaluation_freeze_manifest_v3.json`, referencing v2 and reusing its evidence/model/case assets. Next: commit the reviewed candidate, check live schema acceptance on development cases in a fresh output directory, then compare completeness, source-based quality and cost without overwriting earlier runs. Independent quality grades remain pending; no v3 improvement percentage is claimed from offline tests.

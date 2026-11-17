@@ -2,7 +2,7 @@
 import copy
 import unittest
 from unittest.mock import patch
-from scripts.verify_proposal import validate_packet, validate_checks, run_verifier, verification_is_current, packet_from_run, VerificationSources
+from scripts.verify_proposal import validate_packet, validate_checks, run_verifier, verification_is_current, packet_from_run, VerificationSources, verification_schema, CHECK
 from scripts.execution_budget import RunBudget, budget_scope
 
 
@@ -64,6 +64,45 @@ class VerificationTests(unittest.TestCase):
     def test_future_hypotheses_cannot_be_marked_supported(self):
         value=packet();value['claims'][0]['kind']='hypothesis'
         with self.assertRaises(ValueError):validate_checks(checks(),value,FakeSources().records)
+
+    def test_schema_binds_status_to_each_claim_id_and_preserves_factual_choices(self):
+        value=packet();value['claims']=[{'id':kind,'text':'A source statement or proposed activity.','kind':kind}
+            for kind in ['factual','mixed','hypothesis']]
+        schema=verification_schema(value,['source-A'])
+        array=schema['properties']['checks'];variants=array['items']['anyOf']
+        self.assertEqual((array['minItems'],array['maxItems']),(3,3))
+        self.assertEqual(len(variants),3)
+        for variant in variants:
+            fields=variant['properties'];claim=fields['claim_id']['enum']
+            self.assertEqual(len(claim),1)
+            statuses=set(fields['status']['enum'])
+            self.assertEqual(statuses,{'contradicted','unverified'} if claim==['hypothesis'] else {'supported','contradicted','unverified'})
+            self.assertEqual(fields['evidence_ids']['items']['enum'],['source-A'])
+            self.assertFalse(variant['additionalProperties'])
+        self.assertIn('supported',CHECK['properties']['status']['enum'])
+
+    def test_run_sends_claim_constraints_and_keeps_hypotheses_unverified(self):
+        value=packet();value['claims'].append({'id':'future','text':'A company could buy this method.','kind':'hypothesis'})
+        answer=checks();answer['checks'].append({'claim_id':'future','status':'unverified','evidence_ids':[],
+            'reason':'The retained plan does not establish buyer interest.','remaining_checks':['Interview the stakeholder.']})
+        plan={'action':'finish','query':'','scope':'academic','sector':'other','reason':'Read sources suffice.'}
+        with patch('scripts.verify_proposal.structured_response',side_effect=[(plan,{},'test'),(answer,{},'test')]) as model:
+            report=run_verifier(value,sources=FakeSources(),model='test')
+        self.assertEqual(report['status'],'completed');self.assertEqual(report['output_corrections'],[])
+        outgoing=model.call_args_list[1].args[1]['properties']['checks']['items']['anyOf']
+        future=next(v for v in outgoing if v['properties']['claim_id']['enum']==['future'])
+        self.assertNotIn('supported',future['properties']['status']['enum'])
+        self.assertEqual(report['checks'][1]['status'],'unverified');self.assertEqual(report['checks'][1]['claim_kind'],'hypothesis')
+        self.assertFalse(report['outreach_authorised'])
+
+    def test_runtime_validation_still_rejects_schema_violating_hypothesis(self):
+        value=packet();value['claims'][0]['kind']='hypothesis'
+        plan={'action':'finish','query':'','scope':'academic','sector':'other','reason':'Read sources suffice.'}
+        with patch('scripts.verify_proposal.structured_response',side_effect=[(plan,{},'test'),(checks(),{},'test'),(checks(),{},'test')]) as model:
+            report=run_verifier(value,sources=FakeSources(),model='test')
+        self.assertEqual(model.call_count,3);self.assertEqual(report['status'],'incomplete')
+        self.assertIsNone(report['checks']);self.assertFalse(report['outreach_authorised'])
+        self.assertEqual(len(report['output_corrections']),2)
 
     def test_canonical_sources_are_reloaded_instead_of_trusting_proposal_quotes(self):
         value=packet();value['proposal']['forged_quote']='External access is guaranteed.'

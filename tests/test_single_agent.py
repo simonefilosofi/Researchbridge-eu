@@ -2,7 +2,7 @@
 import json
 import unittest
 from unittest.mock import patch
-from scripts.single_agent import run_single_agent
+from scripts.single_agent import run_single_agent, planner_schema, PLAN
 from scripts.execution_budget import RunBudget,charge_tool
 from scripts.research_workflow import source_sentences
 from scripts.industry_knowledge import IndustryKnowledge
@@ -73,6 +73,32 @@ class SingleAgentTests(unittest.TestCase):
         with patch('scripts.openai_client.request',side_effect=provider(answers)):
             result=run_single_agent('Find research connections.',academic,industry,budget,model='test')
         return result,academic,industry
+
+    def test_provider_receives_only_actions_in_requested_scope(self):
+        scenarios={
+            'scientific':[action('search_academic','forest'),action('read_academic',project_id='123'),action('finish'),selection()],
+            'industry':[action('search_industry','unsupported music',sector='other')],
+            'both':[action('search_academic','forest'),action('read_academic',project_id='123'),
+                action('search_industry','heat pump',sector='heat_pumps'),action('read_industry',source_ids=IDS),action('finish'),selection(True,True)]}
+        expected={'scientific':{'search_academic','read_academic','finish'},
+            'industry':{'search_industry','read_industry','finish'},
+            'both':{'search_academic','read_academic','search_industry','read_industry','finish'}}
+        for route,answers in scenarios.items():
+            with self.subTest(route=route):
+                request=provider([intake(route)]+answers);planning=[]
+                def capture(endpoint,payload,timeout=25):
+                    schema=payload['text']['format']['schema']
+                    if 'action' in schema['properties']:planning.append(schema)
+                    return request(endpoint,payload,timeout)
+                with patch('scripts.openai_client.request',side_effect=capture):
+                    result=run_single_agent('Find research connections.',Academic(),Industry(),model='test')
+                self.assertEqual(result['status'],'completed');self.assertTrue(planning)
+                for schema in planning:self.assertEqual(set(schema['properties']['action']['enum']),expected[route])
+        self.assertEqual(set(PLAN['properties']['action']['enum']),expected['both'])
+
+    def test_invalid_or_clarification_scope_has_no_investigation_schema(self):
+        for route in ['clarification','admin','']:
+            with self.assertRaises(ValueError):planner_schema(route)
 
     def test_clarification_uses_one_call_and_no_tools_or_delegates(self):
         result,a,i=self.run_script([intake('clarification')])

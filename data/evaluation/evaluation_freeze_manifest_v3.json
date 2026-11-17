@@ -1,0 +1,295 @@
+{
+  "version": 3,
+  "status": "development_variant_prepared_commit_and_review_pending",
+  "created_at": "2026-11-17T22:26:56.917701+00:00",
+  "base_commit": "b9f31405ef3adcc5118d1f86130af2ecd357d7b2",
+  "code_notice": "Development v3 candidate: scope-specific planner action enums and claim-specific verifier status enums. Prior manifests and paid outputs remain unchanged. Same evidence, models, prompts, cases and budgets; no new paid run yet. Commit before execution in a new output directory.",
+  "effective_as_of": "2026-11-17",
+  "pilot_construction_as_of": "2026-11-16",
+  "pilot_corpus_fingerprint": "23b76c630625f33db5ee86f5d8f4fbe9fb957baa646c7c3c76572e67edcba499",
+  "models": {
+    "generation": "gpt-5.4-nano-2026-03-17",
+    "embedding": "text-embedding-3-small",
+    "embedding_dimensions_present": [
+      1536
+    ]
+  },
+  "counts": {
+    "cases": {
+      "development": 10,
+      "holdout": 6,
+      "workflow": 5
+    },
+    "catalogue": {
+      "projects": 82813,
+      "institutions": 5887,
+      "participations": 441336
+    },
+    "pilot": {
+      "projects": 250,
+      "passages": 477
+    },
+    "industry_records": 13,
+    "industry_sectors": [
+      "forest_inventory",
+      "heat_pumps"
+    ],
+    "contacts": {
+      "routes_retained": 20,
+      "checks_retained": 5,
+      "origin_notice": "Retained checking origin/status preserved; freezing is not a live verification."
+    }
+  },
+  "assets": [
+    {
+      "path": "runtime/researchbridge.db",
+      "sha256": "d3d16758cfc26c0932b9c2b5026dae33b95782fa475eaa8f891ee3aa3e37d764",
+      "bytes": 433852416
+    },
+    {
+      "path": "runtime/rag_pilot.db",
+      "sha256": "2a98160690b251907d0fada68fc90c564276cecde4a947eab36c63fae165df31",
+      "bytes": 1503232
+    },
+    {
+      "path": "runtime/rag_embeddings.db",
+      "sha256": "82179cb3b5a526c32b0b09d61f859a4987ee5077139984afe4792ab322a190f5",
+      "bytes": 16670720
+    },
+    {
+      "path": "runtime/industry_embeddings.json",
+      "sha256": "a190d00828ebfc4ec4fcb3740233c2c0dd68b2ea801a011cf6db2c4effad9c78",
+      "bytes": 445730
+    },
+    {
+      "path": "data/industry_evidence.json",
+      "sha256": "4a96a243ea3d251289824ec1d90cb3cb0868c1fcab831a1d1af227e8efc81ad5",
+      "bytes": 16594
+    },
+    {
+      "path": "data/contact_sources.json",
+      "sha256": "20f45aada7bf51618e46b5070c5878e665fa2ca13434e4788b5f097c2f6f3d30",
+      "bytes": 7523
+    },
+    {
+      "path": "data/sources.json",
+      "sha256": "4814fbfa36e255854d0ee141c32bbc7fe941207ad57bc76fef15e23c3d56b627",
+      "bytes": 1619
+    },
+    {
+      "path": "data/evaluation/evaluation_protocol.json",
+      "sha256": "9d33e8117242cb16a83615bc30f2961dd9f3abff76893efd782d99f4d47d1e67",
+      "bytes": 9109
+    },
+    {
+      "path": "data/evaluation/evaluation_development_cases.json",
+      "sha256": "a9759f38566cf16b68e7f72653589dcc182fcfd6db07d9aec1768a92a1e37b22",
+      "bytes": 13384
+    },
+    {
+      "path": "data/evaluation/evaluation_holdout_cases.json",
+      "sha256": "d6eb587b51c11bcb39a371e00ee3ae079ee287ace83873f6c3d47780cd694ba7",
+      "bytes": 8712
+    },
+    {
+      "path": "data/evaluation/evaluation_workflow_cases.json",
+      "sha256": "a222c680ccb27707c3f0d9009f5bbe49b157f64c07ffbd9b4943e990ecb2c5e4",
+      "bytes": 3202
+    },
+    {
+      "path": "runtime/evaluation_v1/contacts.db",
+      "sha256": "9f5a251189116dfd19ebce3e20d51b77aa89309c46ca48056abe83809bc0b73a",
+      "bytes": 45056
+    }
+  ],
+  "source_code": [
+    {
+      "path": "scripts/application_store.py",
+      "sha256": "df591dff0ec33ee238788d9789f808832b97c5c987aa4bc64f3085f48c684ae4",
+      "bytes": 19887
+    },
+    {
+      "path": "scripts/build_coverage_inventory.py",
+      "sha256": "e8be4bc932d9a939b8078e75b9a47ad873b24072de668d9d2624fb884240f7fb",
+      "bytes": 13026
+    },
+    {
+      "path": "scripts/build_database.py",
+      "sha256": "6c2b050ac1d850600091177dc39c2525dbda9b149485562365e958ccccbd7ae4",
+      "bytes": 5713
+    },
+    {
+      "path": "scripts/check_refresh_feasibility.py",
+      "sha256": "96cd091fded806d62ba3d5fbca1f4f875301e7d79646cbf67caaa4630910a854",
+      "bytes": 6374
+    },
+    {
+      "path": "scripts/contacts.py",
+      "sha256": "a58c1fb237e8c2734ac51da57cabe5da36df4a033fc3a8e9590862063be07de7",
+      "bytes": 13648
+    },
+    {
+      "path": "scripts/coordinator.py",
+      "sha256": "89bb87ab560428d2d7d4a287556139a4f3cf19cf46d3e4b9843eb22d3e8a5f97",
+      "bytes": 11319
+    },
+    {
+      "path": "scripts/embedding_adapter.py",
+      "sha256": "51d8990ee66f8eb4546caf255f35195d06fda0321f95e7731f82dc84356553b5",
+      "bytes": 12828
+    },
+    {
+      "path": "scripts/evaluate_coordinator.py",
+      "sha256": "d67c4f6138e679e12ba618d009619e0d44eb243c5f2b490ec055d9a719de8a7d",
+      "bytes": 3258
+    },
+    {
+      "path": "scripts/evaluate_industry_agent.py",
+      "sha256": "b77ce1adb5813086a44b05d800ec4244b62424554280a5cdf7187dcb4492fbfa",
+      "bytes": 2344
+    },
+    {
+      "path": "scripts/evaluate_rag_pilot.py",
+      "sha256": "315a7b69bd7e912b934dc5032fbd8fbb1d875e912a198d036235c9f75c5960c9",
+      "bytes": 4131
+    },
+    {
+      "path": "scripts/evaluate_research_workflow.py",
+      "sha256": "3da5d08f94dbff9a01852e7ab2d9daea3b276887331ff6b3bf0c0019679132a0",
+      "bytes": 3298
+    },
+    {
+      "path": "scripts/evaluate_retrieval.py",
+      "sha256": "1c2282b81aca3b38d2dfb338dea82c1063243ac8c82446f247187db5aac8cdf3",
+      "bytes": 3242
+    },
+    {
+      "path": "scripts/evaluate_scientific_acceptance.py",
+      "sha256": "c5b75acafb7f762e2f5743cdfadb5c13fb061ac0abec0b63faf6ba2819c5ab2f",
+      "bytes": 3165
+    },
+    {
+      "path": "scripts/evaluate_scientific_agent.py",
+      "sha256": "6e95d276391320d6635c1a5106287536f35e8964900194b35f2717344861c73e",
+      "bytes": 3160
+    },
+    {
+      "path": "scripts/evaluate_verifier.py",
+      "sha256": "0760870b9b3ecdeb306a009e5d70b4b6e989aefd4414e48fe35793f6699dbde6",
+      "bytes": 2515
+    },
+    {
+      "path": "scripts/evaluation_runner.py",
+      "sha256": "5b6bfb74cda433272a394a9a579c3b9a72ebacc67e592fd1e1b4694a25450ea5",
+      "bytes": 17768
+    },
+    {
+      "path": "scripts/evaluation_transport.py",
+      "sha256": "e7a5f70a272ea158710d6f498548f61c90ea59c567134a07cd554fd2f76cc1f9",
+      "bytes": 4791
+    },
+    {
+      "path": "scripts/evidence_paths.py",
+      "sha256": "a5e22785db7371752911f86cafad5d2833149ee5437853fe330ff0967621e883",
+      "bytes": 936
+    },
+    {
+      "path": "scripts/execution_budget.py",
+      "sha256": "daf127d3fbeb987df002495801df0fe4ba051dadd5f0134f07a1e808a796d2bb",
+      "bytes": 2666
+    },
+    {
+      "path": "scripts/industry_agent.py",
+      "sha256": "214ea0ee39574aad9ddc25e3c4d37d18e9e9e05cf0ce4970cff66f616fe4b1ea",
+      "bytes": 13254
+    },
+    {
+      "path": "scripts/industry_knowledge.py",
+      "sha256": "bfa9c36dcf6b4f8b83c818837f5e70c9eeee1da654db1e47c6c1959c7f51af22",
+      "bytes": 7315
+    },
+    {
+      "path": "scripts/offline_assessment.py",
+      "sha256": "c7d64e085cefc3be41dacd3e4369799fc10a146de8c68b654238db14c8dd8407",
+      "bytes": 14124
+    },
+    {
+      "path": "scripts/openai_client.py",
+      "sha256": "f0a20860e485866b3fa68210bc6b39f5a3627cd956166d312766f6ee7e3eb437",
+      "bytes": 5628
+    },
+    {
+      "path": "scripts/outreach.py",
+      "sha256": "d989ced1b0d36d876f1fb2be2b73029f711de3b383a560ebf6ae51b216de8f23",
+      "bytes": 11096
+    },
+    {
+      "path": "scripts/prepare_embedding_adaptation.py",
+      "sha256": "14f715c7007b8ea5ae9c35e98797f7e77f1bb35d4df7f5c9c63d8066e055c97c",
+      "bytes": 7783
+    },
+    {
+      "path": "scripts/prepare_evaluation.py",
+      "sha256": "0c0778bb69a81f6a58e2ee84f6950317c2c740cc98bcd9634c051169f98ace6a",
+      "bytes": 10887
+    },
+    {
+      "path": "scripts/prepare_rag_pilot.py",
+      "sha256": "604c5edd5843f41476df8ceed9cccadf4a1fae141396e9580c36d2bac60ac789",
+      "bytes": 7544
+    },
+    {
+      "path": "scripts/rag_pilot.py",
+      "sha256": "58d8c5d463a88d80cefcc9f1579f05c54c83bac4a11dba6f8eb4f2710599a7f1",
+      "bytes": 15357
+    },
+    {
+      "path": "scripts/read_project.py",
+      "sha256": "a74ff5a2174e71416d6e4e1902379aeb7328563d931a8dee84f504167203914e",
+      "bytes": 2667
+    },
+    {
+      "path": "scripts/refresh_data.py",
+      "sha256": "751ee577033a95d0db4131a7530a1f89c2fd7c405b824b61972d8ff7110ad6f6",
+      "bytes": 22709
+    },
+    {
+      "path": "scripts/research_workflow.py",
+      "sha256": "3b6700cd63d676da9f3f30ce528aba646dc325ac983d0f1dc8d88a46543d6ea1",
+      "bytes": 10595
+    },
+    {
+      "path": "scripts/scientific_agent.py",
+      "sha256": "412a4003c9214d21d63b0617a15451ac767f62536e612135cd4fb7a202b6cfc3",
+      "bytes": 18493
+    },
+    {
+      "path": "scripts/search_projects.py",
+      "sha256": "047a96dfdcf993459d6a3e128de32503fbb55c2274c20c812f1709e1471c184c",
+      "bytes": 4921
+    },
+    {
+      "path": "scripts/single_agent.py",
+      "sha256": "d4343cc1a440fc93cda070765309f3abf7e9e713f468e3ff95305f5be8f76205",
+      "bytes": 13527
+    },
+    {
+      "path": "scripts/verify_proposal.py",
+      "sha256": "c0db75a3b93d054ef7ed3d6f640439912745b956b73566df852b78336d5168d3",
+      "bytes": 17677
+    }
+  ],
+  "refresh_policy": "No refresh/live web/contact checks during quality runs. Use explicit frozen paths and temporary copies for workflow writes.",
+  "training_adaptation": "No training or new embeddings in this preparation. Existing optional query adapter disabled.",
+  "execution_gate_pending": [
+    "Independent source-based reviewer grades",
+    "Commit development v3 candidate",
+    "New execution manifest and explicit spend ceiling"
+  ],
+  "paid_calls": 0,
+  "evaluation_runs": 0,
+  "parent_manifest": {
+    "path": "data/evaluation/evaluation_freeze_manifest_v2.json",
+    "sha256": "6c77354401ecf686035823e11946dfe2e4894d9577cc3c29593c780e8d1474b7"
+  }
+}

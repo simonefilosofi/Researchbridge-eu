@@ -6,7 +6,7 @@ An agentic AI service connecting European university research with scientific co
 
 The backend implements a European project catalogue, a 250-project semantic RAG pilot, scoped scientific and industry investigators, selective coordination and proposal verification. Contact discovery, versioned outreach drafts, exact-message approval, mock sending and safe refresh are implemented. The HTML interface remains the final phase.
 
-The first paid development comparison completed 20 investigations and six selected reviews for an estimated $0.0479. L4 completed 10/10 cases technically; the single agent completed 9/10. Both missed the industry part of one combined request. These are small-sample execution results, not independent usefulness scores. A version 2 candidate addresses duplicate structured messages and incomplete evidence investigation; all 164 offline tests pass. It still needs a commit and fresh comparison. Independent quality grading, held-out evaluation and teammate setup reproduction remain pending.
+The first paid development comparison completed 20 investigations and six selected reviews for an estimated $0.0479. L4 completed 10/10 cases technically; the single agent completed 9/10. Both missed the industry part of one combined request. These are small-sample execution results, not independent usefulness scores. A version 2 candidate addresses duplicate structured messages and incomplete evidence investigation; all 164 offline tests pass. The candidate is committed and its paid development comparison is complete: L4 met all ten structural outcomes, the single agent met nine, and only four of six selected verifier reviews completed. These remain structural results with independent quality grading pending. Independent quality grading, held-out evaluation and teammate setup reproduction remain pending.
 
 An isolated query-adapter training experiment is complete: one of 40 project-disjoint synthetic test queries improved, while BM25 already achieved the same top-one score. The adapter remains disabled; see the experiment report for limitations.
 
@@ -27,6 +27,8 @@ runtime/    Local SQLite database; excluded from Git
 
 - [Implementation plan](docs/implementation-plan.md)
 - [Development source review and version 2 candidate](docs/development-review-v2.md)
+- [Version 2 paid comparison and remaining failures](docs/development-comparison-v2.md)
+- [Version 3 generation constraints](docs/development-controls-v3.md)
 - [Data sources and feasibility](docs/data-sources.md)
 - [University project discovery](docs/university-project-discovery.md)
 - [European data coverage and freshness](docs/data-coverage.md)
@@ -113,3 +115,6 @@ With no API credit, twelve historical outputs were reviewed retrospectively agai
 ## First paid development run
 
 The ten-case A0/A1 development comparison and six selected A2 reviews have run with real provider responses: 108 paid requests, estimated total $0.04791528. L4 technically completed 10/10 investigations versus 9/10 for A0; all requested sections/expected gaps were present in 9/10 versus 8/10. These are structural outcomes, not quality accuracy. Both missed the industry section of the combined request, and A0 retained one duplicated-JSON parser failure. Independent usefulness/factuality grading is pending; final cases remain unexecuted. [Results and transport/timing limits](docs/development-comparison-v1.md).
+
+
+A v3 candidate now restricts planner action choices to the intake scope and binds verifier status choices to individual claim kinds. Runtime validation remains in place. All 169 offline tests pass; no paid v3 evaluation has run. See [the control changes](docs/development-controls-v3.md).
