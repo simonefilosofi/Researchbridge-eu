@@ -4,7 +4,9 @@ An agentic AI service connecting European university research with scientific co
 
 ## Project status
 
-Data research, broad source collection and refresh feasibility experiments are complete. A persistent SQLite catalogue and BM25 project search are implemented and smoke-tested. A 250-project semantic RAG pilot with cached OpenAI embeddings and structured generation is implemented and experimentally evaluated. A revised workflow separates request clarification from source-ID selection and fixes the observed routing/citation failures on the reused development cases. Independent factual-support and generalisation gates are not yet satisfied; a bounded scientific investigator is now implemented. A five-case regression check passes its automated criteria; assistant content review retains three qualified cases. Its tool/citation controls work, and the explicit-profile path is ready for review; free-text extraction and independent proposal-quality evaluation remain open; a separate industry investigator now works on a small two-sector evidence corpus. Selective coordination with shared budgets is implemented. Eight routing and four integration control checks pass; content quality and coverage gaps remain. Selective source-bound verification is now implemented for one chosen proposal, with version/hash binding. Independent quality review, outreach controls and the HTML interface remain pending. The interface is the final implementation phase.
+The backend implements a European project catalogue, a 250-project semantic RAG pilot, scoped scientific and industry investigators, selective coordination and proposal verification. Contact discovery, versioned outreach drafts, exact-message approval, mock sending and safe refresh are implemented. The HTML interface remains the final phase.
+
+The first paid development comparison completed 20 investigations and six selected reviews for an estimated $0.0479. L4 completed 10/10 cases technically; the single agent completed 9/10. Both missed the industry part of one combined request. These are small-sample execution results, not independent usefulness scores. A version 2 candidate addresses duplicate structured messages and incomplete evidence investigation; all 164 offline tests pass. It still needs a commit and fresh comparison. Independent quality grading, held-out evaluation and teammate setup reproduction remain pending.
 
 An isolated query-adapter training experiment is complete: one of 40 project-disjoint synthetic test queries improved, while BM25 already achieved the same top-one score. The adapter remains disabled; see the experiment report for limitations.
 
@@ -24,6 +26,7 @@ runtime/    Local SQLite database; excluded from Git
 ## Documentation
 
 - [Implementation plan](docs/implementation-plan.md)
+- [Development source review and version 2 candidate](docs/development-review-v2.md)
 - [Data sources and feasibility](docs/data-sources.md)
 - [University project discovery](docs/university-project-discovery.md)
 - [European data coverage and freshness](docs/data-coverage.md)
@@ -42,6 +45,7 @@ runtime/    Local SQLite database; excluded from Git
 - [Pilot evaluation protocol, cases, rubric and evidence freeze](docs/evaluation-protocol.md)
 - [Single-agent baseline and development comparison runner](docs/evaluation-runner.md)
 - [Offline historical assessment without API credit](docs/offline-assessment.md)
+- [First paid development comparison and reviewer packets](docs/development-comparison-v1.md)
 
 ## Run the existing scripts
 
@@ -105,3 +109,7 @@ The same-tools single-agent baseline, frozen L4 adapter, paired selective verifi
 ## Offline assessment milestone
 
 With no API credit, twelve historical outputs were reviewed retrospectively against retained sources, and four coordinator runs replayed exactly using 25 recorded responses with HTTP blocked. All 158 tests pass; no new generation, embeddings or held-out evaluation occurred. Exact evidence links match, but missing problem evidence, incomplete citation coverage and premature use of planned outputs remain quality issues. A public-source packet and blank teammate grading template are available under `runtime/offline_review_v1/`. See [results and limitations](docs/offline-assessment.md). The matched architecture comparison and independent grading remain pending; this is not a new benchmark win.
+
+## First paid development run
+
+The ten-case A0/A1 development comparison and six selected A2 reviews have run with real provider responses: 108 paid requests, estimated total $0.04791528. L4 technically completed 10/10 investigations versus 9/10 for A0; all requested sections/expected gaps were present in 9/10 versus 8/10. These are structural outcomes, not quality accuracy. Both missed the industry section of the combined request, and A0 retained one duplicated-JSON parser failure. Independent usefulness/factuality grading is pending; final cases remain unexecuted. [Results and transport/timing limits](docs/development-comparison-v1.md).

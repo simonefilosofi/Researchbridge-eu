@@ -18,7 +18,8 @@ except ImportError:
 ROOT=Path(__file__).resolve().parent.parent
 SUITE=ROOT/'data/evaluation'
 SPEC_FILES=('evaluation_protocol.json','evaluation_development_cases.json','evaluation_holdout_cases.json','evaluation_workflow_cases.json')
-FREEZE=SUITE/'evaluation_freeze_manifest.json'
+# v1 remains immutable evidence of the original paid development run.
+FREEZE=SUITE/'evaluation_freeze_manifest_v2.json'
 CONTACT_SNAPSHOT=ROOT/'runtime/evaluation_v1/contacts.db'
 
 

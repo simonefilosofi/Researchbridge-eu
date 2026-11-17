@@ -76,3 +76,8 @@ A teammate can read the exported packet and source bundle without installing dep
 4. The HTML interface remains last; an eventual saved-example demo must clearly distinguish replay from live generation.
 
 See [offline results](../reports/offline_assessment.json). No API balance top-up is needed for the completed assessment. It does not remove the unfinished paid/model-comparison milestone.
+
+
+## Later development prompt changes
+
+The replay totals above describe the original unchanged-code assessment. The later [version 2 candidate](development-review-v2.md) changes industry planner inputs. On that candidate, C01 and C04 still replay exactly; C02 and C03 stop matching their old recorded requests. ExactReplay has no live fallback and does not substitute a similar historical reply. The old reports remain unchanged and are not fresh results for version 2.
