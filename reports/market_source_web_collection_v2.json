@@ -1,0 +1,32 @@
+{
+  "compiled_at": "2026-11-18T21:48:33.597560+00:00",
+  "candidate_pool": 15056,
+  "jobs_planned": 4585,
+  "response_counts": {
+    "http_301": 855,
+    "http_0": 351,
+    "http_302": 138,
+    "http_200": 3061,
+    "html_pages": 3042,
+    "http_403": 94,
+    "http_307": 28,
+    "http_503": 3,
+    "http_404": 25,
+    "http_308": 17,
+    "http_429": 1,
+    "http_500": 7,
+    "http_522": 1,
+    "http_421": 1,
+    "http_502": 1,
+    "http_410": 1,
+    "http_202": 1
+  },
+  "candidates_with_html_pages": 1192,
+  "candidates_with_extracted_description": 1115,
+  "candidates_with_extracted_public_email": 765,
+  "candidates_without_extracted_description": 13941,
+  "candidates_without_extracted_public_email": 14291,
+  "automatic_observations": 3125,
+  "recommendation_ready_profiles_added": 0,
+  "policy": "Website text and public emails are unreviewed observations, not approved recipients, legal identity verification, portfolio proof or investment mandates. No guessed email, model calls, embeddings or sending."
+}

@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-18T21:52:34.305632+00:00",
+  "as_of": "2026-11-18",
+  "scope": "All 15,016 remaining candidate names searched. Website and email leads are not verified entity identity or recipient suitability. Missing fields remain unknown.",
+  "inputs": {
+    "runtime/market_profiles.db": "04350234b90322eb6920d2a1afa4c5d2a30675ddeb54cbece08cdfef7f866002",
+    "runtime/market_catalogue.db": "e56840bda2aab862bb7a898f96385352e482c46b98817fec4b277c8c270f7aa5",
+    "runtime/researchbridge.db": "d3d16758cfc26c0932b9c2b5026dae33b95782fa475eaa8f891ee3aa3e37d764",
+    "data/market/reviewed_entity_profiles.json": "edc789151a5ab5292dba63e9999206d547bdd6c13c9d53e9490390a886343a95"
+  },
+  "outputs": {
+    "runtime/market_discovered_evidence.db": "fc552a9aad778929ec3591567ac191c38d117b84e3053c3ccfe84f280232cf2d",
+    "runtime/market_source_web_evidence_v2.db": "7959f2549a2a1c9c8943c9b124af62df0798be2d61173e48a2d13762cccb43cf",
+    "data/market/enrichment_queue_v2.jsonl.gz": "449a6e548741eb1608e8d4024fc9bf5d8f6e72a31ba8085451266860a71cf566",
+    "data/market/named_search_leads.jsonl.gz": "14b27e6d079380bea2be519a19c7368c1e4ed982ea98115fc634a26caa6762d8",
+    "reports/market_contact_description_coverage_v2.json": "1168d2facb5b1dd4d6cbc81687ee767dd63a5b17a21b2fd24ac8e0174a8061d7"
+  },
+  "code_sha256": {
+    "consolidate_market_research.py": "7d8b76c3e908b374b1aa202bdec03d718fb23fd50c6b82a1b5303811ce5227de",
+    "plan_market_discovery_fetch.py": "386880944cc596ea340d787c160359eb6f9965fd9194b95a7036ff7a9d8c29fd",
+    "collect_market_web_evidence.py": "122ea7d243379316699f9afc876c032504f8efb2a55d1a08a69aca874145eb9d"
+  },
+  "final_discovered_jobs": "runtime/market_research/discovered/jobs_final_round2.json",
+  "final_discovered_jobs_sha256": "f992ad7ecdfd686f5e288730d2eef64adce9fe81c6e2d206e420d17db7c6ab9d",
+  "policy": "No automatic promotion, new embeddings, account access, SMTP tests, paid model calls or real outreach."
+}

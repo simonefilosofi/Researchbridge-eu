@@ -1,0 +1,20 @@
+{
+  "as_of": "2026-11-18",
+  "current_link_audit": {
+    "as_of": "2026-11-18",
+    "checked_links": 247895,
+    "invalid_links": 0,
+    "invalid_examples": [],
+    "candidates_without_current_academic_link": 0,
+    "meaning": "Scheduled ongoing in retained source snapshot; not independent confirmation of current activity."
+  },
+  "candidates_with_source_contact_form_on_qualifying_current_project": 15056,
+  "current_projects_with_nonempty_objectives": 5548,
+  "offline_tests_passed": 234,
+  "frozen_v4_code_hashes_unchanged": 36,
+  "official_source_archives_hash_verified": 10,
+  "input_and_output_hashes_verified": true,
+  "new_api_cost_usd": 0,
+  "real_messages_sent": 0,
+  "caveat": "Source-listed portal forms, not verified mailboxes or tested delivery; current means snapshot scheduled dates and source status."
+}

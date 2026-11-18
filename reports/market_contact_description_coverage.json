@@ -1,0 +1,25 @@
+{
+  "as_of": "2026-11-18",
+  "candidate_pool": 15056,
+  "candidates_with_description_evidence_combined": 1120,
+  "candidates_with_public_email_evidence_combined": 683,
+  "candidates_with_description_and_email_evidence_combined": 669,
+  "distinct_public_email_candidates": 2589,
+  "candidates_still_without_description_evidence": 13936,
+  "candidates_still_without_public_email_evidence": 14373,
+  "reviewed_profiles": 40,
+  "reviewed_profiles_with_email": 39,
+  "reviewed_email_routes": 41,
+  "reviewed_form_routes": 1,
+  "queue_states": {
+    "official_website_discovery_not_yet_performed": 13037,
+    "source_observations_need_review": 1157,
+    "official_source_reviewed_with_gaps": 40,
+    "source_website_fetch_unresolved": 822
+  },
+  "definition": "Combined coverage unions unreviewed website extraction with inspected profile evidence. It is not verified suitable outreach coverage or general model performance. Website discovery not yet performed means exactly that, not proof no website/email exists.",
+  "offline_tests_passed": 240,
+  "new_api_cost_usd": 0,
+  "new_embeddings": 0,
+  "messages_sent": 0
+}

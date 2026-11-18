@@ -1,0 +1,2159 @@
+{
+  "version": 2,
+  "status": "forty_official_source_profiles_with_explicit_gaps_bulk_observations_separate",
+  "observed_at": "2026-11-18T20:34:44.233227+00:00",
+  "sources": [
+    {
+      "id": "eurice_about",
+      "url": "https://www.eurice.eu/about",
+      "observed_at": "2026-11-18T20:01:20.614285+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Core company of the EURICE Group",
+      "summary": "EURICE describes its role in collaborative research design and implementation, including translating results into practical uptake.",
+      "sha256": "6d8dd352f5e24c0efe3db25443be3d17864a84c2754fda81e9c609ed22889bd4",
+      "archive_path": "runtime/market_research/raw/eurice_about.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_official_page_not_independent_certification"
+    },
+    {
+      "id": "eurice_imprint",
+      "url": "https://www.eurice.eu/imprint",
+      "observed_at": "2026-11-18T20:01:20.614285+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "EURICE European Research and Project Office GmbH contact-us@eurice.eu",
+      "summary": "Legal identity and published general enquiry address.",
+      "sha256": "0231d623294e47066798c66b1688ea0d93417c93a5f55c62cf876168280f6f0c",
+      "archive_path": "runtime/market_research/raw/eurice_imprint.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_official_page_not_independent_certification"
+    },
+    {
+      "id": "zabala_brussels",
+      "url": "https://www.zabala.eu/offices/brussels/",
+      "observed_at": "2026-11-18T20:01:20.614285+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "hello@zabala.eu",
+      "summary": "Zabala describes Brussels-based European funding, project and innovation support; the office page publishes its team address.",
+      "sha256": "8db290d17f2fd1c5db847e92832be39cb83f2d29986215df23bdc704ddbba24a",
+      "archive_path": "runtime/market_research/raw/zabala_brussels.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_official_page_not_independent_certification"
+    },
+    {
+      "id": "zabala_legal",
+      "url": "https://www.zabalainnovation.com/legal-notice/",
+      "observed_at": "2026-11-18T20:01:20.614285+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "ZABALA BRUSSELS SPRL",
+      "summary": "Site owner identification for the Belgian entity. This does not identify other Zabala subsidiaries as the same legal entity.",
+      "sha256": "2671e7c5c348da86b6a0035db9001fd1bff36f8a61db14511f27437558338094",
+      "archive_path": "runtime/market_research/raw/zabala_legal.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_official_page_not_independent_certification"
+    },
+    {
+      "id": "deepblue_about",
+      "url": "https://dblue.it/en/",
+      "observed_at": "2026-11-18T20:01:20.614285+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Human & Organisational Factors",
+      "summary": "Deep Blue describes human-centred research and consulting services, user research, innovation strategy, and safety.",
+      "sha256": "c5c82d20df57249fd37b043c27298a7ff5fd0d6411c08e9fda9e1ba4d3821e10",
+      "archive_path": "runtime/market_research/raw/deepblue_about.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_official_page_not_independent_certification"
+    },
+    {
+      "id": "deepblue_contact",
+      "url": "https://dblue.it/en/contact-us/",
+      "observed_at": "2026-11-18T20:01:20.614285+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Research & EU Projects Micol Biscotto micol.biscotto@dblue.it Consulting bd@dblue.it",
+      "summary": "Official research-project and consulting contact roles; recruiting and training addresses excluded.",
+      "sha256": "a3e804150d3a7444f454ff7492f69cdf4fead852e64a38246aed3b2c4e6fe4cb",
+      "archive_path": "runtime/market_research/raw/deepblue_contact.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_official_page_not_independent_certification"
+    },
+    {
+      "id": "innoenergy_legal",
+      "url": "https://innoenergy.com/terms-and-conditions/",
+      "observed_at": "2026-11-18T20:01:20.614285+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "KIC InnoEnergy SE",
+      "summary": "Legal site owner identification for the Dutch source entity.",
+      "sha256": "1d2659d70c6f3270dacfef8a3d73647f76f9e464c78598fb9dd59e12408744ec",
+      "archive_path": "runtime/market_research/raw/innoenergy_legal.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_official_page_not_independent_certification"
+    },
+    {
+      "id": "innoenergy_contact",
+      "url": "https://innoenergy.com/contact/",
+      "observed_at": "2026-11-18T20:01:20.614285+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "benelux@innoenergy.com germany@innoenergy.com france@innoenergy.com iberia@innoenergy.com",
+      "summary": "Published regional enquiries; startup applicants are directed to the startup application form rather than an assumed investment mailbox.",
+      "sha256": "9960d7a6f3223e3bcb535e22a5bf89b4bdaa6af9da204225519fa74e285cb8b7",
+      "archive_path": "runtime/market_research/raw/innoenergy_contact.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_official_page_not_independent_certification"
+    },
+    {
+      "id": "innoenergy_investors",
+      "url": "https://innoenergy.com/investors/",
+      "observed_at": "2026-11-18T20:01:20.614285+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "As an early-stage investor",
+      "summary": "InnoEnergy describes early-stage clean-energy investment and commercialisation support, including connections to a wider investor community. This is a self-described role, not confirmed interest in a user project.",
+      "sha256": "fa9e06189feff0b349c05ee92e1bdcea220dc85a359b54ba337af7e7c2c43a86",
+      "archive_path": "runtime/market_research/raw/innoenergy_investors.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_official_page_not_independent_certification"
+    },
+    {
+      "id": "innoenergy_ecop",
+      "url": "https://innoenergy.com/portfolio/ecop-technologies-gmbh/265778/",
+      "observed_at": "2026-11-18T20:01:20.614285+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "ecop Technologies GmbH",
+      "summary": "An official portfolio entry describes ecop, an Austrian industrial high-temperature heat-pump business. This is a portfolio-listing relationship; investment amount, date, ownership and current deal status are not established.",
+      "sha256": "abae30b527f0fcc8f8b28c0f7b64769780764a6d9e7f86f4524da79dac187328",
+      "archive_path": "runtime/market_research/raw/innoenergy_ecop.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_official_page_not_independent_certification"
+    },
+    {
+      "id": "review2_bdb2aec4f4",
+      "url": "https://accelopment.com/",
+      "observed_at": "2026-11-18T20:25:53.534565+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "accelopment Schweiz AG info@accelopment.com",
+      "summary": "accelopment advises on EU funding, including Horizon Europe and Eurostars, proposal preparation, collaborative project management and dissemination.",
+      "sha256": "c2f8ce58adb705cc6995aeedd7695d54b64022fcd381303fe884de066342bedf",
+      "archive_path": "runtime/market_research/bulk/raw/ae4f776bbcf34ec6124ed64c.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_2bffcb02d6",
+      "url": "https://www.maris.nl/",
+      "observed_at": "2026-11-18T20:24:28.786389+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "MARIS B.V. info@maris.nl",
+      "summary": "MARIS develops web services for oceanographic data management, geographic interfaces and complex information systems.",
+      "sha256": "c3e0ef68ed1ee2ca717829d375b711a055c21929a797c8d004c3468841b23dc5",
+      "archive_path": "runtime/market_research/bulk/raw/de823e590b97342047595ee8.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_c0cb7d1c06",
+      "url": "https://www.btgworld.com/",
+      "observed_at": "2026-11-18T20:24:02.679946+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Biomass Technology Group B.V. office@btgworld.com",
+      "summary": "Biomass Technology Group provides consultancy, research and technology development relating to bioenergy, advanced biofuels, the bioeconomy and pyrolysis.",
+      "sha256": "27ecb36054e127db0422eb298fc47b724146b0ee9615531ccf37adfc28833c2d",
+      "archive_path": "runtime/market_research/bulk/raw/1f8174c7532a970ad02daf9f.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_505a28580e",
+      "url": "https://www.synyo.com/",
+      "observed_at": "2026-11-18T20:24:45.587811+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "SYNYO GmbH",
+      "summary": "SYNYO describes interdisciplinary research and technology development for business and societal challenges, including social research, software engineering and data analysis.",
+      "sha256": "614eb4e60fd7da63e4419596661ac73a6f5074212c94a7283d1fed8016ad6b2e",
+      "archive_path": "runtime/market_research/bulk/raw/1d49b709ac433322beb1a6ae.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_505a28580e_contact",
+      "url": "https://www.synyo.com/contact/",
+      "observed_at": "2026-11-18T20:26:33.969664+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "For proposal collaboration: contact@synyo.com Cooperation: cooperation@synyo.com",
+      "summary": "Official role-labelled enquiry routes; not tested for deliverability.",
+      "sha256": "05aedc930c2933914fe0e7f389256c5907241efbde715ea8df9f4a3169ba0a6f",
+      "archive_path": "runtime/market_research/bulk/raw/7d2fde86defe4e974e7cf0c4.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_aaaa623fb6",
+      "url": "https://www.rupprecht-consult.eu/",
+      "observed_at": "2026-11-18T20:24:40.146094+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Rupprecht Consult – Forschung & Beratung GmbH info@rupprecht-consult.eu",
+      "summary": "Rupprecht Consult works on sustainable mobility and planning for climate-neutral, liveable cities, with research, consulting and innovation services.",
+      "sha256": "49d5fda924486004c17208eb4e664ba8630246cc3c868bfe7b8740d75b8c70a2",
+      "archive_path": "runtime/market_research/bulk/raw/f0dea2897d5bf50ece1f5fd9.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_2ba862b215",
+      "url": "https://www.isotech.com.cy/",
+      "observed_at": "2026-11-18T20:24:25.018459+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "ISOTECH Ltd",
+      "summary": "ISOTECH presents environmental research and consultancy services, including tailored circular-economy solutions.",
+      "sha256": "03c44d636b0cf6cece35bd6f911f2a65066808842a6698ad89f6adde1dd21b5a",
+      "archive_path": "runtime/market_research/bulk/raw/726a46277a574016a14d49b5.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_2ba862b215_contact",
+      "url": "https://www.isotech.com.cy/contact-us/",
+      "observed_at": "2026-11-18T20:26:16.975742+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "info@isotech.com.cy",
+      "summary": "Official role-labelled enquiry routes; not tested for deliverability.",
+      "sha256": "4c9a286d0a29da37b1fa10123301876fa99459cd48588e6b5bbf48754b6b44c2",
+      "archive_path": "runtime/market_research/bulk/raw/3aea0c028c5939835996ced3.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_62753f5f52",
+      "url": "https://ceinnmat.com/",
+      "observed_at": "2026-11-18T20:26:01.302950+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "INNCEINNMAT S.L. (CEINNMAT) general@ceinnmat.com",
+      "summary": "INNCEINNMAT develops microwave technologies for industrial materials processing.",
+      "sha256": "c0592ccb300052c939d4e71ed204b11625529a6428468453d25f1bc180589837",
+      "archive_path": "runtime/market_research/bulk/raw/6a261fe3924053369cd3776c.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_14db1c6d66",
+      "url": "https://www.nordicbioscience.com/",
+      "observed_at": "2026-11-18T20:24:32.902932+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Nordic Bioscience A/S",
+      "summary": "Nordic Bioscience describes biomarker tools based on extracellular-matrix protein fragments to support precision drug development.",
+      "sha256": "8b832eaa59eaf2cbbb7f216fa3c4974efde563dca20298e3070ab2a209342de5",
+      "archive_path": "runtime/market_research/bulk/raw/c9a2d04c5accdff32beb9e86.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_14db1c6d66_contact",
+      "url": "https://www.nordicbioscience.com/contact-page/",
+      "observed_at": "2026-11-18T20:26:24.348421+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "info@nordicbio.com",
+      "summary": "Official role-labelled enquiry routes; not tested for deliverability.",
+      "sha256": "8881f98a83d9c14993f40ab8d66848a9d6f6c955f04fe20a5e5e3fe0155c8837",
+      "archive_path": "runtime/market_research/bulk/raw/16abd867d36107d77098d54a.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_066706b05b",
+      "url": "https://pal-robotics.com/",
+      "observed_at": "2026-11-18T20:26:25.743954+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "PAL Robotics info@pal-robotics.com",
+      "summary": "PAL Robotics develops humanoid and service robots intended to support human activities.",
+      "sha256": "e3dc897917a11bc8383459f05e8fb5a3effe103be43fae1c65fd2f7d904cdf0a",
+      "archive_path": "runtime/market_research/bulk/raw/9c7b0610a899c84b4dc573e2.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_2d10b71642",
+      "url": "https://atc.gr/",
+      "observed_at": "2026-11-18T20:25:58.881929+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Athens Technology Center S.A. info@atc.gr",
+      "summary": "Athens Technology Center supplies and supports software products and technology services for organisations.",
+      "sha256": "c29baa8a95781bba48f8774ef8b6c54d2d4b3678343c79a814419aba90d5f578",
+      "archive_path": "runtime/market_research/bulk/raw/14c35143fb4b4bf0decc8c53.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_6bb2a80f11",
+      "url": "https://www.hysytech.com/",
+      "observed_at": "2026-11-18T20:24:20.939594+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "HYSYTECH S.r.l. hysytech@hysytech.com",
+      "summary": "HYSYTECH engineers, develops and implements process technologies and industrial equipment.",
+      "sha256": "c8da75e51fdeea1d52b5b2761ef7b95a8aaf379d81bb1cc2bcdd93a650464282",
+      "archive_path": "runtime/market_research/bulk/raw/15231004ddb17c86d784402d.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_target_f6s_about",
+      "url": "https://innovation.f6s.com/about-us/",
+      "observed_at": "2026-11-18T20:34:44.233227+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "F6S Network Ireland Limited PIC 900885658",
+      "summary": "F6S Innovation supports startup and SME growth through EU-funded projects, open-call management, stakeholder engagement and exploitation activities.",
+      "sha256": "a5383e81412dfa14372aa98b2fa74ebd6415b020072fb66b06d9e356ee0dcfd6",
+      "archive_path": "runtime/market_research/targeted/target_f6s_about.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_target_f6s_home",
+      "url": "https://innovation.f6s.com/",
+      "observed_at": "2026-11-18T20:34:44.233227+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "new project collaborations info@innovation.f6s.com",
+      "summary": "Official role-labelled enquiry routes; not tested for deliverability.",
+      "sha256": "1eef04b3a87786509e10c9b41b5309df6696ce8fc58b157f9807d1fb2dd49d38",
+      "archive_path": "runtime/market_research/targeted/target_f6s_home.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_c7a958f063",
+      "url": "https://arbonaut.com/",
+      "observed_at": "2026-11-18T20:25:56.472311+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Oy Arbonaut Ltd.",
+      "summary": "Arbonaut provides precision forestry and forest-asset management technology.",
+      "sha256": "0eae37fe442bcadd5d8dbe2c145d5673b87f6d02897355e318a781a00df8da2b",
+      "archive_path": "runtime/market_research/bulk/raw/2193b5c6178fbdba8f49844d.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_target_arbonaut_proms",
+      "url": "https://proms.arbonaut.com/promslanding/",
+      "observed_at": "2026-11-18T20:34:44.233227+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "ProMS proms@arbonaut.com",
+      "summary": "Official role-labelled enquiry routes; not tested for deliverability.",
+      "sha256": "1e2d1e9e86bd7361ee236a2e3b3b37c935884d7a56c28fd42f3298c8cf41f239",
+      "archive_path": "runtime/market_research/targeted/target_arbonaut_proms.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_target_qplan",
+      "url": "https://qplan-intl.gr/",
+      "observed_at": "2026-11-18T20:34:44.233227+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "International Projects and Studies info@qplan-intl.gr",
+      "summary": "Q-PLAN supports sustainable business development, research and innovation projects, and policy studies.",
+      "sha256": "e784e1bd426f841fa6d9edd3bbfe9da605f3b6968fee2814a30696cedb7370d6",
+      "archive_path": "runtime/market_research/targeted/target_qplan.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_target_lomartov_home",
+      "url": "https://lomartov.com/",
+      "observed_at": "2026-11-18T20:34:44.233227+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Applied Innovation Engineering",
+      "summary": "LOMARTOV supports technology commercialisation through technical advice, market analysis, funding-opportunity identification and sustainability assessments, including life-cycle and techno-economic assessment.",
+      "sha256": "d88bc10e5ac2b0b10c58d46f59a604ee11d858aade24d32ef719ece026ddaa70",
+      "archive_path": "runtime/market_research/targeted/target_lomartov_home.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_target_lomartov_contact",
+      "url": "https://lomartov.com/contact/",
+      "observed_at": "2026-11-18T20:34:44.233227+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "info@lomartov.com",
+      "summary": "Official role-labelled enquiry routes; not tested for deliverability.",
+      "sha256": "2274faf57df0abcfc1b7a6632f25b74b9f9ae00df35a8105535a2961aac8064b",
+      "archive_path": "runtime/market_research/targeted/target_lomartov_contact.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_6b7ee6ce3f",
+      "url": "https://www.meta-group.com/",
+      "observed_at": "2026-11-18T20:24:29.719945+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "META Group S.r.l.",
+      "summary": "META Group describes research acceleration and support for translating research into market applications and accessing financial opportunities.",
+      "sha256": "9a678620ec4bd925018f6f1886082ef96845b7154053b3a347f452e796b24d9f",
+      "archive_path": "runtime/market_research/bulk/raw/d31ef92c04104de07c02f0dc.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_6b7ee6ce3f_contact",
+      "url": "https://www.meta-group.com/contact/",
+      "observed_at": "2026-11-18T20:26:23.755395+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "collaborate",
+      "summary": "Official role-labelled enquiry routes; not tested for deliverability.",
+      "sha256": "31f7a3fb087fc6255a9e4b069b27f249462bf61d7f8034b0560053761bec27c8",
+      "archive_path": "runtime/market_research/bulk/raw/40f61c774d4523293863bc05.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_bc16a4c5c6",
+      "url": "https://www.stamtech.com/",
+      "observed_at": "2026-11-18T20:24:46.276329+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "STAM S.r.l. stam@stamtech.com",
+      "summary": "STAM conducts research relating to sustainable and environmental design for spaces, buildings, neighbourhoods and cities.",
+      "sha256": "216deff8aa917b1d27968554fc7c47ee3b58afefc30d79d7b223bb32c74837c7",
+      "archive_path": "runtime/market_research/bulk/raw/924fd95d1a3ab3e585308fc8.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_058c1a6830",
+      "url": "https://spi.pt/",
+      "observed_at": "2026-11-18T20:26:33.343021+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Sociedade Portuguesa de Inovação spiporto@spi.pt",
+      "summary": "SPI supports public and private organisations with innovation, competitiveness and development challenges.",
+      "sha256": "2abfe6ffcc99557e51925daae5e9de50251f98a19e51ff5e7dc75d9a34986dc8",
+      "archive_path": "runtime/market_research/bulk/raw/f98dc6de89af4fb7fb834b05.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_52c6137e7c",
+      "url": "https://www.diadikasia.gr/",
+      "observed_at": "2026-11-18T20:24:08.974864+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "DIADIKASIA Business Consulting info@diadikasia.gr",
+      "summary": "DIADIKASIA provides business consulting services and describes a client-oriented approach to advisory work.",
+      "sha256": "a4b7a34833e25d82a3bf4bc2a4fb2a575f7be3368c87d6b14e593fde826a81cf",
+      "archive_path": "runtime/market_research/bulk/raw/ecc73674afd9df8e8b58015b.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_1c93740ef1",
+      "url": "https://www.nextworks.it/it/",
+      "observed_at": "2026-11-18T20:26:24.336602+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Nextworks S.r.l. info@nextworks.it",
+      "summary": "Nextworks develops IT and telecommunications platforms for managing, controlling and monitoring complex automation systems, including workplaces and residential settings.",
+      "sha256": "14e3200ab3fe5512c33a62402cb7c0a804e46120e119399e5a4c8bd10738e23b",
+      "archive_path": "runtime/market_research/bulk/raw/cac687e0db2b3849215392b8.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_d91dc84005",
+      "url": "https://www.fenixtnt.cz/",
+      "observed_at": "2026-11-18T20:24:15.926978+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "FENIX TNT s.r.o. petra.colantonio@fenixtnt.cz",
+      "summary": "FENIX TNT supports research teams, innovators and consortia with funding, communication of results, exploitation strategies and impact.",
+      "sha256": "7485938cc06098b857f22e344f24ea0fb338a6bdf65e8adfc060a9caf99a554a",
+      "archive_path": "runtime/market_research/bulk/raw/3572968bcbd9c43c25a15213.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_c6317f7e7a",
+      "url": "https://syreon.eu/",
+      "observed_at": "2026-11-18T20:26:34.292655+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Syreon Research Institute info@syreon.eu",
+      "summary": "Syreon works on evidence-based research and decision-making in healthcare, health economics and nutrition through stakeholder collaborations.",
+      "sha256": "66a32a822fe14f0aa4042016048ed720e5c367013c10e81259401baa40db514c",
+      "archive_path": "runtime/market_research/bulk/raw/bdc86f8ea995132e1d485d25.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_7520cc311c",
+      "url": "https://www.admie.gr/",
+      "observed_at": "2026-11-18T20:23:54.849749+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Independent Power Transmission Operator (ADMIE/IPTO) info@admie.gr",
+      "summary": "ADMIE is the operator of the Greek electricity transmission system.",
+      "sha256": "a8678d57c98f21ac001969dfdcf60dc9600be3090501c94e590f76e0656ba0bc",
+      "archive_path": "runtime/market_research/bulk/raw/a0f2aeb28075adb3a5be3e91.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_079cf9fdc2",
+      "url": "https://www.alpeslasers.ch/",
+      "observed_at": "2026-11-18T20:24:00.310342+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Alpes Lasers S.A. sales@alpeslasers.ch",
+      "summary": "Alpes Lasers develops laser sources, including quantum cascade lasers, for research and industrial applications.",
+      "sha256": "ae82dacdd63c03f6b608fe227e1f27f2681494b51e845ce37973f89e335723c4",
+      "archive_path": "runtime/market_research/bulk/raw/fb18a0f60f8277ae9a3b087c.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_26e48a4c1a",
+      "url": "https://www.intiasa.es/es",
+      "observed_at": "2026-11-18T20:26:16.388049+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "INTIA S.A. intiasa@intiasa.es",
+      "summary": "INTIA supports viability and sustainability in the agrifood sector and the transfer of innovation into rural and food-production activities.",
+      "sha256": "58b9d33b8446fb23b50fa38f2d454769082b5852377d5c058c33aa83d6cddd9e",
+      "archive_path": "runtime/market_research/bulk/raw/dc7b7cdb3ab56d922281e79f.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_83d602f41c",
+      "url": "https://www.wip-munich.de/welcome/home/",
+      "observed_at": "2026-11-18T20:26:39.749490+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "WIP Renewable Energies wip@wip-munich.de",
+      "summary": "WIP Renewable Energies supports the renewable-energy transition through consultancy, research, innovation and knowledge transfer.",
+      "sha256": "b5e190b38bdd087d81527fb7716cc9fdce226f7d90a4b9c1e57bf5b7ded28188",
+      "archive_path": "runtime/market_research/bulk/raw/d82f0ebbce5a57f5d5ed638e.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_a18c71be3a",
+      "url": "https://www.itti.com.pl/",
+      "observed_at": "2026-11-18T20:24:25.825362+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "ITTI Sp. z o.o. sales@itti.com.pl",
+      "summary": "ITTI develops software and IT solutions, including electrical ground-support equipment and space situational awareness applications.",
+      "sha256": "72221cc275a542179546928d09030b82c17c81c0f691d2bade570284b4b2fce5",
+      "archive_path": "runtime/market_research/bulk/raw/ca3dea966ece695250f3833c.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_4e8265c634",
+      "url": "https://www.iridra.com/it/",
+      "observed_at": "2026-11-18T20:26:24.722149+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "IRIDRA S.r.l. info@iridra.com",
+      "summary": "IRIDRA works on nature-based solutions, constructed-wetland water treatment and sustainable urban drainage.",
+      "sha256": "0a76a77718c3be32b69ed4524d68000274f7694fd6ed28d4e373267d922eff52",
+      "archive_path": "runtime/market_research/bulk/raw/a0bbbf13762bb7383f59342c.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_7591d6867e",
+      "url": "https://www.statnett.no/en/about-statnett/sustainability/",
+      "observed_at": "2026-11-18T20:26:33.179845+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Statnett SF firmapost@statnett.no",
+      "summary": "Statnett develops Norway's power system and describes responsibilities relating to climate, nature and local communities during the low-emission transition.",
+      "sha256": "1881e83028a895e9d06cce0b20e99f942663f676c84e1375d6e2dab553340612",
+      "archive_path": "runtime/market_research/bulk/raw/0f71541be024b910d2d1aa1a.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_ce8e83e37f",
+      "url": "https://www.tttech.com/contact-us",
+      "observed_at": "2026-11-18T20:26:37.663175+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "TTTech Computertechnik AG office@tttech.com",
+      "summary": "TTTech offers safety, security and networking technologies and provides routes for product and partnership enquiries.",
+      "sha256": "98cf34e728996df62083500cd7f0bfab60a105e96297f62fc1a7966a79491349",
+      "archive_path": "runtime/market_research/bulk/raw/f15bb9eb474a4eb4ca51b2bd.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_2b1ed18243",
+      "url": "https://www.elcogen.com/",
+      "observed_at": "2026-11-18T20:24:12.463603+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Elcogen (Estonian source entity) welcome@elcogen.com",
+      "summary": "Elcogen develops solid-oxide cells, stacks and modules for fuel cells, electrolysis, green hydrogen and low-emission power generation.",
+      "sha256": "2d3ca041bdf229fab1205aba19ff01cc161bbffc5e1f33c0a362428070d3a186",
+      "archive_path": "runtime/market_research/bulk/raw/a20bc5c20083eb9c258da145.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_49b133b522",
+      "url": "https://www.greendelta.com/about-us/",
+      "observed_at": "2026-11-18T20:26:13.002998+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "GreenDelta GmbH gd@greendelta.com",
+      "summary": "GreenDelta combines software, databases, methods and consulting expertise to help clients assess and improve sustainability.",
+      "sha256": "f0db920439f0f436a1ef7613711b6ccbf190b6654f87cacdde42239ede25c2d8",
+      "archive_path": "runtime/market_research/bulk/raw/7328e60bce5fb4bc6aa2db17.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_1366c132ba",
+      "url": "https://www.menlosystems.com/company/",
+      "observed_at": "2026-11-18T20:26:20.913814+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Menlo Systems GmbH sales@menlosystems.com",
+      "summary": "Menlo Systems supplies frequency combs, ultrastable lasers and photonics technology for metrology, research and industry.",
+      "sha256": "b94f96e55c1f3c9df5a6dcdefae531dfbbb7f65099c6ec7bb39e39f6fe261b14",
+      "archive_path": "runtime/market_research/bulk/raw/cc431e3462dd0d9f8233c703.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_647ca27ef7",
+      "url": "https://predictia.es/",
+      "observed_at": "2026-11-18T20:26:27.282251+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Predictia Intelligent Data Solutions predictia@predictia.es",
+      "summary": "Predictia develops tailored AI and software solutions for interpreting climate, weather and health data and supporting climate adaptation and mitigation decisions.",
+      "sha256": "7da8f4a33b440a7545bf9f1df3bb6833f1359212840f0bec89840d111f16ed0c",
+      "archive_path": "runtime/market_research/bulk/raw/29d91fc47f582899915a636e.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_0d8a5c0027",
+      "url": "https://www.ujv.cz/",
+      "observed_at": "2026-11-18T20:24:49.773758+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "ÚJV Řež a.s. ujv@ujv.cz",
+      "summary": "ÚJV Řež provides engineering capabilities and technological infrastructure for energy, industry and nuclear medicine.",
+      "sha256": "83fd29328f0590bcd28e9ec6b12d5f11c5affb01fbcc35694f382d65b92c24b8",
+      "archive_path": "runtime/market_research/bulk/raw/e285b5bfe1c6fbdd2475084f.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    },
+    {
+      "id": "review2_a324459d47",
+      "url": "https://pildo.com/",
+      "observed_at": "2026-11-18T20:26:26.683479+00:00",
+      "source_kind": "official_organisation_page",
+      "excerpt": "Pildo Consulting S.L. (PildoLabs) contact@pildo.com",
+      "summary": "PildoLabs provides engineering technology and services for aeronautics and aerospace.",
+      "sha256": "45699d8c94bdda800cec0998d8a35b6a93f3ff9c0cec710b3858a5adb27a22cd",
+      "archive_path": "runtime/market_research/bulk/raw/2d96905102475becae09acad.html",
+      "archive_kind": "direct_http_html",
+      "review": "assistant_inspected_text_and_contact_context_not_independent_certification"
+    }
+  ],
+  "profiles": [
+    {
+      "market_id": "cordis:999778419:DE",
+      "display_name": "EURICE European Research and Project Office GmbH",
+      "entity_type": "research_and_innovation_consultancy",
+      "identity_note": "Official imprint matches source entity name and Germany; no independent registry verification. Related venture builders are separate organisations.",
+      "identity_source_ids": [
+        "eurice_imprint"
+      ],
+      "description": "EURICE supports collaborative research design and implementation and routes from research results to practical uptake.",
+      "description_source_id": "eurice_about",
+      "remit": "Collaborative research and innovation projects across Europe and beyond. No investment cheque size or funding offer established.",
+      "remit_source_id": "eurice_about",
+      "source_ids": [
+        "eurice_about",
+        "eurice_imprint"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "contact-us@eurice.eu",
+          "purpose": "Research collaboration or innovation-support enquiry",
+          "scope": "General company contact; request routing to relevant team",
+          "source_id": "eurice_imprint",
+          "observed_at": "2026-11-18T20:01:20.614285+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "service engagement terms",
+        "topic-specific team availability",
+        "independent legal identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:908114874:BE",
+      "display_name": "Zabala Brussels",
+      "entity_type": "innovation_consultancy",
+      "identity_note": "Official legal notice identifies ZABALA BRUSSELS SPRL in Belgium. The Brussels office is a group route; it is not the Spanish subsidiary. No independent registry verification.",
+      "identity_source_ids": [
+        "zabala_legal"
+      ],
+      "description": "Zabala Brussels supports European funding strategy, collaborative project development and management, and innovation networks.",
+      "description_source_id": "zabala_brussels",
+      "remit": "Brussels office serving European innovation and funding activities; no direct investment mandate established.",
+      "remit_source_id": "zabala_brussels",
+      "source_ids": [
+        "zabala_brussels",
+        "zabala_legal"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "hello@zabala.eu",
+          "purpose": "European research or innovation project enquiry",
+          "scope": "Brussels office team; confirm contracting entity before engagement",
+          "source_id": "zabala_brussels",
+          "observed_at": "2026-11-18T20:01:20.614285+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "service fees and engagement eligibility",
+        "project-specific adviser",
+        "independent legal identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:998325941:IT",
+      "display_name": "Deep Blue S.r.l.",
+      "entity_type": "human_factors_research_and_consultancy",
+      "identity_note": "Official contact page identifies Deep Blue S.r.l. and Rome, Italy; name and country match CORDIS. No independent registry verification.",
+      "identity_source_ids": [
+        "deepblue_contact"
+      ],
+      "description": "Deep Blue conducts research and consulting on human and organisational factors, user experience, innovation, and safety in socio-technical systems.",
+      "description_source_id": "deepblue_about",
+      "remit": "Domains listed include aviation, healthcare, energy, manufacturing and transport. Office in Rome; operating eligibility for a specific engagement remains to be checked.",
+      "remit_source_id": "deepblue_about",
+      "source_ids": [
+        "deepblue_about",
+        "deepblue_contact"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "micol.biscotto@dblue.it",
+          "purpose": "Research and EU project collaboration",
+          "scope": "Named research-project contact, Micol Biscotto",
+          "source_id": "deepblue_contact",
+          "observed_at": "2026-11-18T20:01:20.614285+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        },
+        {
+          "kind": "email",
+          "value": "bd@dblue.it",
+          "purpose": "Consulting engagement enquiry",
+          "scope": "Consulting team",
+          "source_id": "deepblue_contact",
+          "observed_at": "2026-11-18T20:01:20.614285+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "specific service scope and fees",
+        "individual project responsibility",
+        "independent legal identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:960652402:NL",
+      "display_name": "KIC InnoEnergy SE",
+      "entity_type": "clean_energy_investor_and_commercialisation_ecosystem",
+      "identity_note": "Official site terms identify KIC InnoEnergy SE in the Netherlands. Separate from similarly named Swiss innoEnergy GmbH and regional subsidiaries. No independent registry verification.",
+      "identity_source_ids": [
+        "innoenergy_legal"
+      ],
+      "description": "InnoEnergy describes early-stage investment and commercialisation support for clean-energy innovations, sourcing from research labs and startups.",
+      "description_source_id": "innoenergy_investors",
+      "remit": "Self-described early-stage clean-energy focus. Regional contact pages do not by themselves establish investment eligibility, cheque size, fund term or willingness to invest.",
+      "remit_source_id": "innoenergy_investors",
+      "source_ids": [
+        "innoenergy_investors",
+        "innoenergy_legal"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "benelux@innoenergy.com",
+          "purpose": "Regional enquiry or request for routing",
+          "scope": "Benelux office; startup investment applications should use the official startup application route",
+          "source_id": "innoenergy_contact",
+          "observed_at": "2026-11-18T20:01:20.614285+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [
+        {
+          "entity_name": "ecop Technologies GmbH",
+          "relationship_type": "self_reported_portfolio_company",
+          "description": "InnoEnergy lists ecop Technologies GmbH in its portfolio and describes its industrial high-temperature heat-pump technology. Investment amount, date and current deal status are not established.",
+          "source_id": "innoenergy_ecop",
+          "investment_amount": null,
+          "investment_date": null,
+          "current_ownership": "not_established"
+        }
+      ],
+      "investment_mandate": "self_described_early_stage_clean_energy_not_project_eligibility",
+      "review_gaps": [
+        "investment ticket and legal terms",
+        "specific eligibility and geographic mandate",
+        "startup application requirements",
+        "independent legal identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:998454369:CH",
+      "display_name": "accelopment Schweiz AG",
+      "entity_type": "research_funding_and_project_consultancy",
+      "identity_note": "Company footer names accelopment Schweiz AG; do not merge other offices into this legal source record. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_bdb2aec4f4",
+        "review2_bdb2aec4f4"
+      ],
+      "description": "accelopment advises on EU funding, including Horizon Europe and Eurostars, proposal preparation, collaborative project management and dissemination.",
+      "description_source_id": "review2_bdb2aec4f4",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_bdb2aec4f4",
+      "source_ids": [
+        "review2_bdb2aec4f4"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@accelopment.com",
+          "purpose": "General funding and project-support enquiry",
+          "scope": "General funding and project-support enquiry; confirm relevance before outreach",
+          "source_id": "review2_bdb2aec4f4",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:998621694:NL",
+      "display_name": "MARIS B.V.",
+      "entity_type": "marine_data_services_company",
+      "identity_note": "Company page identifies MARIS B.V. in Nootdorp, the Netherlands. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_2bffcb02d6",
+        "review2_2bffcb02d6"
+      ],
+      "description": "MARIS develops web services for oceanographic data management, geographic interfaces and complex information systems.",
+      "description_source_id": "review2_2bffcb02d6",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_2bffcb02d6",
+      "source_ids": [
+        "review2_2bffcb02d6"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@maris.nl",
+          "purpose": "General marine data-services enquiry",
+          "scope": "General marine data-services enquiry; confirm relevance before outreach",
+          "source_id": "review2_2bffcb02d6",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:999744081:NL",
+      "display_name": "Biomass Technology Group B.V.",
+      "entity_type": "bioeconomy_research_and_consultancy",
+      "identity_note": "Site identifies Biomass Technology Group; use this office route rather than infer a direct researcher. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_c0cb7d1c06",
+        "review2_c0cb7d1c06"
+      ],
+      "description": "Biomass Technology Group provides consultancy, research and technology development relating to bioenergy, advanced biofuels, the bioeconomy and pyrolysis.",
+      "description_source_id": "review2_c0cb7d1c06",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_c0cb7d1c06",
+      "source_ids": [
+        "review2_c0cb7d1c06"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "office@btgworld.com",
+          "purpose": "General bioeconomy research or consultancy enquiry",
+          "scope": "General bioeconomy research or consultancy enquiry; confirm relevance before outreach",
+          "source_id": "review2_c0cb7d1c06",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:969470478:AT",
+      "display_name": "SYNYO GmbH",
+      "entity_type": "research_innovation_and_technology_consultancy",
+      "identity_note": "Official contact page identifies SYNYO GmbH in Vienna, Austria. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_505a28580e",
+        "review2_505a28580e_contact"
+      ],
+      "description": "SYNYO describes interdisciplinary research and technology development for business and societal challenges, including social research, software engineering and data analysis.",
+      "description_source_id": "review2_505a28580e",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_505a28580e",
+      "source_ids": [
+        "review2_505a28580e",
+        "review2_505a28580e_contact"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "contact@synyo.com",
+          "purpose": "Proposal collaboration",
+          "scope": "Proposal collaboration; confirm relevance before outreach",
+          "source_id": "review2_505a28580e_contact",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        },
+        {
+          "kind": "email",
+          "value": "cooperation@synyo.com",
+          "purpose": "Cooperation enquiry",
+          "scope": "Cooperation enquiry; confirm relevance before outreach",
+          "source_id": "review2_505a28580e_contact",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:999482666:DE",
+      "display_name": "Rupprecht Consult – Forschung & Beratung GmbH",
+      "entity_type": "sustainable_mobility_consultancy",
+      "identity_note": "Company footer identifies Rupprecht Consult Forschung & Beratung GmbH in Cologne. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_aaaa623fb6",
+        "review2_aaaa623fb6"
+      ],
+      "description": "Rupprecht Consult works on sustainable mobility and planning for climate-neutral, liveable cities, with research, consulting and innovation services.",
+      "description_source_id": "review2_aaaa623fb6",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_aaaa623fb6",
+      "source_ids": [
+        "review2_aaaa623fb6"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@rupprecht-consult.eu",
+          "purpose": "General sustainable-mobility research or consulting enquiry",
+          "scope": "General sustainable-mobility research or consulting enquiry; confirm relevance before outreach",
+          "source_id": "review2_aaaa623fb6",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:969017973:CY",
+      "display_name": "ISOTECH Ltd",
+      "entity_type": "environmental_research_and_consultancy",
+      "identity_note": "Official contact page identifies the Nicosia, Cyprus headquarters. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_2ba862b215",
+        "review2_2ba862b215_contact"
+      ],
+      "description": "ISOTECH presents environmental research and consultancy services, including tailored circular-economy solutions.",
+      "description_source_id": "review2_2ba862b215",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_2ba862b215",
+      "source_ids": [
+        "review2_2ba862b215",
+        "review2_2ba862b215_contact"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@isotech.com.cy",
+          "purpose": "General environmental research or consultancy enquiry",
+          "scope": "General environmental research or consultancy enquiry; confirm relevance before outreach",
+          "source_id": "review2_2ba862b215_contact",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:953847464:ES",
+      "display_name": "INNCEINNMAT S.L. (CEINNMAT)",
+      "entity_type": "microwave_materials_technology_company",
+      "identity_note": "Site description explicitly names INNCEINNMAT S.L.; CEINNMAT is its published brand. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_62753f5f52",
+        "review2_62753f5f52"
+      ],
+      "description": "INNCEINNMAT develops microwave technologies for industrial materials processing.",
+      "description_source_id": "review2_62753f5f52",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_62753f5f52",
+      "source_ids": [
+        "review2_62753f5f52"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "general@ceinnmat.com",
+          "purpose": "General materials-processing technology enquiry",
+          "scope": "General materials-processing technology enquiry; confirm relevance before outreach",
+          "source_id": "review2_62753f5f52",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:933962949:DK",
+      "display_name": "Nordic Bioscience A/S",
+      "entity_type": "biomarker_research_services_company",
+      "identity_note": "Contact page identifies Nordic Bioscience in Herlev, Denmark; the email domain differs from its website domain. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_14db1c6d66",
+        "review2_14db1c6d66_contact"
+      ],
+      "description": "Nordic Bioscience describes biomarker tools based on extracellular-matrix protein fragments to support precision drug development.",
+      "description_source_id": "review2_14db1c6d66",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_14db1c6d66",
+      "source_ids": [
+        "review2_14db1c6d66",
+        "review2_14db1c6d66_contact"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@nordicbio.com",
+          "purpose": "General collaboration or research-services enquiry",
+          "scope": "General collaboration or research-services enquiry; confirm relevance before outreach",
+          "source_id": "review2_14db1c6d66_contact",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:970666488:ES",
+      "display_name": "PAL Robotics",
+      "entity_type": "robotics_company",
+      "identity_note": "Official site lists a Barcelona address; contracting legal name should be confirmed before engagement. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_066706b05b",
+        "review2_066706b05b"
+      ],
+      "description": "PAL Robotics develops humanoid and service robots intended to support human activities.",
+      "description_source_id": "review2_066706b05b",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_066706b05b",
+      "source_ids": [
+        "review2_066706b05b"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@pal-robotics.com",
+          "purpose": "General robotics or collaboration enquiry",
+          "scope": "General robotics or collaboration enquiry; confirm relevance before outreach",
+          "source_id": "review2_066706b05b",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:999751744:GR",
+      "display_name": "Athens Technology Center S.A.",
+      "entity_type": "software_and_technology_services_company",
+      "identity_note": "Official site footer identifies Athens Technology Center S.A. in Athens. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_2d10b71642",
+        "review2_2d10b71642"
+      ],
+      "description": "Athens Technology Center supplies and supports software products and technology services for organisations.",
+      "description_source_id": "review2_2d10b71642",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_2d10b71642",
+      "source_ids": [
+        "review2_2d10b71642"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@atc.gr",
+          "purpose": "General software or collaboration enquiry",
+          "scope": "General software or collaboration enquiry; confirm relevance before outreach",
+          "source_id": "review2_2d10b71642",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:998081016:IT",
+      "display_name": "HYSYTECH S.r.l.",
+      "entity_type": "process_engineering_company",
+      "identity_note": "Official company footer identifies an Orbassano, Italy address and company registration details; certified legal mailbox excluded. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_6bb2a80f11",
+        "review2_6bb2a80f11"
+      ],
+      "description": "HYSYTECH engineers, develops and implements process technologies and industrial equipment.",
+      "description_source_id": "review2_6bb2a80f11",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_6bb2a80f11",
+      "source_ids": [
+        "review2_6bb2a80f11"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "hysytech@hysytech.com",
+          "purpose": "General process-engineering or collaboration enquiry",
+          "scope": "General process-engineering or collaboration enquiry; confirm relevance before outreach",
+          "source_id": "review2_6bb2a80f11",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:900885658:IE",
+      "display_name": "F6S Network Ireland Limited",
+      "entity_type": "innovation_and_collaborative_project_intermediary",
+      "identity_note": "Official about page explicitly identifies F6S Network Ireland Limited with PIC 900885658; the separate nonprofit PIC is not merged. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_target_f6s_about",
+        "review2_target_f6s_home"
+      ],
+      "description": "F6S Innovation supports startup and SME growth through EU-funded projects, open-call management, stakeholder engagement and exploitation activities.",
+      "description_source_id": "review2_target_f6s_about",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_target_f6s_about",
+      "source_ids": [
+        "review2_target_f6s_about",
+        "review2_target_f6s_home"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@innovation.f6s.com",
+          "purpose": "EU project and proposal collaboration",
+          "scope": "EU project and proposal collaboration; confirm relevance before outreach",
+          "source_id": "review2_target_f6s_home",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:984682406:FI",
+      "display_name": "Oy Arbonaut Ltd.",
+      "entity_type": "forestry_geospatial_technology_company",
+      "identity_note": "Official ProMS page identifies Oy Arbonaut Ltd. in Joensuu, Finland; the contact is specific to ProMS. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_c7a958f063",
+        "review2_target_arbonaut_proms"
+      ],
+      "description": "Arbonaut provides precision forestry and forest-asset management technology.",
+      "description_source_id": "review2_c7a958f063",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_c7a958f063",
+      "source_ids": [
+        "review2_c7a958f063",
+        "review2_target_arbonaut_proms"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "proms@arbonaut.com",
+          "purpose": "ProMS platform and use-case enquiry",
+          "scope": "ProMS platform and use-case enquiry; confirm relevance before outreach",
+          "source_id": "review2_target_arbonaut_proms",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:999568608:GR",
+      "display_name": "Q-PLAN International Advisors P.C.",
+      "entity_type": "research_innovation_and_policy_consultancy",
+      "identity_note": "Official site identifies a Thessaloniki address and company registration number; distinguish this domain from similarly named Q-PLAN organisations. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_target_qplan",
+        "review2_target_qplan"
+      ],
+      "description": "Q-PLAN supports sustainable business development, research and innovation projects, and policy studies.",
+      "description_source_id": "review2_target_qplan",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_target_qplan",
+      "source_ids": [
+        "review2_target_qplan"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@qplan-intl.gr",
+          "purpose": "General research, innovation or policy-study enquiry",
+          "scope": "General research, innovation or policy-study enquiry; confirm relevance before outreach",
+          "source_id": "review2_target_qplan",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:912743326:ES",
+      "display_name": "LOMARTOV S.L.",
+      "entity_type": "sustainability_and_innovation_engineering_consultancy",
+      "identity_note": "Official footer identifies LOMARTOV S.L. in Burjassot, Valencia, Spain. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_target_lomartov_home",
+        "review2_target_lomartov_contact"
+      ],
+      "description": "LOMARTOV supports technology commercialisation through technical advice, market analysis, funding-opportunity identification and sustainability assessments, including life-cycle and techno-economic assessment.",
+      "description_source_id": "review2_target_lomartov_home",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_target_lomartov_home",
+      "source_ids": [
+        "review2_target_lomartov_home",
+        "review2_target_lomartov_contact"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@lomartov.com",
+          "purpose": "General sustainability or innovation-project enquiry",
+          "scope": "General sustainability or innovation-project enquiry; confirm relevance before outreach",
+          "source_id": "review2_target_lomartov_contact",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:999735157:IT",
+      "display_name": "META Group S.r.l.",
+      "entity_type": "research_commercialisation_intermediary",
+      "identity_note": "Official site matches the META Group brand; an independent legal-entity identity check remains open. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_6b7ee6ce3f",
+        "review2_6b7ee6ce3f_contact"
+      ],
+      "description": "META Group describes research acceleration and support for translating research into market applications and accessing financial opportunities.",
+      "description_source_id": "review2_6b7ee6ce3f",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_6b7ee6ce3f",
+      "source_ids": [
+        "review2_6b7ee6ce3f",
+        "review2_6b7ee6ce3f_contact"
+      ],
+      "contacts": [
+        {
+          "kind": "official_form",
+          "value": "https://www.meta-group.com/contact/",
+          "purpose": "General research commercialisation enquiry",
+          "scope": "Official form fallback; no public suitable email established",
+          "source_id": "review2_6b7ee6ce3f_contact",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:916965542:IT",
+      "display_name": "STAM S.r.l.",
+      "entity_type": "research_and_engineering_company",
+      "identity_note": "Official STAM site provides the general company email; contracting entity should be confirmed. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_bc16a4c5c6",
+        "review2_bc16a4c5c6"
+      ],
+      "description": "STAM conducts research relating to sustainable and environmental design for spaces, buildings, neighbourhoods and cities.",
+      "description_source_id": "review2_bc16a4c5c6",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_bc16a4c5c6",
+      "source_ids": [
+        "review2_bc16a4c5c6"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "stam@stamtech.com",
+          "purpose": "General engineering or research enquiry",
+          "scope": "General engineering or research enquiry; confirm relevance before outreach",
+          "source_id": "review2_bc16a4c5c6",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:999479368:PT",
+      "display_name": "Sociedade Portuguesa de Inovação",
+      "entity_type": "innovation_consultancy",
+      "identity_note": "Official SPI site matches the Portuguese innovation consultancy brand; distinguish its affiliated entities. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_058c1a6830",
+        "review2_058c1a6830"
+      ],
+      "description": "SPI supports public and private organisations with innovation, competitiveness and development challenges.",
+      "description_source_id": "review2_058c1a6830",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_058c1a6830",
+      "source_ids": [
+        "review2_058c1a6830"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "spiporto@spi.pt",
+          "purpose": "Porto office innovation-support enquiry",
+          "scope": "Porto office innovation-support enquiry; confirm relevance before outreach",
+          "source_id": "review2_058c1a6830",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:983764495:GR",
+      "display_name": "DIADIKASIA Business Consulting",
+      "entity_type": "business_consultancy",
+      "identity_note": "Official site identifies the DIADIKASIA brand and a Chalandri, Greece address. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_52c6137e7c",
+        "review2_52c6137e7c"
+      ],
+      "description": "DIADIKASIA provides business consulting services and describes a client-oriented approach to advisory work.",
+      "description_source_id": "review2_52c6137e7c",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_52c6137e7c",
+      "source_ids": [
+        "review2_52c6137e7c"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@diadikasia.gr",
+          "purpose": "General business-consulting enquiry",
+          "scope": "General business-consulting enquiry; confirm relevance before outreach",
+          "source_id": "review2_52c6137e7c",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:996613600:IT",
+      "display_name": "Nextworks S.r.l.",
+      "entity_type": "software_and_telecommunications_company",
+      "identity_note": "Official footer identifies Nextworks S.r.l. and Pisa, Italy. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_1c93740ef1",
+        "review2_1c93740ef1"
+      ],
+      "description": "Nextworks develops IT and telecommunications platforms for managing, controlling and monitoring complex automation systems, including workplaces and residential settings.",
+      "description_source_id": "review2_1c93740ef1",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_1c93740ef1",
+      "source_ids": [
+        "review2_1c93740ef1"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@nextworks.it",
+          "purpose": "General IT, automation or research enquiry",
+          "scope": "General IT, automation or research enquiry; confirm relevance before outreach",
+          "source_id": "review2_1c93740ef1",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:967318339:CZ",
+      "display_name": "FENIX TNT s.r.o.",
+      "entity_type": "research_exploitation_and_communication_consultancy",
+      "identity_note": "Official footer identifies FENIX TNT s.r.o. in Brno and lists Petra Colantonio as its contact. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_d91dc84005",
+        "review2_d91dc84005"
+      ],
+      "description": "FENIX TNT supports research teams, innovators and consortia with funding, communication of results, exploitation strategies and impact.",
+      "description_source_id": "review2_d91dc84005",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_d91dc84005",
+      "source_ids": [
+        "review2_d91dc84005"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "petra.colantonio@fenixtnt.cz",
+          "purpose": "Published company contact for research-support enquiry",
+          "scope": "Published company contact for research-support enquiry; confirm relevance before outreach",
+          "source_id": "review2_d91dc84005",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:952715183:HU",
+      "display_name": "Syreon Research Institute",
+      "entity_type": "health_economics_research_and_consultancy",
+      "identity_note": "Official site names Syreon Research Institute and a Budapest, Hungary address; legal-name translation remains to be confirmed. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_c6317f7e7a",
+        "review2_c6317f7e7a"
+      ],
+      "description": "Syreon works on evidence-based research and decision-making in healthcare, health economics and nutrition through stakeholder collaborations.",
+      "description_source_id": "review2_c6317f7e7a",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_c6317f7e7a",
+      "source_ids": [
+        "review2_c6317f7e7a"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@syreon.eu",
+          "purpose": "General research or collaboration enquiry",
+          "scope": "General research or collaboration enquiry; confirm relevance before outreach",
+          "source_id": "review2_c6317f7e7a",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:953977056:GR",
+      "display_name": "Independent Power Transmission Operator (ADMIE/IPTO)",
+      "entity_type": "electricity_transmission_operator",
+      "identity_note": "Official Greek site identifies ADMIE and publishes a general contact in Athens. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_7520cc311c",
+        "review2_7520cc311c"
+      ],
+      "description": "ADMIE is the operator of the Greek electricity transmission system.",
+      "description_source_id": "review2_7520cc311c",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_7520cc311c",
+      "source_ids": [
+        "review2_7520cc311c"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@admie.gr",
+          "purpose": "General company enquiry; request research or innovation team routing",
+          "scope": "General company enquiry; request research or innovation team routing; confirm relevance before outreach",
+          "source_id": "review2_7520cc311c",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:995146087:CH",
+      "display_name": "Alpes Lasers S.A.",
+      "entity_type": "laser_technology_company",
+      "identity_note": "Official site identifies a Swiss laser supplier and a St-Blaise address; sales route is not a research-partnership commitment. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_079cf9fdc2",
+        "review2_079cf9fdc2"
+      ],
+      "description": "Alpes Lasers develops laser sources, including quantum cascade lasers, for research and industrial applications.",
+      "description_source_id": "review2_079cf9fdc2",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_079cf9fdc2",
+      "source_ids": [
+        "review2_079cf9fdc2"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "sales@alpeslasers.ch",
+          "purpose": "Sales or technical-product enquiry; request appropriate research-team routing",
+          "scope": "Sales or technical-product enquiry; request appropriate research-team routing; confirm relevance before outreach",
+          "source_id": "review2_079cf9fdc2",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:952387032:ES",
+      "display_name": "INTIA S.A.",
+      "entity_type": "agrifood_technology_and_innovation_services",
+      "identity_note": "Official site identifies INTIA S.A. and a Villava/Atarrabia, Navarra address. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_26e48a4c1a",
+        "review2_26e48a4c1a"
+      ],
+      "description": "INTIA supports viability and sustainability in the agrifood sector and the transfer of innovation into rural and food-production activities.",
+      "description_source_id": "review2_26e48a4c1a",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_26e48a4c1a",
+      "source_ids": [
+        "review2_26e48a4c1a"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "intiasa@intiasa.es",
+          "purpose": "General agrifood innovation enquiry",
+          "scope": "General agrifood innovation enquiry; confirm relevance before outreach",
+          "source_id": "review2_26e48a4c1a",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:998852651:DE",
+      "display_name": "WIP Renewable Energies",
+      "entity_type": "renewable_energy_consultancy",
+      "identity_note": "Official site identifies the WIP Renewable Energies brand; contracting legal name should be confirmed against the CORDIS source record. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_83d602f41c",
+        "review2_83d602f41c"
+      ],
+      "description": "WIP Renewable Energies supports the renewable-energy transition through consultancy, research, innovation and knowledge transfer.",
+      "description_source_id": "review2_83d602f41c",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_83d602f41c",
+      "source_ids": [
+        "review2_83d602f41c"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "wip@wip-munich.de",
+          "purpose": "General renewable-energy research or consultancy enquiry",
+          "scope": "General renewable-energy research or consultancy enquiry; confirm relevance before outreach",
+          "source_id": "review2_83d602f41c",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:999969509:PL",
+      "display_name": "ITTI Sp. z o.o.",
+      "entity_type": "software_and_space_technology_services",
+      "identity_note": "Official site provides Poznan company details and labels this address for marketing and sales; privacy officer route excluded. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_a18c71be3a",
+        "review2_a18c71be3a"
+      ],
+      "description": "ITTI develops software and IT solutions, including electrical ground-support equipment and space situational awareness applications.",
+      "description_source_id": "review2_a18c71be3a",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_a18c71be3a",
+      "source_ids": [
+        "review2_a18c71be3a"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "sales@itti.com.pl",
+          "purpose": "Sales and technical-services enquiry",
+          "scope": "Sales and technical-services enquiry; confirm relevance before outreach",
+          "source_id": "review2_a18c71be3a",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:989813803:IT",
+      "display_name": "IRIDRA S.r.l.",
+      "entity_type": "nature_based_water_solutions_consultancy",
+      "identity_note": "Official IRIDRA site publishes this general company route; project-specific team and contracting identity need confirmation. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_4e8265c634",
+        "review2_4e8265c634"
+      ],
+      "description": "IRIDRA works on nature-based solutions, constructed-wetland water treatment and sustainable urban drainage.",
+      "description_source_id": "review2_4e8265c634",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_4e8265c634",
+      "source_ids": [
+        "review2_4e8265c634"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "info@iridra.com",
+          "purpose": "General nature-based water-solutions enquiry",
+          "scope": "General nature-based water-solutions enquiry; confirm relevance before outreach",
+          "source_id": "review2_4e8265c634",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:986248277:NO",
+      "display_name": "Statnett SF",
+      "entity_type": "electricity_transmission_operator",
+      "identity_note": "Official site identifies Statnett and a Norwegian organisation number; general mailbox does not establish partnership availability. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_7591d6867e",
+        "review2_7591d6867e"
+      ],
+      "description": "Statnett develops Norway's power system and describes responsibilities relating to climate, nature and local communities during the low-emission transition.",
+      "description_source_id": "review2_7591d6867e",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_7591d6867e",
+      "source_ids": [
+        "review2_7591d6867e"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "firmapost@statnett.no",
+          "purpose": "General company enquiry; request research or innovation team routing",
+          "scope": "General company enquiry; request research or innovation team routing; confirm relevance before outreach",
+          "source_id": "review2_7591d6867e",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:999791029:AT",
+      "display_name": "TTTech Computertechnik AG",
+      "entity_type": "safety_and_networking_technology_company",
+      "identity_note": "Official contact page explicitly labels the TTTech Computertechnik AG headquarters route; subsidiary mailboxes are not assigned to this entity. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_ce8e83e37f",
+        "review2_ce8e83e37f"
+      ],
+      "description": "TTTech offers safety, security and networking technologies and provides routes for product and partnership enquiries.",
+      "description_source_id": "review2_ce8e83e37f",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_ce8e83e37f",
+      "source_ids": [
+        "review2_ce8e83e37f"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "office@tttech.com",
+          "purpose": "TTTech Computertechnik AG headquarters enquiry",
+          "scope": "TTTech Computertechnik AG headquarters enquiry; confirm relevance before outreach",
+          "source_id": "review2_ce8e83e37f",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:983268340:EE",
+      "display_name": "Elcogen (Estonian source entity)",
+      "entity_type": "solid_oxide_cell_technology_company",
+      "identity_note": "Official group site lists an Estonia address. This is a group contact, not verification that every group service or the Finnish entity belongs to the Estonian CORDIS legal record. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_2b1ed18243",
+        "review2_2b1ed18243"
+      ],
+      "description": "Elcogen develops solid-oxide cells, stacks and modules for fuel cells, electrolysis, green hydrogen and low-emission power generation.",
+      "description_source_id": "review2_2b1ed18243",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_2b1ed18243",
+      "source_ids": [
+        "review2_2b1ed18243"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "welcome@elcogen.com",
+          "purpose": "General product or technical enquiry via the published group route",
+          "scope": "General product or technical enquiry via the published group route; confirm relevance before outreach",
+          "source_id": "review2_2b1ed18243",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:998188492:DE",
+      "display_name": "GreenDelta GmbH",
+      "entity_type": "sustainability_software_and_consultancy",
+      "identity_note": "Official about page identifies GreenDelta; legal identity and project-specific availability remain to be checked. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_49b133b522",
+        "review2_49b133b522"
+      ],
+      "description": "GreenDelta combines software, databases, methods and consulting expertise to help clients assess and improve sustainability.",
+      "description_source_id": "review2_49b133b522",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_49b133b522",
+      "source_ids": [
+        "review2_49b133b522"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "gd@greendelta.com",
+          "purpose": "General sustainability-tools or consultancy enquiry",
+          "scope": "General sustainability-tools or consultancy enquiry; confirm relevance before outreach",
+          "source_id": "review2_49b133b522",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:994705901:DE",
+      "display_name": "Menlo Systems GmbH",
+      "entity_type": "photonics_and_metrology_technology_company",
+      "identity_note": "Official company page explicitly directs strategic partner programme enquiries to its sales address. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_1366c132ba",
+        "review2_1366c132ba"
+      ],
+      "description": "Menlo Systems supplies frequency combs, ultrastable lasers and photonics technology for metrology, research and industry.",
+      "description_source_id": "review2_1366c132ba",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_1366c132ba",
+      "source_ids": [
+        "review2_1366c132ba"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "sales@menlosystems.com",
+          "purpose": "Strategic partner programme or product enquiry",
+          "scope": "Strategic partner programme or product enquiry; confirm relevance before outreach",
+          "source_id": "review2_1366c132ba",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:972502310:ES",
+      "display_name": "Predictia Intelligent Data Solutions",
+      "entity_type": "climate_data_and_ai_software_company",
+      "identity_note": "Official Predictia site matches the CORDIS company brand; legal and contracting details need confirmation. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_647ca27ef7",
+        "review2_647ca27ef7"
+      ],
+      "description": "Predictia develops tailored AI and software solutions for interpreting climate, weather and health data and supporting climate adaptation and mitigation decisions.",
+      "description_source_id": "review2_647ca27ef7",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_647ca27ef7",
+      "source_ids": [
+        "review2_647ca27ef7"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "predictia@predictia.es",
+          "purpose": "General data-solutions or research enquiry",
+          "scope": "General data-solutions or research enquiry; confirm relevance before outreach",
+          "source_id": "review2_647ca27ef7",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:999477428:CZ",
+      "display_name": "ÚJV Řež a.s.",
+      "entity_type": "energy_and_nuclear_medicine_engineering",
+      "identity_note": "Official footer identifies ÚJV Řež a.s. and a Czech address. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_0d8a5c0027",
+        "review2_0d8a5c0027"
+      ],
+      "description": "ÚJV Řež provides engineering capabilities and technological infrastructure for energy, industry and nuclear medicine.",
+      "description_source_id": "review2_0d8a5c0027",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_0d8a5c0027",
+      "source_ids": [
+        "review2_0d8a5c0027"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "ujv@ujv.cz",
+          "purpose": "General technical-services or research enquiry",
+          "scope": "General technical-services or research enquiry; confirm relevance before outreach",
+          "source_id": "review2_0d8a5c0027",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    },
+    {
+      "market_id": "cordis:998162690:ES",
+      "display_name": "Pildo Consulting S.L. (PildoLabs)",
+      "entity_type": "aeronautics_and_aerospace_engineering_company",
+      "identity_note": "Official PildoLabs site matches the source company brand; contracting legal entity should be confirmed. No independent registry verification.",
+      "identity_source_ids": [
+        "review2_a324459d47",
+        "review2_a324459d47"
+      ],
+      "description": "PildoLabs provides engineering technology and services for aeronautics and aerospace.",
+      "description_source_id": "review2_a324459d47",
+      "remit": "Relevant services are described by the organisation. Engagement eligibility, geographic remit and investment mandate remain to be established.",
+      "remit_source_id": "review2_a324459d47",
+      "source_ids": [
+        "review2_a324459d47"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "contact@pildo.com",
+          "purpose": "General aerospace-engineering or research enquiry",
+          "scope": "General aerospace-engineering or research enquiry; confirm relevance before outreach",
+          "source_id": "review2_a324459d47",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "geographic and engagement eligibility",
+        "portfolio/customer example review",
+        "specific team availability",
+        "independent identity check"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-11-18T20:36:58.085126+00:00",
+  "script": "scripts/collect_market_web_evidence.py",
+  "source_market_profiles_pre_collection_sha256": "d568db0cce7b6172b3e7c3631d40c772da0874046a206841bd6c77f696cb5ccc",
+  "jobs_file": "runtime/market_research/bulk/jobs_all.json",
+  "jobs_sha256": "544eba4d507d399def32c74e3c3f4c1b737c7a7a839578341b2824e7d3e438ea",
+  "website_evidence_database": "runtime/market_web_evidence.db",
+  "website_evidence_database_sha256": "8e1a4184ded60589193c2a4ecd9da304782a809cd66b44c163b372bd212ee3ac",
+  "queue": "data/market/enrichment_queue.jsonl.gz",
+  "queue_sha256": "c782abdc9b24196877ef5214d5e5b44a4461f4f3dd1f33a5f9eed8913e17bc0f",
+  "reviewed_registry_sha256": "edc789151a5ab5292dba63e9999206d547bdd6c13c9d53e9490390a886343a95",
+  "official_review_sources_hash_verified": 53,
+  "policy": "No automatic promotion of extracted emails or summaries. Fixed initial site list, two follow-up passes, HTTPS-first and same-host redirects only; max 9 seconds and 1.5 MB per request. Cross-host redirects require separate identity research."
+}

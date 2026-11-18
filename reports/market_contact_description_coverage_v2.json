@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-11-18",
+  "candidate_records": 15056,
+  "remaining_records_named_search_attempted": 15016,
+  "existing_inspected_profiles": 40,
+  "records_neither_searched_nor_previously_reviewed": 0,
+  "records_with_temporary_search_errors_later_retried": 1256,
+  "records_with_named_search_but_no_candidate_specific_result": 2759,
+  "candidates_with_description_leads": 5705,
+  "candidates_with_public_email_leads": 5017,
+  "candidates_with_both_description_and_email_leads": 4619,
+  "distinct_public_email_strings": 23279,
+  "records_without_description_leads": 9351,
+  "records_without_public_email_leads": 10039,
+  "research_states": {
+    "website_evidence_identity_and_role_review_pending": 6430,
+    "named_search_no_checked_company_site": 7986,
+    "site_lead_fetch_unresolved": 600,
+    "inspected_profile_with_gaps": 40
+  },
+  "individually_inspected_profiles": 40,
+  "inspected_email_routes": 41,
+  "inspected_official_form_routes": 1,
+  "automatic_recommendation_ready_profiles_added": 0,
+  "new_dense_embeddings": 0,
+  "new_openai_api_requests": 0,
+  "messages_sent": 0,
+  "notice": "All remaining names received a web-search attempt, not a guaranteed official-entity match. Combined counts include unreviewed website leads. Public email, deliverability, legal identity, mandate and relevance cannot be guaranteed for every candidate. No missing address was guessed."
+}

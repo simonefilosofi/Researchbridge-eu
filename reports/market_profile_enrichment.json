@@ -1,0 +1,29 @@
+{
+  "link_audit": {
+    "as_of": "2026-11-18",
+    "checked_links": 247895,
+    "invalid_links": 0,
+    "invalid_examples": [],
+    "candidates_without_current_academic_link": 0,
+    "meaning": "Scheduled ongoing in retained source snapshot; not independent confirmation of current activity."
+  },
+  "candidates": 15056,
+  "candidates_with_source_website": 2016,
+  "candidates_with_source_project_contact_form": 15056,
+  "candidates_without_raw_observations": 0,
+  "source_observations": 78228,
+  "research_project_descriptions": 22555,
+  "research_objective_passages": 22554,
+  "official_source_reviewed_profiles": 40,
+  "reviewed_email_contacts": 41,
+  "reviewed_portfolio_examples": 1,
+  "review_pending_candidates": 15016,
+  "source_archive_sha256": {
+    "cordis-horizon.zip": "69dc223a80864d0e6a695b3d4344a74da226a93727da564a677edcd3ed5d3f33",
+    "cordis-h2020.zip": "8d4baffe558b7d0a74fc538f6ddf857147aab3895cf8032fb76ca4c5ce7df0fe",
+    "cordis-fp7.zip": "886ee47973584971259db3ab3de76feb4d95c9b13fbe41241b85e5bfc97113a6"
+  },
+  "dense_embeddings_created": 0,
+  "agent_integration": false,
+  "notice": "Research objectives describe whole projects, not a private participant's individual capabilities or investment. Source forms may need portal login; availability and delivery untested. Official descriptions are self-reports; contacts require user review. FTS passages are staged, not deployed."
+}

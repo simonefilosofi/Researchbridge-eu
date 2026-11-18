@@ -1,0 +1,295 @@
+[
+  {
+    "market_id": "cordis:999778419:DE",
+    "profile": {
+      "market_id": "cordis:999778419:DE",
+      "display_name": "EURICE European Research and Project Office GmbH",
+      "entity_type": "research_and_innovation_consultancy",
+      "identity_note": "Official imprint matches source entity name and Germany; no independent registry verification. Related venture builders are separate organisations.",
+      "identity_source_ids": [
+        "eurice_imprint"
+      ],
+      "description": "EURICE supports collaborative research design and implementation and routes from research results to practical uptake.",
+      "description_source_id": "eurice_about",
+      "remit": "Collaborative research and innovation projects across Europe and beyond. No investment cheque size or funding offer established.",
+      "remit_source_id": "eurice_about",
+      "source_ids": [
+        "eurice_about",
+        "eurice_imprint"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "contact-us@eurice.eu",
+          "purpose": "Research collaboration or innovation-support enquiry",
+          "scope": "General company contact; request routing to relevant team",
+          "source_id": "eurice_imprint",
+          "observed_at": "2026-11-18T20:01:20.614285+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "service engagement terms",
+        "topic-specific team availability",
+        "independent legal identity check"
+      ]
+    },
+    "current_academic_link_examples": [
+      {
+        "project_id": "101007757",
+        "title": "Health Initiatives in Psoriasis and PsOriatic arthritis ConsoRTium European States",
+        "start_date": "2021-07-01",
+        "end_date": "2027-06-30",
+        "source_url": "https://cordis.europa.eu/project/id/101007757",
+        "academic_name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
+        "academic_country": "DE"
+      },
+      {
+        "project_id": "101007757",
+        "title": "Health Initiatives in Psoriasis and PsOriatic arthritis ConsoRTium European States",
+        "start_date": "2021-07-01",
+        "end_date": "2027-06-30",
+        "source_url": "https://cordis.europa.eu/project/id/101007757",
+        "academic_name": "FUNDACIO DE RECERCA CLINIC BARCELONA-INSTITUT D INVESTIGACIONS BIOMEDIQUES AUGUST PI I SUNYER",
+        "academic_country": "ES"
+      },
+      {
+        "project_id": "101007757",
+        "title": "Health Initiatives in Psoriasis and PsOriatic arthritis ConsoRTium European States",
+        "start_date": "2021-07-01",
+        "end_date": "2027-06-30",
+        "source_url": "https://cordis.europa.eu/project/id/101007757",
+        "academic_name": "HOSPITAL CLINIC DE BARCELONA",
+        "academic_country": "ES"
+      }
+    ]
+  },
+  {
+    "market_id": "cordis:908114874:BE",
+    "profile": {
+      "market_id": "cordis:908114874:BE",
+      "display_name": "Zabala Brussels",
+      "entity_type": "innovation_consultancy",
+      "identity_note": "Official legal notice identifies ZABALA BRUSSELS SPRL in Belgium. The Brussels office is a group route; it is not the Spanish subsidiary. No independent registry verification.",
+      "identity_source_ids": [
+        "zabala_legal"
+      ],
+      "description": "Zabala Brussels supports European funding strategy, collaborative project development and management, and innovation networks.",
+      "description_source_id": "zabala_brussels",
+      "remit": "Brussels office serving European innovation and funding activities; no direct investment mandate established.",
+      "remit_source_id": "zabala_brussels",
+      "source_ids": [
+        "zabala_brussels",
+        "zabala_legal"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "hello@zabala.eu",
+          "purpose": "European research or innovation project enquiry",
+          "scope": "Brussels office team; confirm contracting entity before engagement",
+          "source_id": "zabala_brussels",
+          "observed_at": "2026-11-18T20:01:20.614285+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "service fees and engagement eligibility",
+        "project-specific adviser",
+        "independent legal identity check"
+      ]
+    },
+    "current_academic_link_examples": [
+      {
+        "project_id": "101095387",
+        "title": "Synthetic and scalable data platform for medical empowered AI",
+        "start_date": "2022-12-01",
+        "end_date": "2026-11-30",
+        "source_url": "https://cordis.europa.eu/project/id/101095387",
+        "academic_name": "ASOCIACION INSTITUTO DE INVESTIGACION SANITARIA BIOBIZKAIA",
+        "academic_country": "ES"
+      },
+      {
+        "project_id": "101095387",
+        "title": "Synthetic and scalable data platform for medical empowered AI",
+        "start_date": "2022-12-01",
+        "end_date": "2026-11-30",
+        "source_url": "https://cordis.europa.eu/project/id/101095387",
+        "academic_name": "ASSOCIACAO FRAUNHOFER PORTUGAL RESEARCH",
+        "academic_country": "PT"
+      },
+      {
+        "project_id": "101095387",
+        "title": "Synthetic and scalable data platform for medical empowered AI",
+        "start_date": "2022-12-01",
+        "end_date": "2026-11-30",
+        "source_url": "https://cordis.europa.eu/project/id/101095387",
+        "academic_name": "CONSORCIO SANITARIO DE L'ALT PENEDES Y GARRAF (CSAPG)",
+        "academic_country": "ES"
+      }
+    ]
+  },
+  {
+    "market_id": "cordis:998325941:IT",
+    "profile": {
+      "market_id": "cordis:998325941:IT",
+      "display_name": "Deep Blue S.r.l.",
+      "entity_type": "human_factors_research_and_consultancy",
+      "identity_note": "Official contact page identifies Deep Blue S.r.l. and Rome, Italy; name and country match CORDIS. No independent registry verification.",
+      "identity_source_ids": [
+        "deepblue_contact"
+      ],
+      "description": "Deep Blue conducts research and consulting on human and organisational factors, user experience, innovation, and safety in socio-technical systems.",
+      "description_source_id": "deepblue_about",
+      "remit": "Domains listed include aviation, healthcare, energy, manufacturing and transport. Office in Rome; operating eligibility for a specific engagement remains to be checked.",
+      "remit_source_id": "deepblue_about",
+      "source_ids": [
+        "deepblue_about",
+        "deepblue_contact"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "micol.biscotto@dblue.it",
+          "purpose": "Research and EU project collaboration",
+          "scope": "Named research-project contact, Micol Biscotto",
+          "source_id": "deepblue_contact",
+          "observed_at": "2026-11-18T20:01:20.614285+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        },
+        {
+          "kind": "email",
+          "value": "bd@dblue.it",
+          "purpose": "Consulting engagement enquiry",
+          "scope": "Consulting team",
+          "source_id": "deepblue_contact",
+          "observed_at": "2026-11-18T20:01:20.614285+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [],
+      "investment_mandate": "not_established",
+      "review_gaps": [
+        "specific service scope and fees",
+        "individual project responsibility",
+        "independent legal identity check"
+      ]
+    },
+    "current_academic_link_examples": [
+      {
+        "project_id": "101058477",
+        "title": "COGNitive Industries for smart MANufacturing (COGNIMAN)",
+        "start_date": "2023-01-01",
+        "end_date": "2027-03-31",
+        "source_url": "https://cordis.europa.eu/project/id/101058477",
+        "academic_name": "IDEKO S COOP",
+        "academic_country": "ES"
+      },
+      {
+        "project_id": "101058477",
+        "title": "COGNitive Industries for smart MANufacturing (COGNIMAN)",
+        "start_date": "2023-01-01",
+        "end_date": "2027-03-31",
+        "source_url": "https://cordis.europa.eu/project/id/101058477",
+        "academic_name": "INSTITUT DE RECHERCHE TECHNOLOGIQUE JULES VERNE",
+        "academic_country": "FR"
+      },
+      {
+        "project_id": "101058477",
+        "title": "COGNitive Industries for smart MANufacturing (COGNIMAN)",
+        "start_date": "2023-01-01",
+        "end_date": "2027-03-31",
+        "source_url": "https://cordis.europa.eu/project/id/101058477",
+        "academic_name": "INSTITUTO TECNOLOGICO DE ARAGON",
+        "academic_country": "ES"
+      }
+    ]
+  },
+  {
+    "market_id": "cordis:960652402:NL",
+    "profile": {
+      "market_id": "cordis:960652402:NL",
+      "display_name": "KIC InnoEnergy SE",
+      "entity_type": "clean_energy_investor_and_commercialisation_ecosystem",
+      "identity_note": "Official site terms identify KIC InnoEnergy SE in the Netherlands. Separate from similarly named Swiss innoEnergy GmbH and regional subsidiaries. No independent registry verification.",
+      "identity_source_ids": [
+        "innoenergy_legal"
+      ],
+      "description": "InnoEnergy describes early-stage investment and commercialisation support for clean-energy innovations, sourcing from research labs and startups.",
+      "description_source_id": "innoenergy_investors",
+      "remit": "Self-described early-stage clean-energy focus. Regional contact pages do not by themselves establish investment eligibility, cheque size, fund term or willingness to invest.",
+      "remit_source_id": "innoenergy_investors",
+      "source_ids": [
+        "innoenergy_investors",
+        "innoenergy_legal"
+      ],
+      "contacts": [
+        {
+          "kind": "email",
+          "value": "benelux@innoenergy.com",
+          "purpose": "Regional enquiry or request for routing",
+          "scope": "Benelux office; startup investment applications should use the official startup application route",
+          "source_id": "innoenergy_contact",
+          "observed_at": "2026-11-18T20:01:20.614285+00:00",
+          "deliverability": "not_tested",
+          "requires_user_review": true
+        }
+      ],
+      "portfolio": [
+        {
+          "entity_name": "ecop Technologies GmbH",
+          "relationship_type": "self_reported_portfolio_company",
+          "description": "InnoEnergy lists ecop Technologies GmbH in its portfolio and describes its industrial high-temperature heat-pump technology. Investment amount, date and current deal status are not established.",
+          "source_id": "innoenergy_ecop",
+          "investment_amount": null,
+          "investment_date": null,
+          "current_ownership": "not_established"
+        }
+      ],
+      "investment_mandate": "self_described_early_stage_clean_energy_not_project_eligibility",
+      "review_gaps": [
+        "investment ticket and legal terms",
+        "specific eligibility and geographic mandate",
+        "startup application requirements",
+        "independent legal identity check"
+      ]
+    },
+    "current_academic_link_examples": [
+      {
+        "project_id": "101091777",
+        "title": "Open Innovation Test Bed for Electrolysis Materials for Clean Hydrogen Production",
+        "start_date": "2023-10-01",
+        "end_date": "2027-09-30",
+        "source_url": "https://cordis.europa.eu/project/id/101091777",
+        "academic_name": "BRANDENBURGISCHE TECHNISCHE UNIVERSITAT COTTBUS-SENFTENBERG",
+        "academic_country": "DE"
+      },
+      {
+        "project_id": "101091777",
+        "title": "Open Innovation Test Bed for Electrolysis Materials for Clean Hydrogen Production",
+        "start_date": "2023-10-01",
+        "end_date": "2027-09-30",
+        "source_url": "https://cordis.europa.eu/project/id/101091777",
+        "academic_name": "COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES",
+        "academic_country": "FR"
+      },
+      {
+        "project_id": "101091777",
+        "title": "Open Innovation Test Bed for Electrolysis Materials for Clean Hydrogen Production",
+        "start_date": "2023-10-01",
+        "end_date": "2027-09-30",
+        "source_url": "https://cordis.europa.eu/project/id/101091777",
+        "academic_name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
+        "academic_country": "DE"
+      }
+    ]
+  }
+]
