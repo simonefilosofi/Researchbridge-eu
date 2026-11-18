@@ -1,0 +1,58 @@
+{
+  "scope": "Targeted development regression of the same six prompts after expanded-profile literal I study intake preservation; not independent final evidence. Version 1 failures retained.",
+  "cases": 6,
+  "structural_passes": 5,
+  "verification_completed": 3,
+  "verification_attempts": 3,
+  "records": [
+    {
+      "case_id": "X01",
+      "expected": "findings",
+      "route": "industry",
+      "status": "completed",
+      "structural_pass": true,
+      "verification_status": "completed"
+    },
+    {
+      "case_id": "X02",
+      "expected": "findings",
+      "route": "industry",
+      "status": "completed",
+      "structural_pass": true,
+      "verification_status": "completed"
+    },
+    {
+      "case_id": "X03",
+      "expected": "findings",
+      "route": "industry",
+      "status": "incomplete",
+      "structural_pass": false,
+      "verification_status": null
+    },
+    {
+      "case_id": "X04",
+      "expected": "findings",
+      "route": "scientific",
+      "status": "completed",
+      "structural_pass": true,
+      "verification_status": "completed"
+    },
+    {
+      "case_id": "X05",
+      "expected": "gap",
+      "route": "industry",
+      "status": "completed",
+      "structural_pass": true,
+      "verification_status": null
+    },
+    {
+      "case_id": "X06",
+      "expected": "clarification",
+      "route": "clarification",
+      "status": "clarification",
+      "structural_pass": true,
+      "verification_status": null
+    }
+  ],
+  "quality_notice": "Structural completion and source-bound verifier execution are not independent accuracy or market validation."
+}

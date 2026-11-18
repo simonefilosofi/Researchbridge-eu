@@ -1,0 +1,1226 @@
+{
+  "phase": "validation",
+  "queries": 16,
+  "selected_representation_before_test": "full_abstract",
+  "reports": {
+    "full_abstract": {
+      "vector_count": 2095,
+      "corpus_fingerprint": "03c999913c1b204d3866ef8b6b336e83e1cae8bd6716dce19d2738f726e1f855",
+      "metrics": {
+        "queries": 16,
+        "hit_at_1": 0.75,
+        "known_positive_recall_at_5": 0.875,
+        "mrr_at_10": 0.8125,
+        "per_query": [
+          {
+            "case_id": "101095823:similarity",
+            "project_id": "101095823",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101095823",
+              "101001429",
+              "101142318",
+              "101002763",
+              "101152703"
+            ]
+          },
+          {
+            "case_id": "101095823:capability",
+            "project_id": "101095823",
+            "kind": "capability",
+            "rank": 2,
+            "top5": [
+              "101097091",
+              "101095823",
+              "101044932",
+              "101284133",
+              "101232855"
+            ]
+          },
+          {
+            "case_id": "101210982:similarity",
+            "project_id": "101210982",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101210982",
+              "101207192",
+              "101123866",
+              "101272417",
+              "101071900"
+            ]
+          },
+          {
+            "case_id": "101210982:capability",
+            "project_id": "101210982",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101210982",
+              "101206861",
+              "101153315",
+              "101283216",
+              "101086359"
+            ]
+          },
+          {
+            "case_id": "101153622:similarity",
+            "project_id": "101153622",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101153622",
+              "101244241",
+              "101018401",
+              "101235975",
+              "101244232"
+            ]
+          },
+          {
+            "case_id": "101153622:capability",
+            "project_id": "101153622",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101153622",
+              "101212164",
+              "101244232",
+              "101310669",
+              "101043730"
+            ]
+          },
+          {
+            "case_id": "101097215:similarity",
+            "project_id": "101097215",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101097215",
+              "101043356",
+              "101125394",
+              "101103873",
+              "101180812"
+            ]
+          },
+          {
+            "case_id": "101097215:capability",
+            "project_id": "101097215",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101097215",
+              "101103873",
+              "101142136",
+              "101096650",
+              "101039746"
+            ]
+          },
+          {
+            "case_id": "101136140:similarity",
+            "project_id": "101136140",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101136140",
+              "101103552",
+              "101114987",
+              "101172891",
+              "101084182"
+            ]
+          },
+          {
+            "case_id": "101136140:capability",
+            "project_id": "101136140",
+            "kind": "capability",
+            "rank": 6,
+            "top5": [
+              "101110852",
+              "101151073",
+              "101114987",
+              "101096368",
+              "101096789"
+            ]
+          },
+          {
+            "case_id": "101039904:similarity",
+            "project_id": "101039904",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101039904",
+              "101169707",
+              "101115867",
+              "101141906",
+              "101226734"
+            ]
+          },
+          {
+            "case_id": "101039904:capability",
+            "project_id": "101039904",
+            "kind": "capability",
+            "rank": 26,
+            "top5": [
+              "101285634",
+              "101044932",
+              "101115867",
+              "101200600",
+              "101304435"
+            ]
+          },
+          {
+            "case_id": "101134958:similarity",
+            "project_id": "101134958",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101134958",
+              "101177661",
+              "101135505",
+              "101086071",
+              "101292246"
+            ]
+          },
+          {
+            "case_id": "101134958:capability",
+            "project_id": "101134958",
+            "kind": "capability",
+            "rank": 3,
+            "top5": [
+              "101264566",
+              "101182220",
+              "101134958",
+              "101295909",
+              "101291625"
+            ]
+          },
+          {
+            "case_id": "101116348:similarity",
+            "project_id": "101116348",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101116348",
+              "101055280",
+              "101165373",
+              "101098332",
+              "101220912"
+            ]
+          },
+          {
+            "case_id": "101116348:capability",
+            "project_id": "101116348",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101116348",
+              "101076433",
+              "101089107",
+              "101098332",
+              "101165373"
+            ]
+          }
+        ]
+      },
+      "by_kind": {
+        "similarity": {
+          "queries": 8,
+          "hit_at_1": 1.0,
+          "known_positive_recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "per_query": [
+            {
+              "case_id": "101095823:similarity",
+              "project_id": "101095823",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101095823",
+                "101001429",
+                "101142318",
+                "101002763",
+                "101152703"
+              ]
+            },
+            {
+              "case_id": "101210982:similarity",
+              "project_id": "101210982",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101210982",
+                "101207192",
+                "101123866",
+                "101272417",
+                "101071900"
+              ]
+            },
+            {
+              "case_id": "101153622:similarity",
+              "project_id": "101153622",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101153622",
+                "101244241",
+                "101018401",
+                "101235975",
+                "101244232"
+              ]
+            },
+            {
+              "case_id": "101097215:similarity",
+              "project_id": "101097215",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101097215",
+                "101043356",
+                "101125394",
+                "101103873",
+                "101180812"
+              ]
+            },
+            {
+              "case_id": "101136140:similarity",
+              "project_id": "101136140",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101136140",
+                "101103552",
+                "101114987",
+                "101172891",
+                "101084182"
+              ]
+            },
+            {
+              "case_id": "101039904:similarity",
+              "project_id": "101039904",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101039904",
+                "101169707",
+                "101115867",
+                "101141906",
+                "101226734"
+              ]
+            },
+            {
+              "case_id": "101134958:similarity",
+              "project_id": "101134958",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101134958",
+                "101177661",
+                "101135505",
+                "101086071",
+                "101292246"
+              ]
+            },
+            {
+              "case_id": "101116348:similarity",
+              "project_id": "101116348",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101116348",
+                "101055280",
+                "101165373",
+                "101098332",
+                "101220912"
+              ]
+            }
+          ]
+        },
+        "capability": {
+          "queries": 8,
+          "hit_at_1": 0.5,
+          "known_positive_recall_at_5": 0.75,
+          "mrr_at_10": 0.625,
+          "per_query": [
+            {
+              "case_id": "101095823:capability",
+              "project_id": "101095823",
+              "kind": "capability",
+              "rank": 2,
+              "top5": [
+                "101097091",
+                "101095823",
+                "101044932",
+                "101284133",
+                "101232855"
+              ]
+            },
+            {
+              "case_id": "101210982:capability",
+              "project_id": "101210982",
+              "kind": "capability",
+              "rank": 1,
+              "top5": [
+                "101210982",
+                "101206861",
+                "101153315",
+                "101283216",
+                "101086359"
+              ]
+            },
+            {
+              "case_id": "101153622:capability",
+              "project_id": "101153622",
+              "kind": "capability",
+              "rank": 1,
+              "top5": [
+                "101153622",
+                "101212164",
+                "101244232",
+                "101310669",
+                "101043730"
+              ]
+            },
+            {
+              "case_id": "101097215:capability",
+              "project_id": "101097215",
+              "kind": "capability",
+              "rank": 1,
+              "top5": [
+                "101097215",
+                "101103873",
+                "101142136",
+                "101096650",
+                "101039746"
+              ]
+            },
+            {
+              "case_id": "101136140:capability",
+              "project_id": "101136140",
+              "kind": "capability",
+              "rank": 6,
+              "top5": [
+                "101110852",
+                "101151073",
+                "101114987",
+                "101096368",
+                "101096789"
+              ]
+            },
+            {
+              "case_id": "101039904:capability",
+              "project_id": "101039904",
+              "kind": "capability",
+              "rank": 26,
+              "top5": [
+                "101285634",
+                "101044932",
+                "101115867",
+                "101200600",
+                "101304435"
+              ]
+            },
+            {
+              "case_id": "101134958:capability",
+              "project_id": "101134958",
+              "kind": "capability",
+              "rank": 3,
+              "top5": [
+                "101264566",
+                "101182220",
+                "101134958",
+                "101295909",
+                "101291625"
+              ]
+            },
+            {
+              "case_id": "101116348:capability",
+              "project_id": "101116348",
+              "kind": "capability",
+              "rank": 1,
+              "top5": [
+                "101116348",
+                "101076433",
+                "101089107",
+                "101098332",
+                "101165373"
+              ]
+            }
+          ]
+        }
+      },
+      "ranking_seconds_excluding_loading_query_embedding_and_transport": {
+        "total": 1.2295076660229824,
+        "mean": 0.0768442291264364
+      }
+    },
+    "sliding_window": {
+      "vector_count": 3965,
+      "corpus_fingerprint": "cc7f10dc9b3f1fcbad64e1a31e4e0552df26f5e2f42c2e84f7b42de13d1c4720",
+      "metrics": {
+        "queries": 16,
+        "hit_at_1": 0.75,
+        "known_positive_recall_at_5": 0.875,
+        "mrr_at_10": 0.8098958333333334,
+        "per_query": [
+          {
+            "case_id": "101095823:similarity",
+            "project_id": "101095823",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101095823",
+              "101001429",
+              "101086104",
+              "101142318",
+              "101152703"
+            ]
+          },
+          {
+            "case_id": "101095823:capability",
+            "project_id": "101095823",
+            "kind": "capability",
+            "rank": 2,
+            "top5": [
+              "101097091",
+              "101095823",
+              "101202270",
+              "101199496",
+              "101284133"
+            ]
+          },
+          {
+            "case_id": "101210982:similarity",
+            "project_id": "101210982",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101210982",
+              "101207192",
+              "101123866",
+              "101222282",
+              "101130650"
+            ]
+          },
+          {
+            "case_id": "101210982:capability",
+            "project_id": "101210982",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101210982",
+              "101153315",
+              "101206861",
+              "101283216",
+              "101086359"
+            ]
+          },
+          {
+            "case_id": "101153622:similarity",
+            "project_id": "101153622",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101153622",
+              "101167978",
+              "101244241",
+              "101235975",
+              "101057385"
+            ]
+          },
+          {
+            "case_id": "101153622:capability",
+            "project_id": "101153622",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101153622",
+              "101043730",
+              "101212164",
+              "101244232",
+              "101310669"
+            ]
+          },
+          {
+            "case_id": "101097215:similarity",
+            "project_id": "101097215",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101097215",
+              "101043356",
+              "101180812",
+              "101125394",
+              "101103873"
+            ]
+          },
+          {
+            "case_id": "101097215:capability",
+            "project_id": "101097215",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101097215",
+              "101103873",
+              "101096650",
+              "101039746",
+              "101142136"
+            ]
+          },
+          {
+            "case_id": "101136140:similarity",
+            "project_id": "101136140",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101136140",
+              "101172891",
+              "101103552",
+              "101114987",
+              "101178624"
+            ]
+          },
+          {
+            "case_id": "101136140:capability",
+            "project_id": "101136140",
+            "kind": "capability",
+            "rank": 8,
+            "top5": [
+              "101110852",
+              "101151073",
+              "101096368",
+              "101114987",
+              "101096789"
+            ]
+          },
+          {
+            "case_id": "101039904:similarity",
+            "project_id": "101039904",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101039904",
+              "101169707",
+              "101115867",
+              "101153667",
+              "101141906"
+            ]
+          },
+          {
+            "case_id": "101039904:capability",
+            "project_id": "101039904",
+            "kind": "capability",
+            "rank": 50,
+            "top5": [
+              "101285634",
+              "101044932",
+              "101304435",
+              "101115867",
+              "101154224"
+            ]
+          },
+          {
+            "case_id": "101134958:similarity",
+            "project_id": "101134958",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101134958",
+              "101135505",
+              "101177661",
+              "101292246",
+              "101287490"
+            ]
+          },
+          {
+            "case_id": "101134958:capability",
+            "project_id": "101134958",
+            "kind": "capability",
+            "rank": 3,
+            "top5": [
+              "101264566",
+              "101181994",
+              "101134958",
+              "101182220",
+              "101295909"
+            ]
+          },
+          {
+            "case_id": "101116348:similarity",
+            "project_id": "101116348",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101116348",
+              "101055280",
+              "101165373",
+              "101098332",
+              "101220912"
+            ]
+          },
+          {
+            "case_id": "101116348:capability",
+            "project_id": "101116348",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101116348",
+              "101076433",
+              "101098332",
+              "101089107",
+              "101165373"
+            ]
+          }
+        ]
+      },
+      "by_kind": {
+        "similarity": {
+          "queries": 8,
+          "hit_at_1": 1.0,
+          "known_positive_recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "per_query": [
+            {
+              "case_id": "101095823:similarity",
+              "project_id": "101095823",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101095823",
+                "101001429",
+                "101086104",
+                "101142318",
+                "101152703"
+              ]
+            },
+            {
+              "case_id": "101210982:similarity",
+              "project_id": "101210982",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101210982",
+                "101207192",
+                "101123866",
+                "101222282",
+                "101130650"
+              ]
+            },
+            {
+              "case_id": "101153622:similarity",
+              "project_id": "101153622",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101153622",
+                "101167978",
+                "101244241",
+                "101235975",
+                "101057385"
+              ]
+            },
+            {
+              "case_id": "101097215:similarity",
+              "project_id": "101097215",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101097215",
+                "101043356",
+                "101180812",
+                "101125394",
+                "101103873"
+              ]
+            },
+            {
+              "case_id": "101136140:similarity",
+              "project_id": "101136140",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101136140",
+                "101172891",
+                "101103552",
+                "101114987",
+                "101178624"
+              ]
+            },
+            {
+              "case_id": "101039904:similarity",
+              "project_id": "101039904",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101039904",
+                "101169707",
+                "101115867",
+                "101153667",
+                "101141906"
+              ]
+            },
+            {
+              "case_id": "101134958:similarity",
+              "project_id": "101134958",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101134958",
+                "101135505",
+                "101177661",
+                "101292246",
+                "101287490"
+              ]
+            },
+            {
+              "case_id": "101116348:similarity",
+              "project_id": "101116348",
+              "kind": "similarity",
+              "rank": 1,
+              "top5": [
+                "101116348",
+                "101055280",
+                "101165373",
+                "101098332",
+                "101220912"
+              ]
+            }
+          ]
+        },
+        "capability": {
+          "queries": 8,
+          "hit_at_1": 0.5,
+          "known_positive_recall_at_5": 0.75,
+          "mrr_at_10": 0.6197916666666666,
+          "per_query": [
+            {
+              "case_id": "101095823:capability",
+              "project_id": "101095823",
+              "kind": "capability",
+              "rank": 2,
+              "top5": [
+                "101097091",
+                "101095823",
+                "101202270",
+                "101199496",
+                "101284133"
+              ]
+            },
+            {
+              "case_id": "101210982:capability",
+              "project_id": "101210982",
+              "kind": "capability",
+              "rank": 1,
+              "top5": [
+                "101210982",
+                "101153315",
+                "101206861",
+                "101283216",
+                "101086359"
+              ]
+            },
+            {
+              "case_id": "101153622:capability",
+              "project_id": "101153622",
+              "kind": "capability",
+              "rank": 1,
+              "top5": [
+                "101153622",
+                "101043730",
+                "101212164",
+                "101244232",
+                "101310669"
+              ]
+            },
+            {
+              "case_id": "101097215:capability",
+              "project_id": "101097215",
+              "kind": "capability",
+              "rank": 1,
+              "top5": [
+                "101097215",
+                "101103873",
+                "101096650",
+                "101039746",
+                "101142136"
+              ]
+            },
+            {
+              "case_id": "101136140:capability",
+              "project_id": "101136140",
+              "kind": "capability",
+              "rank": 8,
+              "top5": [
+                "101110852",
+                "101151073",
+                "101096368",
+                "101114987",
+                "101096789"
+              ]
+            },
+            {
+              "case_id": "101039904:capability",
+              "project_id": "101039904",
+              "kind": "capability",
+              "rank": 50,
+              "top5": [
+                "101285634",
+                "101044932",
+                "101304435",
+                "101115867",
+                "101154224"
+              ]
+            },
+            {
+              "case_id": "101134958:capability",
+              "project_id": "101134958",
+              "kind": "capability",
+              "rank": 3,
+              "top5": [
+                "101264566",
+                "101181994",
+                "101134958",
+                "101182220",
+                "101295909"
+              ]
+            },
+            {
+              "case_id": "101116348:capability",
+              "project_id": "101116348",
+              "kind": "capability",
+              "rank": 1,
+              "top5": [
+                "101116348",
+                "101076433",
+                "101098332",
+                "101089107",
+                "101165373"
+              ]
+            }
+          ]
+        }
+      },
+      "ranking_seconds_excluding_loading_query_embedding_and_transport": {
+        "total": 2.2859113352023996,
+        "mean": 0.14286945845014998
+      }
+    },
+    "bm25_full_abstract": {
+      "metrics": {
+        "queries": 16,
+        "hit_at_1": 1.0,
+        "known_positive_recall_at_5": 1.0,
+        "mrr_at_10": 1.0,
+        "per_query": [
+          {
+            "case_id": "101095823:similarity",
+            "project_id": "101095823",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101095823",
+              "101001429",
+              "101119164",
+              "101281766",
+              "101202281"
+            ]
+          },
+          {
+            "case_id": "101095823:capability",
+            "project_id": "101095823",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101095823",
+              "101097091",
+              "101054618",
+              "101153667",
+              "101304435"
+            ]
+          },
+          {
+            "case_id": "101210982:similarity",
+            "project_id": "101210982",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101210982",
+              "101123866",
+              "101284175",
+              "101283320",
+              "951477"
+            ]
+          },
+          {
+            "case_id": "101210982:capability",
+            "project_id": "101210982",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101210982",
+              "101201988",
+              "101292662",
+              "101070287",
+              "101153315"
+            ]
+          },
+          {
+            "case_id": "101153622:similarity",
+            "project_id": "101153622",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101153622",
+              "101284768",
+              "101057385",
+              "101039402",
+              "101137149"
+            ]
+          },
+          {
+            "case_id": "101153622:capability",
+            "project_id": "101153622",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101153622",
+              "101123203",
+              "101043730",
+              "101209871",
+              "101206991"
+            ]
+          },
+          {
+            "case_id": "101097215:similarity",
+            "project_id": "101097215",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101097215",
+              "101043356",
+              "101222288",
+              "101170019",
+              "101142230"
+            ]
+          },
+          {
+            "case_id": "101097215:capability",
+            "project_id": "101097215",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101097215",
+              "101043356",
+              "101103873",
+              "101280972",
+              "101210014"
+            ]
+          },
+          {
+            "case_id": "101136140:similarity",
+            "project_id": "101136140",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101136140",
+              "101114987",
+              "101103552",
+              "101281846",
+              "101007194"
+            ]
+          },
+          {
+            "case_id": "101136140:capability",
+            "project_id": "101136140",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101136140",
+              "101151073",
+              "101266587",
+              "101084182",
+              "101160724"
+            ]
+          },
+          {
+            "case_id": "101039904:similarity",
+            "project_id": "101039904",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101039904",
+              "101094658",
+              "101229483",
+              "101169707",
+              "101123203"
+            ]
+          },
+          {
+            "case_id": "101039904:capability",
+            "project_id": "101039904",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101039904",
+              "101207576",
+              "101076495",
+              "101054618",
+              "101042055"
+            ]
+          },
+          {
+            "case_id": "101134958:similarity",
+            "project_id": "101134958",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101134958",
+              "101134989",
+              "101135505",
+              "101181994",
+              "101086071"
+            ]
+          },
+          {
+            "case_id": "101134958:capability",
+            "project_id": "101134958",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101134958",
+              "101292246",
+              "101210779",
+              "101227645",
+              "101136248"
+            ]
+          },
+          {
+            "case_id": "101116348:similarity",
+            "project_id": "101116348",
+            "kind": "similarity",
+            "rank": 1,
+            "top5": [
+              "101116348",
+              "101166894",
+              "101302557",
+              "101040035",
+              "101055280"
+            ]
+          },
+          {
+            "case_id": "101116348:capability",
+            "project_id": "101116348",
+            "kind": "capability",
+            "rank": 1,
+            "top5": [
+              "101116348",
+              "101226455",
+              "101291625",
+              "101134051",
+              "101319227"
+            ]
+          }
+        ]
+      },
+      "notice": "Lexical baseline on full abstracts; not a chunking-only comparison against window BM25."
+    },
+    "query_adapter_validation": {
+      "grid": {
+        "ridge": [
+          0.1,
+          1.0,
+          10.0
+        ],
+        "strength": [
+          0.25,
+          0.5,
+          1.0
+        ]
+      },
+      "validation_candidates": [
+        {
+          "ridge": 0.1,
+          "strength": 0.25,
+          "queries": 16,
+          "hit_at_1": 0.75,
+          "known_positive_recall_at_5": 0.875,
+          "mrr_at_10": 0.8125
+        },
+        {
+          "ridge": 0.1,
+          "strength": 0.5,
+          "queries": 16,
+          "hit_at_1": 0.75,
+          "known_positive_recall_at_5": 0.875,
+          "mrr_at_10": 0.8020833333333334
+        },
+        {
+          "ridge": 0.1,
+          "strength": 1.0,
+          "queries": 16,
+          "hit_at_1": 0.75,
+          "known_positive_recall_at_5": 0.875,
+          "mrr_at_10": 0.8098958333333334
+        },
+        {
+          "ridge": 1.0,
+          "strength": 0.25,
+          "queries": 16,
+          "hit_at_1": 0.75,
+          "known_positive_recall_at_5": 0.875,
+          "mrr_at_10": 0.8125
+        },
+        {
+          "ridge": 1.0,
+          "strength": 0.5,
+          "queries": 16,
+          "hit_at_1": 0.75,
+          "known_positive_recall_at_5": 0.875,
+          "mrr_at_10": 0.8125
+        },
+        {
+          "ridge": 1.0,
+          "strength": 1.0,
+          "queries": 16,
+          "hit_at_1": 0.75,
+          "known_positive_recall_at_5": 0.875,
+          "mrr_at_10": 0.8005952380952381
+        },
+        {
+          "ridge": 10.0,
+          "strength": 0.25,
+          "queries": 16,
+          "hit_at_1": 0.75,
+          "known_positive_recall_at_5": 0.875,
+          "mrr_at_10": 0.8125
+        },
+        {
+          "ridge": 10.0,
+          "strength": 0.5,
+          "queries": 16,
+          "hit_at_1": 0.75,
+          "known_positive_recall_at_5": 0.875,
+          "mrr_at_10": 0.8125
+        },
+        {
+          "ridge": 10.0,
+          "strength": 1.0,
+          "queries": 16,
+          "hit_at_1": 0.75,
+          "known_positive_recall_at_5": 0.875,
+          "mrr_at_10": 0.8125
+        }
+      ],
+      "selected": {
+        "ridge": 10.0,
+        "strength": 0.25,
+        "queries": 16,
+        "hit_at_1": 0.75,
+        "known_positive_recall_at_5": 0.875,
+        "mrr_at_10": 0.8125
+      },
+      "adapter_sha256": "6a992a6fad3f0845feb49a8964b995386c0a12df9bf93b9fe5082a5522fc1d86",
+      "scope": "Query adapter only; provider encoder and documents frozen. Synthetic labels; no production promotion from fitting alone."
+    }
+  },
+  "label_notice": "Synthetic source-recovery labels with one known-positive seed. Other candidates can be relevant. Not independent collaboration judgments.",
+  "interpretation": "Known-positive source recovery only; no global quality/market validation claim. Test results never replace frozen selection."
+}

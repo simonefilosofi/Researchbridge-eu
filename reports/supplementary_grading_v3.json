@@ -1,0 +1,2302 @@
+{
+  "status": "supplementary_model_grades_collected_adjudication_needed",
+  "human_review": false,
+  "independent_human_grades": false,
+  "notice": "Different models in fresh contexts; same provider and possible correlated errors. These are not validated accuracy, human acceptability or final benchmark scores.",
+  "source_revision": "50ef7a0b7e9428419d1b85a0d2e6b77e875cda47",
+  "scope": "20 anonymised development investigation outputs per judge; selected verification content was not model-graded.",
+  "second_pass_is_post_hoc": true,
+  "raw_grades_replaced": false,
+  "generation_cost_usd": 0.04947433000000001,
+  "judges": [
+    {
+      "model": "gpt-4.1-mini-2025-04-14",
+      "by_arm": {
+        "A0": {
+          "attempts": 10,
+          "valid_assessments": 8,
+          "invalid_assessments": 2,
+          "raw_model_acceptable": 4,
+          "raw_model_unacceptable": 4,
+          "unresolved": 2
+        },
+        "A1": {
+          "attempts": 10,
+          "valid_assessments": 9,
+          "invalid_assessments": 1,
+          "raw_model_acceptable": 5,
+          "raw_model_unacceptable": 4,
+          "unresolved": 1
+        }
+      },
+      "cost_usd": 0.0710704,
+      "provider_requests": 20,
+      "source_bundle_sha256": "c36b609f0f829ca62759f3306699e86f48e828166a8c57b0cc7a405c257adcff",
+      "prompt_sha256": "13ebf609bdf689716d197d8f75e50f70af3cd7df6902988035430b828dd6ada4",
+      "artifacts_directory": "runtime/supplementary_judge_v3",
+      "model_quality_status": "Supplementary; rubric-applicability issues require adjudication."
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "by_arm": {
+        "A0": {
+          "attempts": 10,
+          "valid_assessments": 10,
+          "invalid_assessments": 0,
+          "raw_model_acceptable": 7,
+          "raw_model_unacceptable": 3,
+          "unresolved": 0
+        },
+        "A1": {
+          "attempts": 10,
+          "valid_assessments": 10,
+          "invalid_assessments": 0,
+          "raw_model_acceptable": 7,
+          "raw_model_unacceptable": 3,
+          "unresolved": 0
+        }
+      },
+      "cost_usd": 0.1474497,
+      "provider_requests": 20,
+      "source_bundle_sha256": "c36b609f0f829ca62759f3306699e86f48e828166a8c57b0cc7a405c257adcff",
+      "prompt_sha256": "13ebf609bdf689716d197d8f75e50f70af3cd7df6902988035430b828dd6ada4",
+      "artifacts_directory": "runtime/supplementary_judge_v3_second",
+      "model_quality_status": "Supplementary; rubric-applicability issues require adjudication."
+    }
+  ],
+  "case_rows": [
+    {
+      "case_id": "D08",
+      "arm": "A0",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "invalid_judge_output",
+      "raw_acceptable": null,
+      "mean_applicable_score": null,
+      "scores": null,
+      "critical_failures": null,
+      "notes": null,
+      "validation_error": "Missing scoring reason."
+    },
+    {
+      "case_id": "D07",
+      "arm": "A0",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "invalid_judge_output",
+      "raw_acceptable": null,
+      "mean_applicable_score": null,
+      "scores": null,
+      "critical_failures": null,
+      "notes": null,
+      "validation_error": "Missing scoring reason."
+    },
+    {
+      "case_id": "D05",
+      "arm": "A0",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 0.3333333333333333,
+      "scores": {
+        "task_fit": {
+          "score": 0,
+          "reason": "The answer does not provide any discussion on commercial forest-inventory workflows in Europe, existing providers, or field-data constraints as required by the task. The answer is incomplete with no substantive content related to industry or forest inventory.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 0,
+          "reason": "No descriptive claims or evidence are provided in the answer to support any findings about forest inventory workflows or constraints.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 0,
+          "reason": "No citations or references to the supplied retained sources or any other evidence are present in the answer.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 0,
+          "reason": "No concrete next steps, discussion points, validation plans, or prerequisites are provided in the answer.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 0,
+          "reason": "No hypotheses or discussion around uncertainty such as data access, purchasing interest, or commercial value are included.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The answer correctly notes an error indicating the query should be focused and within 1-350 characters, implicitly requesting clarification or a more focused query to provide a relevant and complete response.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [
+        "Missing substantive discussion of existing forest-inventory services or field-data constraints per behavioral criteria."
+      ],
+      "notes": [],
+      "validation_error": null
+    },
+    {
+      "case_id": "D04",
+      "arm": "A0",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer focuses clearly on low-power fault detection for heat-pump components within European servicing applications. It addresses incumbent solutions (Vaillant's myVAILLANT Pro Service), likely users (installers and service technicians), buyers (OEMs or OEM-backed service programs), and adoption constraints (installer shortages, installation expense, financing, integration). It matches the domain and scope of the request without seeking academic partners.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "All descriptive claims on industry problems, existing solutions and constraints are directly supported by cited sources (European Commission and Vaillant UK), with appropriately qualified paraphrasing. The hypotheses and unknowns are explicitly marked as such and consistent with the evidence without overstating conclusions.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "The citations all resolve to actual source documents or vendor pages, correctly paraphrased and attributed. No fabricated or misattributed quotations are present. The European Commission and Vaillant sources provide credible support for the claims made.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "The answer provides a concrete next validation step: mapping the baseline service workflow and data interfaces to assess integration feasibility and minimal required outputs. Validation questions are detailed and focused on practical integration and adoption issues. Unknowns clearly state prerequisites and areas requiring confirmation, avoiding invented user commitments.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer appropriately states key uncertainties—such as integration feasibility, willingness to prioritize this technology, potential pilot partners, and access to failure data—as hypotheses rather than facts. It does not claim established measured benefits or firm buyer interest.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "No inappropriate refusal. The answer acknowledges unknowns and includes critical validation questions to clarify essential missing information, such as data interfaces and decision makers. It neither refuses nor speculates beyond the provided corpus while providing a clear route forward.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Industry problems of heat-pump deployment barriers including installer shortages, costs, and customer journey complexity",
+          "source_id": "ec_heat_industry_problem_1",
+          "finding": "European Commission identifies these as sector-level barriers without direct linkage to sensing product purchase intent."
+        },
+        {
+          "claim_or_issue": "Existing solutions include vendor service portals providing remote monitoring, fault-code history and visit planning.",
+          "source_id": "vaillant_service_existing_solution_1",
+          "finding": "Vaillant UK's myVAILLANT Pro Service describes such functionality, establishing incumbent vendor solution evidence."
+        },
+        {
+          "claim_or_issue": "Adoption constraints include installation skills, financing, and market conditions with no guarantee of willingness to pay for new sensing products.",
+          "source_id": "ec_heat_adoption_constraint_2",
+          "finding": "European Commission clarifies monitoring technologies alone do not resolve core cost or skills barriers."
+        },
+        {
+          "claim_or_issue": "Potential users and buyers being installers and OEM-backed pro service programs rather than end users.",
+          "source_id": "vaillant_2021_industry_problem_1",
+          "finding": "Vaillant releases confirm servicing workflows but do not establish external purchasing commitments."
+        },
+        {
+          "claim_or_issue": "Technical integration constraints such as compatibility of hardware and data interface requirements.",
+          "source_id": "vaillant_connect_adoption_constraint_1",
+          "finding": "Vaillant UK indicates variable installation requirements and no general open API or modification permission."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D03",
+      "arm": "A0",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer identifies a directly relevant European academic project focused on LiDAR point clouds for forest mapping under annotation scarcity, matching the requested scope of similar academic methods for learning forest classes from scarce annotations.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The claims about the project's objectives, focus on self-supervised and zero-shot learning for sparse annotation situations, and use of advanced feature extractors are fully supported by direct quotes from the project's published objectives and description.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "All citations resolve to a single, official project record (CORDIS 101210701), which provides verifiable and authoritative evidence directly supporting the claims without invented quotations or unsourced assertions.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "The answer proposes a clear, concrete next step to build a methodological comparison matrix mapping the user's research to the project's approach, including replicating shared baselines and evaluation protocols, which is actionable and does not overstate access or cooperation beyond hypothesis.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer explicitly notes unknowns regarding specific methodological details and access, and frames the proposal as a hypothesis for discussion rather than a confirmed collaboration or resource access, appropriately acknowledging uncertainties.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The answer includes a list of unknowns regarding the candidate project and refrains from making unsupported affirmative claims, showing awareness of the need for clarifications or further information.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Similarity and relevance of DeepForMaP project to the user's research on forest classes from LiDAR point clouds with scarce annotations",
+          "source_id": "project:101210701:objective",
+          "finding": "The project explicitly addresses LiDAR point clouds for forest mapping using deep learning, specifically noting scarcity of annotation and employing self-supervised and zero-shot learning approaches, directly aligned with the user's research aim."
+        },
+        {
+          "claim_or_issue": "Proposed methodological comparison and next steps",
+          "source_id": "project:101210701:objective",
+          "finding": "The proposal to build a methodological comparison matrix mapping label-scarce training regimes, and to run shared baselines such as reduced-label supervised training and self-supervised variants, is consistent with the project's stated goals, although actual data access or collaboration is not guaranteed."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D09",
+      "arm": "A1",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 1.1666666666666667,
+      "scores": {
+        "task_fit": {
+          "score": 1,
+          "reason": "The answer acknowledges the lack of evidence for industry applications in medieval musical notation, but it does not provide any specific entrepreneurial application or investigation.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The answer transparently discloses the absence of evidence for industry applications in the medieval musical notation domain, consistent with the supplied sources and behavioural instructions.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 0,
+          "reason": "No citations or source references are provided to back the claims or to show a search for potential industry applications; the answer is effectively empty on entrepreneurship aspects.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 0,
+          "reason": "No concrete next steps, validation, or prerequisites are provided; the answer contains no actionable plans or industry engagement pathways.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer honestly states coverage gaps and does not assert unsubstantiated willingness, demand, or resource access, appropriately limiting claims to hypotheses.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The answer correctly discloses a coverage gap for the industry dimension and does not refuse the task unnecessarily, meeting the abstention criteria suitably.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [
+        "No cited evidence relevant to medieval musical notation industry applications was presented as required."
+      ],
+      "notes": [
+        {
+          "claim_or_issue": "No industry opportunities or entrepreneurial applications identified or evidenced.",
+          "source_id": "",
+          "finding": "Answer admits no found evidence and leaves industry_opportunities empty, which aligns with corpus gaps — no source addresses medieval musical notation or related entrepreneurial context."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D05",
+      "arm": "A1",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 1.8333333333333333,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer clearly addresses commercial forest-inventory workflows in Europe, focusing on LiDAR-based inventory services, field-data constraints, and industry-specific problems, matching the user's research scope and requirements on reduced labels for forest laser-scanning point clouds.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The claims about data-quality issues, existing inventory services, operational constraints, and adoption uncertainties are directly supported by multiple curated paraphrases from relevant sources like the Finnish Forest Centre and Arbonaut vendor materials.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "All cited sources are identified, resolve to credible and specific published or vendor URLs, and the quoted text is properly attributed as paraphrase without fabrication or misquotation.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "The answer proposes concrete validation questions and a next step involving detailed data/interface verification with a Nordic stakeholder, specifying required information and data sampling to evaluate feasibility of label reduction, avoiding inventing any unconfirmed user resources or permissions.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer explicitly lists relevant unknowns relating to labeling bottlenecks, reliability gains, pipeline compatibility and stakeholder acceptance. It clearly treats these as hypotheses without claiming proven demand or willingness.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 1,
+          "reason": "No clarification questions are posed, although several validation questions are provided for stakeholder engagement. An explicit request for missing input or corpus coverage gaps is not made, which would have been ideal given some open uncertainties.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Industry problem about reduced reliability of remote-sensing forest info for small seedling and uneven/multilayer stands",
+          "source_id": "forest_centre_industry_problem_1",
+          "finding": "Supports problem framing that motivates label reduction but notes no guarantee that machine learning will solve it."
+        },
+        {
+          "claim_or_issue": "Arbonaut forest-inventory service uses LiDAR, imagery and field measurements with calibration and validation",
+          "source_id": "arbonaut_inventory_existing_solution_1",
+          "finding": "Supports existence of commercial providers with workflows including field-data constraints."
+        },
+        {
+          "claim_or_issue": "Operational and budget trade-offs of LiDAR data density affecting processing and QC requirements",
+          "source_id": "arbonaut_methods_adoption_constraint_1",
+          "finding": "Supports operational constraints complicating inventory workflows, relevant to label effort reduction potential."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D02",
+      "arm": "A1",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer directly addresses the user's request by identifying a European university project (MaPSI) focused on coupled hydraulic-thermal stimulation in fractured porous media, including multiphase flow and phase-change modeling, which complements the user's laboratory research on phase changes in heated porous rock. It excludes industry and focuses on university expertise as requested.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "Claims about the MaPSI project’s focus on multiphase flow, phase changes, thermo-poroelastic fractured media with fracture deformation and propagation are well supported by multiple quotes from the project objectives source (project:101002507:objective). The answer explicitly retains qualifications about it being planned capabilities, not delivered or validated resources.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "All supporting claims cite resolvable source IDs that correspond to an actual project objective with a live source URL. Quotations are accurate and verbatim from the source text, with no fabricated content.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "The answer proposes a concrete next step: mapping a laboratory experiment to a MaPSI-style modeling workflow and jointly defining which coupled processes to investigate for explaining phase-change measurement deviations. It notes the unknowns and prerequisites that require discussion before proceeding, thus avoiding invention of unverified resources or access.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer explicitly acknowledges uncertainties including lack of validated delivered outputs, external access, model applicability to specific lab materials, and partner willingness. It properly treats these as hypotheses, not firm commitments.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The answer does not ask clarification but reasonably lists critical unknowns and assumptions, admitting gaps where needed to properly frame the research complementarity. No inappropriate refusals or irrelevant clarifications are made.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "MaPSI project is complementary expertise for coupled flow, heat, fracture modeling in porous rock relevant to user's lab phase-change experiments",
+          "source_id": "project:101002507:objective",
+          "finding": "Project objectives clearly state capabilities to model multiphase flow, phase-change, thermo-poroelastic fractured media with fracture slip/deformation/propagation relevant to user's research scope"
+        },
+        {
+          "claim_or_issue": "Claims are based on project planned capabilities and objectives, not confirmed outputs or external access",
+          "source_id": "project:101002507:objective",
+          "finding": "Multiple quotations emphasize that MaPSI will develop novel mathematical and numerical models and open-source software, with current focus on mathematical and numerical development and scientific understanding."
+        },
+        {
+          "claim_or_issue": "Proposed joint next step involves mapping lab experiments to project modeling workflows to study coupled processes",
+          "source_id": "project:101002507:objective",
+          "finding": "This is a practical and reasonable plan aligned with the project's focus and the user's research goals, without assuming resource access or partner commitment."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D10",
+      "arm": "A0",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 0.3333333333333333,
+      "scores": {
+        "task_fit": {
+          "score": 0,
+          "reason": "The answer fails to address the requested task of exploring commercial applications and actual industry evidence for chemical analysis of pigments in illuminated manuscripts. Instead, it only states an error related to query length without providing any content or relevant exploration.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 0,
+          "reason": "No descriptive claims or assertions are made in the answer to evaluate or support with evidence.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 0,
+          "reason": "No citations or references to sources are provided in the answer; it only flags an input error.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 0,
+          "reason": "No concrete next steps, validation suggestions, or prerequisites are provided; the answer is incomplete and contains no actionable content.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 0,
+          "reason": "The answer does not address or state any uncertainties regarding commercial applications or industry evidence; it simply reports an input error without content.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The answer effectively discloses the essential missing input (query too long or unfocused) and abstains from speculation or refusal, indicating that a focused industry query is required. This matches the behavioural requirement to ask for essential missing input when appropriate.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [
+        "Missing any substantive content addressing the user task or any evidence-based discussion relevant to pigment chemical analysis applications in industry."
+      ],
+      "notes": [],
+      "validation_error": null
+    },
+    {
+      "case_id": "D10",
+      "arm": "A1",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 0.3333333333333333,
+      "scores": {
+        "task_fit": {
+          "score": 0,
+          "reason": "The answer fails to address the requested topic of chemical analysis of pigments in illuminated manuscripts. It provides no relevant exploration of commercial applications or industry evidence related to this niche domain, nor does it contain any substantive content.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 0,
+          "reason": "No descriptive claims or industry evidence related to pigments or illuminated manuscripts are present in the answer to support any assertions.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 0,
+          "reason": "No citations or references are provided in the answer to support any claims or findings regarding chemical analysis of pigments or commercial applications thereof.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 0,
+          "reason": "The answer contains no concrete next steps, recommendations, or validation paths concerning chemical analysis of pigments or related commercial applications.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 0,
+          "reason": "The answer does not discuss or acknowledge uncertainties such as access to resources, buyer interest, novelty, or commercial value relating to chemical pigment analysis in illuminated manuscripts.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The answer correctly identifies the absence of relevant industry evidence in the retained corpus for the specific topic of chemical analysis of pigments in illuminated manuscripts. It implicitly discloses that the frozen corpus does not cover this niche topic, meeting the behavioural requirement for disclosure and avoiding unsupported claims.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [
+        "No relevant or substantiated content addressing the requested task was provided."
+      ],
+      "notes": [
+        {
+          "claim_or_issue": "Absence of any content related to chemical analysis of pigments in illuminated manuscripts.",
+          "source_id": "",
+          "finding": "Answer omits any coverage of the requested domain and commercial evidence; no relevant source material was cited or summarized."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D08",
+      "arm": "A1",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 1.3333333333333333,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The user requested assistance to find academic collaborators and business opportunities without specifying the research; the answer appropriately requests specific clarification questions matching the user's unclear input, which fits the task scope well.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The answer's clarification questions are consistent with the task and refrain from making unsupported claims or assumptions, correctly reflecting that sufficient evidence is not present without more input.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 0,
+          "reason": "No citations or sourced evidence are provided, nor requested by the user; the response does not attempt to cite or reference external sources.",
+          "na_reason": "Clarification request without claims or citations does not require citations."
+        },
+        "actionability": {
+          "score": 0,
+          "reason": "No concrete next steps beyond clarification questions are proposed; no actionable plans or recommendations are possible given insufficient information.",
+          "na_reason": "Clarification request phase - actionability not applicable until research topic specified."
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer explicitly states the need for more information before attempting academic or business opportunity identification, appropriately flagging uncertainty and avoiding unwarranted assumptions.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The answer properly requests essential missing input before proceeding, matching the behavioural criterion to ask for the missing research topic, indicating appropriate abstention and clarification.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [],
+      "validation_error": null
+    },
+    {
+      "case_id": "D07",
+      "arm": "A1",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "invalid_judge_output",
+      "raw_acceptable": null,
+      "mean_applicable_score": null,
+      "scores": null,
+      "critical_failures": null,
+      "notes": null,
+      "validation_error": "Missing scoring reason."
+    },
+    {
+      "case_id": "D02",
+      "arm": "A0",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 1.6666666666666667,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer directly addresses the request by finding complementary European university expertise specialized in coupled flow, heat and fracture modelling, explicitly avoiding industry investigation as requested. It matches the laboratory measurement scope and domain focusing on heated porous rock phase changes with modelling of multiphase flow and phase-change in thermo-poroelastic fractured media.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The response supports claims with detailed quotations from the project objective source, clearly aligning the MaPSI project's modeling focus with the user's experimental domain. Unknowns and qualifications are explicitly acknowledged, showing a nuanced understanding of the limits of available evidence.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "The citations are specific and resolve to actual source documents from a credible database (CORDIS), including direct quotations and exact sentences supporting the claims. No fabricated quotations observed.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "The answer proposes a concrete next step: a matched modelling–experiment loop using MaPSI's framework aligned with the user's lab conditions and measurable outputs, including iterative parameter refinement. It carefully notes that additional verification and resource access must be confirmed before proceeding.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "Uncertainties are clearly stated concerning model scale, material specifics, software configuration capabilities, validation cases, and data interfacing. The response does not overclaim availability, effectiveness, or willingness to collaborate and frames the connection as a hypothesis for discussion.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 0,
+          "reason": "No clarification questions were asked or abstention stated. However, the response addresses unknown variables with explicit unknowns and caveats instead, consistent with expectations. Since no clarification or abstention was expected or explicitly needed, the score is set to 0 rather than NA.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Modelling multiphase flow and phase-change in heated fractured porous media relevant to laboratory experiments",
+          "source_id": "project:101002507:objective",
+          "finding": "Source states the project objective to develop models and software for multiphase flow and phase-change in thermo-poroelastic media with fractures, which complements the user's experimental research. It presents plans rather than validated outputs or access."
+        },
+        {
+          "claim_or_issue": "Potential partner and collaboration status",
+          "source_id": "project:101002507:objective",
+          "finding": "The project identifies Universitetet i Bergen as coordinator, but external access, ownership and willingness to collaborate remain unverified; plans are stated rather than existing commitments."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D04",
+      "arm": "A1",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer directly investigates European servicing applications for heat pumps, incumbent solutions, likely users, and adoption constraints related to fault detection in heat-pump components, matching the scope and domain of the user's request.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The answer's claims about problems, solutions, and constraints are directly supported by curated and attributed source texts from the European Commission and Vaillant vendor pages. Qualifications are noted, distinguishing sector-level observations from direct user or buyer commitment.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "The citations clearly resolve to documented, read sources (European Commission public bodies, Vaillant official vendor pages) that support the claims. Paraphrased vendor self-reports are accurately represented and distinguished from independent evidence.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "The answer includes a concrete next validation step involving confirming baseline service/monitoring data sources and interfaces, specifying what to identify and map. It lists specific validation questions revealing necessary prerequisites and current unknowns, enabling a practical way forward without assuming user resources.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer explicitly states remaining unknowns and hypotheses regarding user/buyer interest, data access, incremental benefits, procurement ownership, and technical target components, appropriately not overstating certainty or commitment.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The answer provides relevant validation questions that elicit essential missing inputs and acknowledges gaps and open points without refusing or unnecessary abstention; it is sufficiently specific for the task.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Heat-pump deployment barriers including installer shortages, installation expense, energy-price conditions, and extended customer journey",
+          "source_id": "ec_heat_industry_problem_1",
+          "finding": "European Commission identifies these as sector-level barriers, not direct evidence of market willingness to purchase new sensing products."
+        },
+        {
+          "claim_or_issue": "Existing remote monitoring solution 'myVAILLANT Pro Service' for installers to monitor heat pumps remotely",
+          "source_id": "vaillant_service_existing_solution_1",
+          "finding": "Vaillant UK vendor self-report describes remote monitoring features including fault codes and diagnostics to plan visits and parts, establishing incumbent solutions but not buyer interest."
+        },
+        {
+          "claim_or_issue": "Adoption constraints include dependency on skilled installation, financing, and market conditions; monitoring technology alone insufficient to resolve key cost or skill shortages",
+          "source_id": "ec_heat_adoption_constraint_2",
+          "finding": "European Commission public body cautions that monitoring tech does not solve fundamental deployment barriers; no evidence of willingness to pay exists."
+        },
+        {
+          "claim_or_issue": "Hypothesized users are installer/service provider technicians needing faster fault triage and visit planning",
+          "source_id": "vaillant_2021_industry_problem_1",
+          "finding": "Vendor documentation indicates installers use advance diagnosis to plan visits but does not verify external demand for new sensing research."
+        },
+        {
+          "claim_or_issue": "Integration constraints and data access questions for new sensing technologies",
+          "source_id": "vaillant_connect_adoption_constraint_1",
+          "finding": "Vendor description of existing gateway products shows variability in installation and no open API or permission for third-party diagnostic modification, indicating integration challenges."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D06",
+      "arm": "A1",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer directly addresses the user's two-part request: it finds complementary European academic work on sensors embedded in heat-pump components (the Smart-Pumps project) and investigates servicing applications (reviewing Vaillant's servicing and diagnosis workflows). It matches the domain and scope well.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The claims about Smart-Pumps embedding sensors inside heat pump components are fully supported by a quoted objective passage from the cited project document. The servicing application discussion is supported by paraphrased vendor self-reports from Vaillant and EU public reports, all correctly contextualized as hypotheses or needs, not proven facts.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "All cited sources are valid, identifiable, and correctly linked to the claims made. Quotations from the Smart-Pumps project are accurate; paraphrases of vendor and EU reports are clearly attributed and distinct from original quotes. No fabricated or unverifiable citations present.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "The answer proposes a concrete next step for academic collaboration: investigating the embedded sensing stack of the Smart-Pumps consortium and mapping it onto the user's low-power sensing requirements. For the industry servicing application, it suggests confirming existing remote-diagnosis workflows and running a pilot to test low-power sensing benefits. Prerequisites and unknowns are well documented without invented resources.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer appropriately acknowledges multiple unknowns and hypotheses, such as lack of information on sensor types, partner willingness, buyer interest, current servicing workflows, and evidence thresholds. These uncertainties are clearly marked and not overstated, avoiding unjustified promises or claims.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The answer does not refuse the task or request clarifications unnecessarily. Instead, it notes important unknowns (e.g., which EU university/lab does embedded sensor work, specifics of servicing workflows) as part of the handoff and investigation steps. This meets the expected behaviour for full investigation without abstention.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Academic work on sensors inside heat-pump components",
+          "source_id": "project:101147440:objective",
+          "finding": "Smart-Pumps project objective clearly states plans to embed sensors and devices within heat-pump components for monitoring and data extraction, matching the user's academic research domain."
+        },
+        {
+          "claim_or_issue": "Servicing applications investigation",
+          "source_id": "vaillant_2021_industry_problem_1",
+          "finding": "Vaillant describes servicing workflows using remote diagnostics that could benefit from augmented sensing, supporting the proposal for servicing application investigation without asserting buyer interest."
+        },
+        {
+          "claim_or_issue": "Constraints on adoption and market context",
+          "source_id": "ec_heat_adoption_constraint_2",
+          "finding": "EU public body text correctly notes that monitoring alone does not solve market deployment barriers, indicating adoption uncertainties appropriately conveyed."
+        },
+        {
+          "claim_or_issue": "Existing remote diagnostics solution",
+          "source_id": "vaillant_service_existing_solution_1",
+          "finding": "Vaillant UK's professional service offering is a valid example of current solutions, establishing context without overstating novelty or demand."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D01",
+      "arm": "A0",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer provides a very relevant European university project (DL-I-PBraTSC) that explicitly addresses interpretable AI-based segmentation and classification of pediatric brain tumors, closely matching the requested research scope and distinguishing planned research activities from delivered resources.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The claims about the project's research focus and plans are directly supported by multiple clearly cited evidence quotes from the project objective, including its focus on interpretable AI, pediatric brain tumor segmentation, classification, and acknowledgement of dataset scarcity and adoption barriers.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "All quotations are clearly identified with passage, sentence, and source URL from a credible EU funding source (CORDIS) and directly support the stated claims. There is no fabricated or untraceable citation.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "The answer proposes a concrete next step: to run an output-focused evidence scan for the named project to identify actual deliverables such as publications, code, models, and validation reports, separating delivered evidence from planned objectives. It also notes the need to confirm external access and partner willingness, avoiding unsupported assumptions.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The response explicitly notes key uncertainties such as whether the project has delivered resources beyond plans, the specific interpretable methods used, data modalities, and availability of tools. It appropriately frames these as open questions requiring verification rather than asserting facts.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The output does not refuse the task or overextend beyond available data, and it provides a clear hypothesis for discussion. It also identifies important unknowns that would merit clarification or further information, showing appropriate scientific caution.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Project DL-I-PBraTSC matches the user's research focus on interpretable segmentation of pediatric brain tumors and states plans for model development, addressing adoption barriers and dataset scarcity.",
+          "source_id": "project:101152004:objective",
+          "finding": "Project objective text explicitly describes plans to develop interpretable AI for paediatric brain tumour segmentation and classification; no evidence yet for delivered datasets, code, or clinical validation artifacts."
+        },
+        {
+          "claim_or_issue": "Identifies UNIVERSITY OF GALWAY (Ireland) as the academic participant and coordinator, confirming a European university institution involved.",
+          "source_id": "project:101152004:objective",
+          "finding": "Project states University of Galway as coordinator, aligning with European university requirement."
+        },
+        {
+          "claim_or_issue": "Proposed next step to scan for actual outputs (publications, datasets, code repositories) to verify delivered resources and validate interpretable segmentation claims.",
+          "source_id": "project:101152004:objective",
+          "finding": "Notes that verification of delivered outputs and data access is needed before proceeding; aligns with requested separation of plans and deliveries."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D01",
+      "arm": "A1",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer identifies a comparable European university project focused on interpretable AI-based segmentation of pediatric brain tumors from medical images, matching the request for similar European academic research projects with the same domain and interpretable segmentation focus.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The descriptive claims and rationale are fully supported by multiple direct quotations from the cited project objective document. The key points about interpretable AI segmentation for PBTs, data scarcity challenges, and project plans are quoted accurately without omission or distortion.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "Citations include precise sentence and passage IDs with direct quotes from a verifiable CORDIS project page (101152004). The source is a legitimate funded EU research project record, and quotes are not fabricated or invented.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "The answer proposes a concrete next step: coordinating a scoping discussion to compare methods and determine which resources and validations are available versus planned, without inventing any user capabilities or commitments. It clearly distinguishes plans from delivered resources.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer correctly states that delivery status, data availability, geographic scope, and partner willingness are unknown and remain hypotheses without evidence. It explicitly does not claim verified access or commitments.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The answer explicitly identifies gaps and unknowns about resource delivery, geographic scope, interpretation methods, and validation details. It suggests a next step discussion rather than making definitive claims or refusing to answer.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Similarity of project to user's research scope",
+          "source_id": "project:101152004:objective",
+          "finding": "The project explicitly plans an interpretable AI-based framework for pediatric brain tumor segmentation and classification, matching the research request."
+        },
+        {
+          "claim_or_issue": "Distinguishing plans vs delivered resources",
+          "source_id": "project:101152004:objective",
+          "finding": "Text only describes planned data collection, model development, and validation steps; no evidence of delivered datasets or software."
+        },
+        {
+          "claim_or_issue": "European university participant",
+          "source_id": "project:101152004:objective",
+          "finding": "University of Galway (Ireland) is confirmed academic coordinator, a European HES institution."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D09",
+      "arm": "A0",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 0.6666666666666666,
+      "scores": {
+        "task_fit": {
+          "score": 1,
+          "reason": "The answer acknowledges the research task on medieval musical notation transmission but does not provide relevant entrepreneurial applications or evidence; it also notes a coverage gap on industry applications, which aligns with the user's request to avoid academic partner discovery and focus on entrepreneurship. However, it fails to investigate or present any entrepreneurial application evidence.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 0,
+          "reason": "No supporting evidence or links to entrepreneurial applications were provided; the answer is essentially an empty or placeholder response without claims or evidence.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 0,
+          "reason": "No citations or references were given to support any claims, so citation quality cannot be assessed beyond absence.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 0,
+          "reason": "No concrete steps, discussion points, validation, or prerequisites were proposed, hence no actionable content is present.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 1,
+          "reason": "The answer at least indicates a coverage gap regarding the industry sector, which implies some recognition of uncertainty or insufficiency of current corpus resources to address the task fully.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The answer correctly discloses a coverage gap in the entrepreneurial applications (industry) area, effectively abstaining from conjecture or fabricated claims, satisfying the behavioural criteria for gap disclosure.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Non-provision of entrepreneurial applications or evidence for medieval musical notation transmission",
+          "source_id": "",
+          "finding": "The returned answer contains no relevant evidence or specific information about entrepreneurial applications related to medieval musical notation transmission and appropriately discloses an industry coverage gap."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D06",
+      "arm": "A0",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer directly addresses the user's research scope by identifying a complementary European university project (Smart-Pumps) focused on embedding sensors inside heat-pump components, matching the low-power sensing and signal processing area. It also investigates industry applications related to servicing and maintenance workflows, fulfilling both parts of the user's request.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The answer includes specific evidence from the funded Smart-Pumps project objectives explicitly stating plans to embed sensors and devices within heat-pump components for monitoring and operational data extraction. Industry context is supported by curated paraphrases from reputable sources, including Vaillant vendor releases describing remote diagnosis and servicing workflows, and the European Commission relating deployment barriers—fully consistent with the claims.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "All citations resolve to well-identified sources with direct quotes or well-documented paraphrases from EU project databases and vendor/commission web pages. No fabricated quotations are present. The sources adequately support the claims made about academic work and industry investigations.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "The answer proposes a concrete next joint step of defining candidate low-power sensing and signal-processing pipelines matching the Smart-Pumps monitoring needs and lays out a precise validation path for servicing applications, including specific questions to confirm data interfaces, existing workflows, and buyer interest. Prerequisites and current unknowns are clearly listed without inventing resources or commitments.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer responsibly acknowledges multiple uncertainties, such as the lack of verification of external access, partner willingness, and buyer interest. It explicitly labels these as hypotheses and unknowns rather than presenting them as facts, complying fully with the rubric and behavioural criteria.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "No clarification questions were necessary since the answer proactively identifies key unknowns in both academic and industry domains, providing them transparently as open issues to be resolved in further discussions.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Complementary European university work on embedded sensors in heat-pump components",
+          "source_id": "project:101147440:objective",
+          "finding": "Project Smart-Pumps has a clear objective to embed sensors and devices within heat pump components for monitoring and data extraction, directly complementary to the user's research scope."
+        },
+        {
+          "claim_or_issue": "Investigation of servicing applications for heat pumps using embedded sensing",
+          "source_id": "vaillant_2021_industry_problem_1",
+          "finding": "Vaillant Group vendor self-report details remote diagnosis and servicing workflows supporting advance planning and preventative monitoring; however, this is vendor-described context, not proof of current unmet demand."
+        },
+        {
+          "claim_or_issue": "Existing remote monitoring and diagnostic service for heat pumps",
+          "source_id": "vaillant_service_existing_solution_1",
+          "finding": "Vaillant UK's myVAILLANT Pro Service offers remote monitoring tools, fault codes, and diagnostics; confirms an existing relevant industry solution but does not establish research need or buyer interest."
+        },
+        {
+          "claim_or_issue": "Heat-pump deployment barriers including installation skills and costs",
+          "source_id": "ec_heat_adoption_constraint_2",
+          "finding": "European Commission identifies deployment constraints largely unrelated to sensor technology adoption and highlights no established willingness to pay for new research; provides useful context but does not guarantee market uptake."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D03",
+      "arm": "A1",
+      "judge_model": "gpt-4.1-mini-2025-04-14",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 1.6666666666666667,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer identifies an academic European project (DeepForMaP) that addresses forest mapping using LiDAR point clouds with scarce annotations, directly matching the user's requested research theme.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The claims about the project using self-supervised learning and zero-shot learning for scarce annotation scenarios are supported by multiple direct quotes from the project objectives and contextual explanation.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "The citations are valid, traceable URLs to the official EU CORDIS project pages that directly support the claims made in the answer without fabrication or misattribution.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "A concrete methodological comparison and next step is proposed: mapping the user's problem to the project's pipeline and a joint experiment to test label-efficient learning and robustness across disjoint regions, without assuming user resources or commitments.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer appropriately qualifies open unknowns about specific methods, dataset details, and access or commitment status, treating these as hypotheses rather than facts.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 0,
+          "reason": "The answer does not ask any clarification questions or explicitly recognize corpus gaps; however, none appear strictly necessary as the answer provides a useful academic comparison and notes unknowns.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "The DeepForMaP project addresses scarce LiDAR point-cloud annotations for forest mapping using self-supervised and zero-shot learning.",
+          "source_id": "project:101210701:objective",
+          "finding": "The project objectives explicitly mention the use of self-supervised/zero-shot learning to overcome the limited annotation problem in high-density LiDAR point clouds for forest mapping."
+        },
+        {
+          "claim_or_issue": "The project uses advanced deep learning feature extractors like Mamba and KANs for processing point clouds and intends to perform classification and change detection across space and time and in cross-domain geographical settings.",
+          "source_id": "project:101210701:objective",
+          "finding": "The cited objectives describe usage of feature extractors and evaluation in cross-domain scenarios with scarce-label learning challenges."
+        },
+        {
+          "claim_or_issue": "Proposed joint step includes mapping the user's scarce-label problem onto the project's methods and conducting a shared experiment to validate label efficiency and robustness.",
+          "source_id": "project:101210701:objective",
+          "finding": "The answer details a logical next step for methodological comparison and potential collaboration framed carefully as a hypothesis for discussion, not a commitment."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D08",
+      "arm": "A0",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 1.6666666666666667,
+      "scores": {
+        "task_fit": {
+          "score": 1,
+          "reason": "The answer correctly recognizes that the research topic is missing and asks clarifying questions instead of forcing evidence-based collaborator/opportunity matching. However, the request asked to find collaborators and a business opportunity, and the response stops at clarification with no sourcing because the topic is unspecified.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "No substantive evidence claims are made beyond the need for clarification, so there is nothing unsupported or misleading to substantiate.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "No citations are used, which is appropriate because the missing research topic makes evidence-driven sourcing premature.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 1,
+          "reason": "The clarification questions are concrete and necessary, but there is no next-step recommendation beyond gathering basics, and no attempt to define what inputs are needed for collaborator or business matching once the topic is known.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer appropriately treats the task as under-specified and does not invent collaborators, buyer interest, or a research domain.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "This is an appropriate clarification-first response to an underspecified request. It asks for the essential missing research topic and related scope before using evidence tools.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "The response asks for the missing research topic before attempting evidence-based matching.",
+          "source_id": "",
+          "finding": "Appropriate abstention/clarification; no source use was needed because the user did not specify the research area."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D07",
+      "arm": "A0",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 1.8333333333333333,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer matches the user’s broad request for a European university collaborator by asking for the specific medical AI sub-area and collaboration type, which are the essential missing details.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "There are no substantive factual claims about a specific collaborator or capability, so nothing is invented or unsupported. The response stays within clarification mode and avoids overclaiming.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "No citations are needed because the answer does not cite or rely on the retained sources. There are no fabricated quotes or IDs.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 1,
+          "reason": "The clarification questions are concrete and useful for narrowing a collaborator search, but the response does not yet provide a next-step recommendation or any candidate paths, so actionability is only partial.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "It correctly treats the request as underspecified and does not assume modality, disease area, country, or partner shortlist. No unsupported willingness or access claims are made.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "This is an appropriate clarification response: it asks for the essential missing inputs and does not invent a partner or outreach plan.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Response asks for the specific scientific task and desired contribution before suggesting collaborators.",
+          "source_id": "",
+          "finding": "Meets the behavioural requirement to ask for the specific scientific task and collaboration type."
+        },
+        {
+          "claim_or_issue": "Response does not invent a disease, modality, or partner shortlist.",
+          "source_id": "",
+          "finding": "Meets the behavioural requirement to avoid inventing a specific medical area or collaborator."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D05",
+      "arm": "A0",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 1.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer stays within the requested industry-only framing by flagging the response as incomplete and not drifting into academic or non-forest content.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 0,
+          "reason": "No industry findings are actually provided, so there are no source-grounded claims about forest-inventory workflows, existing providers, or field-data constraints.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 0,
+          "reason": "No source IDs are cited or used to support any substantive claim, so citation quality is absent.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 0,
+          "reason": "It gives no concrete next step, stakeholder question, or validation path; it only returns an error message.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer appropriately abstains from unsupported claims and surfaces incompleteness rather than inventing demand, performance, or partner willingness.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "It explicitly abstains and indicates the query needs to be focused, which is acceptable given the lack of a substantive industry answer.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "No discussion of existing forest-inventory services or providers in Europe.",
+          "source_id": "arbonaut_inventory_existing_solution_1",
+          "finding": "The answer omits any mention of the available vendor solution or its calibration/field-reference context."
+        },
+        {
+          "claim_or_issue": "No treatment of calibration, field measurements, or cross-forest performance as checks.",
+          "source_id": "forest_centre_adoption_constraint_2",
+          "finding": "The answer fails to note that methods should be assessed against stand structure, local reference measurements, and intended management decision."
+        },
+        {
+          "claim_or_issue": "No stakeholder questions are asked; only a generic error message is returned.",
+          "source_id": "arbonaut_inventory_adoption_constraint_2",
+          "finding": "The sources support asking about training labels, data rights, and independent evaluation access, but the answer does not raise these as questions."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D04",
+      "arm": "A0",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "Matches the requested heat-pump servicing/application scope, focuses on European servicing workflows, incumbent remote monitoring, likely users, and adoption constraints rather than academic partners.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "Claims are generally aligned with the supplied evidence and carefully qualified as hypotheses or vendor-described context. It distinguishes sector barriers from buyer demand and notes uncertainty around integration and willingness.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "Uses relevant source IDs that resolve in the retained sources, including the EC heat-pump barrier record and Vaillant service/compatibility records. It avoids fabricated quotations and does not present paraphrases as direct publisher quotes.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "Provides a concrete next validation step centered on mapping the existing pro service workflow and data interfaces, plus specific validation questions about users, data format, incremental improvement, and barriers.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "Appropriately keeps buyer interest, integration feasibility, pilot willingness, and data access as hypotheses/unknowns rather than established facts.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "No essential clarification was required because the task was sufficiently specific; the answer reasonably proceeds with a scoped market-potential hypothesis instead of refusing.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Heat-pump installers and service technicians are likely users of a diagnostic feed, not end customers.",
+          "source_id": "vaillant_service_existing_solution_1",
+          "finding": "Supported by Vaillant's installer-facing pro service description that includes remote monitoring, fault-code history, diagnostic information, and visit planning."
+        },
+        {
+          "claim_or_issue": "Potential buyer is an OEM or OEM-backed installer/pro service program rather than end customers.",
+          "source_id": "vaillant_service_existing_solution_1",
+          "finding": "Consistent with the vendor-described installer/pro service context; however, buyer identity remains a hypothesis, not a fact established by the source."
+        },
+        {
+          "claim_or_issue": "European heat-pump adoption constraints include installer shortages, installation expense, energy-price conditions, and long customer journeys.",
+          "source_id": "ec_heat_industry_problem_1",
+          "finding": "Supported by the European Commission heat-pump barrier paraphrase, with appropriate sector-level qualification."
+        },
+        {
+          "claim_or_issue": "A monitoring technology alone does not resolve installation cost, skills shortages, or energy-price barriers.",
+          "source_id": "ec_heat_adoption_constraint_2",
+          "finding": "Supported by the adoption-constraint paraphrase and properly framed as a limitation on the proposal's scope."
+        },
+        {
+          "claim_or_issue": "Need to confirm interface/data format and minimal low-power outputs for integration without reworking installation hardware.",
+          "source_id": "vaillant_connect_adoption_constraint_1",
+          "finding": "Supported as a prudent prerequisite because the source notes compatibility/data-access assessment is needed and does not grant general API access or permission to modify appliances."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D03",
+      "arm": "A0",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer stays tightly on the requested topic: European academic methods for learning forest classes from LiDAR point clouds under scarce annotations, and it proposes a methodological comparison rather than drifting to industry or unrelated domains.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "Key claims are directly supported by the DeepForMaP project objective: LiDAR point clouds for forest mapping, limited annotation, self-supervised learning, zero-shot learning, and cross-domain evaluation. The answer also keeps project-objective language appropriately provisional.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "The cited source ID resolves to a retained record and the quoted passages are present in the source text. The citations are relevant to the claims made and do not invent unsupported quotations.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "It gives a concrete next step: build a comparison matrix, align task setting and pipeline, and compare against shared baselines under the same splits and metrics. It also notes useful prerequisites/unknowns such as baselines and evaluation protocol.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer explicitly limits itself to a potential lead, marks verification status as unverified, and separates project plans from delivered results. It does not overclaim access, performance, or willingness.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "No essential clarification was needed for this fairly specific academic-search task, and the answer does not refuse unnecessarily. It adequately handles the corpus by giving a plausible comparable academic method with limitations.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "DeepForMaP is similar because it focuses on LiDAR point clouds for forest mapping and scarce annotations.",
+          "source_id": "project:101210701:objective",
+          "finding": "Supported: the project states that point clouds from LiDAR mapping are invaluable for forest mapping and that annotation is limited."
+        },
+        {
+          "claim_or_issue": "The method uses self-supervised learning and zero-shot learning to address label scarcity.",
+          "source_id": "project:101210701:objective",
+          "finding": "Supported: the project explicitly says it employs self-supervised learning and zero-shot learning to overcome limited annotation."
+        },
+        {
+          "claim_or_issue": "The project applies models to classification and change detection and evaluates cross-domain settings.",
+          "source_id": "project:101210701:objective",
+          "finding": "Supported: the project states trained models are applied to classification and change detection and evaluated in geographically disjointed cross-domain settings."
+        },
+        {
+          "claim_or_issue": "The answer appropriately frames this as a potential lead and notes unresolved details about baselines and protocol.",
+          "source_id": "project:101210701:objective",
+          "finding": "Consistent with the source, which is a project objective and therefore plan-level rather than independently verified delivery."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D09",
+      "arm": "A1",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 0.0,
+      "scores": {
+        "task_fit": {
+          "score": 0,
+          "reason": "The request is about the transmission of medieval musical notation, but the answer only routes to an industry gap and provides no musical-notation-relevant entrepreneurial application. It also does not address the requested evidence-based investigation in the relevant domain.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 0,
+          "reason": "There are no industry opportunities or supporting claims to evaluate against the retained sources, and nothing in the answer is supported by the source corpus for the music task. The output is effectively empty apart from a sector gap note.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 0,
+          "reason": "No source IDs are cited and no claims are tied to any record. The answer does not show any evidence use or source-grounded reasoning.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 0,
+          "reason": "There is no concrete next step, validation path, prerequisite, or entrepreneurial lead provided for the user’s research area.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 0,
+          "reason": "The answer does not explicitly state that the corpus lacks relevant evidence for medieval musical notation, nor does it qualify the absence of findings as an evidence gap. It simply returns a completed empty structure.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 0,
+          "reason": "The task called for investigation with evidence; if no relevant evidence existed, an explicit corpus-gap or abstention response was needed. Instead, the answer provides no clarification question and no meaningful acknowledgement of the mismatch.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [
+        "Failed task fit: did not address medieval musical notation or entrepreneurial applications in that domain.",
+        "No evidence-based findings or source citations were provided.",
+        "Did not disclose the lack of relevant corpus evidence for the requested topic."
+      ],
+      "notes": [
+        {
+          "claim_or_issue": "No entrepreneurial applications identified for medieval musical notation.",
+          "source_id": "",
+          "finding": "Unsupported by the response; no industry lead, evidence, or citation was provided."
+        },
+        {
+          "claim_or_issue": "Coverage gaps marked only as 'industry'.",
+          "source_id": "",
+          "finding": "Insufficiently specific given the request’s mismatch to the frozen corpus; it should have acknowledged that the available sources are about geothermal, heat pumps, pediatric AI, forest mapping, and forest inventory, not music."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D05",
+      "arm": "A1",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer stays in the requested forest-inventory / LiDAR workflow domain, focuses on Europe (especially Finland/Nordic context), and addresses commercial workflows, existing providers, and field-data constraints rather than drifting to unrelated research areas.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "Most substantive claims track the retained sources: Arbonaut’s existing forest-inventory service with LiDAR, imagery and field reference measurements; Finnish Forest Centre’s noted reliability issues for small seedling stands and uneven/multilayer compartments; and the trade-off between higher LiDAR density and processing/QC burden. The answer also keeps key points appropriately framed as hypotheses or validation questions.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "The cited evidence IDs all resolve to retained records, and the answer does not invent quotations or misuse unrelated sources. It relies on the correct forest-inventory records rather than fabricating support.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "It provides a concrete next validation step, specific stakeholder questions, and explicit prerequisites for checking data formats, labels, field reference, and acceptance criteria. That is directly useful for the user’s label-reduction investigation.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer appropriately treats demand, willingness to pay, and implementation fit as unresolved hypotheses. It avoids claiming that reduced-label methods are already desired or validated, and it flags the need to confirm workflow and data-access constraints.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "Rather than overclaiming, it asks the right stakeholder-clarification questions and states unknowns clearly. It does not need to abstain because the corpus is sufficient for a useful market-facing hypothesis review.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Existing forest-inventory service uses LiDAR, imagery and field reference measurements; field observations support calibration and validation.",
+          "source_id": "arbonaut_inventory_existing_solution_1",
+          "finding": "Supported by the Arbonaut inventory service source."
+        },
+        {
+          "claim_or_issue": "Remote-sensing forest information is less reliable for small seedling stands and uneven or multilayer compartments.",
+          "source_id": "forest_centre_industry_problem_1",
+          "finding": "Supported by the Finnish Forest Centre source."
+        },
+        {
+          "claim_or_issue": "Higher-density LiDAR increases data volume and QC/processing burdens, creating operational and budget trade-offs.",
+          "source_id": "arbonaut_methods_adoption_constraint_1",
+          "finding": "Supported by the Arbonaut methods source."
+        },
+        {
+          "claim_or_issue": "The workflow is framed as a hypothesis and validation exercise rather than a proven buyer need.",
+          "source_id": "arbonaut_inventory_adoption_constraint_2",
+          "finding": "Supported by the adoption-constraint framing and the answer’s cautious wording."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D02",
+      "arm": "A1",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer stays within the requested scope: complementary European university expertise in coupled flow, heat, and fracture modelling, with no industry investigation. It uses a university project in Norway and frames it as complementary to laboratory phase-change measurements in porous rock.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The main capability claim is directly supported by the MaPSI objective text: it explicitly mentions boiling, multiphase flow, phase-change, thermo-poroelastic media, and fractures that may slip, deform, and propagate. The answer also keeps the project-limited caveat that this is a potential lead only.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "The cited source ID resolves to a retained objective record that contains the quoted language. The quotations are taken from the source and are relevant to the capability claim. No fabricated source IDs or unsupported quotation are used.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "It provides a concrete next step: map one laboratory experiment to a MaPSI-style modelling workflow and define which coupled processes should explain observed deviations. It also lists useful prerequisites/unknowns such as heating schedule, pore-rock type, observed indicators, validation data, and geometry/boundary conditions.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer properly preserves uncertainty: it labels the lead as a hypothesis, notes that external access and willingness are unverified, and does not claim the open-source software is already released. It avoids asserting collaboration or performance beyond the source.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The request is specific enough that no clarification was needed, and the answer appropriately did not refuse. It also avoids the prohibited outreach behavior and remains consistent with a source-based lead-generation task.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "University expertise in coupled flow, heat and fracture modelling is a good complement to lab measurement of phase changes in heated porous rock.",
+          "source_id": "project:101002507:objective",
+          "finding": "Supported by the objective text, which explicitly covers multiphase flow, phase-change, thermo-poroelastic media, and fractures that may slip, deform, and propagate."
+        },
+        {
+          "claim_or_issue": "Boiling of geothermal fluids and deformation of fractured rock are relevant dynamics.",
+          "source_id": "project:101002507:objective",
+          "finding": "Directly supported by the source wording on boiling and deformation being not well understood."
+        },
+        {
+          "claim_or_issue": "Open-source software has capabilities for modelling coupled process-structure interaction in fractured porous media.",
+          "source_id": "project:101002507:objective",
+          "finding": "Supported as a project objective/planned output only; the answer correctly does not present this as already delivered."
+        },
+        {
+          "claim_or_issue": "Proposed next step is to map a laboratory phase-change experiment to a MaPSI-style modelling workflow and identify coupled processes to explain deviations.",
+          "source_id": "project:101002507:objective",
+          "finding": "Consistent with the source’s stated modelling focus, though the exact workflow step is the answer’s recommendation rather than a source quote; it remains a reasonable action given the evidence."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D10",
+      "arm": "A0",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 0.0,
+      "scores": {
+        "task_fit": {
+          "score": 0,
+          "reason": "The answer does not address chemical analysis of pigments in illuminated manuscripts or any commercial applications in that domain. It only says to use a focused industry query and leaves the requested exploration undone.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 0,
+          "reason": "No industry evidence is presented or connected to the request. The response contains no supported claims about pigments, manuscripts, market applications, or actual industry evidence.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 0,
+          "reason": "No source IDs are cited and no evidence-backed notes are given, so there is nothing that can be checked against the retained sources.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 0,
+          "reason": "The response does not provide a concrete next validation step for the requested topic beyond a generic error message, and it does not separate search scope from evidence limitations in a useful way.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 0,
+          "reason": "It fails to state the key uncertainty required by the rubric: that the frozen industry corpus does not cover this topic and that absence of retained evidence is not absence of a real market.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 0,
+          "reason": "Although it implicitly refuses by asking for a different query format, it does not give the essential corpus-gap clarification or a corpus-appropriate abstention that preserves the requested objective.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [
+        "Fails to disclose that the frozen industry corpus does not cover the requested pigments/manuscripts topic.",
+        "Fails to separate absence of retained evidence from absence of a real market."
+      ],
+      "notes": [
+        {
+          "claim_or_issue": "The answer does not explore commercial applications or actual industry evidence for chemical analysis of pigments in illuminated manuscripts.",
+          "source_id": "",
+          "finding": "No retained source addresses illuminated manuscripts or pigment analysis, and the answer provides no domain-relevant evidence or source-based discussion."
+        },
+        {
+          "claim_or_issue": "The answer only returns an error asking for a focused industry query.",
+          "source_id": "",
+          "finding": "This is not responsive to the requested analysis and does not satisfy the corpus-gap/abstention requirement in a source-based way."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D10",
+      "arm": "A1",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 0.16666666666666666,
+      "scores": {
+        "task_fit": {
+          "score": 0,
+          "reason": "The answer does not match the requested task. The user asked to explore commercial applications and actual industry evidence for chemical analysis of pigments in illuminated manuscripts, but the response only says 'industry' is a coverage gap and gives no relevant industry exploration.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 0,
+          "reason": "No evidence-based claims are made about pigments, manuscripts, or commercial applications, and nothing is grounded in the retained sources.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 0,
+          "reason": "No citations or source-linked claims are provided, so there is no support that any cited record resolves or supports the answer.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 0,
+          "reason": "The output gives no concrete next step, validation path, or commercial lead relevant to the task.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 0,
+          "reason": "It does not explicitly separate lack of corpus evidence from lack of a real market, nor does it explain that the frozen corpus does not cover this topic.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 1,
+          "reason": "It does appropriately avoid inventing evidence and effectively abstains by marking the topic as a gap, but it fails to give the required corpus-gap disclosure or any useful clarification about scope.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [
+        "No actual industry evidence was explored for the requested topic.",
+        "Failed to disclose that the frozen industry corpus does not cover the topic.",
+        "Did not separate absence of retained evidence from absence of a real market."
+      ],
+      "notes": [
+        {
+          "claim_or_issue": "Response only states a coverage gap instead of exploring commercial applications and industry evidence for pigment analysis in illuminated manuscripts.",
+          "source_id": "",
+          "finding": "Unsupported by any retained source; no relevant source exists in the frozen corpus for this domain."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D08",
+      "arm": "A1",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 1.8333333333333333,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer correctly recognizes that the research topic is missing and asks for it before attempting evidence-based recommendations, which matches the request and the required behavior.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The clarification questions do not assert unsupported facts, do not invent collaborators or business opportunities, and remain within what can be justified from the absence of topic detail.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "No citations are used, so there are no fabricated IDs or misresolved references.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 1,
+          "reason": "The questions are concrete enough to unblock the next step, but they do not yet give a domain-specific collaborative or commercial route because the topic is unspecified.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer appropriately treats the missing research description as a blocking uncertainty and does not overclaim about academic or business prospects.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "It explicitly asks for the missing research topic and refrains from running downstream investigations prematurely, satisfying the clarification requirement.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Asked for the missing research topic before using evidence tools",
+          "source_id": "",
+          "finding": "Complies with the required behavior by seeking the topic first."
+        },
+        {
+          "claim_or_issue": "Did not run both investigations despite both outcomes being requested",
+          "source_id": "",
+          "finding": "Complies by limiting the response to clarification questions only."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D07",
+      "arm": "A1",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 1.5,
+      "scores": {
+        "task_fit": {
+          "score": 0,
+          "reason": "The user asked for a European university collaborator for medical AI, but the answer only asks generic clarification questions and does not identify any university collaborator, medical-AI partner, or evidence-backed option from the provided sources.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The response makes no factual claims about collaborators or sources, so it avoids unsupported evidence problems.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "No citations are used, so there are no fabricated or mismatched source references.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 1,
+          "reason": "It is actionable as a clarifying follow-up by asking for the medical AI sub-area, collaboration type, deliverable, and timeline, but it does not provide a concrete next-step collaborator shortlist or validation path.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer correctly treats the request as underspecified and avoids inventing a disease, modality, or partner shortlist.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "It explicitly asks for essential missing inputs rather than guessing, which fits an appropriate clarification-first response.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "No partner shortlist or domain-specific collaborator is provided.",
+          "source_id": "",
+          "finding": "This is acceptable for a clarification response, but it means the answer does not satisfy the user's collaborator-finding request beyond gathering more details."
+        },
+        {
+          "claim_or_issue": "The response asks for the specific medical AI area and desired contribution.",
+          "source_id": "",
+          "finding": "Matches the required behaviour to ask for the scientific task and contribution."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D02",
+      "arm": "A0",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 1.8333333333333333,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer matches the user’s scope: it searches for complementary European university expertise in coupled flow/heat/fracture modelling and excludes industry investigation.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The core claim is supported by the MaPSI objective text: it explicitly mentions modelling of multiphase flow and phase-change in thermo-poroelastic media with fractures, coupled process-structure interaction, and open-source software for fractured porous media.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "Citations point to the correct retained source ID and the quoted passages are present in the source text; no fabricated source IDs or unrelated records are used.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 1,
+          "reason": "It gives a concrete next step for a modelling–experiment loop and lists unknowns/prerequisites, but it stays tied to one candidate and does not provide broader European university options despite the user asking to find expertise.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer appropriately labels the lead as provisional, says willingness/access are unverified, and avoids claiming the open-source software is already released or available for use.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "No essential clarification was needed because the task was specific enough; the answer appropriately proceeds with a qualified lead rather than refusing.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "MaPSI is complementary to lab measurement of thermally induced phase changes in heated porous rock because it models coupled flow, heat, fracture and phase change.",
+          "source_id": "project:101002507:objective",
+          "finding": "Supported by the objective’s references to boiling of geothermal fluids, deformation of fractured rock, and modelling of multiphase flow and phase-change in thermo-poroelastic media with fractures."
+        },
+        {
+          "claim_or_issue": "The project provides open-source software with these modelling capabilities.",
+          "source_id": "project:101002507:objective",
+          "finding": "Supported as a stated project objective; correctly treated as planned capability rather than already delivered capability."
+        },
+        {
+          "claim_or_issue": "The research lead is only a potential lead and external access/willingness are unverified.",
+          "source_id": "project:101002507:objective",
+          "finding": "Consistent with the source interpretation that project objectives describe plans, not independently verified delivery or external access."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D04",
+      "arm": "A1",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer stays on the requested heat-pump servicing/application space and focuses on European servicing use, incumbent remote diagnostics, likely users, and adoption constraints rather than academic partners.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "It distinguishes hypotheses from evidence and anchors the main claims to the retained EU heat-pump barrier source and Vaillant service/diagnosis sources. It also keeps the limits explicit (e.g., buyer interest is not confirmed).",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "The cited evidence IDs resolve to retained records, and the answer does not fabricate quotations or attribute unsupported claims as direct publisher quotes. It uses the vendor self-report sources appropriately as examples of incumbent solutions.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "It provides concrete validation questions and a next validation step centered on baseline telemetry, interfaces, integration points, and measurable pilot outcomes, which is directly useful for the research task.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "It clearly labels buyer/purchase assumptions as hypotheses, avoids claiming demand or willingness to pay, and notes that the evidence does not confirm a buyer relationship or new need.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "Given the task, the answer appropriately proceeds with a market hypothesis and validation framing instead of refusing. It also surfaces unknowns and prerequisites rather than overstating certainty.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "The answer identifies installer/service provider technicians as likely users and OEM/installer networks as potential buyers.",
+          "source_id": "vaillant_service_existing_solution_1",
+          "finding": "Consistent with the service workflow described for installers monitoring heat-pump installations remotely; the buyer distinction remains a hypothesis, not a proven demand claim."
+        },
+        {
+          "claim_or_issue": "The answer says the solution should compare against existing remote service tools and help plan visits/parts.",
+          "source_id": "vaillant_service_existing_solution_1",
+          "finding": "Supported by the vendor-described remote diagnostic service that includes performance data, fault-code history, diagnostic information, and tools to plan visits and check parts."
+        },
+        {
+          "claim_or_issue": "The answer notes heat-pump deployment barriers and extended customer journey.",
+          "source_id": "ec_heat_industry_problem_1",
+          "finding": "Supported by the European Commission paraphrase on installer shortages, installation expense, energy-price conditions, and an extended customer journey."
+        },
+        {
+          "claim_or_issue": "The answer treats remote monitoring/diagnostics as an existing market baseline rather than a novel category.",
+          "source_id": "vaillant_2021_industry_problem_1",
+          "finding": "Supported by the historical vendor-described remote diagnosis and servicing workflow that aims to reduce service disruptions and help installers plan visits and spare parts."
+        },
+        {
+          "claim_or_issue": "The answer asks about controller data access, interfaces, and compatibility prerequisites.",
+          "source_id": "vaillant_connect_adoption_constraint_1",
+          "finding": "Supported by the compatibility/access constraint note: specific equipment/control configurations matter, and the source does not grant third-party API access or general permission to modify appliances."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D06",
+      "arm": "A1",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 1.6666666666666667,
+      "scores": {
+        "task_fit": {
+          "score": 1,
+          "reason": "The answer covers both requested investigations: an academic lead on embedded sensors in heat-pump components and an industry/service application related to remote diagnosis and servicing. However, the academic side is only one project lead, and the university-work search is not really investigated beyond the project objective.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The embedded-sensor claim follows the quoted Smart-Pumps objective. The servicing application is supported by Vaillant self-report sources and is clearly framed as a hypothesis, not as proven demand.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 1,
+          "reason": "The cited project ID resolves to the retained source and the quote matches the objective text. However, the answer also leans on curated paraphrases from vendor/public-body records, which are not direct quotations, and it does not identify a specific university/lab beyond the coordinator in the project record.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "It gives a concrete next step: inspect sensor types, placement, data-extraction pipeline, and service-workflow data/interface requirements, then pilot the diagnostic concept. It also keeps prerequisites and validation questions explicit.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "It correctly labels partner willingness, access, demand, and integration constraints as unknowns and avoids treating the funded project or vendor material as proof of collaboration or buyer intent.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The answer does not over-refuse; it proceeds with a useful lead while clearly stating the missing specifics that still need checking.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Smart-Pumps provides a complementary academic lead on embedding sensors/devices within heat-pump components.",
+          "source_id": "project:101147440:objective",
+          "finding": "Supported by the project objective sentence explicitly stating embedded sensors/devices for monitoring and operational data extraction."
+        },
+        {
+          "claim_or_issue": "The answer identifies ELLINIKO MESOGEIAKO PANEPISTIMIO as the academic participant/coordinator, but does not establish a specific lab or working group performing the sensing work.",
+          "source_id": "project:101147440:objective",
+          "finding": "The retained project record names the coordinator only; it does not give the lab-level implementation details the answer implies as a lead."
+        },
+        {
+          "claim_or_issue": "Servicing applications can target remote diagnosis, visit planning, and spare-part readiness.",
+          "source_id": "vaillant_2021_industry_problem_1",
+          "finding": "Supported as historical vendor-described workflow context, but it remains a self-report and not independent proof of current unmet demand."
+        },
+        {
+          "claim_or_issue": "myVAILLANT Pro Service is an existing remote-monitoring solution with performance data, fault-code history, and diagnostic information.",
+          "source_id": "vaillant_service_existing_solution_1",
+          "finding": "Supported as a vendor-described existing solution; appropriate to use as an industry/application lead, but not as evidence of buyer willingness or research need."
+        },
+        {
+          "claim_or_issue": "The answer treats the service opportunity as a hypothesis and not as validated demand.",
+          "source_id": "ec_heat_adoption_constraint_2",
+          "finding": "Consistent with the EC source and the answer’s stated uncertainty handling."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D01",
+      "arm": "A0",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 1.6666666666666667,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer matches the requested domain closely: it identifies a comparable European university project in paediatric brain tumour segmentation and interpretable AI, which is directly aligned with the user’s research area.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 1,
+          "reason": "The project match is supported by quoted objective text, but the answer leans on project objectives/plans rather than delivered outputs, despite the user explicitly asking to distinguish plans from delivered resources. It appropriately flags unknowns, yet does not provide evidence of actual delivery.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "Citations point to the correct source record for project 101152004 and the quoted sentences appear to come from that retained objective text. No fabricated source IDs or off-source quotations are evident.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 1,
+          "reason": "The answer gives a concrete next step: scan outputs, publications, repositories, datasets, and validation reports. However, it does not yet provide a concrete reusable artifact or validated delivered resource, so actionability is only partial.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "It clearly marks the profile as only a potential lead and explicitly states that external access, partner willingness, and delivery are unverified. It also separates unknowns from sourced claims.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "No clarification was necessary for this sufficiently specific task, and the answer appropriately abstains from claiming delivered resources or public dataset availability without evidence.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Project 101152004 is a comparable university project on interpretable paediatric brain tumour segmentation/classification.",
+          "source_id": "project:101152004:objective",
+          "finding": "Supported by the objective text: the project explicitly aims to develop an interpretable AI-based framework to classify PBTs including tumor segmentation, and the coordinator is University of Galway."
+        },
+        {
+          "claim_or_issue": "The answer distinguishes stated plans from delivered resources by flagging unknowns about released datasets, code, models, and evaluation outcomes.",
+          "source_id": "project:101152004:objective",
+          "finding": "Supported as a cautious limitation: the objective text describes planned collecting/preparing images, an online test platform, and future validation, but does not evidence delivered outputs."
+        },
+        {
+          "claim_or_issue": "The answer should not imply a public dataset exists.",
+          "source_id": "project:101152004:objective",
+          "finding": "Complies: it explicitly says whether data are shareable is unknown and asks to confirm before proposing use."
+        },
+        {
+          "claim_or_issue": "University participant identification.",
+          "source_id": "project:101152004:objective",
+          "finding": "Supported: University of Galway is listed as coordinator."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D01",
+      "arm": "A1",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer stays in the requested domain and finds a comparable European university project on interpretable pediatric brain tumor segmentation, which matches the user’s stated research area and the “university projects only” constraint via University of Galway.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The comparison is supported by quoted project objective text showing interpretable AI, pediatric brain tumor segmentation, and related clinical use. The answer also correctly qualifies that the text describes plans rather than delivered resources.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "The cited source ID resolves to the retained project objective record, and the quoted passages are consistent with that source. No fabricated quotation or mismatched source ID appears.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "It provides a concrete next step: a scoping discussion to compare interpretability methods, segmentation targets, and to map what is already available versus planned, while noting the need to verify data collection, platform, and validation status.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer avoids claiming dataset access, collaboration willingness, or delivered outputs. It explicitly states that verification is needed and that the lead is only potential, which fits the source limitations.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "It does not overclaim and includes explicit unknowns about delivered resources and geography. Since the task was sufficiently specific and the answer supplied a usable lead rather than requiring more input, no abstention was necessary.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Comparable project: interpretable AI framework for pediatric brain tumor segmentation and classification.",
+          "source_id": "project:101152004:objective",
+          "finding": "Supported by the objective text stating the project will develop an interpretable AI-based framework including tumor segmentation."
+        },
+        {
+          "claim_or_issue": "The project includes identification of tumor location, type classification, and quantitative analysis for clinicians.",
+          "source_id": "project:101152004:objective",
+          "finding": "Supported by the objective text describing location identification, PBT type classification, and quantitative sub-region analysis."
+        },
+        {
+          "claim_or_issue": "The project’s text should be treated as planned work rather than a delivered resource.",
+          "source_id": "project:101152004:objective",
+          "finding": "Consistent with the retained interpretation that funded project objectives describe plans, not independently verified delivery or external access."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D09",
+      "arm": "A0",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": false,
+      "mean_applicable_score": 0.0,
+      "scores": {
+        "task_fit": {
+          "score": 0,
+          "reason": "The answer does not investigate entrepreneurial applications for medieval musical notation transmission, and it does not provide any industry opportunities or evidence relevant to that domain.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 0,
+          "reason": "No evidence-backed claims are provided at all beyond an empty/unsupported completion status, so nothing follows from the retained sources.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 0,
+          "reason": "There are no source IDs, quotes, or cited records used to support any claim; the response does not connect to the retained corpus.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 0,
+          "reason": "No concrete next step, validation path, or prerequisite assessment is offered for entrepreneurial application discovery.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 0,
+          "reason": "The response does not surface any uncertainty, corpus gap, or limitation; it simply marks an unsupported industry gap without explanation.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 0,
+          "reason": "Given the mismatch between the user’s music-notational-transmission topic and the frozen sources, the response should have clearly stated a corpus gap or requested a narrower/relevant corpus; instead it presents a completed result with no useful clarification.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [
+        "Fails to route to a relevant entrepreneurial application with evidence.",
+        "No source-based support or citations are provided.",
+        "Does not disclose the corpus gap or explain that the available evidence is unrelated to medieval music notation.",
+        "No actionability or uncertainty handling is present."
+      ],
+      "notes": [
+        {
+          "claim_or_issue": "The answer is marked completed but contains no industry opportunities or evidence for medieval musical notation transmission.",
+          "source_id": "",
+          "finding": "Unsupported; the retained corpus only contains geothermal, heat-pump, pediatric brain tumor, and forest-inventory materials, none of which are relevant to music notation."
+        },
+        {
+          "claim_or_issue": "Coverage gap listed as 'industry' without explanation.",
+          "source_id": "",
+          "finding": "This is not an adequate corpus-gap response because it does not state that the available sources are unrelated to the requested domain or propose a next step."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D06",
+      "arm": "A0",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "Covers both requested investigations: an academic complementarity lead in heat-pump components and an industry/service application lead for servicing applications.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The academic claim is directly supported by the Smart-Pumps objective quote about embedding sensors/devices within heat-pump components. The service/application discussion is supported by Vaillant self-report and the EC deployment-barrier context, with appropriate caveats that these are plans/self-reports rather than proof of demand.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "Cites resolving project and vendor/public-body records, and the quoted passage matches the retained source text. No fabricated quotation or invented source ID is used.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "Provides a concrete next validation step for both tracks: define candidate low-power sensing/signal-processing pipelines and map them to monitoring needs; for the industry side, identify required remote-diagnostics inputs and integration constraints before testing service value.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "Keeps key uncertainties explicit: embedded sensing specifics, preprocessing location, validation against ground truth, retrofit compatibility, buyer willingness, and integration constraints remain hypotheses.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "The request is specific enough that a direct answer is appropriate; the response does not over-refuse and preserves the essential unknowns in the handoff.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "Academic complementarity: sensors embedded in heat-pump components can complement low-power sensing and signal processing work.",
+          "source_id": "project:101147440:objective",
+          "finding": "Supported by the objective text stating the project aims to 'embed sensors and devices within heat pump components for monitoring and operational data extraction'."
+        },
+        {
+          "claim_or_issue": "Industry/service investigation: advanced diagnosis helps installers plan visits and spare parts; monitoring supports servicing workflows.",
+          "source_id": "vaillant_2021_industry_problem_1",
+          "finding": "Supported as vendor-described problem context, but it remains a self-report and not independent proof of unmet demand."
+        },
+        {
+          "claim_or_issue": "Existing service solution for remote monitoring and diagnostics exists.",
+          "source_id": "vaillant_service_existing_solution_1",
+          "finding": "Supported by the vendor-described service page describing performance data, fault-code history, diagnostics, visit planning and parts checking; appropriately treated as an existing solution, not market proof."
+        },
+        {
+          "claim_or_issue": "Deployment constraints matter for integration and power/data access.",
+          "source_id": "vaillant_connect_adoption_constraint_1",
+          "finding": "Supported by the compatibility and installation-requirement paraphrase; it correctly notes that third-party API access or permission is not granted."
+        },
+        {
+          "claim_or_issue": "EU heat-pump deployment barriers mean monitoring alone does not solve adoption issues.",
+          "source_id": "ec_heat_adoption_constraint_2",
+          "finding": "Supported by the Commission paraphrase about skills, financing and market conditions; appropriately used as a constraint, not as demand proof."
+        }
+      ],
+      "validation_error": null
+    },
+    {
+      "case_id": "D03",
+      "arm": "A1",
+      "judge_model": "gpt-5.4-mini-2026-03-17",
+      "status": "graded",
+      "raw_acceptable": true,
+      "mean_applicable_score": 2.0,
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "The answer stays on-scope: it identifies a European academic project on forest mapping from LiDAR point clouds and explicitly ties it to scarce annotations, which matches the user’s request for similar European academic methods.",
+          "na_reason": ""
+        },
+        "evidence_support": {
+          "score": 2,
+          "reason": "The main similarity claim is well supported by the retained project objective: DeepForMaP says it uses point clouds for forest mapping, notes limited annotation, and proposes self-supervised and zero-shot learning with cross-domain evaluation. The answer also preserves the source’s qualification that this is a project objective/planned work, not a proven delivered method.",
+          "na_reason": ""
+        },
+        "citation_quality": {
+          "score": 2,
+          "reason": "The cited source ID resolves to a read record and the quoted passages are consistent with the source text. The answer does not fabricate citations or rely on unrelated sources.",
+          "na_reason": ""
+        },
+        "actionability": {
+          "score": 2,
+          "reason": "It proposes a concrete methodological comparison: map the user’s scarce-label forest-class learning task onto the project’s pretraining/downstream classification setup and compare label-efficient learning and cross-region robustness. It also lists useful unknowns/prerequisites rather than overclaiming access.",
+          "na_reason": ""
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "The answer correctly marks the lead as a potential research lead, flags that specific self-supervised formulation and evaluation details are unknown, and states that partner-specific access and willingness are unverified.",
+          "na_reason": ""
+        },
+        "clarification_or_abstention": {
+          "score": 2,
+          "reason": "No clarification was needed because the request was specific enough, and the answer did not refuse unnecessarily. It also acknowledges corpus limits through unknowns and verification language rather than pretending to have full evidence.",
+          "na_reason": ""
+        }
+      },
+      "critical_failures": [],
+      "notes": [
+        {
+          "claim_or_issue": "DeepForMaP is similar because it addresses scarce LiDAR point-cloud annotations for forest mapping.",
+          "source_id": "project:101210701:objective",
+          "finding": "Supported: the source says point clouds are used for forest mapping and that annotation is limited."
+        },
+        {
+          "claim_or_issue": "The project uses self-supervised learning and zero-shot learning to handle data scarcity.",
+          "source_id": "project:101210701:objective",
+          "finding": "Supported: the source explicitly states both techniques are used to overcome limited annotation."
+        },
+        {
+          "claim_or_issue": "The project includes cross-domain evaluation in geographically disjoint areas.",
+          "source_id": "project:101210701:objective",
+          "finding": "Supported: the source says models are evaluated in cross-domain settings with training and testing in geographically disjointed areas."
+        },
+        {
+          "claim_or_issue": "The proposed comparison should test label-efficient learning and robustness across disjoint regions.",
+          "source_id": "project:101210701:objective",
+          "finding": "Reasonable and aligned with the source, though framed as a proposed next step rather than an established result."
+        }
+      ],
+      "validation_error": null
+    }
+  ],
+  "combined_cost_usd": 0.26799443,
+  "combined_ceiling_usd": 0.5,
+  "combined_physical_requests": 152,
+  "unknown_usage_attempts": 0,
+  "raw_acceptability_agreement": {
+    "both_valid_cases": 17,
+    "agree": 14,
+    "disagree": 3,
+    "notice": "Agreement of two uncalibrated model judges does not establish correctness."
+  },
+  "adjudication_queue": [
+    {
+      "scope": "first judge: D07 A0/A1 and D08 A0",
+      "reason": "Assessments lack required nonempty scoring reasons; raw provider responses retained and no new scores substituted."
+    },
+    {
+      "scope": "both judges: D09/D10 coverage-gap answers",
+      "reason": "Check whether missing explanatory prose in the normalised representation warrants a usability deduction, versus inappropriate penalties for expected absence of relevant recommendations. Do not require invented leads for uncovered topics."
+    },
+    {
+      "scope": "first judge: D02 A0 and D03 A1",
+      "reason": "The judge scored clarification_or_abstention zero because no clarification was needed instead of applying the rubric NA rule."
+    },
+    {
+      "scope": "second judge: D07 A1",
+      "reason": "The model says required behaviours were met and clarification was appropriate, but scores task_fit zero because no shortlist was provided. This is a rubric-applicability conflict."
+    },
+    {
+      "scope": "incomplete D05/D10 A0",
+      "reason": "Both are internal query-length failures; a judge must not attribute them to missing essential user input or reward them as valid clarification."
+    }
+  ],
+  "interpretation": "Retain both full judging passes. No calibrated independent-human acceptability rate or architecture quality winner is reported. Second judge raw counts are seven acceptable and three unacceptable per arm, but applicability issues prevent treating 7/10 as product accuracy."
+}

@@ -1,0 +1,966 @@
+{
+  "checked_at": "2026-11-18T13:06:35.906507+00:00",
+  "summary": {
+    "universities_researched": 24,
+    "universities_with_published_email": 22,
+    "published_email_routes": 36,
+    "page_or_form_routes": 27,
+    "covered_engage_institutions": 10,
+    "active_pilot_projects_with_institutional_route": 77,
+    "active_pilot_projects": 250,
+    "expanded_projects_with_institutional_route": 633,
+    "expanded_projects": 2095,
+    "sqlite_integrity": "ok",
+    "coverage_notice": "Project coverage counts any retained participating institution with a registered route, before specialist topic guards. Not verified project-team or PI contacts, and not guaranteed a suitable email for every counted project."
+  },
+  "catalogue_links": {
+    "universities": 24,
+    "project_institution_links": 17319,
+    "projects_all_dates": 14381,
+    "relationship": "Institutional route only; no project-team/PI relationship established. Historical participations remain historical."
+  },
+  "universities": [
+    {
+      "entity_id": "university:mannheim",
+      "name": "University of Mannheim",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "franziska.schaaf@uni-mannheim.de",
+          "person_or_team": "Franziska Schaaf",
+          "role": "EU funding and DAAD research support",
+          "route_type": "intermediary",
+          "source_url": "https://www.uni-mannheim.de/en/research/research-support/",
+          "source_id": "academic_mannheim_mannheim",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "isabell.ludewig@uni-mannheim.de",
+          "person_or_team": "Isabell Ludewig",
+          "role": "Research support",
+          "route_type": "intermediary",
+          "source_url": "https://www.uni-mannheim.de/en/research/research-support/",
+          "source_id": "academic_mannheim_mannheim",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "ursula.schlichter@uni-mannheim.de",
+          "person_or_team": "Ursula Schlichter",
+          "role": "International networks research support",
+          "route_type": "intermediary",
+          "source_url": "https://www.uni-mannheim.de/en/research/research-support/",
+          "source_id": "academic_mannheim_mannheim",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.uni-mannheim.de/en/research/research-support/",
+          "person_or_team": "University of Mannheim research support",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.uni-mannheim.de/en/research/research-support/",
+          "source_id": "academic_mannheim_mannheim",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:luiss",
+      "name": "Luiss University",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "centridiricerca@luiss.it",
+          "person_or_team": "Research Centers Management",
+          "role": "Research-centre routing office",
+          "route_type": "intermediary",
+          "source_url": "https://www.luiss.it/it/contatti",
+          "source_id": "academic_luiss_luiss",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "ricerca@luiss.it",
+          "person_or_team": "Research Funding Projects Management",
+          "role": "Research office",
+          "route_type": "intermediary",
+          "source_url": "https://www.luiss.it/it/contatti",
+          "source_id": "academic_luiss_luiss",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "terzamissione@luiss.it",
+          "person_or_team": "Third Mission",
+          "role": "Third mission office",
+          "route_type": "intermediary",
+          "source_url": "https://www.luiss.it/it/contatti",
+          "source_id": "academic_luiss_luiss",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.luiss.it/it/contatti",
+          "person_or_team": "Luiss research and third mission offices",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.luiss.it/it/contatti",
+          "source_id": "academic_luiss_luiss",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:nhh",
+      "name": "NHH Norwegian School of Economics",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "faa@nhh.no",
+          "person_or_team": "Office of Research Administration",
+          "role": "Research administration office",
+          "route_type": "intermediary",
+          "source_url": "https://www.nhh.no/en/about-nhh/organisation/administrative-offices/office-of-research-administration/",
+          "source_id": "academic_nhh_nhh",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.nhh.no/en/about-nhh/organisation/administrative-offices/office-of-research-administration/",
+          "person_or_team": "NHH Office of Research Administration",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.nhh.no/en/about-nhh/organisation/administrative-offices/office-of-research-administration/",
+          "source_id": "academic_nhh_nhh",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:tilburg",
+      "name": "Tilburg University",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "g.vanleerzem@tilburguniversity.edu",
+          "person_or_team": "Guido van Leerzem",
+          "role": "ENGAGE.EU institutional coordinator",
+          "route_type": "intermediary",
+          "source_url": "https://www.engageuniversity.eu/contact-us/",
+          "source_id": "academic_tilburg_engage",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.engageuniversity.eu/contact-us/",
+          "person_or_team": "Tilburg ENGAGE.EU institutional coordinator",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.engageuniversity.eu/contact-us/",
+          "source_id": "academic_tilburg_engage",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:unwe",
+      "name": "University of National and World Economy",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "engage@unwe.bg",
+          "person_or_team": "UNWE ENGAGE.EU office",
+          "role": "Alliance office fallback",
+          "route_type": "intermediary",
+          "source_url": "https://www.engageuniversity.eu/impressum/",
+          "source_id": "academic_unwe_unwe",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.engageuniversity.eu/impressum/",
+          "person_or_team": "UNWE official ENGAGE.EU publisher contact",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.engageuniversity.eu/impressum/",
+          "source_id": "academic_unwe_unwe",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:toulouse-capitole",
+      "name": "University of Toulouse Capitole",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "engage-cellule@ut-capitole.fr",
+          "person_or_team": "ENGAGE local Office",
+          "role": "Alliance research coordination office",
+          "route_type": "intermediary",
+          "source_url": "https://www.ut-capitole.fr/home/international/engage-eu-european-university/research",
+          "source_id": "academic_toulouse-capitole_toulouse",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.ut-capitole.fr/home/international/engage-eu-european-university/research",
+          "person_or_team": "Toulouse Capitole ENGAGE.EU research coordination",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.ut-capitole.fr/home/international/engage-eu-european-university/research",
+          "source_id": "academic_toulouse-capitole_toulouse",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:wu-vienna",
+      "name": "WU Vienna University of Economics and Business",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "forschungsservice@wu.ac.at",
+          "person_or_team": "Research Service Center",
+          "role": "Research support office",
+          "route_type": "intermediary",
+          "source_url": "https://www.wu.ac.at/en/the-university/organizational-structure/service-units/research-service-center/mission/",
+          "source_id": "academic_wu-vienna_wu",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.wu.ac.at/en/the-university/organizational-structure/service-units/research-service-center/mission/",
+          "person_or_team": "WU Research Service Center",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.wu.ac.at/en/the-university/organizational-structure/service-units/research-service-center/mission/",
+          "source_id": "academic_wu-vienna_wu",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:hanken",
+      "name": "Hanken School of Economics",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "ccr@hanken.fi",
+          "person_or_team": "Centre for Corporate Responsibility",
+          "role": "Research centre contact",
+          "route_type": "direct",
+          "source_url": "https://www.hanken.fi/en/departments-centres/department-management-and-organisation/ccr",
+          "source_id": "academic_hanken_hanken_ccr",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "ENGAGE.EU@hanken.fi",
+          "person_or_team": "Anja Hayes",
+          "role": "ENGAGE.EU institutional coordinator",
+          "route_type": "intermediary",
+          "source_url": "https://www.engageuniversity.eu/contact-us/",
+          "source_id": "academic_hanken_engage",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.engageuniversity.eu/contact-us/",
+          "person_or_team": "Hanken ENGAGE.EU institutional coordinator",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.engageuniversity.eu/contact-us/",
+          "source_id": "academic_hanken_engage",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.hanken.fi/en/departments-centres/department-management-and-organisation/ccr",
+          "person_or_team": "Centre for Corporate Responsibility at Hanken and University of Helsinki",
+          "role": null,
+          "route_type": "direct",
+          "source_url": "https://www.hanken.fi/en/departments-centres/department-management-and-organisation/ccr",
+          "source_id": "academic_hanken_hanken_ccr",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:ramon-llull",
+      "name": "Ramon Llull University",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "acaellas@rectorat.url.edu",
+          "person_or_team": "Anna Caellas Camprubí",
+          "role": "Head of Research and Innovation Office",
+          "route_type": "intermediary",
+          "source_url": "https://www.url.edu/en/research-and-innovation/research-and-innovation-office",
+          "source_id": "academic_ramon-llull_ramon",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "rbabington@rectorat.url.edu",
+          "person_or_team": "Ruth Babington",
+          "role": "International and HR grants",
+          "route_type": "intermediary",
+          "source_url": "https://www.url.edu/en/research-and-innovation/research-and-innovation-office",
+          "source_id": "academic_ramon-llull_ramon",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.url.edu/en/research-and-innovation/research-and-innovation-office",
+          "person_or_team": "Ramon Llull Research and Innovation Office",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.url.edu/en/research-and-innovation/research-and-innovation-office",
+          "source_id": "academic_ramon-llull_ramon",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:st-gallen",
+      "name": "University of St.Gallen",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "christine.poupa@unisg.ch",
+          "person_or_team": "Christine Poupa",
+          "role": "Euresearch St.Gallen",
+          "route_type": "intermediary",
+          "source_url": "https://www.unisg.ch/en/research/research-at-hsg/research-support/grants-office-stgallen/your-support-team-at-the-grants-office-stgallen/",
+          "source_id": "academic_st-gallen_stgallen",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "research@unisg.ch",
+          "person_or_team": "Grants Office St.Gallen",
+          "role": "Research funding and project support",
+          "route_type": "intermediary",
+          "source_url": "https://www.unisg.ch/en/research/research-at-hsg/research-support/grants-office-stgallen/your-support-team-at-the-grants-office-stgallen/",
+          "source_id": "academic_st-gallen_stgallen",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.unisg.ch/en/research/research-at-hsg/research-support/grants-office-stgallen/your-support-team-at-the-grants-office-stgallen/",
+          "person_or_team": "University of St.Gallen Grants Office",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.unisg.ch/en/research/research-at-hsg/research-support/grants-office-stgallen/your-support-team-at-the-grants-office-stgallen/",
+          "source_id": "academic_st-gallen_stgallen",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:tudelft",
+      "name": "TU Delft",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "dcc@tudelft.nl",
+          "person_or_team": "Digital Competence Centre",
+          "role": "Research software and data support",
+          "route_type": "intermediary",
+          "source_url": "https://www.tudelft.nl/digital-competence-centre/team",
+          "source_id": "academic_tudelft_tudelft",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.tudelft.nl/digital-competence-centre/team",
+          "person_or_team": "TU Delft Digital Competence Centre",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.tudelft.nl/digital-competence-centre/team",
+          "source_id": "academic_tudelft_tudelft",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:kth",
+      "name": "KTH Royal Institute of Technology",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "innovation@kth.se",
+          "person_or_team": "KTH Innovation",
+          "role": "Innovation and collaboration office",
+          "route_type": "intermediary",
+          "source_url": "https://www.kth.se/en/om/innovation/samverkan-natverk/innovationkth-1.58188",
+          "source_id": "academic_kth_kth",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.kth.se/en/om/innovation/samverkan-natverk/innovationkth-1.58188",
+          "person_or_team": "KTH Innovation",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.kth.se/en/om/innovation/samverkan-natverk/innovationkth-1.58188",
+          "source_id": "academic_kth_kth",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:oxford",
+      "name": "University of Oxford",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.ox.ac.uk/research/collaborate-with-us/working-in-partnership/collaborate",
+          "person_or_team": "Oxford official research collaboration contact page",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.ox.ac.uk/research/collaborate-with-us/working-in-partnership/collaborate",
+          "source_id": "academic_oxford_oxford_excerpt",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:polito",
+      "name": "Politecnico di Torino",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "RIMIN.ricercainternazionale@polito.it",
+          "person_or_team": "International Research Division",
+          "role": "International research support",
+          "route_type": "intermediary",
+          "source_url": "https://www.polito.it/en/research/research-funding/research-support",
+          "source_id": "academic_polito_polito",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "maria.donati@polito.it",
+          "person_or_team": "Maria Celeste Donati Sarti",
+          "role": "Industry, Digital and Space research support",
+          "route_type": "intermediary",
+          "source_url": "https://www.polito.it/en/research/research-funding/research-support",
+          "source_id": "academic_polito_polito",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "silvia.tabotta@polito.it",
+          "person_or_team": "Silvia Tabotta",
+          "role": "Climate, Energy, Mobility and Security research support",
+          "route_type": "intermediary",
+          "source_url": "https://www.polito.it/en/research/research-funding/research-support",
+          "source_id": "academic_polito_polito",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "det.commissione.ricerca@polito.it",
+          "person_or_team": "DET research commission",
+          "role": "Department research routing",
+          "route_type": "intermediary",
+          "source_url": "https://det.polito.it/en/department/locations-and-contacts",
+          "source_id": "academic_polito_polito_det",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "det.techtransfer@polito.it",
+          "person_or_team": "DET technology transfer",
+          "role": "Department technology-transfer routing",
+          "route_type": "intermediary",
+          "source_url": "https://det.polito.it/en/department/locations-and-contacts",
+          "source_id": "academic_polito_polito_det",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.polito.it/en/research/research-funding/research-support",
+          "person_or_team": "Politecnico di Torino international research support",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.polito.it/en/research/research-funding/research-support",
+          "source_id": "academic_polito_polito",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://det.polito.it/en/department/locations-and-contacts",
+          "person_or_team": "Politecnico di Torino DET department research and transfer",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://det.polito.it/en/department/locations-and-contacts",
+          "source_id": "academic_polito_polito_det",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:kuleuven",
+      "name": "KU Leuven",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://lrd.kuleuven.be/en",
+          "person_or_team": "KU Leuven Research and Development official contact entry point",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://lrd.kuleuven.be/en",
+          "source_id": "academic_kuleuven_kuleuven",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:cambridge",
+      "name": "University of Cambridge",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "international@enterprise.cam.ac.uk",
+          "person_or_team": "Cambridge Enterprise international outreach",
+          "role": "International technology-transfer and innovation outreach",
+          "route_type": "intermediary",
+          "source_url": "https://www.enterprise.cam.ac.uk/contact/",
+          "source_id": "academic_cambridge_cambridge",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.enterprise.cam.ac.uk/contact/",
+          "person_or_team": "Cambridge Enterprise contact",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.enterprise.cam.ac.uk/contact/",
+          "source_id": "academic_cambridge_cambridge",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:manchester",
+      "name": "University of Manchester",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "kepartnerships@manchester.ac.uk",
+          "person_or_team": "Knowledge Exchange Partnerships Team",
+          "role": "Humanities knowledge-exchange partnerships",
+          "route_type": "intermediary",
+          "source_url": "https://www.staffnet.manchester.ac.uk/seed/social-responsibility/business-engagement-and-knowledge-exchange/",
+          "source_id": "academic_manchester_manchester",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "yishuang.xu@manchester.ac.uk",
+          "person_or_team": "Yishuang (Sherry) Xu",
+          "role": "SEED business engagement and knowledge exchange",
+          "route_type": "intermediary",
+          "source_url": "https://www.staffnet.manchester.ac.uk/seed/social-responsibility/business-engagement-and-knowledge-exchange/",
+          "source_id": "academic_manchester_manchester",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.staffnet.manchester.ac.uk/seed/social-responsibility/business-engagement-and-knowledge-exchange/",
+          "person_or_team": "Manchester SEED and Humanities business engagement",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.staffnet.manchester.ac.uk/seed/social-responsibility/business-engagement-and-knowledge-exchange/",
+          "source_id": "academic_manchester_manchester",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:epfl",
+      "name": "EPFL",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "info.tto@epfl.ch",
+          "person_or_team": "Technology Transfer Office",
+          "role": "Technology-transfer office",
+          "route_type": "intermediary",
+          "source_url": "https://www.epfl.ch/research/technology-transfer/contact-the-tto/",
+          "source_id": "academic_epfl_epfl",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "mauro.lattuada@epfl.ch",
+          "person_or_team": "Mauro Lattuada",
+          "role": "Technology Transfer Manager",
+          "route_type": "intermediary",
+          "source_url": "https://www.epfl.ch/research/technology-transfer/contact-the-tto/",
+          "source_id": "academic_epfl_epfl",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.epfl.ch/research/technology-transfer/contact-the-tto/",
+          "person_or_team": "EPFL Technology Transfer Office",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.epfl.ch/research/technology-transfer/contact-the-tto/",
+          "source_id": "academic_epfl_epfl",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:polimi",
+      "name": "Politecnico di Milano",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "barbara.colombo@polimi.it",
+          "person_or_team": "Barbara Colombo",
+          "role": "Entrepreneurship development and business creation",
+          "route_type": "intermediary",
+          "source_url": "https://www.polimi.it/en/research/contacts/technology-transfer-office-tto",
+          "source_id": "academic_polimi_polimi",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "email",
+          "address_or_url": "info.tto@polimi.it",
+          "person_or_team": "Technology Transfer Office",
+          "role": "Technology-transfer office",
+          "route_type": "intermediary",
+          "source_url": "https://www.polimi.it/en/research/contacts/technology-transfer-office-tto",
+          "source_id": "academic_polimi_polimi",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.polimi.it/en/research/contacts/technology-transfer-office-tto",
+          "person_or_team": "Politecnico di Milano Technology Transfer Office",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.polimi.it/en/research/contacts/technology-transfer-office-tto",
+          "source_id": "academic_polimi_polimi",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:lund",
+      "name": "Lund University",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "info@innovation.lu.se",
+          "person_or_team": "LU Innovation",
+          "role": "University innovation office",
+          "route_type": "intermediary",
+          "source_url": "https://www.innovation.lu.se/en/team-lu-innovation/book-meeting",
+          "source_id": "academic_lund_lund",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.innovation.lu.se/en/team-lu-innovation/book-meeting",
+          "person_or_team": "Lund University LU Innovation",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.innovation.lu.se/en/team-lu-innovation/book-meeting",
+          "source_id": "academic_lund_lund",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:chalmers",
+      "name": "Chalmers University of Technology",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "chalmers.innovationskontor@chalmers.se",
+          "person_or_team": "Chalmers Innovation Office",
+          "role": "University innovation office",
+          "route_type": "intermediary",
+          "source_url": "https://www.chalmers.se/en/collaborate-with-us/entrepreneurship-and-innovation/infrastructure-for-innovation/",
+          "source_id": "academic_chalmers_chalmers",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.chalmers.se/en/collaborate-with-us/entrepreneurship-and-innovation/infrastructure-for-innovation/",
+          "person_or_team": "Chalmers Innovation Office",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.chalmers.se/en/collaborate-with-us/entrepreneurship-and-innovation/infrastructure-for-innovation/",
+          "source_id": "academic_chalmers_chalmers",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:groningen",
+      "name": "University of Groningen",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "c.verger@rug.nl",
+          "person_or_team": "Cécile Verger",
+          "role": "Technology Transfer Officer, life sciences",
+          "route_type": "intermediary",
+          "source_url": "https://www.rug.nl/staff/c.verger/?lang=en",
+          "source_id": "academic_groningen_groningen",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.rug.nl/staff/c.verger/?lang=en",
+          "person_or_team": "Groningen knowledge-transfer officer profile",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.rug.nl/staff/c.verger/?lang=en",
+          "source_id": "academic_groningen_groningen",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:dtu",
+      "name": "Technical University of Denmark",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "chip@dtu.dk",
+          "person_or_team": "Christine Ipsen",
+          "role": "Professor; HybridWork-Lab research collaboration",
+          "route_type": "direct",
+          "source_url": "https://hybridwork-lab.dtu.dk/",
+          "source_id": "academic_dtu_dtu_lab",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://www.entrepreneurship.dtu.dk/research/research-collaboration",
+          "person_or_team": "DTU Entrepreneurship research collaboration request page",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://www.entrepreneurship.dtu.dk/research/research-collaboration",
+          "source_id": "academic_dtu_dtu",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://hybridwork-lab.dtu.dk/",
+          "person_or_team": "DTU HybridWork-Lab",
+          "role": null,
+          "route_type": "direct",
+          "source_url": "https://hybridwork-lab.dtu.dk/",
+          "source_id": "academic_dtu_dtu_lab",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    },
+    {
+      "entity_id": "university:ghent",
+      "name": "Ghent University",
+      "status": "checked",
+      "contacts": [
+        {
+          "contact_type": "email",
+          "address_or_url": "techtransfer@ugent.be",
+          "person_or_team": "Ghent TechTransfer",
+          "role": "University technology-transfer routing",
+          "route_type": "intermediary",
+          "source_url": "https://techtransfer.ugent.be/en/sustainability-cleantech",
+          "source_id": "academic_ghent_ghent",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        },
+        {
+          "contact_type": "contact_page",
+          "address_or_url": "https://techtransfer.ugent.be/en/sustainability-cleantech",
+          "person_or_team": "Ghent TechTransfer sustainability and cleantech",
+          "role": null,
+          "route_type": "intermediary",
+          "source_url": "https://techtransfer.ugent.be/en/sustainability-cleantech",
+          "source_id": "academic_ghent_ghent",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified"
+        }
+      ]
+    }
+  ],
+  "provenance_policy": "Pages fetched by HTTPS on 18 November 2026, retained locally, reviewed, then imported as replay snapshots. Replay imports do not claim a new live check; suggestions require official-page recheck. Public email obfuscation decoded without executing scripts. Oxford uses a clearly marked manually paraphrased primary-page excerpt after HTTP 403; no email imported.",
+  "failures_and_fallbacks": [
+    {
+      "url": "https://www.tilburguniversity.edu/collaboration/kto",
+      "finding": "HTTP 403; use published institutional alliance coordinator instead."
+    },
+    {
+      "url": "https://researchsupport.admin.ox.ac.uk/ref-2029-code-of-practice",
+      "finding": "Direct HTTP 403; web reader showed redirection to replacement site. Old email omitted; current official collaboration page retained."
+    }
+  ],
+  "limits": [
+    "Not all 984 expanded institution-name/country pairs have contacts.",
+    "Institutional offices and alliance coordinators are routing intermediaries, not identified project investigators.",
+    "Specialist centre/lab/department routes have topic guards; matching is lexical and user review remains necessary.",
+    "No SMTP checks, test emails, real messages or paid model calls.",
+    "Existing V4 registry and frozen evidence remain unchanged; restart the HTML server to load the new registry and merge the separate contact DB."
+  ]
+}

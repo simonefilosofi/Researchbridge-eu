@@ -1,0 +1,21 @@
+{
+  "model": "text-embedding-3-small",
+  "new_embeddings": 12,
+  "records": 25,
+  "calls": [
+    {
+      "inputs": 13,
+      "usage": {
+        "prompt_tokens": 822,
+        "total_tokens": 822
+      }
+    },
+    {
+      "inputs": 12,
+      "usage": {
+        "prompt_tokens": 724,
+        "total_tokens": 724
+      }
+    }
+  ]
+}

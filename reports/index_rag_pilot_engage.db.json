@@ -1,0 +1,9 @@
+{
+  "model": "text-embedding-3-small",
+  "corpus_fingerprint": "cc7f10dc9b3f1fcbad64e1a31e4e0552df26f5e2f42c2e84f7b42de13d1c4720",
+  "passages": 3965,
+  "new_embeddings": 2898,
+  "dimensions": 1536,
+  "api_input_tokens": 639804,
+  "seconds": 230.556
+}

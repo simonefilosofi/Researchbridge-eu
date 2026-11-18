@@ -1,0 +1,34 @@
+{
+  "scope": "Targeted DEVELOPMENT regression on three previously used new-theme prompts after bounding final question/unknown strings, same model and output-token budget. Previous failures preserved; not a new final benchmark.",
+  "cases": 3,
+  "structural_passes": 2,
+  "verification_completed": 2,
+  "verification_attempts": 2,
+  "records": [
+    {
+      "case_id": "X01",
+      "expected": "findings",
+      "route": "industry",
+      "status": "completed",
+      "structural_pass": true,
+      "verification_status": "completed"
+    },
+    {
+      "case_id": "X02",
+      "expected": "findings",
+      "route": "industry",
+      "status": "completed",
+      "structural_pass": true,
+      "verification_status": "completed"
+    },
+    {
+      "case_id": "X03",
+      "expected": "findings",
+      "route": null,
+      "status": "incomplete",
+      "structural_pass": false,
+      "verification_status": null
+    }
+  ],
+  "quality_notice": "Structural completion and source-bound verifier execution are not independent accuracy or market validation."
+}

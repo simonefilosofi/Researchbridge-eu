@@ -54,6 +54,14 @@ class RunnerTests(unittest.TestCase):
         self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup);self.root=Path(self.tmp.name)
         self.config=runner.preflight()
 
+    def test_normalisation_preserves_explicit_gap_explanation_without_rewriting_old_outputs(self):
+        message={'role':'industry','explanation':'Evidence is missing; market absence is not established.','next_step':'Check appropriate sources.'}
+        result={'status':'completed','coverage_gaps':['industry'],'coverage_explanations':[message]}
+        self.assertEqual(runner.normalise(result)['coverage_explanations'],[message])
+        old={'status':'completed','coverage_gaps':['industry']}
+        self.assertEqual(runner.normalise(old)['coverage_explanations'],[])
+        self.assertNotIn('coverage_explanations',old)
+
     def test_preflight_and_frozen_tools_use_original_pilot_date(self):
         source=runner.FrozenSources(self.config);academic=source.academic()
         self.assertEqual(academic.as_of,self.config['academic_as_of'])

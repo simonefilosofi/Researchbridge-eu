@@ -54,13 +54,13 @@ class OfflineAssessmentTests(unittest.TestCase):
     def test_historical_prompt_drift_stops_without_live_fallback(self):
         with patch.dict(os.environ,{'OPENAI_API_KEY':''}),no_network():
             replay=replay_coordinator()
-        self.assertEqual(replay['checks_passed'],2)
+        self.assertEqual(replay['checks_passed'],1)
         by_id={r['case_id']:r for r in replay['runs']}
-        for case in ['C01','C04']:
+        for case in ['C04']:
             self.assertTrue(by_id[case]['matches_saved_user_facing_output'])
-        # The industry planner now includes evidence progress, so old payloads
+        # Planner schemas now constrain query lengths, so old payloads
         # must fail exact matching rather than borrow a similar saved response.
-        for case in ['C02','C03']:
+        for case in ['C01','C02','C03']:
             self.assertFalse(by_id[case]['matches_saved_user_facing_output'])
         self.assertLess(sum(r['recorded_requests_reused'] for r in replay['runs']),25)
         self.assertEqual(replay['new_paid_calls'],0)

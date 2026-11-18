@@ -1,0 +1,25 @@
+{
+  "status": "comparison_complete_expanded_profile_available",
+  "ceiling_usd": 0.75,
+  "new_sectors": [
+    "organisational_innovation",
+    "entrepreneurship_technology_transfer",
+    "public_policy_social_impact"
+  ],
+  "academic_projects": 2095,
+  "academic_passages": 3965,
+  "evaluation_policy": "New cases only; original V4 final cases consumed and excluded from selection/training. Development diagnostics and independent final checks are reported separately.",
+  "adaptation_policy": "Project-disjoint source-recovery experiment; validation-only setting selection, test once. Frozen encoder, query adapter only; retain negative result.",
+  "partial_index": "Historical partial index retained; both representation indexes are now complete.",
+  "selected_strategy": "full_abstract",
+  "academic_vectors": 2095,
+  "window_comparison_vectors": 3965,
+  "adapter_enabled": false,
+  "test_status": "consumed_32_synthetic_queries",
+  "actual_cost_usd": 0.08157014,
+  "physical_requests": 262,
+  "unknown_usage_usd": 0,
+  "industry_notes": 25,
+  "industry_themes": 5,
+  "results": "docs/embedding-strategy-results.md"
+}

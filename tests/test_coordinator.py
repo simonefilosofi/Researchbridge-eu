@@ -77,6 +77,9 @@ class CoordinatorTests(unittest.TestCase):
             result=run_coordinator('Industry only',model='test')
         scientific.assert_not_called();academic_tools.assert_not_called()
         self.assertEqual(result['coverage_gaps'],['industry']);self.assertEqual(result['status'],'completed')
+        message=result['coverage_explanations'][0]
+        self.assertEqual(message['role'],'industry');self.assertIn('does not establish',message['explanation'])
+        self.assertTrue(message['next_step'])
 
     def test_clarification_calls_no_specialists_or_tools(self):
         with patch('scripts.openai_client.request',return_value=response(intake('clarification'))), \

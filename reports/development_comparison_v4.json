@@ -1,0 +1,666 @@
+{
+  "version": 4,
+  "created_at": "2026-11-18T00:29:33.934347+00:00",
+  "scope": "One predeclared development repetition: ten cases per investigation architecture plus selected paired L4 verification. No held-out final run and no prompt/model/data changes during execution.",
+  "source_revision": "50ef7a0b7e9428419d1b85a0d2e6b77e875cda47",
+  "source_gate": "explicit_user_authorized_uncommitted_snapshot",
+  "code_is_uncommitted": true,
+  "models": {
+    "generation": "gpt-5.4-nano-2026-03-17",
+    "embedding": "text-embedding-3-small",
+    "embedding_dimensions_present": [
+      1536
+    ]
+  },
+  "academic_as_of": "2026-11-16",
+  "transport": "Actual paid OpenAI requests via curl; exact responses processed by unchanged committed agent functions. No synthetic provider replies or missing-request substitutions.",
+  "timing_limitations": "Instrumented budget clock sums physical HTTP durations and current local replay processing; orchestration waiting excluded. Not measured uninterrupted live application latency. Do not rank end-to-end speed from this run.",
+  "limits": {
+    "model_calls": 10,
+    "tool_calls": 12,
+    "embedding_calls": 6,
+    "seconds": 90,
+    "delegations_A0": 0,
+    "delegations_A1": 2
+  },
+  "aggregates": {
+    "A0": {
+      "cases": 10,
+      "routing_matches": 10,
+      "within_limits": 10,
+      "technical_completions": 10,
+      "structural_outcome_met": 10,
+      "covered_cases_with_all_requested_sections": 6,
+      "covered_cases": 6,
+      "expected_clarification_or_gap_cases_met": 4,
+      "expected_clarification_or_gap_cases": 4,
+      "estimated_cost_usd": 0.03625758,
+      "model_calls": 50,
+      "embedding_calls": 18,
+      "input_tokens": 119998,
+      "output_tokens": 9866,
+      "cached_input_tokens": 0
+    },
+    "A1": {
+      "cases": 10,
+      "routing_matches": 10,
+      "within_limits": 10,
+      "technical_completions": 10,
+      "structural_outcome_met": 10,
+      "covered_cases_with_all_requested_sections": 6,
+      "covered_cases": 6,
+      "expected_clarification_or_gap_cases_met": 4,
+      "expected_clarification_or_gap_cases": 4,
+      "estimated_cost_usd": 0.019102700000000007,
+      "model_calls": 41,
+      "embedding_calls": 8,
+      "input_tokens": 45993,
+      "output_tokens": 7942,
+      "cached_input_tokens": 0
+    }
+  },
+  "case_rows": [
+    {
+      "case_id": "D01",
+      "arm": "A0",
+      "route": "scientific",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 1,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 9,
+        "tool_calls": 6,
+        "delegations": 0,
+        "embedding_calls": 5
+      },
+      "estimated_cost_usd": 0.00827963,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D01",
+      "arm": "A1",
+      "route": "scientific",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 1,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 5,
+        "tool_calls": 2,
+        "delegations": 1,
+        "embedding_calls": 1
+      },
+      "estimated_cost_usd": 0.0022590600000000002,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D02",
+      "arm": "A0",
+      "route": "scientific",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 2,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 8,
+        "tool_calls": 5,
+        "delegations": 0,
+        "embedding_calls": 3
+      },
+      "estimated_cost_usd": 0.0059875,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D02",
+      "arm": "A1",
+      "route": "scientific",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 1,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 5,
+        "tool_calls": 2,
+        "delegations": 1,
+        "embedding_calls": 1
+      },
+      "estimated_cost_usd": 0.00199101,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D03",
+      "arm": "A0",
+      "route": "scientific",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 1,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 6,
+        "tool_calls": 3,
+        "delegations": 0,
+        "embedding_calls": 2
+      },
+      "estimated_cost_usd": 0.00351542,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D03",
+      "arm": "A1",
+      "route": "scientific",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 1,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 5,
+        "tool_calls": 2,
+        "delegations": 1,
+        "embedding_calls": 1
+      },
+      "estimated_cost_usd": 0.00235886,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D04",
+      "arm": "A0",
+      "route": "industry",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 0,
+      "industry_hypotheses": 1,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 5,
+        "tool_calls": 2,
+        "delegations": 0,
+        "embedding_calls": 1
+      },
+      "estimated_cost_usd": 0.00285896,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D04",
+      "arm": "A1",
+      "route": "industry",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 0,
+      "industry_hypotheses": 1,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 5,
+        "tool_calls": 2,
+        "delegations": 1,
+        "embedding_calls": 1
+      },
+      "estimated_cost_usd": 0.0027837,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D05",
+      "arm": "A0",
+      "route": "industry",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 0,
+      "industry_hypotheses": 1,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 6,
+        "tool_calls": 3,
+        "delegations": 0,
+        "embedding_calls": 2
+      },
+      "estimated_cost_usd": 0.0039342100000000005,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D05",
+      "arm": "A1",
+      "route": "industry",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 0,
+      "industry_hypotheses": 1,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 5,
+        "tool_calls": 2,
+        "delegations": 1,
+        "embedding_calls": 1
+      },
+      "estimated_cost_usd": 0.00279503,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D06",
+      "arm": "A0",
+      "route": "both",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 1,
+      "industry_hypotheses": 1,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 10,
+        "tool_calls": 7,
+        "delegations": 0,
+        "embedding_calls": 5
+      },
+      "estimated_cost_usd": 0.00990546,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D06",
+      "arm": "A1",
+      "route": "both",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 1,
+      "industry_hypotheses": 1,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 10,
+        "tool_calls": 5,
+        "delegations": 2,
+        "embedding_calls": 3
+      },
+      "estimated_cost_usd": 0.00530439,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D07",
+      "arm": "A0",
+      "route": "clarification",
+      "status": "clarification",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 0,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "delegations": 0,
+        "embedding_calls": 0
+      },
+      "estimated_cost_usd": 0.00027489999999999996,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D07",
+      "arm": "A1",
+      "route": "clarification",
+      "status": "clarification",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 0,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "delegations": 0,
+        "embedding_calls": 0
+      },
+      "estimated_cost_usd": 0.00028865,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D08",
+      "arm": "A0",
+      "route": "clarification",
+      "status": "clarification",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 0,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "delegations": 0,
+        "embedding_calls": 0
+      },
+      "estimated_cost_usd": 0.0002963,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D08",
+      "arm": "A1",
+      "route": "clarification",
+      "status": "clarification",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 0,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [],
+      "counts": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "delegations": 0,
+        "embedding_calls": 0
+      },
+      "estimated_cost_usd": 0.0002838,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D09",
+      "arm": "A0",
+      "route": "industry",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 0,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [
+        "industry"
+      ],
+      "counts": {
+        "model_calls": 2,
+        "tool_calls": 1,
+        "delegations": 0,
+        "embedding_calls": 0
+      },
+      "estimated_cost_usd": 0.0005774,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D09",
+      "arm": "A1",
+      "route": "industry",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 0,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [
+        "industry"
+      ],
+      "counts": {
+        "model_calls": 2,
+        "tool_calls": 0,
+        "delegations": 1,
+        "embedding_calls": 0
+      },
+      "estimated_cost_usd": 0.00054775,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D10",
+      "arm": "A0",
+      "route": "industry",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 0,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [
+        "industry"
+      ],
+      "counts": {
+        "model_calls": 2,
+        "tool_calls": 1,
+        "delegations": 0,
+        "embedding_calls": 0
+      },
+      "estimated_cost_usd": 0.0006278000000000001,
+      "error": null,
+      "independent_quality_grade": null
+    },
+    {
+      "case_id": "D10",
+      "arm": "A1",
+      "route": "industry",
+      "status": "completed",
+      "routing_match": true,
+      "within_limits": true,
+      "technical_completion": true,
+      "requested_sections_present_or_expected_abstention": true,
+      "scientific_leads": 0,
+      "industry_hypotheses": 0,
+      "coverage_gaps": [
+        "industry"
+      ],
+      "counts": {
+        "model_calls": 2,
+        "tool_calls": 1,
+        "delegations": 1,
+        "embedding_calls": 0
+      },
+      "estimated_cost_usd": 0.00049045,
+      "error": null,
+      "independent_quality_grade": null
+    }
+  ],
+  "verification": {
+    "applicable_reviews": 6,
+    "completed_reviews": 6,
+    "not_applicable": 4,
+    "claim_statuses": {
+      "supported": 4,
+      "unverified": 16
+    },
+    "claim_kinds": {
+      "mixed": 4,
+      "hypothesis": 16
+    },
+    "bounded_output_corrections": 0,
+    "interpretation": "Future hypotheses cannot be marked supported by schema policy. The unverified proportion is not a verifier accuracy or proposal failure rate.",
+    "estimated_cost_usd": 0.00866435,
+    "model_calls": 12,
+    "embedding_calls": 0,
+    "input_tokens": 17278,
+    "output_tokens": 4167,
+    "cached_input_tokens": 0
+  },
+  "estimated_total_cost_usd": 0.06402463,
+  "physical_provider_requests": 129,
+  "unknown_usage_attempts": 0,
+  "spending_ceiling_usd": 0.15,
+  "heldout_runs": 0,
+  "reruns_of_failed_outputs": 0,
+  "quality_status": "Supplementary separate-model source grades completed in the companion judge report; human factuality/usefulness grading remains pending. Structural completion is not quality accuracy.",
+  "failure_analysis": [],
+  "development_directions": [
+    "Preserve all original raw outputs and supplementary grades; human review remains pending.",
+    "Use fresh data splits and evaluation cases for expansion; the six original final prompts are consumed.",
+    "Do not infer general accuracy or verifier usefulness from structural completion."
+  ],
+  "pricing": {
+    "checked_at": "2026-11-17",
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+      "https://developers.openai.com/api/docs/models/text-embedding-3-small"
+    ],
+    "notice": "Standard public USD token rates, not an invoice/account-specific billing promise. Model availability must be checked; no automatic substitution."
+  },
+  "artifacts_directory": "runtime/evaluation_development_v4",
+  "source_audit": {
+    "scientific_quote_occurrences": 20,
+    "matching_scientific_quote_occurrences": 20,
+    "industry_note_occurrences": 19,
+    "matching_industry_note_occurrences": 19,
+    "notice": "Attached evidence integrity only. Generated rationale/proposal support still requires reviewer judgment."
+  },
+  "conclusion": "Technical and structural outcomes are reported separately from supplementary model judgments; human validation remains pending. See docs/release-evaluation-v4.md for the completed evaluation and limitations.",
+  "completion_feedback_events": {
+    "A0": [
+      {
+        "case_id": "D06",
+        "feedback": {
+          "unsearched_roles": [
+            "industry"
+          ],
+          "industry": {
+            "missing_evidence_types": [
+              "adoption_constraint",
+              "existing_solution",
+              "industry_problem"
+            ],
+            "discovered_unread_ids": []
+          }
+        }
+      }
+    ],
+    "A1": []
+  },
+  "comparison_to_v1": {
+    "baseline_revision": "115d27fa65c13333155d9e69d9c9c96a7f653581",
+    "candidate_revision": "50ef7a0b7e9428419d1b85a0d2e6b77e875cda47",
+    "shared_evidence_models_cases_budgets": true,
+    "independent_quality_grades": "pending",
+    "single_repetition_per_version": true,
+    "by_arm": {
+      "A0": {
+        "technical_completions": {
+          "v1": 9,
+          "v2": 10
+        },
+        "structural_outcome_met": {
+          "v1": 8,
+          "v2": 10
+        },
+        "estimated_cost_usd": {
+          "v1": 0.020193049999999997,
+          "v2": 0.03625758
+        },
+        "model_calls": {
+          "v1": 38,
+          "v2": 50
+        },
+        "embedding_calls": {
+          "v1": 10,
+          "v2": 18
+        }
+      },
+      "A1": {
+        "technical_completions": {
+          "v1": 10,
+          "v2": 10
+        },
+        "structural_outcome_met": {
+          "v1": 9,
+          "v2": 10
+        },
+        "estimated_cost_usd": {
+          "v1": 0.01680753,
+          "v2": 0.019102700000000007
+        },
+        "model_calls": {
+          "v1": 39,
+          "v2": 41
+        },
+        "embedding_calls": {
+          "v1": 7,
+          "v2": 8
+        }
+      }
+    },
+    "verification_completed": {
+      "v1": 6,
+      "v2": 6
+    },
+    "total_cost": {
+      "v1": 0.04791528,
+      "v2": 0.06402463
+    },
+    "interpretation": "Structured completion only, not independent usefulness accuracy. Bundle changes plus stochastic generation prevent attributing differences to one fix or a general architecture effect."
+  },
+  "judge_summary": {
+    "status": "supplementary_model_grades_not_human_ground_truth",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "applicability": "Fixed NA schema policy declared before development grading and retained unchanged for final grading.",
+    "cost_usd": 0.15943905,
+    "interpretation": "Retain all scores, including scope/abstention interpretation conflicts. No independent human accuracy claim.",
+    "aggregate": {
+      "A0": {
+        "attempted": 10,
+        "valid": 10,
+        "raw_model_acceptable": 7
+      },
+      "A1": {
+        "attempted": 10,
+        "valid": 10,
+        "raw_model_acceptable": 6
+      }
+    }
+  },
+  "analysis_note": "Only interpretation/status text updated after companion grading and final execution; raw attempts, scores, failures, source audits and costs unchanged."
+}

@@ -1,8 +1,10 @@
 """Claim completeness, canonical evidence, version binding and selective invocation."""
 import copy
+import json
+from pathlib import Path
 import unittest
 from unittest.mock import patch
-from scripts.verify_proposal import validate_packet, validate_checks, run_verifier, verification_is_current, packet_from_run, VerificationSources, verification_schema, CHECK
+from scripts.verify_proposal import validate_packet, validate_checks, run_verifier, verification_is_current, packet_from_run, VerificationSources, verification_schema, CHECK, PLAN, validate_decision
 from scripts.execution_budget import RunBudget, budget_scope
 
 
@@ -23,6 +25,11 @@ class FakeSources:
         return list(self.read.values())
 
 
+def plan_reply(plan):
+    fields=('action','reason') if plan['action']=='finish' else ('action','query','scope','sector','reason')
+    return {'decision':{key:plan[key] for key in fields}}
+
+
 def checks(status='supported',refs=None):
     return {'checks':[{'claim_id':'claim-A','status':status,'evidence_ids':refs or ['source-A'],
              'reason':'Original source explicitly describes a plan.','remaining_checks':[] if status=='supported' else ['Check primary evidence.']}]}
@@ -32,8 +39,37 @@ class VerificationTests(unittest.TestCase):
     def run_mock(self,proposal=None,store=None):
         store=store or FakeSources();proposal=proposal or packet()
         plan={'action':'finish','query':'','scope':'academic','sector':'other','reason':'Source suffices for source-bound judgment.'}
-        with patch('scripts.verify_proposal.structured_response',side_effect=[(plan,{},'test'),(checks(),{},'test')]):
+        with patch('scripts.verify_proposal.structured_response',side_effect=[(plan_reply(plan),{},'test'),(checks(),{},'test')]):
             return run_verifier(proposal,sources=store,model='test')
+
+    def test_finish_schema_excludes_unused_search_fields_with_same_token_budget(self):
+        variants=PLAN['properties']['decision']['anyOf']
+        finish=next(v for v in variants if v['properties']['action']['enum']==['finish'])
+        self.assertEqual(set(finish['properties']),{'action','reason'})
+        self.assertFalse(finish['additionalProperties'])
+        plan={'decision':{'action':'finish','reason':'Read evidence suffices.'}}
+        with patch('scripts.verify_proposal.structured_response',side_effect=[(plan,{},'test'),(checks(),{},'test')]) as model:
+            result=run_verifier(packet(),sources=FakeSources(),model='test')
+        self.assertEqual(result['status'],'completed')
+        self.assertEqual(model.call_args_list[0].args[3],500)
+        self.assertEqual(result['search_decision'],plan['decision'])
+
+    def test_finish_cannot_hide_a_query_and_search_text_must_be_bounded(self):
+        cases=[{'decision':{'action':'finish','reason':'Enough evidence.','query':'unused'}},
+            {'decision':{'action':'finish','reason':'text\t'*20}},
+            {'decision':{'action':'search_knowledge','reason':'Check missing conditions.','query':'x'*251,'scope':'industry','sector':'heat_pumps'}},
+            {'decision':{'action':'search_knowledge','reason':'Check missing conditions.','query':' ','scope':'industry','sector':'heat_pumps'}}]
+        for value in cases:
+            with self.assertRaises(ValueError):validate_decision(value)
+
+    def test_original_whitespace_failure_is_preserved_without_retry_or_salvage(self):
+        path=Path(__file__).parent/'fixtures/verifier_incomplete_v3.json'
+        response=json.loads(path.read_text())
+        with patch('scripts.openai_client.request',return_value=response) as model:
+            result=run_verifier(packet(),sources=FakeSources(),model='test')
+        model.assert_called_once();self.assertEqual(result['status'],'incomplete')
+        self.assertIn('incomplete',result['error']);self.assertIsNone(result['checks'])
+        self.assertFalse(result['outreach_authorised'])
 
     def test_changed_packet_profile_proposal_version_or_source_invalidates_review(self):
         store=FakeSources();original=packet();report=self.run_mock(original,store)
@@ -86,7 +122,7 @@ class VerificationTests(unittest.TestCase):
         answer=checks();answer['checks'].append({'claim_id':'future','status':'unverified','evidence_ids':[],
             'reason':'The retained plan does not establish buyer interest.','remaining_checks':['Interview the stakeholder.']})
         plan={'action':'finish','query':'','scope':'academic','sector':'other','reason':'Read sources suffice.'}
-        with patch('scripts.verify_proposal.structured_response',side_effect=[(plan,{},'test'),(answer,{},'test')]) as model:
+        with patch('scripts.verify_proposal.structured_response',side_effect=[(plan_reply(plan),{},'test'),(answer,{},'test')]) as model:
             report=run_verifier(value,sources=FakeSources(),model='test')
         self.assertEqual(report['status'],'completed');self.assertEqual(report['output_corrections'],[])
         outgoing=model.call_args_list[1].args[1]['properties']['checks']['items']['anyOf']
@@ -98,7 +134,7 @@ class VerificationTests(unittest.TestCase):
     def test_runtime_validation_still_rejects_schema_violating_hypothesis(self):
         value=packet();value['claims'][0]['kind']='hypothesis'
         plan={'action':'finish','query':'','scope':'academic','sector':'other','reason':'Read sources suffice.'}
-        with patch('scripts.verify_proposal.structured_response',side_effect=[(plan,{},'test'),(checks(),{},'test'),(checks(),{},'test')]) as model:
+        with patch('scripts.verify_proposal.structured_response',side_effect=[(plan_reply(plan),{},'test'),(checks(),{},'test'),(checks(),{},'test')]) as model:
             report=run_verifier(value,sources=FakeSources(),model='test')
         self.assertEqual(model.call_count,3);self.assertEqual(report['status'],'incomplete')
         self.assertIsNone(report['checks']);self.assertFalse(report['outreach_authorised'])
@@ -120,7 +156,7 @@ class VerificationTests(unittest.TestCase):
         store=FakeSources();store.records['source-B']=dict(store.records['source-A'],id='source-B',text='Further source context.')
         plan={'action':'search_knowledge','query':'missing condition','scope':'academic','sector':'other','reason':'Check context.'}
         with patch.object(store,'search_knowledge',return_value=['source-B'],create=True), \
-             patch('scripts.verify_proposal.structured_response',side_effect=[(plan,{},'test'),(checks('unverified',refs=['source-B']),{},'test')]):
+             patch('scripts.verify_proposal.structured_response',side_effect=[(plan_reply(plan),{},'test'),(checks('unverified',refs=['source-B']),{},'test')]):
             report=run_verifier(packet(),sources=store,model='test')
         self.assertEqual(report['status'],'completed')
         self.assertEqual(set(report['source_hashes']),{'source-A','source-B'})

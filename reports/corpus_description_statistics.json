@@ -1,0 +1,17 @@
+{
+  "measured_at": "2026-11-18",
+  "corpus_manifest": "data/expanded/academic_manifest_engage.json",
+  "corpus_fingerprint": "cc7f10dc9b3f1fcbad64e1a31e4e0552df26f5e2f42c2e84f7b42de13d1c4720",
+  "projects": 2095,
+  "counting_method": "Whitespace-separated word tokens (Python regex \\S+), measured on full project objective text, not overlapping passage counts.",
+  "description_word_counts": {
+    "minimum": 80,
+    "mean": 260.1,
+    "median": 267,
+    "p25": 248.0,
+    "p75": 281.0,
+    "maximum": 516,
+    "between_200_and_399": 1950
+  },
+  "status": "Prepared corpus; not embedded or integrated. Descriptions are source objectives, not full papers or verified results."
+}

@@ -1,0 +1,68 @@
+{
+  "version": 2,
+  "scope": "Targeted development regression of the same six prompts after expanded-profile literal I study intake preservation; not independent final evidence. Version 1 failures retained.",
+  "cases": [
+    {
+      "id": "X01",
+      "request": "I study coordination, communication and overload in hybrid teams. Investigate European organisational-innovation applications and existing approaches; industry only.",
+      "route": "industry",
+      "sector": "organisational_innovation",
+      "expected": "findings"
+    },
+    {
+      "id": "X02",
+      "request": "I study how universities connect research results with industrial partners for commercialisation. Investigate European technology-transfer services, existing platforms and partnership constraints; industry only.",
+      "route": "industry",
+      "sector": "entrepreneurship_technology_transfer",
+      "expected": "findings"
+    },
+    {
+      "id": "X03",
+      "request": "I study knowledge brokerage between researchers and policymakers. Investigate European science-policy applications, current services and adoption constraints; industry only.",
+      "route": "industry",
+      "sector": "public_policy_social_impact",
+      "expected": "findings"
+    },
+    {
+      "id": "X04",
+      "request": "I study self-preferencing by digital marketplace operators and its effect on developers innovation incentives. Find similar European academic projects using empirical or quasi-experimental approaches; academic only.",
+      "route": "scientific",
+      "sector": null,
+      "expected": "findings"
+    },
+    {
+      "id": "X05",
+      "request": "I study quantum error-correction architectures for spacecraft. Investigate industry applications using retained industry evidence only; do not look for academic partners.",
+      "route": "industry",
+      "sector": null,
+      "expected": "gap"
+    },
+    {
+      "id": "X06",
+      "request": "Help me find someone to work with.",
+      "route": "clarification",
+      "sector": null,
+      "expected": "clarification"
+    }
+  ],
+  "selection": "Verify the first published proposal for X01-X04 if present; no replacement investigation on failure. No outreach.",
+  "academic_representation": "full_abstract",
+  "adapter_enabled": false,
+  "limits": {
+    "discovery_models": 10,
+    "tools": 12,
+    "embeddings": 6,
+    "delegations": 2,
+    "seconds": 120,
+    "verification_models": 4,
+    "verification_tools": 3,
+    "verification_embeddings": 2
+  },
+  "code_sha256": {
+    "scripts/expanded_runtime.py": "8389dd4adde0229d8fffcadcbd8ed055e7454b1f531be9edbd4810dcf9ecba7b",
+    "scripts/coordinator.py": "bfdd0ea51b5d22928ca7f38826bf5443e55cc2c2c3a3006352727dcb0172af4e",
+    "scripts/industry_agent.py": "59ac3fb168fa41b1fadf88eeba884238e442c49c5932dba45a1c67dd5d2ceaa4",
+    "scripts/scientific_agent.py": "9bffa9657a064c936d0a8afcea52cea1a11f99fe87515256b3c08856ed050f5a",
+    "scripts/verify_proposal.py": "7ebf31423acf8464683a0f0875832d2c511a15fa8b1091e9b2875f8d22829547"
+  }
+}

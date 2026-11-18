@@ -97,6 +97,7 @@ def normalise(result):
         'scientific_recommendations':(findings.get('scientific') or {}).get('recommendations',[]),
         'industry_opportunities':(findings.get('industry') or {}).get('opportunities',[]),
         'coverage_gaps':result.get('coverage_gaps',[]),
+        'coverage_explanations':result.get('coverage_explanations',[]),
         'error':result.get('error'),'unresolved':result.get('unresolved',[])}
 
 

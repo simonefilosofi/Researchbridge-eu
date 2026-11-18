@@ -93,7 +93,9 @@ class SingleAgentTests(unittest.TestCase):
                 with patch('scripts.openai_client.request',side_effect=capture):
                     result=run_single_agent('Find research connections.',Academic(),Industry(),model='test')
                 self.assertEqual(result['status'],'completed');self.assertTrue(planning)
-                for schema in planning:self.assertEqual(set(schema['properties']['action']['enum']),expected[route])
+                for schema in planning:
+                    self.assertEqual(set(schema['properties']['action']['enum']),expected[route])
+                    self.assertEqual(schema['properties']['query']['maxLength'],350)
         self.assertEqual(set(PLAN['properties']['action']['enum']),expected['both'])
 
     def test_invalid_or_clarification_scope_has_no_investigation_schema(self):
@@ -141,6 +143,15 @@ class SingleAgentTests(unittest.TestCase):
         result,a,i=self.run_script([intake('industry'),action('search_industry','medieval notation',sector='other')])
         self.assertEqual(result['status'],'completed');self.assertEqual(result['findings']['industry']['opportunities'],[])
         self.assertEqual(result['coverage_gaps'],['industry']);self.assertEqual(a.calls,[])
+        message=result['coverage_explanations'][0]
+        self.assertIn('does not establish',message['explanation']);self.assertTrue(message['next_step'])
+
+    def test_schema_violating_query_is_not_silently_truncated_or_sent(self):
+        knowledge=IndustryKnowledge(method='bm25')
+        with patch('scripts.openai_client.request',side_effect=provider([intake('industry'),action('search_industry','x'*351,sector='heat_pumps')])):
+            result=run_single_agent('Industry investigation.',Academic(),knowledge,model='test')
+        self.assertEqual(result['status'],'incomplete');self.assertIn('1-350',result['error'])
+        self.assertEqual(knowledge.known,set());self.assertEqual(knowledge.read,{})
 
     def test_requested_scope_denies_other_role_tool(self):
         result,a,i=self.run_script([intake('industry'),action('search_academic','forest')])

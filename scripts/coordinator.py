@@ -5,6 +5,7 @@ import re
 from pathlib import Path
 try:
     from .execution_budget import RunBudget, BudgetExceeded, budget_scope, charge_delegation
+    from .coverage_messages import explain_coverage_gaps
     from .openai_client import load_environment, structured_response
     from .rag_pilot import object_schema, array_schema
     from .scientific_agent import AcademicTools, run_scientific_agent
@@ -12,6 +13,7 @@ try:
     from .industry_knowledge import IndustryKnowledge
 except ImportError:
     from execution_budget import RunBudget, BudgetExceeded, budget_scope, charge_delegation
+    from coverage_messages import explain_coverage_gaps
     from openai_client import load_environment, structured_response
     from rag_pilot import object_schema, array_schema
     from scientific_agent import AcademicTools, run_scientific_agent
@@ -114,6 +116,7 @@ def run_coordinator(request,task=None,budget=None,model=None,route_only=False,
             result['status']='partial' if failures and len(failures)<len(selected) else 'incomplete' if failures else 'completed'
             result['findings']={role:result['specialists'][role].get('findings') for role in selected}
             result['coverage_gaps']=[role for role in selected if result['specialists'][role]['status']=='insufficient_evidence']
+            result['coverage_explanations']=explain_coverage_gaps(result['coverage_gaps'])
             result['unresolved']=[{'role':role,'error':result['specialists'][role].get('error','Investigation incomplete.')} for role in failures]
     except (ValueError,RuntimeError,OSError,KeyError) as error:result.update(status='incomplete',error=str(error))
     finally:result['budget']=budget.snapshot()

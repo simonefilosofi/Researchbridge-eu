@@ -26,7 +26,7 @@ except ImportError:
     from execution_budget import charge_tool
 
 PLAN_SCHEMA=object_schema({'action':{'type':'string','enum':['search_knowledge','read_source','finish']},
-    'query':{'type':'string'},'project_id':{'type':'string'},'reason':{'type':'string'}})
+    'query':{'type':'string','maxLength':350},'project_id':{'type':'string'},'reason':{'type':'string'}})
 FINDINGS_SCHEMA=copy.deepcopy(SELECT_SCHEMA)
 PROPOSAL_FIELDS=('partner_contribution','proposed_joint_step')
 item=FINDINGS_SCHEMA['properties']['recommendations']['items']

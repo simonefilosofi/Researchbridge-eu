@@ -1,0 +1,720 @@
+{
+  "scope": "development_browser_check_not_quality_benchmark",
+  "final_restart_confirmed": true,
+  "academic_contact_and_template_flow": "completed_before_last_restart",
+  "final_policy_investigation": "incomplete_source_read_denied",
+  "no_real_email": true,
+  "records": [
+    {
+      "id": "run-7c7d47ac671548b9beb3d3e3eb87471c",
+      "kind": "web_investigation",
+      "status": "incomplete",
+      "error": null,
+      "input": {
+        "request": "I study how researchers communicate evidence and uncertainty to policymakers in Europe. Explore industry possibilities for science-policy brokerage only, with sources and interview questions.",
+        "runtime_profile": "expanded"
+      },
+      "output": {
+        "budget": {
+          "counts": {
+            "delegations": 1,
+            "embedding_calls": 1,
+            "model_calls": 3,
+            "tool_calls": 2
+          },
+          "deadline_seconds": 90,
+          "elapsed_seconds": 7.66,
+          "events": [
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 463,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 200,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 663
+              }
+            },
+            {
+              "kind": "delegations",
+              "name": "industry",
+              "status": "invoked"
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 499,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 73,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 572
+              }
+            },
+            {
+              "kind": "tool_calls",
+              "name": "industry.search_knowledge",
+              "status": "invoked"
+            },
+            {
+              "kind": "embedding_calls",
+              "name": "text-embedding-3-small",
+              "status": "completed",
+              "usage": {
+                "prompt_tokens": 16,
+                "total_tokens": 16
+              }
+            },
+            {
+              "kind": "model_calls",
+              "name": "gpt-5.4-nano-2026-03-17",
+              "status": "completed",
+              "usage": {
+                "input_tokens": 1703,
+                "input_tokens_details": {
+                  "cache_write_tokens": 0,
+                  "cache_write_tokens_details": {
+                    "ttl_12h_tokens": 0,
+                    "ttl_30m_tokens": 0
+                  },
+                  "cached_tokens": 0
+                },
+                "output_tokens": 144,
+                "output_tokens_details": {
+                  "reasoning_tokens": 0
+                },
+                "total_tokens": 1847
+              }
+            },
+            {
+              "kind": "tool_calls",
+              "name": "industry.read_source",
+              "status": "invoked"
+            }
+          ],
+          "limits": {
+            "delegations": 2,
+            "embedding_calls": 6,
+            "model_calls": 10,
+            "tool_calls": 12
+          },
+          "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap."
+        },
+        "coverage_explanations": [],
+        "coverage_gaps": [],
+        "findings": {
+          "industry": null
+        },
+        "handoffs": [],
+        "intake": {
+          "academic_need": "",
+          "clarification_questions": [],
+          "industry_goal": "Explore industry possibilities for science-policy brokerage (market-facing opportunities, likely users, and service/product concepts), focusing on how evidence/uncertainty communication is brokered from researchers to policymakers in Europe; provide sources and interview questions.",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "model_route": "industry",
+          "reason": "The request explicitly asks for industry possibilities for science-policy brokerage, with sources and interview questions; no need for an academic mapping or validation is requested.",
+          "route": "industry",
+          "scientific_task": "how researchers communicate evidence and uncertainty to policymakers in Europe",
+          "task_origin": "expanded_explicit_statement",
+          "usage": {
+            "input_tokens": 463,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 200,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 663
+          }
+        },
+        "notice": "Selective coordination, not market validation or factual verification. Independent quality review remains required.",
+        "route": "industry",
+        "specialists": {
+          "industry": {
+            "agent": "industry_investigation",
+            "counts": {
+              "model_calls": 2,
+              "tool_calls": 2
+            },
+            "error": "Industry read denied: ID was not returned by this run search.",
+            "findings": null,
+            "model_attempts": [
+              {
+                "model": "gpt-5.4-nano-2026-03-17",
+                "status": "completed",
+                "usage": {
+                  "input_tokens": 499,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 73,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 572
+                }
+              },
+              {
+                "model": "gpt-5.4-nano-2026-03-17",
+                "status": "completed",
+                "usage": {
+                  "input_tokens": 1703,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 144,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 1847
+                }
+              }
+            ],
+            "profile": {
+              "industry_goal": "Explore industry possibilities for science-policy brokerage (market-facing opportunities, likely users, and service/product concepts), focusing on how evidence/uncertainty communication is brokered from researchers to policymakers in Europe; provide sources and interview questions.",
+              "scientific_task": "how researchers communicate evidence and uncertainty to policymakers in Europe"
+            },
+            "seconds": 3.821,
+            "status": "incomplete",
+            "trace": [
+              {
+                "action": "search_knowledge",
+                "query": "Europe science-policy brokerage evidence uncertainty communication researchers policymakers industry service market players demand adoption constraints",
+                "reason": "Find European industry/relevant intermediaries for science-policy brokerage focused on communicating evidence and uncertainty from researchers to policymakers,;",
+                "result": {
+                  "coverage": "Curated five-theme pilot: heat pumps, forest inventory, organisational innovation (hybrid work/HR workflows), entrepreneurship/technology transfer, public policy/social impact (science-policy brokerage). Not broad sector coverage or validated demand.",
+                  "embedding_usage": {
+                    "prompt_tokens": 16,
+                    "total_tokens": 16
+                  },
+                  "method": "semantic",
+                  "notice": "Curated paraphrases, not verbatim web pages. Vendor descriptions and company identity do not establish demand.",
+                  "results": [
+                    {
+                      "content_sha256": "fdd3a68819ee6b44436a251f88e948306632ddb655897938c7d741dbad4b4b90",
+                      "entity_type": "organisation",
+                      "european_scope": "EU",
+                      "id": "ec_science_policy_public_policy_social_impact_organisation",
+                      "published_at": null,
+                      "publisher": "European Commission",
+                      "representation": "reviewed_paraphrase",
+                      "retrieved_at": "2026-11-18",
+                      "score": 0.6008312771912837,
+                      "sector": "public_policy_social_impact",
+                      "source_id": "ec_science_policy",
+                      "source_kind": "public_body",
+                      "source_url": "https://research-and-innovation.ec.europa.eu/strategy/support-policy-making/scientific-support-eu-policies/science-policy_en",
+                      "text": "The Commission describes working with national governments, research communities and knowledge brokers to strengthen science-for-policy capacity. These are institutional stakeholder categories and routing leads, not identified budget owners, verified contacts or organisations that have agreed to participate in this project.",
+                      "title": "European science-policy ecosystem actors"
+                    },
+                    {
+                      "content_sha256": "1f94856c3d7c82bf9bf2ce211fa1682adec041cceb3b86e973b2f350cb357e50",
+                      "entity_type": "industry_problem",
+                      "european_scope": "EU",
+                      "id": "jrc_policy_survey_public_policy_social_impact_industry_problem",
+                      "published_at": null,
+                      "publisher": "European Commission Joint Research Centre",
+                      "representation": "reviewed_paraphrase",
+                      "retrieved_at": "2026-11-18",
+                      "score": 0.572960157798879,
+                      "sector": "public_policy_social_impact",
+                      "source_id": "jrc_policy_survey",
+                      "source_kind": "public_body",
+                      "source_url": "https://op.europa.eu/en/publication-detail/-/publication/01041c1b-aadf-11ef-acb1-01aa75ed71a1/language-en",
+                      "text": "A JRC survey of around 500 science-for-policy professionals in 22 EU member states reports fragmentation and insufficient meeting opportunities as perceived barriers between scientists and policymakers. Its non-probability sample is not representative of all European professionals; the findings do not establish a paying market.",
+                      "title": "Fragmented science-policy connections"
+                    },
+                    {
+                      "content_sha256": "c421cae275862aa69bfceb38db9fad5dd2278de778f0373b638d051cb7208a51",
+                      "entity_type": "existing_solution",
+                      "european_scope": "EU",
+                      "id": "ec_science_policy_public_policy_social_impact_existing_solution",
+                      "published_at": null,
+                      "publisher": "European Commission",
+                      "representation": "reviewed_paraphrase",
+                      "retrieved_at": "2026-11-18",
+                      "score": 0.5581045098121871,
+                      "sector": "public_policy_social_impact",
+                      "source_id": "ec_science_policy",
+                      "source_kind": "public_body",
+                      "source_url": "https://research-and-innovation.ec.europa.eu/strategy/support-policy-making/scientific-support-eu-policies/science-policy_en",
+                      "text": "The European Commission describes science-for-policy support through networks, knowledge exchange, skills development and institutional capacity. These existing activities are relevant comparators for a knowledge-brokerage proposal; the page does not demonstrate that another platform will improve policy decisions or secure public procurement.",
+                      "title": "Existing science-for-policy networks and support"
+                    },
+                    {
+                      "content_sha256": "f8203a08d9daad7172d1ee738cedea1c6a37edeee7d3f4688c286f574c3d7ce5",
+                      "entity_type": "adoption_constraint",
+                      "european_scope": "EU",
+                      "id": "jrc_policy_survey_public_policy_social_impact_adoption_constraint",
+                      "published_at": null,
+                      "publisher": "European Commission Joint Research Centre",
+                      "representation": "reviewed_paraphrase",
+                      "retrieved_at": "2026-11-18",
+                      "score": 0.4762485719443747,
+                      "sector": "public_policy_social_impact",
+                      "source_id": "jrc_policy_survey",
+                      "source_kind": "public_body",
+                      "source_url": "https://op.europa.eu/en/publication-detail/-/publication/01041c1b-aadf-11ef-acb1-01aa75ed71a1/language-en",
+                      "text": "The JRC survey identifies knowledge translation, skills and institutional support as areas needing improvement. A proposed policy-research service should assess these conditions with intended users. Survey perceptions and non-representative sampling do not prove causal impact or the suitability of a specific policy intervention.",
+                      "title": "Translation skills and institutional support"
+                    }
+                  ],
+                  "sector": "public_policy_social_impact"
+                },
+                "sector": "public_policy_social_impact",
+                "source_ids": []
+              },
+              {
+                "action": "read_source",
+                "query": "Read the relevant problem, existing solution, and adoption constraint evidence together to identify industry application angles for science-policy brokerage in Europe (evidence/uncertainty communication from researchers to policymakers), and extract:",
+                "reason": "Use one combined read to connect the JRC survey\u2019s identified barriers (industry problem), the current/analog solutions context, and the constraints on adoption,",
+                "sector": "public_policy_social_impact",
+                "source_ids": [
+                  "jrc_policy_survey_public_policy_social_impact_existing_solution",
+                  "jrc_policy_survey_public_policy_social_impact_adoption_constraint",
+                  "jrc_policy_survey_public_policy_social_impact_industry_problem"
+                ]
+              }
+            ]
+          },
+          "scientific": {
+            "status": "not_requested"
+          }
+        },
+        "status": "incomplete",
+        "unresolved": [
+          {
+            "error": "Industry read denied: ID was not returned by this run search.",
+            "role": "industry"
+          }
+        ]
+      }
+    },
+    {
+      "id": "run-f10800c704bd4f55a579d422724b601f",
+      "kind": "web_draft",
+      "status": "completed",
+      "error": null,
+      "input": {
+        "contact_id": null,
+        "mode": "template",
+        "recipient": "research-demo@example.org",
+        "recipient_confirmed": true,
+        "request_id": "9b050ab8-4f37-46ff-8d5d-1deb9fb7355e",
+        "runtime_profile": "expanded",
+        "selection_id": "selection-a3b0d6eba9ddbd5a4691a74b",
+        "sender": "Course Demo Researcher"
+      },
+      "output": {
+        "approved_hash": null,
+        "body": "Hello,\n\nMy name is Course Demo Researcher. My research concerns causal effects of digital-platform self-preferencing on developers' innovation incentives.\n\nI am exploring a possible academic collaboration. I would appreciate a short discussion about your current work, relevant needs and whether there could be a useful connection. I would first like to confirm the available methods, data access and practical requirements rather than assume a fit.\n\nWould you be open to an introductory exchange?\n\nBest regards,\nCourse Demo Researcher",
+        "content_hash": "be6eca47ba646e5ecaa3bb882d17ae47471416ec464e3c769b4fe42ab1903d10",
+        "content_integrity": true,
+        "context_current": true,
+        "context_hash": "e139f6f9cf2818f494e069bbec9a8fe195112143718672ccf8f9729850b43385",
+        "created_at": "2026-11-18T15:20:56.063921+00:00",
+        "delivery_status": "not_attempted_simulation",
+        "error": null,
+        "message_id": "message-f1e9158873fd41e5a99eef35297d156f",
+        "metadata_json": "{\"contact\": null, \"generator\": \"editable_template\", \"recipient_confirmation\": true}",
+        "operation_id": null,
+        "provider_reference": null,
+        "recipient": "research-demo@example.org",
+        "recipient_origin": "user_supplied_unverified",
+        "selection_id": "selection-a3b0d6eba9ddbd5a4691a74b",
+        "simulation": true,
+        "state": "DRAFT",
+        "subject": "Exploring a research discussion",
+        "updated_at": "2026-11-18T15:20:56.063923+00:00",
+        "version": 1,
+        "versions": [
+          {
+            "content_hash": "be6eca47ba646e5ecaa3bb882d17ae47471416ec464e3c769b4fe42ab1903d10",
+            "created_at": "2026-11-18T15:20:56.063921+00:00",
+            "operation_id": null,
+            "state": "DRAFT",
+            "version": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "run-d94b43e51f8a41ca87bf004c33bfb81d",
+      "kind": "web_verification",
+      "status": "completed",
+      "error": null,
+      "input": {
+        "index": 0,
+        "recorded": false,
+        "request_id": "6279128e-342b-418e-8243-3231cc138fed",
+        "role": "scientific",
+        "run_id": "run-8cedb308821340a18435100b92775985",
+        "runtime_profile": "expanded"
+      },
+      "output": {
+        "recorded": false,
+        "report": {
+          "budget": {
+            "counts": {
+              "delegations": 1,
+              "embedding_calls": 0,
+              "model_calls": 2,
+              "tool_calls": 3
+            },
+            "deadline_seconds": 60,
+            "elapsed_seconds": 6.26,
+            "events": [
+              {
+                "kind": "delegations",
+                "name": "verifier",
+                "status": "invoked"
+              },
+              {
+                "kind": "tool_calls",
+                "name": "verifier.read_source",
+                "status": "invoked"
+              },
+              {
+                "kind": "model_calls",
+                "name": "gpt-5.4-nano-2026-03-17",
+                "status": "completed",
+                "usage": {
+                  "input_tokens": 1216,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 83,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 1299
+                }
+              },
+              {
+                "kind": "tool_calls",
+                "name": "verifier.search_academic",
+                "status": "invoked"
+              },
+              {
+                "kind": "tool_calls",
+                "name": "verifier.read_source",
+                "status": "invoked"
+              },
+              {
+                "kind": "model_calls",
+                "name": "gpt-5.4-nano-2026-03-17",
+                "status": "completed",
+                "usage": {
+                  "input_tokens": 2745,
+                  "input_tokens_details": {
+                    "cache_write_tokens": 0,
+                    "cache_write_tokens_details": {
+                      "ttl_12h_tokens": 0,
+                      "ttl_30m_tokens": 0
+                    },
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 502,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  },
+                  "total_tokens": 3247
+                }
+              }
+            ],
+            "limits": {
+              "delegations": 1,
+              "embedding_calls": 0,
+              "model_calls": 4,
+              "tool_calls": 4
+            },
+            "usage_notice": "Provider events retain reported usage. Missing usage is unknown, not zero. Counts/time limits are not a monetary billing cap."
+          },
+          "checks": [
+            {
+              "claim_id": "rationale",
+              "claim_kind": "mixed",
+              "claim_text": "The project directly targets causal evaluation of how countermeasures to gatekeeper self-preferencing affect app developers\u2019 innovation incentives, using quasi-experimental designs and plausibly exogenous policy changes with time-series product-level data.",
+              "evidence_ids": [
+                "project:101116348:objective"
+              ],
+              "reason": "The project objective explicitly states it will empirically evaluate public-policy interventions against self-preferencing, using four in-depth quasi-experimental studies that exploit plausibly exogenous policy changes and leverage unique time-series product-level data to restore app developers\u2019 innovation incentives, including explaining mechanisms and conditions and validating theory.",
+              "remaining_checks": [
+                "Confirm whether the proposal\u2019s \u201ccountermeasures to gatekeeper self-preferencing\u201d and the specific \u201ctime-series product-level data\u201d are detailed in the project\u2019s further technical annex/materials, beyond the high-level objective text."
+              ],
+              "status": "supported"
+            },
+            {
+              "claim_id": "partner_contribution",
+              "claim_kind": "hypothesis",
+              "claim_text": "Empirically test which policy interventions against self-preferencing restore app developers\u2019 innovation incentives, using four quasi-experimental studies with plausibly exogenous policy changes and product-level time-series data.",
+              "evidence_ids": [
+                "project:101116348:objective"
+              ],
+              "reason": "The objective describes conducting four quasi-experimental studies to evaluate public-policy interventions against self-preferencing and exploiting plausibly exogenous policy changes with time-series product-level data. However, your claim frames this as an empirical test \u201crestore app developers\u2019 innovation incentives\u201d across \u201cfour quasi-experimental studies\u201d as a contribution/outcome. The source supports the plan to evaluate intervention effectiveness and to focus on restoring innovation incentives, but does not explicitly assert that the project will empirically test that they restore incentives (i.e., it does not claim a confirmed restorative effect). Since the claim is outcome/assertion,",
+              "remaining_checks": [
+                "Rephrase/verify whether the claim should be limited to \u201cwill evaluate which interventions are effective\u201d (plan) rather than asserting \u201crestore\u201d (result). If you have a results-oriented statement in the proposal, check it against the primary objective text or outcomes documents."
+              ],
+              "status": "contradicted"
+            },
+            {
+              "claim_id": "proposed_joint_step",
+              "claim_kind": "hypothesis",
+              "claim_text": "Propose a joint work plan that maps your incentive/innovation outcomes of interest onto this project\u2019s measured endpoints, then compare causal identification strategies and intervention effects to assess how self-preferencing mechanisms translate into developer innovation incentives (and where theory validation is strongest).",
+              "evidence_ids": [
+                "project:101116348:objective"
+              ],
+              "reason": "The source supports that the project will (i) explain effects/conditions/mechanisms, (ii) permit validation of existing theory, and (iii) integrate findings using measurement and analyses protocols, but it does not mention any \u201cjoint work plan\u201d mapping endpoints from an external party, comparing identification strategies across projects, or assessing \u201cwhere theory validation is strongest.\u201d",
+              "remaining_checks": [
+                "Check whether there is an explicit plan in the partner/proposal materials for endpoint mapping, cross-strategy comparison, or structured joint theory-validation assessment; the objective text alone does not substantiate these as intended joint steps."
+              ],
+              "status": "unverified"
+            }
+          ],
+          "coverage": "Only the enumerated claims are assessed; other proposal text is not verified.",
+          "hypothesis_interpretation": "Unverified proposed work remains a possible discussion topic; confirm prerequisites and stakeholder response before stating outcomes.",
+          "model": "gpt-5.4-nano-2026-03-17",
+          "notice": "Source-bound model judgments; independent review is required. This never certifies market demand or authorises outreach.",
+          "output_corrections": [],
+          "outreach_authorised": false,
+          "packet_hash": "76f5d4ba3db78861c3e549518cd71fcc3a8b28fb82d30702bc500f27df7dd9ef",
+          "profile_hash": "7bcb5d0dfd68ef5b5586119089e572785af20023bb64e4051c5ca121e6381f5c",
+          "profile_version": 1,
+          "prompt_hash": "9adf51a92f4cf43d789cb3744366c95c2ca1eec605f85ba95077e24f9e052210",
+          "proposal_hash": "7d887fdffc45ad7315fe363fb9e75ceb0b25da1c2a1ce9605b68ae5d4e7ab493",
+          "proposal_id": "scientific:7d887fdffc45ad73",
+          "proposal_version": 1,
+          "search_decision": {
+            "action": "search_knowledge",
+            "query": "European consortium quasi-experimental empirical studies on app store self-preferencing or DMA-like interventions and developer innovation incentives app product-level time-series",
+            "reason": "Need canonical evidence of comparable European projects; current source only describes one funded objective, not causal evaluations elsewhere.",
+            "scope": "academic",
+            "sector": "entrepreneurship_technology_transfer"
+          },
+          "source_hashes": {
+            "project:101116348:objective": "b8a6549698e558eab6095be9bdc30c6c06dc6a68da4c8952152cf5075ceedcb7",
+            "project:101226455:objective": "36e771a25a224d6a782fb13b513033b43a5b114fb87476988a737cb84837b761"
+          },
+          "sources": {
+            "project:101116348:objective": {
+              "id": "project:101116348:objective",
+              "interpretation": "Stated project aims/plans. Participant membership does not establish ownership, external access or willingness.",
+              "metadata": {
+                "end_date": "2029-02-28",
+                "participants": [
+                  {
+                    "activity_type": "HES",
+                    "country": "DE",
+                    "ended": "true",
+                    "name": "TECHNISCHE UNIVERSITAET MUENCHEN",
+                    "organisation_id": "999977463",
+                    "role": "participant",
+                    "ror_id_candidate": "https://ror.org/02kkvpp62"
+                  },
+                  {
+                    "activity_type": "HES",
+                    "country": "DE",
+                    "ended": "false",
+                    "name": "UNIVERSITAET MANNHEIM",
+                    "organisation_id": "999878135",
+                    "role": "coordinator",
+                    "ror_id_candidate": null
+                  }
+                ],
+                "start_date": "2024-03-01",
+                "status": "SIGNED",
+                "title": "Fair Competition in App Markets"
+              },
+              "representation": "funded_project_objective",
+              "source_url": "https://cordis.europa.eu/project/id/101116348",
+              "text": "App markets\u2014such as Apple\u2019s App Store or Google Play\u2014have significant economic importance and drive digital innovation. In 2021, the App Store alone facilitated transactions worth over EUR 511 Bn, which equals the GDP of Sweden.However, app market operators have also attracted severe scrutiny from regulators due to their integrated gatekeeper structure: they operate a marketplace while also competing within them with their own apps. This gives app market operators an incentive for self-preferencing: they promote their own apps over third-party apps, consequently distorting competition and harming app innovation.Uncertainty remains regarding how self-preferencing can effectively be counteracted with public policy interventions. Although legislators have advanced bills to restrict self-preferencing, including the Digital Markets Act, existing theoretical models are scant, make mixed predictions, and lack empirical validation. This uncertainty is problematic because app markets represent a complex node of the digital economy where regulatory interference\u2014if not done \u201cright\u201d\u2014can likewise harm innovation.This project will empirically evaluate which public-policy interventions against self-preferencing are effective in restoring app developers\u2019 innovation incentives. It will (i) explain the effects, conditions, and mechanisms through which the interventions function and compare, (ii) permit a validation of existing theory, and (iii) aid stakeholders and government agencies in developing appropriate strategies.To achieve this objective, this project will (i) conduct four in-depth quasi-experimental studies, (ii) which exploit plausibly exogenous policy-changes against self-preferencing, (iii) leverage unique time-series product-level data from mobile app markets, and (iv) integrate the findings into a holistic understanding using measurement and analyses protocols. An extensive communication plan ensures the transfer of scientific expertise into public knowledge.",
+              "updated_at": "2025-09-24 11:24:26"
+            },
+            "project:101226455:objective": {
+              "id": "project:101226455:objective",
+              "interpretation": "Stated project aims/plans. Participant membership does not establish ownership, external access or willingness.",
+              "metadata": {
+                "end_date": "2029-10-31",
+                "participants": [
+                  {
+                    "activity_type": "REC",
+                    "country": "CH",
+                    "ended": "false",
+                    "name": "WORLD HEALTH ORGANIZATION",
+                    "organisation_id": "999480144",
+                    "role": "associatedPartner",
+                    "ror_id_candidate": null
+                  },
+                  {
+                    "activity_type": "PUB",
+                    "country": "DE",
+                    "ended": "false",
+                    "name": "AOK RHEINLAND/HAMBURG - DIE GESUNDHEITSKASSE",
+                    "organisation_id": "974758336",
+                    "role": "associatedPartner",
+                    "ror_id_candidate": null
+                  },
+                  {
+                    "activity_type": "REC",
+                    "country": "DE",
+                    "ended": "false",
+                    "name": "RWI - LEIBNIZ-INSTITUT FUR WIRTSCHAFTSFORSCHUNG e.V.",
+                    "organisation_id": "972715807",
+                    "role": "participant",
+                    "ror_id_candidate": null
+                  },
+                  {
+                    "activity_type": "HES",
+                    "country": "DE",
+                    "ended": "false",
+                    "name": "UNIVERSITAET DUISBURG-ESSEN",
+                    "organisation_id": "999843312",
+                    "role": "coordinator",
+                    "ror_id_candidate": null
+                  },
+                  {
+                    "activity_type": "PRC",
+                    "country": "DE",
+                    "ended": "false",
+                    "name": "hcb -  Institute for Health Care Business GmbH",
+                    "organisation_id": "875254281",
+                    "role": "associatedPartner",
+                    "ror_id_candidate": null
+                  },
+                  {
+                    "activity_type": "PRC",
+                    "country": "NL",
+                    "ended": "false",
+                    "name": "STICHTING MENZIS BEHEER",
+                    "organisation_id": "998830244",
+                    "role": "associatedPartner",
+                    "ror_id_candidate": null
+                  },
+                  {
+                    "activity_type": "HES",
+                    "country": "NL",
+                    "ended": "false",
+                    "name": "TILBURG UNIVERSITY- UNIVERSITEIT VAN TILBURG",
+                    "organisation_id": "999899475",
+                    "role": "participant",
+                    "ror_id_candidate": null
+                  },
+                  {
+                    "activity_type": "OTH",
+                    "country": "NO",
+                    "ended": "false",
+                    "name": "OSLO CANCER CLUSTER SA",
+                    "organisation_id": "926433615",
+                    "role": "associatedPartner",
+                    "ror_id_candidate": null
+                  },
+                  {
+                    "activity_type": "HES",
+                    "country": "NO",
+                    "ended": "false",
+                    "name": "UNIVERSITETET I OSLO",
+                    "organisation_id": "999975814",
+                    "role": "participant",
+                    "ror_id_candidate": "https://ror.org/01xtthb56"
+                  },
+                  {
+                    "activity_type": "HES",
+                    "country": "RO",
+                    "ended": "false",
+                    "name": "UNIVERSITATEA BABES BOLYAI",
+                    "organisation_id": "999860578",
+                    "role": "participant",
+                    "ror_id_candidate": "https://ror.org/02rmd1t30"
+                  },
+                  {
+                    "activity_type": "PRC",
+                    "country": "SE",
+                    "ended": "false",
+                    "name": "LAKEMEDELSINDUSTRIFORENINGENS SERVICE AKTIEBOLAG",
+                    "organisation_id": "877004937",
+                    "role": "associatedPartner",
+                    "ror_id_candidate": null
+                  },
+                  {
+                    "activity_type": "PUB",
+                    "country": "SE",
+                    "ended": "false",
+                    "name": "TANDVARDS-OCH LAKEMEDELSFORMANSVERKET",
+                    "organisation_id": "954335762",
+                    "role": "associatedPartner",
+                    "ror_id_candidate": null
+                  },
+                  {
+                    "activity_type": "HES",
+                    "country": "SE",
+                    "ended": "false",
+                    "name": "UPPSALA UNIVERSITET",
+                    "organisation_id": "999985029",
+                    "role": "participant",
+                    "ror_id_candidate": "https://ror.org/048a87296"
+                  }
+                ],
+                "start_date": "2025-11-01",
+                "status": "SIGNED",
+                "title": "Health Economic Policy Analysis with Real World Data"
+              },
+              "representation": "funded_project_objective",
+              "source_url": "https://cordis.europa.eu/project/id/101226455",
+              "text": "The HEPARD (Health Economic Policy Advice with Real World Data) Doctoral Network addresses persistent health inequalities across Europe through a multidisciplinary approach uniting health economics, public health, and advanced data analytics. Despite positive trends in general health and life expectancy, disparities\u2014particularly among socioeconomic groups and regions\u2014continue to challenge policy efforts. HEPARD aims to train researchers in causal inference methods, using observational data to evaluate the real-world impacts of health policies and interventions.HEPARD focuses on key drivers of health disparities. Through interdisciplinary research clusters, it investigates the effects of lifestyle interventions, family-centered policies, and health insurance systems on health equity. Traditional studies often overlook socioeconomic and contextual factors shaping policy outcomes. HEPARD instead uses quasi-experimental and machine learning methods to analyze real-world data, yielding insights more relevant to Europe\u2019s diverse conditions.The network\u2019s research program includes four main work packages (WPs):- Real Data Innovation Analytics: Applies machine learning and causal inference to assess lifestyle health interventions in reducing chronic disease.- Family Futures: Studies health policies\u2019 impacts on parents and children, focusing on policies like postpartum support and childcare across diverse European context.- Incentives and Impacts: Examines how various health insurance systems affect equity and access across Europe.- Methodological Cross-Breeding for Enhanced Causal Inference: Develops new causal inference tools by integrating economic and epidemiological approaches.Together, these WPs create a unified framework for understanding and addressing health inequities, combining methodological innovation with policy relevance to equip early-stage researchers with the tools to design impactful, evidence-based solutions that enhance well-being across Europe.",
+              "updated_at": "2026-08-24 20:19:10"
+            }
+          },
+          "status": "completed",
+          "unresolved_claim_ids": [
+            "partner_contribution",
+            "proposed_joint_step"
+          ]
+        },
+        "selection_id": "selection-a3b0d6eba9ddbd5a4691a74b",
+        "status": "completed"
+      }
+    }
+  ]
+}

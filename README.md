@@ -4,9 +4,19 @@ An agentic AI service connecting European university research with scientific co
 
 ## Project status
 
-The backend implements a European project catalogue, a 250-project semantic RAG pilot, scoped scientific and industry investigators, selective coordination and proposal verification. Contact discovery, versioned outreach drafts, exact-message approval, mock sending and safe refresh are implemented. The HTML interface remains the final phase.
+V4 now includes the European project catalogue, semantic RAG, separate scientific/industry investigators, selective L4 coordination, selected source-based verification, editable outreach and exact-version-approved mock submission. A local HTML/CSS/vanilla JavaScript interface is implemented and browser-tested. No email delivery is connected.
 
-The first paid development comparison completed 20 investigations and six selected reviews for an estimated $0.0479. L4 completed 10/10 cases technically; the single agent completed 9/10. Both missed the industry part of one combined request. These are small-sample execution results, not independent usefulness scores. A version 2 candidate addresses duplicate structured messages and incomplete evidence investigation; all 164 offline tests pass. The candidate is committed and its paid development comparison is complete: L4 met all ten structural outcomes, the single agent met nine, and only four of six selected verifier reviews completed. These remain structural results with independent quality grading pending. Independent quality grading, held-out evaluation and teammate setup reproduction remain pending.
+The full V4 development comparison and the original six-case final evaluation are complete. Final requested-workflow outcomes were **6/6 for L4 and 4/6 for the single-agent baseline**; supplementary separate-model acceptance was **5/6 and 4/6**. These are small curated samples, not verified general accuracy. Investigation plus verification plus model judging cost **$0.35500739**. Human quality grades and teammate setup reproduction remain pending. All **205 tests** pass, including expansion and contact-enrichment controls. See [V4 results and limitations](docs/release-evaluation-v4.md).
+
+Run `python3 scripts/web_app.py` and open **http://127.0.0.1:8765**. See [interface workflow and setup](docs/interface.md). Recorded examples are explicitly labelled; live investigation, selected review and model drafting use the configured provider. The browser workflow enforces recipient confirmation, message editing, approval and mock submission.
+
+The optional **expanded profile is now implemented and indexed**: 2,095 projects, using one full-abstract vector per project, and 25 industry evidence notes across five bounded themes. Run `python3 scripts/web_app.py --profile expanded`; the default remains the evaluated V4 baseline. The expanded variant does not inherit V4 quality scores. All **205 tests pass**. See [embedding comparison and expanded integration results](docs/embedding-strategy-results.md).
+
+On 32 fresh synthetic known-project recovery queries, full abstracts and sliding windows both recovered 29/32 target projects in the top five; BM25 recovered 32/32. Full abstracts use 2,095 rather than 3,965 vectors. The optional query adapter remains disabled: it did not improve validation. The full expansion experiment cost $0.08157014; browser QA uses a separate ledger. Human content grades and teammate reproduction remain open.
+
+Contact enrichment adds 36 selected published email routes and 27 page routes for 24 universities, including all ten ENGAGE.EU institutions. The app imports these from a separate contact database on restart; these are mostly institutional routing contacts, not verified project investigators. See [coverage and limits](docs/academic-contact-research.md).
+
+V4 remains frozen as an explicitly authorised working-tree snapshot; no commit was made by the agent. Its six final cases are consumed. [Coverage expansion](docs/coverage-expansion.md) is a separate experimental stage and must receive fresh evaluation rather than inherit V4 scores.
 
 An isolated query-adapter training experiment is complete: one of 40 project-disjoint synthetic test queries improved, while BM25 already achieved the same top-one score. The adapter remains disabled; see the experiment report for limitations.
 
@@ -26,9 +36,18 @@ runtime/    Local SQLite database; excluded from Git
 ## Documentation
 
 - [Implementation plan](docs/implementation-plan.md)
+- [V4 final results and supplementary judging](docs/release-evaluation-v4.md)
+- [Local HTML interface](docs/interface.md)
+- [Coverage expansion and sector options](docs/coverage-expansion.md)
+- [ENGAGE.EU university coverage](docs/engage-university-coverage.md)
+- [Academic contact research and database](docs/academic-contact-research.md)
 - [Development source review and version 2 candidate](docs/development-review-v2.md)
 - [Version 2 paid comparison and remaining failures](docs/development-comparison-v2.md)
 - [Version 3 generation constraints](docs/development-controls-v3.md)
+- [Version 3 paid development results](docs/development-comparison-v3.md)
+- [Supplementary source-based model grades](docs/supplementary-grading-v3.md)
+- [Version 4 reliability update and assistant adjudication](docs/reliability-update-v4.md)
+- [Targeted v4 live regression from a working-tree snapshot](docs/regression-v4.md)
 - [Data sources and feasibility](docs/data-sources.md)
 - [University project discovery](docs/university-project-discovery.md)
 - [European data coverage and freshness](docs/data-coverage.md)
@@ -82,7 +101,11 @@ Three labelled development cases now cover similarity, a complementary lead and 
 
 The service investigates market potential. Actual validation requires stakeholder evidence. Email submission always requires explicit approval of the exact reviewed message; initial sending is mocked.
 
-## Outreach backend milestone
+## Historical implementation milestones
+
+The dated/versioned milestones below preserve development history. The current status above supersedes their old test totals and pending-next-step statements.
+
+### Outreach backend milestone
 
 Selected verified proposals can now produce saved editable email drafts. Approval binds the exact recipient, subject, body and active proposal context. Atomic mock submission, duplicate handling, rejected/unknown outcomes and explicit restart recovery are implemented in a separate local application SQLite file. Coordinator CLI runs also retain their results. See [commands and limitations](docs/outreach.md). No real email delivery is connected.
 
@@ -117,4 +140,9 @@ With no API credit, twelve historical outputs were reviewed retrospectively agai
 The ten-case A0/A1 development comparison and six selected A2 reviews have run with real provider responses: 108 paid requests, estimated total $0.04791528. L4 technically completed 10/10 investigations versus 9/10 for A0; all requested sections/expected gaps were present in 9/10 versus 8/10. These are structural outcomes, not quality accuracy. Both missed the industry section of the combined request, and A0 retained one duplicated-JSON parser failure. Independent usefulness/factuality grading is pending; final cases remain unexecuted. [Results and transport/timing limits](docs/development-comparison-v1.md).
 
 
-A v3 candidate now restricts planner action choices to the intake scope and binds verifier status choices to individual claim kinds. Runtime validation remains in place. All 169 offline tests pass; no paid v3 evaluation has run. See [the control changes](docs/development-controls-v3.md).
+A v3 candidate now restricts planner action choices to the intake scope and binds verifier status choices to individual claim kinds. Runtime validation remains in place. All 169 offline tests pass. Paid v3 evaluation is complete: L4 met 10/10 structural outcomes, A0 met 8/10, and selected verification completed 5/6 reviews. Separate-model grades were collected, but rubric-applicability issues still need adjudication; human grading remains pending. See [the control changes](docs/development-controls-v3.md).
+
+
+A v4 candidate aligns planner queries with tool length limits, uses a compact verifier finish/search decision, and exports explicit evidence-gap explanations. A separate retrospective assistant source adjudication is saved without changing model/human grade records. All 175 offline tests pass. A user-authorized live regression from an archived uncommitted snapshot completed all six selected investigations and both applicable verifier reviews for $0.01525310. This is a targeted compatibility check; full v4 comparison and final held-out evaluation remain pending.
+
+The final expanded browser policy check exposed a remaining planner error: an unreturned industry source ID was blocked, leaving the run incomplete. Academic discovery, contact suggestions and an editable unapproved template worked. See [retained browser evidence](docs/embedding-strategy-results.md). Expanded reliability and independent content grading remain open.

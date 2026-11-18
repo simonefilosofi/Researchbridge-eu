@@ -1,0 +1,162 @@
+{
+  "version": "expansion-selection-1",
+  "status": "planned industry themes; project selection preparation only",
+  "as_of": "2026-11-18",
+  "seed": 20261118,
+  "target_projects": 2000,
+  "theme_quota": 100,
+  "rationale_source": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en",
+  "mapping_notice": "Our proposed product taxonomy and indicative primary-cluster mapping, not official sector labels or proof of market demand. Themes overlap. No original evaluation prompts or labels drive selection.",
+  "sectors": [
+    {
+      "id": "heat_pumps",
+      "title": "Heat pumps and efficient buildings",
+      "indicative_cluster": 5,
+      "selection_terms": [
+        "heat pump",
+        "building retrofit",
+        "thermal storage"
+      ]
+    },
+    {
+      "id": "forest_inventory",
+      "title": "Forest inventory and ecosystem monitoring",
+      "indicative_cluster": 6,
+      "selection_terms": [
+        "forest inventory",
+        "forestry",
+        "lidar"
+      ]
+    },
+    {
+      "id": "energy_storage",
+      "title": "Batteries and energy storage",
+      "indicative_cluster": 5,
+      "selection_terms": [
+        "battery",
+        "energy storage",
+        "electrochemical storage"
+      ]
+    },
+    {
+      "id": "circular_materials",
+      "title": "Circular materials and recycling",
+      "indicative_cluster": 4,
+      "selection_terms": [
+        "recycling",
+        "circular economy",
+        "secondary raw materials"
+      ]
+    },
+    {
+      "id": "manufacturing_robotics",
+      "title": "Manufacturing and robotics",
+      "indicative_cluster": 4,
+      "selection_terms": [
+        "industrial robot",
+        "manufacturing",
+        "human robot"
+      ]
+    },
+    {
+      "id": "health_diagnostics",
+      "title": "Diagnostic research and medical imaging",
+      "indicative_cluster": 1,
+      "selection_terms": [
+        "medical imaging",
+        "diagnostic",
+        "biomarker"
+      ]
+    },
+    {
+      "id": "biotechnology",
+      "title": "Biotechnology and bioprocessing",
+      "indicative_cluster": 6,
+      "selection_terms": [
+        "bioprocess",
+        "biomanufacturing",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "agri_food",
+      "title": "Agriculture and food systems",
+      "indicative_cluster": 6,
+      "selection_terms": [
+        "precision agriculture",
+        "food system",
+        "crop monitoring"
+      ]
+    },
+    {
+      "id": "water_management",
+      "title": "Water treatment and management",
+      "indicative_cluster": 6,
+      "selection_terms": [
+        "wastewater",
+        "water treatment",
+        "water management"
+      ]
+    },
+    {
+      "id": "climate_adaptation",
+      "title": "Climate adaptation and risk modelling",
+      "indicative_cluster": 5,
+      "selection_terms": [
+        "climate adaptation",
+        "flood risk",
+        "climate resilience"
+      ]
+    },
+    {
+      "id": "sustainable_mobility",
+      "title": "Sustainable mobility and transport",
+      "indicative_cluster": 5,
+      "selection_terms": [
+        "sustainable mobility",
+        "railway",
+        "electric vehicle"
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "title": "Cybersecurity and civil resilience",
+      "indicative_cluster": 3,
+      "selection_terms": [
+        "cybersecurity",
+        "cyber security",
+        "cyber resilience"
+      ]
+    },
+    {
+      "id": "digital_infrastructure",
+      "title": "Digital infrastructure and computing",
+      "indicative_cluster": 4,
+      "selection_terms": [
+        "cloud computing",
+        "edge computing",
+        "data infrastructure"
+      ]
+    },
+    {
+      "id": "space_earth_observation",
+      "title": "Space and Earth observation",
+      "indicative_cluster": 4,
+      "selection_terms": [
+        "earth observation",
+        "satellite",
+        "remote sensing"
+      ]
+    },
+    {
+      "id": "cultural_heritage",
+      "title": "Cultural heritage and digital humanities",
+      "indicative_cluster": 2,
+      "selection_terms": [
+        "cultural heritage",
+        "digital humanities",
+        "historical manuscript"
+      ]
+    }
+  ]
+}

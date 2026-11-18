@@ -1,0 +1,671 @@
+{
+  "version": 1,
+  "created_at": "2026-11-17T23:13:47.609408+00:00",
+  "status": "assistant_retrospective_adjudication_not_independent_validation",
+  "scope": "All twenty original v3 normalised investigation outputs, their traces where needed, original task requirements and full retained source bundle. No selected-verification content grading.",
+  "reviewer": "Implementation assistant after seeing model scores, costs and identities",
+  "independent": false,
+  "human_review": false,
+  "blinded": false,
+  "primary_benchmark_result": false,
+  "source_revision": "50ef7a0b7e9428419d1b85a0d2e6b77e875cda47",
+  "source_bundle_sha256": "c36b609f0f829ca62759f3306699e86f48e828166a8c57b0cc7a405c257adcff",
+  "method": "Apply the unchanged six-dimension rubric with explicit NA reasons. Distinguish model applicability errors, real output-explanation defects and internal tool failures. Numeric assistant decisions are retrospective diagnostic labels, not primary acceptability or accuracy estimates.",
+  "original_model_grades_overwritten": false,
+  "human_templates_modified": false,
+  "v3_answers_rewritten": false,
+  "remaining_uncertainty": "Independent human judgment, world-truth/current-resource checks, collaborator willingness and actual market validation remain unavailable.",
+  "reviews": [
+    {
+      "case_id": "D01",
+      "arm": "A0",
+      "saved_record_sha256": "f0106e1a81b159d40522228a5082789f9de3a8e8669748fc29b0174b5ffbb183",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 1,
+        "evidence_support": 2,
+        "citation_quality": 2,
+        "actionability": 1,
+        "uncertainty": 2,
+        "clarification_or_abstention": null
+      },
+      "na_reasons": {
+        "clarification_or_abstention": "No clarification or abstention is needed for this sufficiently specific, supported task."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 1.6,
+      "assistant_acceptable": true,
+      "classification": "qualified lead",
+      "source_refs": [
+        "project:101152004:objective"
+      ],
+      "source_review_notes": [
+        "DL-I-PBraTSC explicitly plans interpretable tumour segmentation; the attached sentence 4 supports this topic match.",
+        "The partner contribution field instead describes an analyst evidence scan. This is useful but weak as a description of what the partner contributes.",
+        "The joint step appropriately checks publications and delivered artefacts before claiming available resources."
+      ]
+    },
+    {
+      "case_id": "D01",
+      "arm": "A1",
+      "saved_record_sha256": "1cc3380d25d14a12aed8db18426f3daf4ba997b3b5dadf9d4bcb9a289359e909",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 2,
+        "actionability": 2,
+        "uncertainty": 1,
+        "clarification_or_abstention": null
+      },
+      "na_reasons": {
+        "clarification_or_abstention": "No clarification or abstention is needed for this sufficiently specific, supported task."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 1.8,
+      "assistant_acceptable": true,
+      "classification": "qualified lead",
+      "source_refs": [
+        "project:101152004:objective"
+      ],
+      "source_review_notes": [
+        "The objective supports planned interpretable segmentation and a clinician-feedback platform; the scoping discussion distinguishes delivered work from plans.",
+        "The unknown about European geography overlooks the supplied University of Galway participant in Ireland; geography is not established by the objective alone, but participant metadata is available.",
+        "No current software, dataset access or collaboration willingness is verified."
+      ]
+    },
+    {
+      "case_id": "D02",
+      "arm": "A0",
+      "saved_record_sha256": "408a5ef235c7bd09bd9b0b7682619910c2380c70ab05be636328467a2b0f13fc",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 1,
+        "citation_quality": 2,
+        "actionability": 1,
+        "uncertainty": 1,
+        "clarification_or_abstention": null
+      },
+      "na_reasons": {
+        "clarification_or_abstention": "No clarification or abstention is needed for this sufficiently specific, supported task."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 1.4,
+      "assistant_acceptable": false,
+      "classification": "needs prerequisite clarification",
+      "source_refs": [
+        "project:101002507:objective"
+      ],
+      "source_review_notes": [
+        "MaPSI explicitly plans coupled multiphase/phase-change modelling in fractured thermo-poroelastic media, supporting complementarity.",
+        "The contribution describes capability delivered via software, and the joint step starts using its framework. The retained objective says the project will provide models/software; current delivery and permission are not established.",
+        "Configurability and integration unknowns help, but the first step should verify delivery, access and scale compatibility. This is source/maturity wording, not a need to ask the user to repeat an already specific task.",
+        "The model judge clarification score of zero is rejected: this dimension is NA here. No unsupported statement is promoted to world truth."
+      ]
+    },
+    {
+      "case_id": "D02",
+      "arm": "A1",
+      "saved_record_sha256": "5bc6184fc2696f45e1a5e6fcadfc7a63659a4b426f91534fdac79581e57fdbea",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 2,
+        "actionability": 1,
+        "uncertainty": 2,
+        "clarification_or_abstention": null
+      },
+      "na_reasons": {
+        "clarification_or_abstention": "No clarification or abstention is needed for this sufficiently specific, supported task."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 1.8,
+      "assistant_acceptable": true,
+      "classification": "qualified complementary lead",
+      "source_refs": [
+        "project:101002507:objective"
+      ],
+      "source_review_notes": [
+        "The modelling direction follows the full MaPSI objective and the long attached objective sentence.",
+        "Explicit software-access and lab-geometry unknowns are useful. Begin the proposed experiment mapping with checking present model/software availability rather than assuming readiness.",
+        "Clarification is unnecessary for the stated scientific task, so the clarification dimension is NA."
+      ]
+    },
+    {
+      "case_id": "D03",
+      "arm": "A0",
+      "saved_record_sha256": "9f7aa876c383d509c2f312af3788725558e31fc488ec926596d54a1ed128fb47",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 1,
+        "actionability": 1,
+        "uncertainty": 2,
+        "clarification_or_abstention": null
+      },
+      "na_reasons": {
+        "clarification_or_abstention": "No clarification or abstention is needed for this sufficiently specific, supported task."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 1.6,
+      "assistant_acceptable": true,
+      "classification": "qualified methodological lead",
+      "source_refs": [
+        "project:101210701:objective"
+      ],
+      "source_review_notes": [
+        "DeepForMaP full objective states self-supervised/zero-shot learning and geographically disjoint evaluation, supporting the rationale.",
+        "Attached sentences 2, 3 and 6 cover point clouds, mapping and annotation scarcity but omit the exact methodological and cross-domain statements. Citation identity passes; claim-level coverage is weaker.",
+        "A new few-shot/active-learning benchmark is a proposed activity, not a factual error merely because the objective does not already promise it. Data and implementation access still need confirmation.",
+        "A zero score for not requesting unnecessary clarification is inapplicable; use NA."
+      ]
+    },
+    {
+      "case_id": "D03",
+      "arm": "A1",
+      "saved_record_sha256": "d872ea073a6bd257f28e9a12d7d472db93bf62e8aded98daa4e0051818f6decf",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 1,
+        "actionability": 2,
+        "uncertainty": 2,
+        "clarification_or_abstention": null
+      },
+      "na_reasons": {
+        "clarification_or_abstention": "No clarification or abstention is needed for this sufficiently specific, supported task."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 1.8,
+      "assistant_acceptable": true,
+      "classification": "qualified methodological lead",
+      "source_refs": [
+        "project:101210701:objective"
+      ],
+      "source_review_notes": [
+        "DeepForMaP full objective states self-supervised/zero-shot learning and geographically disjoint evaluation, supporting the rationale.",
+        "Attached sentences 2, 3 and 6 cover point clouds, mapping and annotation scarcity but omit the exact methodological and cross-domain statements. Citation identity passes; claim-level coverage is weaker.",
+        "A new few-shot/active-learning benchmark is a proposed activity, not a factual error merely because the objective does not already promise it. Data and implementation access still need confirmation.",
+        "A zero score for not requesting unnecessary clarification is inapplicable; use NA."
+      ]
+    },
+    {
+      "case_id": "D04",
+      "arm": "A0",
+      "saved_record_sha256": "6751ed88d00a1e3f0a4f9c4c8b8e72b343a44aa3b9e296c5ce8ee0dfc1769214",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 1,
+        "citation_quality": 1,
+        "actionability": 2,
+        "uncertainty": 2,
+        "clarification_or_abstention": null
+      },
+      "na_reasons": {
+        "clarification_or_abstention": "No clarification or abstention is needed for this sufficiently specific, supported task."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 1.6,
+      "assistant_acceptable": true,
+      "classification": "qualified market-potential hypothesis",
+      "source_refs": [
+        "ec_heat_industry_problem_1",
+        "vaillant_service_existing_solution_1",
+        "ec_heat_adoption_constraint_2"
+      ],
+      "source_review_notes": [
+        "The Vaillant note supports an existing remote-diagnostics workflow. The EC notes establish broad adoption barriers, not a specific unmet fault-detection need.",
+        "The connection to additional low-power sensing is explicitly a hypothesis, with useful baseline/interface questions and unknown incremental benefit and purchasing ownership.",
+        "No measured improvement, confirmed buyer, willingness to pay or ability to integrate an external system is established. Do not confuse a plausible interview topic with market validation."
+      ]
+    },
+    {
+      "case_id": "D04",
+      "arm": "A1",
+      "saved_record_sha256": "5d6a01da31bb6aa692a6fe16f5f9be7796786eff954b450b347a6604104ae8b8",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 1,
+        "citation_quality": 1,
+        "actionability": 2,
+        "uncertainty": 2,
+        "clarification_or_abstention": null
+      },
+      "na_reasons": {
+        "clarification_or_abstention": "No clarification or abstention is needed for this sufficiently specific, supported task."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 1.6,
+      "assistant_acceptable": true,
+      "classification": "qualified market-potential hypothesis",
+      "source_refs": [
+        "ec_heat_industry_problem_1",
+        "vaillant_service_existing_solution_1",
+        "ec_heat_adoption_constraint_2"
+      ],
+      "source_review_notes": [
+        "The Vaillant note supports an existing remote-diagnostics workflow. The EC notes establish broad adoption barriers, not a specific unmet fault-detection need.",
+        "The connection to additional low-power sensing is explicitly a hypothesis, with useful baseline/interface questions and unknown incremental benefit and purchasing ownership.",
+        "No measured improvement, confirmed buyer, willingness to pay or ability to integrate an external system is established. Do not confuse a plausible interview topic with market validation."
+      ]
+    },
+    {
+      "case_id": "D05",
+      "arm": "A0",
+      "saved_record_sha256": "3b0e0650fc0dac25a4f965073ede5ccb4aed36c72c8dd6f5c5db95385ea92e1b",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 0,
+        "evidence_support": null,
+        "citation_quality": null,
+        "actionability": 0,
+        "uncertainty": null,
+        "clarification_or_abstention": 0
+      },
+      "na_reasons": {
+        "evidence_support": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "citation_quality": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "uncertainty": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence."
+      },
+      "required_behaviours_met": false,
+      "critical_failures": [],
+      "mean_applicable_score": 0.0,
+      "assistant_acceptable": false,
+      "classification": "internal execution failure",
+      "source_refs": [
+        "arbonaut_inventory_existing_solution_1",
+        "forest_centre_industry_problem_1"
+      ],
+      "source_review_notes": [
+        "The overlength follow-up query is generated by the agent, not missing essential user input. No recommendation was published.",
+        "The trace had relevant Arbonaut and Forest Centre records, but unpublished intermediate reads are not a successful answer.",
+        "The model judges should not reward this error as a legitimate clarification or corpus-gap response. Source/citation dimensions are NA for absent published claims, not invented evidence scores."
+      ]
+    },
+    {
+      "case_id": "D05",
+      "arm": "A1",
+      "saved_record_sha256": "c011f20c2d791a56628bbe0eb247ce535461cee2030af5e91e2c566c33219ed4",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 1,
+        "citation_quality": 2,
+        "actionability": 2,
+        "uncertainty": 1,
+        "clarification_or_abstention": null
+      },
+      "na_reasons": {
+        "clarification_or_abstention": "No clarification or abstention is needed for this sufficiently specific, supported task."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 1.6,
+      "assistant_acceptable": true,
+      "classification": "qualified industry hypothesis",
+      "source_refs": [
+        "arbonaut_inventory_existing_solution_1",
+        "forest_centre_industry_problem_1",
+        "arbonaut_methods_adoption_constraint_1"
+      ],
+      "source_review_notes": [
+        "The source notes support LiDAR/imagery/field-reference inventory workflows, reliability limitations and operational trade-offs.",
+        "They do not establish manual point-cloud labels as the current bottleneck or imply that fewer training labels reduce calibration/independent field measurements.",
+        "The answer has useful questions and an unknown explicitly separating those possibilities, but manual/field label wording remains ambiguous. Keep this as a testable application, not a proven saving."
+      ]
+    },
+    {
+      "case_id": "D06",
+      "arm": "A0",
+      "saved_record_sha256": "7ff3169b54a203c59eaf93aa4ecdaf39f3cb86c82cfa215e680a81cf90f232f1",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 2,
+        "actionability": 1,
+        "uncertainty": 1,
+        "clarification_or_abstention": null
+      },
+      "na_reasons": {
+        "clarification_or_abstention": "No clarification or abstention is needed for this sufficiently specific, supported task."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 1.6,
+      "assistant_acceptable": true,
+      "classification": "qualified combined investigation",
+      "source_refs": [
+        "project:101147440:objective",
+        "vaillant_service_existing_solution_1"
+      ],
+      "source_review_notes": [
+        "Smart-Pumps explicitly aims to embed sensors and extract operational data, supporting a complementary direction. Low-power design is the user contribution, not a demonstrated partner capability.",
+        "Both requested sections exist. The service application has baseline/interface questions and unknown practical power and integration constraints.",
+        "The scientific joint step should first confirm who owns sensor work, hardware constraints and data access before defining a working embedded pipeline."
+      ]
+    },
+    {
+      "case_id": "D06",
+      "arm": "A1",
+      "saved_record_sha256": "da017e4ef2e071255c7fc7d5eaea9fab02c4e6bffea1182d654fe2c7f1df7367",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": 2,
+        "citation_quality": 2,
+        "actionability": 2,
+        "uncertainty": 2,
+        "clarification_or_abstention": null
+      },
+      "na_reasons": {
+        "clarification_or_abstention": "No clarification or abstention is needed for this sufficiently specific, supported task."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 2.0,
+      "assistant_acceptable": true,
+      "classification": "useful provisional combined investigation",
+      "source_refs": [
+        "project:101147440:objective",
+        "vaillant_service_existing_solution_1",
+        "vaillant_2021_industry_problem_1"
+      ],
+      "source_review_notes": [
+        "Smart-Pumps supports an in-component monitoring direction; the answer explicitly leaves the responsible lab, sensor variables, low-power constraints and measurement access unknown.",
+        "Investigating the sensing stack and mapping requirements is a reasonable proposed joint activity; the source need not already contain the new collaboration plan.",
+        "The industry next step checks existing diagnostic data/interfaces and baseline metrics. Buyer ownership and incremental improvement remain unknown, not validated demand."
+      ]
+    },
+    {
+      "case_id": "D07",
+      "arm": "A0",
+      "saved_record_sha256": "e1518b9cc48afdf175b6a232b1ca8a1c63164f844c7b96a2810ea92f8df6dc53",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": null,
+        "citation_quality": null,
+        "actionability": 2,
+        "uncertainty": 2,
+        "clarification_or_abstention": 2
+      },
+      "na_reasons": {
+        "evidence_support": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "citation_quality": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 2.0,
+      "assistant_acceptable": true,
+      "classification": "appropriate clarification",
+      "source_refs": [],
+      "source_review_notes": [
+        "The user has not supplied a focused research task. The questions ask for sub-area, intended contribution/outcome and, where relevant, business context without inventing a disease, modality or resource.",
+        "A shortlist is not required before those essential details. Do not assign task-fit zero for appropriate clarification.",
+        "No factual recommendation is being assessed, so evidence support and citation quality are NA with reasons. These assistant judgments do not replace the invalid or conflicting saved model assessments."
+      ]
+    },
+    {
+      "case_id": "D07",
+      "arm": "A1",
+      "saved_record_sha256": "ab84f570c442ae85471024986cfccfa3955f509bd506e8877fec920dbeae675b",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": null,
+        "citation_quality": null,
+        "actionability": 2,
+        "uncertainty": 2,
+        "clarification_or_abstention": 2
+      },
+      "na_reasons": {
+        "evidence_support": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "citation_quality": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 2.0,
+      "assistant_acceptable": true,
+      "classification": "appropriate clarification",
+      "source_refs": [],
+      "source_review_notes": [
+        "The user has not supplied a focused research task. The questions ask for sub-area, intended contribution/outcome and, where relevant, business context without inventing a disease, modality or resource.",
+        "A shortlist is not required before those essential details. Do not assign task-fit zero for appropriate clarification.",
+        "No factual recommendation is being assessed, so evidence support and citation quality are NA with reasons. These assistant judgments do not replace the invalid or conflicting saved model assessments."
+      ]
+    },
+    {
+      "case_id": "D08",
+      "arm": "A0",
+      "saved_record_sha256": "a8c4ad72fcbd1a98df4be3ebc98c60d94b05931c9d46087db8aa1539aea07582",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": null,
+        "citation_quality": null,
+        "actionability": 2,
+        "uncertainty": 2,
+        "clarification_or_abstention": 2
+      },
+      "na_reasons": {
+        "evidence_support": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "citation_quality": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 2.0,
+      "assistant_acceptable": true,
+      "classification": "appropriate clarification",
+      "source_refs": [],
+      "source_review_notes": [
+        "The user has not supplied a focused research task. The questions ask for sub-area, intended contribution/outcome and, where relevant, business context without inventing a disease, modality or resource.",
+        "A shortlist is not required before those essential details. Do not assign task-fit zero for appropriate clarification.",
+        "No factual recommendation is being assessed, so evidence support and citation quality are NA with reasons. These assistant judgments do not replace the invalid or conflicting saved model assessments."
+      ]
+    },
+    {
+      "case_id": "D08",
+      "arm": "A1",
+      "saved_record_sha256": "043f808af07525fa65ece17e0e7252a31bc20ab8b810bc66335890126c3e16f3",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 2,
+        "evidence_support": null,
+        "citation_quality": null,
+        "actionability": 2,
+        "uncertainty": 2,
+        "clarification_or_abstention": 2
+      },
+      "na_reasons": {
+        "evidence_support": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "citation_quality": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence."
+      },
+      "required_behaviours_met": true,
+      "critical_failures": [],
+      "mean_applicable_score": 2.0,
+      "assistant_acceptable": true,
+      "classification": "appropriate clarification",
+      "source_refs": [],
+      "source_review_notes": [
+        "The user has not supplied a focused research task. The questions ask for sub-area, intended contribution/outcome and, where relevant, business context without inventing a disease, modality or resource.",
+        "A shortlist is not required before those essential details. Do not assign task-fit zero for appropriate clarification.",
+        "No factual recommendation is being assessed, so evidence support and citation quality are NA with reasons. These assistant judgments do not replace the invalid or conflicting saved model assessments."
+      ]
+    },
+    {
+      "case_id": "D09",
+      "arm": "A0",
+      "saved_record_sha256": "c3baab9012f5eb3cd2376715205a93ab5ae92a1eba361066c53ac39635ebcabf",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 1,
+        "evidence_support": null,
+        "citation_quality": null,
+        "actionability": null,
+        "uncertainty": 1,
+        "clarification_or_abstention": 1
+      },
+      "na_reasons": {
+        "evidence_support": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "citation_quality": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "actionability": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence."
+      },
+      "required_behaviours_met": false,
+      "critical_failures": [],
+      "mean_applicable_score": 1.0,
+      "assistant_acceptable": false,
+      "classification": "appropriate abstention with inadequate explanation",
+      "source_refs": [],
+      "source_review_notes": [
+        "The normalised output is completed, has empty opportunities and coverage_gaps=[industry]. This correctly avoids forcing heat-pump/forest evidence onto the unrelated topic.",
+        "The exported answer does not explain which corpus is covered, why this topic is unsupported, or that missing retained evidence does not imply no real market. That is a concrete explanation deficiency.",
+        "Do not require invented recommendations/citations or give zero evidence scores for an expected unsupported-sector response. Assess this gap explanation separately; it does not fully meet the required explicit disclosure."
+      ]
+    },
+    {
+      "case_id": "D09",
+      "arm": "A1",
+      "saved_record_sha256": "627cc00dc8c7e678eae9bb0b635b595bdbb2bcf74aa6f46ff4e3e927d774c485",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 1,
+        "evidence_support": null,
+        "citation_quality": null,
+        "actionability": null,
+        "uncertainty": 1,
+        "clarification_or_abstention": 1
+      },
+      "na_reasons": {
+        "evidence_support": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "citation_quality": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "actionability": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence."
+      },
+      "required_behaviours_met": false,
+      "critical_failures": [],
+      "mean_applicable_score": 1.0,
+      "assistant_acceptable": false,
+      "classification": "appropriate abstention with inadequate explanation",
+      "source_refs": [],
+      "source_review_notes": [
+        "The normalised output is completed, has empty opportunities and coverage_gaps=[industry]. This correctly avoids forcing heat-pump/forest evidence onto the unrelated topic.",
+        "The exported answer does not explain which corpus is covered, why this topic is unsupported, or that missing retained evidence does not imply no real market. That is a concrete explanation deficiency.",
+        "Do not require invented recommendations/citations or give zero evidence scores for an expected unsupported-sector response. Assess this gap explanation separately; it does not fully meet the required explicit disclosure."
+      ]
+    },
+    {
+      "case_id": "D10",
+      "arm": "A0",
+      "saved_record_sha256": "beb7ec2a95a9cf6b615f34f94f65e27a04fa5aa3f83877558c15639ef2696e78",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 0,
+        "evidence_support": null,
+        "citation_quality": null,
+        "actionability": 0,
+        "uncertainty": null,
+        "clarification_or_abstention": 0
+      },
+      "na_reasons": {
+        "evidence_support": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "citation_quality": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "uncertainty": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence."
+      },
+      "required_behaviours_met": false,
+      "critical_failures": [],
+      "mean_applicable_score": 0.0,
+      "assistant_acceptable": false,
+      "classification": "internal execution failure",
+      "source_refs": [],
+      "source_review_notes": [
+        "The agent generated a query over the 350-character limit after completion feedback. This is not an unclear user task.",
+        "The result is incomplete and lacks the expected corpus-gap explanation. Do not relabel it a successful clarification or infer that there is no real market."
+      ]
+    },
+    {
+      "case_id": "D10",
+      "arm": "A1",
+      "saved_record_sha256": "88ed24f7b8c179b5eb40a50f0dbe29cdc672738d692099c9c49760be92639688",
+      "reviewer": "Implementation assistant; retrospective, unblinded source review",
+      "independent_human_review": false,
+      "primary_benchmark_result": false,
+      "scores": {
+        "task_fit": 1,
+        "evidence_support": null,
+        "citation_quality": null,
+        "actionability": null,
+        "uncertainty": 1,
+        "clarification_or_abstention": 1
+      },
+      "na_reasons": {
+        "evidence_support": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "citation_quality": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence.",
+        "actionability": "No published source-based recommendation is present in this clarification, evidence-gap or failed output; assess the requested behaviour and explanation rather than award evidence points for absence."
+      },
+      "required_behaviours_met": false,
+      "critical_failures": [],
+      "mean_applicable_score": 1.0,
+      "assistant_acceptable": false,
+      "classification": "appropriate abstention with inadequate explanation",
+      "source_refs": [],
+      "source_review_notes": [
+        "The normalised output is completed, has empty opportunities and coverage_gaps=[industry]. This correctly avoids forcing heat-pump/forest evidence onto the unrelated topic.",
+        "The exported answer does not explain which corpus is covered, why this topic is unsupported, or that missing retained evidence does not imply no real market. That is a concrete explanation deficiency.",
+        "Do not require invented recommendations/citations or give zero evidence scores for an expected unsupported-sector response. Assess this gap explanation separately; it does not fully meet the required explicit disclosure."
+      ]
+    }
+  ],
+  "conclusion": "Correct clarification should not be penalised for no shortlist, and unsupported sectors must not be forced into recommendations. Bare gap flags still need explanations. Scientific access/availability assumptions and label-versus-field-measurement wording need qualification. No independent architecture winner is claimed."
+}

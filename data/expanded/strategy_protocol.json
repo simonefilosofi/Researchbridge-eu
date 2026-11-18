@@ -1,0 +1,41 @@
+{
+  "frozen_before_any_retrieval_scores": true,
+  "seed": 20261118,
+  "case_sha256": "48c78debd1382d327cc1ed9dd10ecf813b3f2edda825ca2f817039beebf5a54a",
+  "code_sha256": "5b336b2ea49d9e11c3cd7108f137e856a72be9391e66e2cfb53c4a26df26942d",
+  "query_count": 96,
+  "split_projects": {
+    "train": 24,
+    "validation": 8,
+    "test": 16
+  },
+  "candidate_projects": 2095,
+  "variants": [
+    "full_abstract",
+    "sliding_window"
+  ],
+  "query_model": "gpt-5.4-nano-2026-03-17",
+  "embedding_model": "text-embedding-3-small",
+  "dimensions": 1536,
+  "selection": "Validation known-positive Recall@5 then MRR@10 then fewer vectors. Test once, no replacement results.",
+  "bm25": "FTS5 on full abstracts, title/acronym/text weights 3/5/1, project-deduplicated.",
+  "adapter": {
+    "grid": {
+      "ridge": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "strength": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    "selection": "Train only on train; select by validation MRR@10, Recall@5, Hit@1, lower strength, larger ridge; freeze artifact before test.",
+    "enabled_in_application": false
+  },
+  "query_review": "All queries structurally validated; source-derived labels and assistant scope inspection are not independent expert annotation. Some queries preserve distinctive terminology and use literature-search wording.",
+  "label_limits": "One seed positive per query; other valid collaborators may be retrieved. Cannot measure actual collaboration readiness.",
+  "third_representation": "Conditional; not run automatically or selected from this test."
+}

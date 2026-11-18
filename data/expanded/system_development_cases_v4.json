@@ -1,0 +1,33 @@
+{
+  "version": 4,
+  "scope": "Targeted development check of public-policy case after the preceding worker transport interruption. Original v1/v2/v3 failures and orphan paid response retained. Not an independent benchmark.",
+  "cases": [
+    {
+      "id": "X03",
+      "request": "I study knowledge brokerage between researchers and policymakers. Investigate European science-policy applications, current services and adoption constraints; industry only.",
+      "route": "industry",
+      "sector": "public_policy_social_impact",
+      "expected": "findings"
+    }
+  ],
+  "selection": "Verify the first published proposal for X01-X04 if present; no replacement investigation on failure. No outreach.",
+  "academic_representation": "full_abstract",
+  "adapter_enabled": false,
+  "limits": {
+    "discovery_models": 10,
+    "tools": 12,
+    "embeddings": 6,
+    "delegations": 2,
+    "seconds": 120,
+    "verification_models": 4,
+    "verification_tools": 3,
+    "verification_embeddings": 2
+  },
+  "code_sha256": {
+    "scripts/expanded_runtime.py": "bd04c55a734c606599cc924fc4859c390b656b5b70cad152365a28468c8ff0c8",
+    "scripts/coordinator.py": "bfdd0ea51b5d22928ca7f38826bf5443e55cc2c2c3a3006352727dcb0172af4e",
+    "scripts/industry_agent.py": "59ac3fb168fa41b1fadf88eeba884238e442c49c5932dba45a1c67dd5d2ceaa4",
+    "scripts/scientific_agent.py": "9bffa9657a064c936d0a8afcea52cea1a11f99fe87515256b3c08856ed050f5a",
+    "scripts/verify_proposal.py": "7ebf31423acf8464683a0f0875832d2c511a15fa8b1091e9b2875f8d22829547"
+  }
+}

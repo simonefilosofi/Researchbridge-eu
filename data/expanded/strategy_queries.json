@@ -1,0 +1,2541 @@
+{
+  "version": 1,
+  "corpus_fingerprint": "cc7f10dc9b3f1fcbad64e1a31e4e0552df26f5e2f42c2e84f7b42de13d1c4720",
+  "label_notice": "Synthetic source-recovery labels with one known-positive seed. Other candidates can be relevant. Not independent collaboration judgments.",
+  "generation_calls": [
+    {
+      "batch_start": 0,
+      "attempt": 1,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "usage": {
+        "input_tokens": 4810,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1155,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5965
+      },
+      "validation_error": null
+    },
+    {
+      "batch_start": 8,
+      "attempt": 1,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "usage": {
+        "input_tokens": 4938,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1237,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6175
+      },
+      "validation_error": null
+    },
+    {
+      "batch_start": 16,
+      "attempt": 1,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "usage": {
+        "input_tokens": 4840,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1208,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6048
+      },
+      "validation_error": null
+    },
+    {
+      "batch_start": 24,
+      "attempt": 1,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "usage": {
+        "input_tokens": 4817,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1203,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6020
+      },
+      "validation_error": null
+    },
+    {
+      "batch_start": 32,
+      "attempt": 1,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "usage": {
+        "input_tokens": 4963,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1246,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6209
+      },
+      "validation_error": null
+    },
+    {
+      "batch_start": 40,
+      "attempt": 1,
+      "model": "gpt-5.4-nano-2026-03-17",
+      "usage": {
+        "input_tokens": 4930,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1211,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6141
+      },
+      "validation_error": null
+    }
+  ],
+  "cases": [
+    {
+      "id": "101292550:similarity",
+      "project_id": "101292550",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Look for sustainable forestry-residue valorisation research that combines ecological assessment with site-specific removal thresholds to support circular bioeconomy claims.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101292550:objective:sentence:2",
+          "project_id": "101292550",
+          "passage_id": "project:101292550:objective",
+          "text": "Their management varies across regions,  highlighting the need for site-specific removal thresholds supported by robust ecological assessments, due to a mix of technical, economic, logistical and policy-related barriers.",
+          "source_url": "https://cordis.europa.eu/project/id/101292550",
+          "source_updated_at": "2026-10-07 01:32:20"
+        },
+        {
+          "id": "project:101292550:objective:sentence:7",
+          "project_id": "101292550",
+          "passage_id": "project:101292550:objective",
+          "text": "By integrating ecological assessments, advanced processing, and market-oriented strategies, the project aims to transform underutilized forestry residues into valuable bio-based materials, supporting a circular bioeconomy, climate resilience, and sustainable forest management across Europe.",
+          "source_url": "https://cordis.europa.eu/project/id/101292550",
+          "source_updated_at": "2026-10-07 01:32:20"
+        }
+      ]
+    },
+    {
+      "id": "101292550:capability",
+      "project_id": "101292550",
+      "split": "train",
+      "kind": "capability",
+      "query": "Search for work using modular mobile on-site collection/preprocessing and logistics optimization to reduce transport costs and emissions while preparing biomass for integrated biorefinery pathways.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101292550:objective:sentence:3",
+          "project_id": "101292550",
+          "passage_id": "project:101292550:objective",
+          "text": "ReTREEaSURE will develop a forestry-specific ecological assessment framework to define sustainable residue removal threshold, deploy a modular, mobile on-site collection and preprocessing system with optimize local logistics strategies to reduce transport costs and emissions, and develop a machine learning-powered valorisation tool to guide forest owners in sustainable biomass harvesting and reforestation.",
+          "source_url": "https://cordis.europa.eu/project/id/101292550",
+          "source_updated_at": "2026-10-07 01:32:20"
+        },
+        {
+          "id": "project:101292550:objective:sentence:4",
+          "project_id": "101292550",
+          "passage_id": "project:101292550:objective",
+          "text": "ReTREEaSURE will pioneer integrated biorefinery approaches to convert residues into high-value products including PHB/PHBV biopolymers, bioleather, biopigments, bioactive compounds, lignin-based platform chemicals and epoxy, biobased and biodegradable packaging, cloth hangers, and substrates for mushroom cultivation.",
+          "source_url": "https://cordis.europa.eu/project/id/101292550",
+          "source_updated_at": "2026-10-07 01:32:20"
+        }
+      ]
+    },
+    {
+      "id": "101286643:similarity",
+      "project_id": "101286643",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Find prior studies on upgrading survey infrastructures from face-to-face to web/paper self-completion while addressing technology and methodological gaps and maintaining data quality.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101286643:objective:sentence:3",
+          "project_id": "101286643",
+          "passage_id": "project:101286643:objective",
+          "text": "Second, the ESS is transitioning from face-to-face to web and paper self-completion data collection.",
+          "source_url": "https://cordis.europa.eu/project/id/101286643",
+          "source_updated_at": "2026-11-02 09:30:36"
+        },
+        {
+          "id": "project:101286643:objective:sentence:4",
+          "project_id": "101286643",
+          "passage_id": "project:101286643:objective",
+          "text": "Although ERIC members support core elements of this change, gaps in technology and methodology require urgent attention.",
+          "source_url": "https://cordis.europa.eu/project/id/101286643",
+          "source_updated_at": "2026-11-02 09:30:36"
+        }
+      ]
+    },
+    {
+      "id": "101286643:capability",
+      "project_id": "101286643",
+      "split": "train",
+      "kind": "capability",
+      "query": "Seek research that evaluates automation and quality-improvement using AI tools in survey operations, including implications for data processing and analysis quality.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101286643:objective:sentence:6",
+          "project_id": "101286643",
+          "passage_id": "project:101286643:objective",
+          "text": "It will introduce AI tools for the first time to improve automation and quality in survey operations, enhancing data processing and analysis.",
+          "source_url": "https://cordis.europa.eu/project/id/101286643",
+          "source_updated_at": "2026-11-02 09:30:36"
+        },
+        {
+          "id": "project:101286643:objective:sentence:8",
+          "project_id": "101286643",
+          "passage_id": "project:101286643:objective",
+          "text": "These efforts will position Europe as a leader in comparative social research and enable the ESS to meet emerging technological and methodological demands, ensuring it continues to deliver high-quality data and services to stakeholders.Together, these actions will ensure the ESS mode switch ends ‘beyond the state of the art’ and places Europe as a leader in social research.",
+          "source_url": "https://cordis.europa.eu/project/id/101286643",
+          "source_updated_at": "2026-11-02 09:30:36"
+        }
+      ]
+    },
+    {
+      "id": "101182007:similarity",
+      "project_id": "101182007",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Identify studies on nature-based solutions for climate mitigation and biodiversity that use remote-sensing-driven data hubs plus land-use classification schemes for tailored regional strategies.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101182007:objective:sentence:3",
+          "project_id": "101182007",
+          "passage_id": "project:101182007:objective",
+          "text": "By strategically utilizing Living Earths, integrating FAO LCCS with optimized EO data, and Data Cubes as centralized data hubs, the project aims to implement tailored strategies for local and regional contexts, fostering stakeholder engagement and collaboration.",
+          "source_url": "https://cordis.europa.eu/project/id/101182007",
+          "source_updated_at": "2026-10-12 22:54:06"
+        },
+        {
+          "id": "project:101182007:objective:sentence:5",
+          "project_id": "101182007",
+          "passage_id": "project:101182007:objective",
+          "text": "These solutions leverage natural processes and ecosystems to enhance carbon sequestration, improve biodiversity, and strengthen ecosystem services.",
+          "source_url": "https://cordis.europa.eu/project/id/101182007",
+          "source_updated_at": "2026-10-12 22:54:06"
+        }
+      ]
+    },
+    {
+      "id": "101182007:capability",
+      "project_id": "101182007",
+      "split": "train",
+      "kind": "capability",
+      "query": "Look for methodologies describing MRV systems for tracking biogenic emissions, biodiversity, and ecosystem health impacts of land-management interventions using data cubes and Earth observation.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101182007:objective:sentence:7",
+          "project_id": "101182007",
+          "passage_id": "project:101182007:objective",
+          "text": "Furthermore, LandShift recognizes the importance of data-driven decision-making and monitoring to track progress and inform policy development.",
+          "source_url": "https://cordis.europa.eu/project/id/101182007",
+          "source_updated_at": "2026-10-12 22:54:06"
+        },
+        {
+          "id": "project:101182007:objective:sentence:8",
+          "project_id": "101182007",
+          "passage_id": "project:101182007:objective",
+          "text": "The project will establish robust MRV systems to ensure the effectiveness of implemented strategies and measure their impact on biogenic emissions, biodiversity, and ecosystem health.",
+          "source_url": "https://cordis.europa.eu/project/id/101182007",
+          "source_updated_at": "2026-10-12 22:54:06"
+        }
+      ]
+    },
+    {
+      "id": "101087262:similarity",
+      "project_id": "101087262",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Find forest ecosystem research proposals using long-term research sites with continuously measured tree growth data to study climate-driven change and forest stability over decades.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101087262:objective:sentence:4",
+          "project_id": "101087262",
+          "passage_id": "project:101087262:objective",
+          "text": "The FER researchers will focus on climate-driven change in European forests, the sustainability of their functions, methods to ensure forest stability in the following decades, and the tree predisposition to death.",
+          "source_url": "https://cordis.europa.eu/project/id/101087262",
+          "source_updated_at": "2026-06-03 16:58:06"
+        },
+        {
+          "id": "project:101087262:objective:sentence:7",
+          "project_id": "101087262",
+          "passage_id": "project:101087262:objective",
+          "text": "Some of the research plots at UFTE were established in 1973, and tree growth data has been measured continuously, which has led to unique datasets.Prof.",
+          "source_url": "https://cordis.europa.eu/project/id/101087262",
+          "source_updated_at": "2026-06-03 16:58:06"
+        }
+      ]
+    },
+    {
+      "id": "101087262:capability",
+      "project_id": "101087262",
+      "split": "train",
+      "kind": "capability",
+      "query": "Search for approaches where research-group autonomy is coupled with structured data management/accountability planning, enabling interdisciplinary studies on climate scenarios in Central European forests.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101087262:objective:sentence:3",
+          "project_id": "101087262",
+          "passage_id": "project:101087262:objective",
+          "text": "The structural changes include, i.e. implementation of sustainable research & innovation, accountability in intellectual property rights and research data management, and codification of scientific morality in practice and career guidance.",
+          "source_url": "https://cordis.europa.eu/project/id/101087262",
+          "source_updated_at": "2026-06-03 16:58:06"
+        },
+        {
+          "id": "project:101087262:objective:sentence:5",
+          "project_id": "101087262",
+          "passage_id": "project:101087262:objective",
+          "text": "In addition, the FER group will study the effects of predicted future climatic scenarios on Central European forests.",
+          "source_url": "https://cordis.europa.eu/project/id/101087262",
+          "source_updated_at": "2026-06-03 16:58:06"
+        }
+      ]
+    },
+    {
+      "id": "101302557:similarity",
+      "project_id": "101302557",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Look for labor-economics research linking human capital, firm behavior, and agglomeration to labor-market competition and market power, with evidence on productivity emergence.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101302557:objective:sentence:1",
+          "project_id": "101302557",
+          "passage_id": "project:101302557:objective",
+          "text": "It develops a unified framework linking human capital, firm behavior, and agglomeration through the lens of labor market competition and market power.",
+          "source_url": "https://cordis.europa.eu/project/id/101302557",
+          "source_updated_at": "2026-08-20 09:43:02"
+        },
+        {
+          "id": "project:101302557:objective:sentence:9",
+          "project_id": "101302557",
+          "passage_id": "project:101302557:objective",
+          "text": "By reconnecting classic ideas on human capital, firm heterogeneity, and agglomeration within a single framework, the project lays new theoretical and empirical foundations for understanding the origins of labor productivity.",
+          "source_url": "https://cordis.europa.eu/project/id/101302557",
+          "source_updated_at": "2026-08-20 09:43:02"
+        }
+      ]
+    },
+    {
+      "id": "101302557:capability",
+      "project_id": "101302557",
+      "split": "train",
+      "kind": "capability",
+      "query": "Find studies combining large-scale surveys and vignette experiments with field collaborations and population-wide administrative records to test mechanisms behind workplace productivity formation.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101302557:objective:sentence:3",
+          "project_id": "101302557",
+          "passage_id": "project:101302557:objective",
+          "text": "The project combines theory with an integrated empirical strategy that merges large-scale surveys, vignette experiments, field collaborations, and population-wide administrative data.",
+          "source_url": "https://cordis.europa.eu/project/id/101302557",
+          "source_updated_at": "2026-08-20 09:43:02"
+        },
+        {
+          "id": "project:101302557:objective:sentence:4",
+          "project_id": "101302557",
+          "passage_id": "project:101302557:objective",
+          "text": "These instruments capture the behavioral, cognitive, and organizational foundations of productivity formation, providing multidimensional evidence on how workers and firms learn, adapt, and organize under competition.",
+          "source_url": "https://cordis.europa.eu/project/id/101302557",
+          "source_updated_at": "2026-08-20 09:43:02"
+        }
+      ]
+    },
+    {
+      "id": "101132385:similarity",
+      "project_id": "101132385",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Find humanities-and-arts pilot research using multi-site cultural heritage interventions to increase citizen engagement with changing heritage and its relationship to past/present practices.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101132385:objective:sentence:0",
+          "project_id": "101132385",
+          "passage_id": "project:101132385:objective",
+          "text": "Petroculture’s Intersections with The Cultural Heritage sector in the context of green transitions (PITCH) brings together academic and cultural sector organisation partners in six countries to spur on the processes by which humanities and arts scholarship and public interventions can strengthen citizen engagement with the constantly changing nature of cultural heritage and its relationship to past and present petrocultures.",
+          "source_url": "https://cordis.europa.eu/project/id/101132385",
+          "source_updated_at": "2026-04-20 12:40:59"
+        },
+        {
+          "id": "project:101132385:objective:sentence:1",
+          "project_id": "101132385",
+          "passage_id": "project:101132385:objective",
+          "text": "Our innovative and significant multi-site pilot events will provide a model for employing cultural heritage to creatively engage citizens to spur on environmentally-transformative shifts in both individual and collective organisational/institutional behaviours.",
+          "source_url": "https://cordis.europa.eu/project/id/101132385",
+          "source_updated_at": "2026-04-20 12:40:59"
+        }
+      ]
+    },
+    {
+      "id": "101132385:capability",
+      "project_id": "101132385",
+      "split": "train",
+      "kind": "capability",
+      "query": "Seek work producing digital toolkits and policy briefings from heritage practice pilots across museums, industrial heritage sites, and heritage landscapes to support just transitions.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101132385:objective:sentence:4",
+          "project_id": "101132385",
+          "passage_id": "project:101132385:objective",
+          "text": "We will conduct pilot interventions at three different types of sites (museums, industrial heritage sites, and heritage landscapes) with four cultural heritage partners to help citizens understand how petrocultures have affected their lives and be confident about how they might envision those lives otherwise.",
+          "source_url": "https://cordis.europa.eu/project/id/101132385",
+          "source_updated_at": "2026-04-20 12:40:59"
+        },
+        {
+          "id": "project:101132385:objective:sentence:6",
+          "project_id": "101132385",
+          "passage_id": "project:101132385:objective",
+          "text": "We will develop policy briefings and digital toolkit to ensure the recommended methods are effective across the cultural, geographic, political and socio-economic diversity of Europe.",
+          "source_url": "https://cordis.europa.eu/project/id/101132385",
+          "source_updated_at": "2026-04-20 12:40:59"
+        }
+      ]
+    },
+    {
+      "id": "101097003:similarity",
+      "project_id": "101097003",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Identify history/research projects that recover marginalized voices by interrogating digitized historical sources, especially when the resulting data is unstructured and needs transformation for analysis.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101097003:objective:sentence:2",
+          "project_id": "101097003",
+          "passage_id": "project:101097003:objective",
+          "text": "Our novel approach derives in large part from the interrogation of previously inaccessible historical data, now available digitally.",
+          "source_url": "https://cordis.europa.eu/project/id/101097003",
+          "source_updated_at": "2023-07-13 18:34:26"
+        },
+        {
+          "id": "project:101097003:objective:sentence:3",
+          "project_id": "101097003",
+          "passage_id": "project:101097003:objective",
+          "text": "This windfall is exceptional, but the resulting data is unstructured.",
+          "source_url": "https://cordis.europa.eu/project/id/101097003",
+          "source_updated_at": "2023-07-13 18:34:26"
+        }
+      ]
+    },
+    {
+      "id": "101097003:capability",
+      "project_id": "101097003",
+      "split": "train",
+      "kind": "capability",
+      "query": "Look for methods that use innovative technologies to turn unstructured digitized texts into knowledge for interrogation and visualization, including ontology-building for concepts/entities.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101097003:objective:sentence:4",
+          "project_id": "101097003",
+          "passage_id": "project:101097003:objective",
+          "text": "Innovative technologies transform this unstructured data into knowledge that can be interrogated and visualised.",
+          "source_url": "https://cordis.europa.eu/project/id/101097003",
+          "source_updated_at": "2023-07-13 18:34:26"
+        },
+        {
+          "id": "project:101097003:objective:sentence:5",
+          "project_id": "101097003",
+          "passage_id": "project:101097003:objective",
+          "text": "VOICES will then transform the field of history by allowing us to: • recover the marginalised voices, lifecycles, and identities of women in Ireland and assess their contribution to the household, regional and national economies; and relationship to the land (WPs1, 2);• situate the experiences of women in the broader analytical framework of Europe, Britain, and the Atlantic world (WPs1-4); • lay the foundations for further future scholarship on the family, gender, identity, memory, emotion, and trauma in the early modern period (WPs1-4);• produce ontologies that outline key concepts and entities that relate to women and violence that can be reproduced across time and place, which makes VOICES the exemplar of the new and longstanding research questions now answerable by digitisation and associated methodologies (WP0)",
+          "source_url": "https://cordis.europa.eu/project/id/101097003",
+          "source_updated_at": "2023-07-13 18:34:26"
+        }
+      ]
+    },
+    {
+      "id": "101095219:similarity",
+      "project_id": "101095219",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Find research on post-growth economic paradigms that synthesize wellbeing, inclusion, and sustainability through Beyond-GDP concepts, satellite accounts, and integrated models.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101095219:objective:sentence:2",
+          "project_id": "101095219",
+          "passage_id": "project:101095219:objective",
+          "text": "The framework will define core terms and link to Beyond-GDP metrics, satellite accounts, policy strategies and the current generation of economic and integrated models.",
+          "source_url": "https://cordis.europa.eu/project/id/101095219",
+          "source_updated_at": "2026-09-08 08:15:14"
+        },
+        {
+          "id": "project:101095219:objective:sentence:3",
+          "project_id": "101095219",
+          "passage_id": "project:101095219:objective",
+          "text": "It will link to European policy strategies such as the Net-zero targets, the Circular Economy transition and Sustainable Competitiveness.",
+          "source_url": "https://cordis.europa.eu/project/id/101095219",
+          "source_updated_at": "2026-09-08 08:15:14"
+        }
+      ]
+    },
+    {
+      "id": "101095219:capability",
+      "project_id": "101095219",
+      "split": "train",
+      "kind": "capability",
+      "query": "Seek studies using stakeholder co-creation labs/workshops to empirically analyze transition trade-offs/synergies and to inform policy choices toward future economic paradigms.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101095219:objective:sentence:5",
+          "project_id": "101095219",
+          "passage_id": "project:101095219:objective",
+          "text": "These will be empirically analysed and used to inform policy and society about the choices that will shape the future up to 2050.",
+          "source_url": "https://cordis.europa.eu/project/id/101095219",
+          "source_updated_at": "2026-09-08 08:15:14"
+        },
+        {
+          "id": "project:101095219:objective:sentence:7",
+          "project_id": "101095219",
+          "passage_id": "project:101095219:objective",
+          "text": "The empirical research involved in this project will be done in a novel co-creative approach involving stakeholders in 5 co-creation labs/workshops.",
+          "source_url": "https://cordis.europa.eu/project/id/101095219",
+          "source_updated_at": "2026-09-08 08:15:14"
+        }
+      ]
+    },
+    {
+      "id": "101159438:similarity",
+      "project_id": "101159438",
+      "split": "train",
+      "kind": "similarity",
+      "query": "LED auramine-phenol microscopy of stained fecal smears has shown promising diagnostic accuracy; seek other studies on alternative stool staining/LED microscopy POC test-and-treat approaches for diarrheal parasitic infections.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101159438:objective:sentence:3",
+          "project_id": "101159438",
+          "passage_id": "project:101159438:objective",
+          "text": "LED microscopy of auramine-phenol (AP) stained fecal smears has demonstrated promising diagnostic accuracy in detecting cryptosporidiosis.In this project, we will implement a test-and-treat strategy in a stepped-wedge cluster randomized trial.",
+          "source_url": "https://cordis.europa.eu/project/id/101159438",
+          "source_updated_at": "2026-06-25 11:43:54"
+        },
+        {
+          "id": "project:101159438:objective:sentence:4",
+          "project_id": "101159438",
+          "passage_id": "project:101159438:objective",
+          "text": "The aim is to assess the clinical effectiveness of LED-AP testing, in conjunction with access to targeted drug treatment, in reducing the duration of cryptosporidiosis-induced diarrhea.",
+          "source_url": "https://cordis.europa.eu/project/id/101159438",
+          "source_updated_at": "2026-06-25 11:43:54"
+        }
+      ]
+    },
+    {
+      "id": "101159438:capability",
+      "project_id": "101159438",
+      "split": "train",
+      "kind": "capability",
+      "query": "Investigate whether rectal swabs vs bulk stool samples shorten turnaround time for diagnostic microscopy, and look for evidence on operational workflows to improve rapid testing in realistic settings.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101159438:objective:sentence:6",
+          "project_id": "101159438",
+          "passage_id": "project:101159438:objective",
+          "text": "Additionally, we will investigate whether rectal swab samples can expedite test turnaround times compared to bulk stool samples.This project aligns with the UN Sustainable Development Goal 3 and WHO initiatives to reduce the burden of diarrheal diseases.",
+          "source_url": "https://cordis.europa.eu/project/id/101159438",
+          "source_updated_at": "2026-06-25 11:43:54"
+        },
+        {
+          "id": "project:101159438:objective:sentence:5",
+          "project_id": "101159438",
+          "passage_id": "project:101159438:objective",
+          "text": "We will evaluate diagnostic accuracy, operational issues, cost-effectiveness, and test turnaround times in realistic setting in two Sub-Saharan African (SSA) countries.",
+          "source_url": "https://cordis.europa.eu/project/id/101159438",
+          "source_updated_at": "2026-06-25 11:43:54"
+        }
+      ]
+    },
+    {
+      "id": "101152028:similarity",
+      "project_id": "101152028",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Palaeographic and codicological analysis plus translation comparisons across languages can guide leads; find related textual-history work using different terminology for palimpsests and version “fortunes.”",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101152028:objective:sentence:2",
+          "project_id": "101152028",
+          "passage_id": "project:101152028:objective",
+          "text": "Through palaeographic and codicological analysis and by comparing different translations into multiple languages, the fortunes of the Book of Jubilees in Europe and the history and fate of this Latin palimpsest manuscript will be interwoven throughout the course of the research, and UnderText will shed light on how divergent religious and cultural contexts have reflected variously on common texts and themes.",
+          "source_url": "https://cordis.europa.eu/project/id/101152028",
+          "source_updated_at": "2026-06-19 16:54:11"
+        },
+        {
+          "id": "project:101152028:objective:sentence:0",
+          "project_id": "101152028",
+          "passage_id": "project:101152028:objective",
+          "text": "\"Carefully transmitted by some and deliberately erased by others, at times remembered through the centuries, at others completely forgotten and vanished into the unseen, the Book of Jubilees is a second-century BCE apocryphal Jewish text that retells the legendary foundational stories of the Books of Genesis and Exodus with the addition of otherwise unknown details. \"UnderText: UNDERstanding the TEXTual development and the literary fortune of the Book of Jubilees through ages, languages and across geographic regions\" will shed new light on the development and fortune of such an important text focusing on a literally invisible version, a Latin translation preserved in the undertext of a fifth-century palimpsest (i.e. not only a manuscript whose ink has been scraped off but a completely new written artefact (re)fashioned through complex production processes) stored at the Ambrosian Library in Milan.",
+          "source_url": "https://cordis.europa.eu/project/id/101152028",
+          "source_updated_at": "2026-06-19 16:54:11"
+        }
+      ]
+    },
+    {
+      "id": "101152028:capability",
+      "project_id": "101152028",
+      "split": "train",
+      "kind": "capability",
+      "query": "Look for methods that extract meaning from a scraped/overwritten Latin palimpsest “undertext,” including analytical workflows for neglected translations alongside Hebrew and Ge’ez versions.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101152028:objective:sentence:0",
+          "project_id": "101152028",
+          "passage_id": "project:101152028:objective",
+          "text": "\"Carefully transmitted by some and deliberately erased by others, at times remembered through the centuries, at others completely forgotten and vanished into the unseen, the Book of Jubilees is a second-century BCE apocryphal Jewish text that retells the legendary foundational stories of the Books of Genesis and Exodus with the addition of otherwise unknown details. \"UnderText: UNDERstanding the TEXTual development and the literary fortune of the Book of Jubilees through ages, languages and across geographic regions\" will shed new light on the development and fortune of such an important text focusing on a literally invisible version, a Latin translation preserved in the undertext of a fifth-century palimpsest (i.e. not only a manuscript whose ink has been scraped off but a completely new written artefact (re)fashioned through complex production processes) stored at the Ambrosian Library in Milan.",
+          "source_url": "https://cordis.europa.eu/project/id/101152028",
+          "source_updated_at": "2026-06-19 16:54:11"
+        },
+        {
+          "id": "project:101152028:objective:sentence:1",
+          "project_id": "101152028",
+          "passage_id": "project:101152028:objective",
+          "text": "This Latin translation has been particularly neglected by scholars but can shed precious light in relation to the Hebrew original and the Ge'ez (the classical language of Ethiopia and Eritrea) translation of the Book of Jubilees.",
+          "source_url": "https://cordis.europa.eu/project/id/101152028",
+          "source_updated_at": "2026-06-19 16:54:11"
+        }
+      ]
+    },
+    {
+      "id": "101099934:similarity",
+      "project_id": "101099934",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Current lung diagnostics are limited by sensitivity, radiation, or cost; search for comparable efforts in low-cost MRI-based lung function testing using different terms for 3D MR spirometry.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101099934:objective:sentence:3",
+          "project_id": "101099934",
+          "passage_id": "project:101099934:objective",
+          "text": "Current tools for diagnosing and monitoring pulmonary conditions are hindered by poor sensitivity (lung function tests), radiation exposure (computed tomography) or examination cost (magnetic resonance imaging, MRI).",
+          "source_url": "https://cordis.europa.eu/project/id/101099934",
+          "source_updated_at": "2026-10-01 14:08:23"
+        },
+        {
+          "id": "project:101099934:objective:sentence:4",
+          "project_id": "101099934",
+          "passage_id": "project:101099934:objective",
+          "text": "They all differently fail to fully assess lung structure and functionV|LF-Spiro3D aims at democratizing newly developed and breakthrough 3D MR spirometry with high performance, low-cost MRI techniques to provide a ten-minute morphofunctional MRI protocol to engage patients in a safer, easier and more comfortable way.Based on recent works at Universities Paris-Saclay and Aberdeen, in collaboration with leading MR manufacturer Siemens, SME NMR Service, major French-Dutch hospitals and patient organisations, V|LF-Spiro3D brings together multidisciplinary experts in a patient-oriented approach for both adults and childrenV|LF-Spiro3D will redesign current MRI architecture to perform 3D MR spirometry at low and very low field.",
+          "source_url": "https://cordis.europa.eu/project/id/101099934",
+          "source_updated_at": "2026-10-01 14:08:23"
+        }
+      ]
+    },
+    {
+      "id": "101099934:capability",
+      "project_id": "101099934",
+      "split": "train",
+      "kind": "capability",
+      "query": "Explore complementary acceleration/reconstruction strategies that use deep learning for MRI acquisitions, and how they support morphofunctional protocols in facilities with low/very-low field scanners.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101099934:objective:sentence:5",
+          "project_id": "101099934",
+          "passage_id": "project:101099934:objective",
+          "text": "High-performance MRI hardware will be developed with accelerated acquisitions and coupled reconstruction strategies relying on deep learning.",
+          "source_url": "https://cordis.europa.eu/project/id/101099934",
+          "source_updated_at": "2026-10-01 14:08:23"
+        },
+        {
+          "id": "project:101099934:objective:sentence:4",
+          "project_id": "101099934",
+          "passage_id": "project:101099934:objective",
+          "text": "They all differently fail to fully assess lung structure and functionV|LF-Spiro3D aims at democratizing newly developed and breakthrough 3D MR spirometry with high performance, low-cost MRI techniques to provide a ten-minute morphofunctional MRI protocol to engage patients in a safer, easier and more comfortable way.Based on recent works at Universities Paris-Saclay and Aberdeen, in collaboration with leading MR manufacturer Siemens, SME NMR Service, major French-Dutch hospitals and patient organisations, V|LF-Spiro3D brings together multidisciplinary experts in a patient-oriented approach for both adults and childrenV|LF-Spiro3D will redesign current MRI architecture to perform 3D MR spirometry at low and very low field.",
+          "source_url": "https://cordis.europa.eu/project/id/101099934",
+          "source_updated_at": "2026-10-01 14:08:23"
+        }
+      ]
+    },
+    {
+      "id": "101069506:similarity",
+      "project_id": "101069506",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Find urban transition research programs building on joint programming efforts, using different terms for “transformation” and “transition pathways” linking energy, mobility, and circular economy.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101069506:objective:sentence:0",
+          "project_id": "101069506",
+          "passage_id": "project:101069506:objective",
+          "text": "The DUT Partnership builds upon and steps up the ambition and efforts of the Joint Programming Initiative Urban Europe (JPI UE).",
+          "source_url": "https://cordis.europa.eu/project/id/101069506",
+          "source_updated_at": "2026-10-07 01:32:20"
+        },
+        {
+          "id": "project:101069506:objective:sentence:3",
+          "project_id": "101069506",
+          "passage_id": "project:101069506:objective",
+          "text": "In order to support cities along their specific strategies, the Partnership focuses on three critical urban sectors, energy, mobility and circular economy, and their interrelations.",
+          "source_url": "https://cordis.europa.eu/project/id/101069506",
+          "source_updated_at": "2026-10-07 01:32:20"
+        }
+      ]
+    },
+    {
+      "id": "101069506:capability",
+      "project_id": "101069506",
+      "split": "train",
+      "kind": "capability",
+      "query": "Investigate how urban living labs are used to support local experimentation and inter/transdisciplinary collaboration, and what evaluation or mainstreaming approaches are reported.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101069506:objective:sentence:7",
+          "project_id": "101069506",
+          "passage_id": "project:101069506:objective",
+          "text": "Urban living labs (ULLs) will be fostered as an important concept to support local experimentation and inter- and transdisciplinary collaboration.",
+          "source_url": "https://cordis.europa.eu/project/id/101069506",
+          "source_updated_at": "2026-10-07 01:32:20"
+        },
+        {
+          "id": "project:101069506:objective:sentence:8",
+          "project_id": "101069506",
+          "passage_id": "project:101069506:objective",
+          "text": "New approaches towards dissemination and mainstreaming of research results will be developed with the ambition to bring results into our cities.",
+          "source_url": "https://cordis.europa.eu/project/id/101069506",
+          "source_updated_at": "2026-10-07 01:32:20"
+        }
+      ]
+    },
+    {
+      "id": "101180622:similarity",
+      "project_id": "101180622",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Seek studies on circular-use of salvaged timber where reuse is limited by grading/processing constraints; use alternative phrasing like “secondary wood” and “structural reintroduction.”",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101180622:objective:sentence:2",
+          "project_id": "101180622",
+          "passage_id": "project:101180622:objective",
+          "text": "One reason is the lack of demands from the wood sector due to the absence of standard grading procedures and other issues related to e.g., shape irregularities, service damages, dimensions limitation, and degraded properties, which will require costly, significant processing that makes salvaged timber less profitable.",
+          "source_url": "https://cordis.europa.eu/project/id/101180622",
+          "source_updated_at": "2026-06-22 12:00:01"
+        },
+        {
+          "id": "project:101180622:objective:sentence:1",
+          "project_id": "101180622",
+          "passage_id": "project:101180622:objective",
+          "text": "However, currently the reuse of such materials is limited, especially in structural applications.",
+          "source_url": "https://cordis.europa.eu/project/id/101180622",
+          "source_updated_at": "2026-06-22 12:00:01"
+        }
+      ]
+    },
+    {
+      "id": "101180622:capability",
+      "project_id": "101180622",
+      "split": "train",
+      "kind": "capability",
+      "query": "Look for analytical models that predict structural properties while accounting for strength-reducing features not represented in existing models; include “well-known weak points” style concepts.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101180622:objective:sentence:10",
+          "project_id": "101180622",
+          "passage_id": "project:101180622:objective",
+          "text": "Analytical models will then be developed for predicting the structural properties of EcoDLT using a new ‘well-known weak points’ concept, which will consider certain strength-reducing features of salvaged timber that are not represented in the existing models (objective 3).",
+          "source_url": "https://cordis.europa.eu/project/id/101180622",
+          "source_updated_at": "2026-06-22 12:00:01"
+        },
+        {
+          "id": "project:101180622:objective:sentence:11",
+          "project_id": "101180622",
+          "passage_id": "project:101180622:objective",
+          "text": "The project will contribute substantially to the EU’s circular economy goals and will lead to breakthrough innovation in wood cascading and analytical analysis of mass laminated timber elements with complex configurations.",
+          "source_url": "https://cordis.europa.eu/project/id/101180622",
+          "source_updated_at": "2026-06-22 12:00:01"
+        }
+      ]
+    },
+    {
+      "id": "101272417:similarity",
+      "project_id": "101272417",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Search for movement rehabilitation research that examines how social interaction shapes motor learning, using different terminology for joint action-based therapy and complexity matching.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101272417:objective:sentence:0",
+          "project_id": "101272417",
+          "passage_id": "project:101272417:objective",
+          "text": "Rehabilitation training can enhance the quality of life for people with motor impairments, yet many training programs remain limited in their effectiveness because they overlook the social dimension of human movement.",
+          "source_url": "https://cordis.europa.eu/project/id/101272417",
+          "source_updated_at": "2026-03-30 11:39:57"
+        },
+        {
+          "id": "project:101272417:objective:sentence:1",
+          "project_id": "101272417",
+          "passage_id": "project:101272417:objective",
+          "text": "MATCH addresses this problem by studying the potential of an interactive, joint action-based therapy for motor rehabilitation.",
+          "source_url": "https://cordis.europa.eu/project/id/101272417",
+          "source_updated_at": "2026-03-30 11:39:57"
+        }
+      ]
+    },
+    {
+      "id": "101272417:capability",
+      "project_id": "101272417",
+      "split": "train",
+      "kind": "capability",
+      "query": "Investigate experimental paradigms where participants control a shared dynamic task either individually or in dyads to study coordination and complexity matching during interaction.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101272417:objective:sentence:2",
+          "project_id": "101272417",
+          "passage_id": "project:101272417:objective",
+          "text": "Central to the project is the design of an innovative ball-on-board paradigm: an experimental task in which participants learn to control a ball rolling on a hand-held board.",
+          "source_url": "https://cordis.europa.eu/project/id/101272417",
+          "source_updated_at": "2026-03-30 11:39:57"
+        },
+        {
+          "id": "project:101272417:objective:sentence:3",
+          "project_id": "101272417",
+          "passage_id": "project:101272417:objective",
+          "text": "The task can be performed individually or in dyads, making it possible to study motor learning in both solo and joint action contexts.",
+          "source_url": "https://cordis.europa.eu/project/id/101272417",
+          "source_updated_at": "2026-03-30 11:39:57"
+        }
+      ]
+    },
+    {
+      "id": "101114608:similarity",
+      "project_id": "101114608",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Find related work on mobile or integrated biomass-to-multiple-products pyrolysis systems; use different wording for solar-assisted gasification, pyrolysis reactors, and biochar/wood-vinegar outputs.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101114608:objective:sentence:0",
+          "project_id": "101114608",
+          "passage_id": "project:101114608:objective",
+          "text": "Optimising agricultural and forest residues and waste management to increase renewable energy incorporation and reduce the carbon footprint of agricultural and forestry systems is currently essential and goes hand in hand with improving the resilience and sustainability of remote regions.The PYRAGRAF project will develop a mobile and integrated unit to demonstrate the pyrolytic conversion of forestry and agriculture crops residues and wastes into added-value products.",
+          "source_url": "https://cordis.europa.eu/project/id/101114608",
+          "source_updated_at": "2026-11-03 15:14:16"
+        },
+        {
+          "id": "project:101114608:objective:sentence:1",
+          "project_id": "101114608",
+          "passage_id": "project:101114608:objective",
+          "text": "The concept for this mobile demonstration system at TRL 7 is composed of 3 main modules: 1) a solar-assisted gasifier burner, 2) a biomass dryer, and 3) an integrated pyrolysis reactor thus producing sustainable products using renewable sources (solar energy and biomass).This multi-product approach includes two main product categories - biochar and wood vinegar ecosystems services; and energy applications of upgraded pyrogas and bio-oil – that can be integrated with different agriculture applications, thus enabling to reduce GHG emissions and the use of fossil resources and in agricultural practices; improve the development of rural areas, among other benefits.Field demonstrations with the involvement of local stakeholders inside and outside of the project will be conducted in 3 countries (PT, DE and TR) to demonstrate the operation of the mobile pyrolysis unit and evaluate the fertilisation and biopesticide potential of biochars and wood vinegar in different soils/crops and climate conditions.",
+          "source_url": "https://cordis.europa.eu/project/id/101114608",
+          "source_updated_at": "2026-11-03 15:14:16"
+        }
+      ]
+    },
+    {
+      "id": "101114608:capability",
+      "project_id": "101114608",
+      "split": "train",
+      "kind": "capability",
+      "query": "Look for evidence on evaluating biochar and wood vinegar as fertilisers and biopesticides across varying soils/crops and climates, including how field demonstrations are structured for such comparisons.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101114608:objective:sentence:1",
+          "project_id": "101114608",
+          "passage_id": "project:101114608:objective",
+          "text": "The concept for this mobile demonstration system at TRL 7 is composed of 3 main modules: 1) a solar-assisted gasifier burner, 2) a biomass dryer, and 3) an integrated pyrolysis reactor thus producing sustainable products using renewable sources (solar energy and biomass).This multi-product approach includes two main product categories - biochar and wood vinegar ecosystems services; and energy applications of upgraded pyrogas and bio-oil – that can be integrated with different agriculture applications, thus enabling to reduce GHG emissions and the use of fossil resources and in agricultural practices; improve the development of rural areas, among other benefits.Field demonstrations with the involvement of local stakeholders inside and outside of the project will be conducted in 3 countries (PT, DE and TR) to demonstrate the operation of the mobile pyrolysis unit and evaluate the fertilisation and biopesticide potential of biochars and wood vinegar in different soils/crops and climate conditions.",
+          "source_url": "https://cordis.europa.eu/project/id/101114608",
+          "source_updated_at": "2026-11-03 15:14:16"
+        },
+        {
+          "id": "project:101114608:objective:sentence:2",
+          "project_id": "101114608",
+          "passage_id": "project:101114608:objective",
+          "text": "The pyrogas and bio-oil will also be evaluated as energy carriers for dual-fuel engine sand fuel cells as biofuel to be used in local agriculture or forestry practices.Because of its potential impact, the project will work towards reaching the outcomes of the work programme and lead to relevant changes in practice via three well-defined impact pathways that will ultimately contribute to producing low-carbon products that fit the ambitious requirements of the policies and strategies defined by the EU.",
+          "source_url": "https://cordis.europa.eu/project/id/101114608",
+          "source_updated_at": "2026-11-03 15:14:16"
+        }
+      ]
+    },
+    {
+      "id": "101221061:similarity",
+      "project_id": "101221061",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Search for studies on oxide-to-iron electrochemical transformation via low-temperature electrolysis/electrodeposition, using different terminology for ironmaking transition and metal electrowinning mechanisms.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101221061:objective:sentence:1",
+          "project_id": "101221061",
+          "passage_id": "project:101221061:objective",
+          "text": "Low-temperature electrolysis (/electrodeposition) for ironmaking has recently received increasing attention as it makes direct usage of (renewable) electricity.",
+          "source_url": "https://cordis.europa.eu/project/id/101221061",
+          "source_updated_at": "2025-11-24 01:44:29"
+        },
+        {
+          "id": "project:101221061:objective:sentence:6",
+          "project_id": "101221061",
+          "passage_id": "project:101221061:objective",
+          "text": "Four work packages (WP) are outlined: 1.to determine the governing mechanism and kinetics of oxide-to-iron electrochemical transformation from systematic experiments and characterization.",
+          "source_url": "https://cordis.europa.eu/project/id/101221061",
+          "source_updated_at": "2025-11-24 01:44:29"
+        }
+      ]
+    },
+    {
+      "id": "101221061:capability",
+      "project_id": "101221061",
+      "split": "train",
+      "kind": "capability",
+      "query": "Investigate complementary approaches combining advanced X-ray visualization and CFD-electrochemical coupled modelling to study dendrite formation and transport/current transfer conditions in electrodeposition.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101221061:objective:sentence:7",
+          "project_id": "101221061",
+          "passage_id": "project:101221061:objective",
+          "text": "The outcome will close a long-lasting scientific debate on dissolution-redeposition vs. solid-state reduction mechanism.   2.to unveil the mechanism and conditions for formation and microstructure evolution of iron dendrites using advanced X-ray visualization techniques.",
+          "source_url": "https://cordis.europa.eu/project/id/101221061",
+          "source_updated_at": "2025-11-24 01:44:29"
+        },
+        {
+          "id": "project:101221061:objective:sentence:8",
+          "project_id": "101221061",
+          "passage_id": "project:101221061:objective",
+          "text": "The impact of this groundbreaking knowledge stretches beyond the metal production community to the rechargeable battery community.  3.to clarify the roles of particle-bubble transport and species-current transfer via advanced CFD-electrochemical coupled modelling, offering strategies to enable faster conversion.",
+          "source_url": "https://cordis.europa.eu/project/id/101221061",
+          "source_updated_at": "2025-11-24 01:44:29"
+        }
+      ]
+    },
+    {
+      "id": "101086234:similarity",
+      "project_id": "101086234",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Look for other studies on early warning and mitigation of harmful algal blooms driven by warming, using different terms like bloom forecasting, risk management, and aquaculture biosecurity.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101086234:objective:sentence:1",
+          "project_id": "101086234",
+          "passage_id": "project:101086234:objective",
+          "text": "Major concerns are addressed to the increasing occurrence of these natural events in certain regions of the world, driven by global warming and anthropogenic pressure.",
+          "source_url": "https://cordis.europa.eu/project/id/101086234",
+          "source_updated_at": "2026-09-23 17:26:02"
+        },
+        {
+          "id": "project:101086234:objective:sentence:6",
+          "project_id": "101086234",
+          "passage_id": "project:101086234:objective",
+          "text": "On the other hand, the impacts on the industry lack mitigation measures.This project aims to contribute to the development of solutions for the aquaculture and fisheries sector, through the development of efficient methods for the detection of HABs (early warning), and the development of farming and depuration systems for shellfish to reduce the toxin load.",
+          "source_url": "https://cordis.europa.eu/project/id/101086234",
+          "source_updated_at": "2026-09-23 17:26:02"
+        }
+      ]
+    },
+    {
+      "id": "101086234:capability",
+      "project_id": "101086234",
+      "split": "train",
+      "kind": "capability",
+      "query": "Identify complementary approaches that reduce toxin load in farmed shellfish during HAB events, including depuration or processing methods described as protecting humans from intoxications.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101086234:objective:sentence:5",
+          "project_id": "101086234",
+          "passage_id": "project:101086234:objective",
+          "text": "The regulation of toxin levels in seafood and other measures (e.g. forced closures to seafood harvest during the occurrence of HABs) have been contributing to protecting humans from serious intoxications.",
+          "source_url": "https://cordis.europa.eu/project/id/101086234",
+          "source_updated_at": "2026-09-23 17:26:02"
+        },
+        {
+          "id": "project:101086234:objective:sentence:6",
+          "project_id": "101086234",
+          "passage_id": "project:101086234:objective",
+          "text": "On the other hand, the impacts on the industry lack mitigation measures.This project aims to contribute to the development of solutions for the aquaculture and fisheries sector, through the development of efficient methods for the detection of HABs (early warning), and the development of farming and depuration systems for shellfish to reduce the toxin load.",
+          "source_url": "https://cordis.europa.eu/project/id/101086234",
+          "source_updated_at": "2026-09-23 17:26:02"
+        }
+      ]
+    },
+    {
+      "id": "101138643:similarity",
+      "project_id": "101138643",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Find research using different language for integrated Earth-observation services across a value chain, such as EO-enabled lifecycle monitoring, spectral libraries, and mining risk mapping.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101138643:objective:sentence:0",
+          "project_id": "101138643",
+          "passage_id": "project:101138643:objective",
+          "text": "TERRAVISION will establish and deploy an integrated platform to enhance the entire critical raw materials value chain towards implementing sustainable mining practices.",
+          "source_url": "https://cordis.europa.eu/project/id/101138643",
+          "source_updated_at": "2026-10-19 15:52:00"
+        },
+        {
+          "id": "project:101138643:objective:sentence:2",
+          "project_id": "101138643",
+          "passage_id": "project:101138643:objective",
+          "text": "Copernicus satellite/ground radar/drone/in-situ sensing data) for monitoring the entire raw materials life cycle; (ii) the Analysis Ready Data and Raw material spectral library, will provide a novel framework for processing raw multisensory EO data to become Analysis Ready Data and to be combined semantically with in-situ data to enable the development of an open and standardised raw material spectral library to support the full mining life cycle of critical raw materials and the mapping of primary and secondary critical raw materials,(iii) the EO services for the mining industry will develop and deploy services critical to supply chain (e.g. mapping of critical raw materials, mineral exploration, extraction rates in opencast mines and stockpile volumes) but also enable a dynamic hazard mapping service for proactive management of risks to promote operational efficiency of mining sites. (iv) The Green & Resilience Accountability component will promote critical raw materials supply chain resilience and sustainability based on the quantification of environmental and socio-economic impact of mining activities for different mining phases (e.g. permission, operation, post-closure).",
+          "source_url": "https://cordis.europa.eu/project/id/101138643",
+          "source_updated_at": "2026-10-19 15:52:00"
+        }
+      ]
+    },
+    {
+      "id": "101138643:capability",
+      "project_id": "101138643",
+      "split": "train",
+      "kind": "capability",
+      "query": "Search for methods that turn multisensor EO data into analysis-ready products and standardized spectral libraries, then link them to in-situ data for lifecycle monitoring and hazard services.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101138643:objective:sentence:1",
+          "project_id": "101138643",
+          "passage_id": "project:101138643:objective",
+          "text": "TERRAVISION Earth Observation (EO) Mining Services Platform will be supported by 4 innovation pillars; (i) the Data Ecosystem for Large scale EO mining services will link and exploit various data from key sources (e.g.",
+          "source_url": "https://cordis.europa.eu/project/id/101138643",
+          "source_updated_at": "2026-10-19 15:52:00"
+        },
+        {
+          "id": "project:101138643:objective:sentence:2",
+          "project_id": "101138643",
+          "passage_id": "project:101138643:objective",
+          "text": "Copernicus satellite/ground radar/drone/in-situ sensing data) for monitoring the entire raw materials life cycle; (ii) the Analysis Ready Data and Raw material spectral library, will provide a novel framework for processing raw multisensory EO data to become Analysis Ready Data and to be combined semantically with in-situ data to enable the development of an open and standardised raw material spectral library to support the full mining life cycle of critical raw materials and the mapping of primary and secondary critical raw materials,(iii) the EO services for the mining industry will develop and deploy services critical to supply chain (e.g. mapping of critical raw materials, mineral exploration, extraction rates in opencast mines and stockpile volumes) but also enable a dynamic hazard mapping service for proactive management of risks to promote operational efficiency of mining sites. (iv) The Green & Resilience Accountability component will promote critical raw materials supply chain resilience and sustainability based on the quantification of environmental and socio-economic impact of mining activities for different mining phases (e.g. permission, operation, post-closure).",
+          "source_url": "https://cordis.europa.eu/project/id/101138643",
+          "source_updated_at": "2026-10-19 15:52:00"
+        }
+      ]
+    },
+    {
+      "id": "101298601:similarity",
+      "project_id": "101298601",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Identify prior work on label-free “mechanical phenotyping” of single cells/particles using intrinsic mechanical signatures, framed with terms like biomechanics sensing or acoustic cytometry.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101298601:objective:sentence:0",
+          "project_id": "101298601",
+          "passage_id": "project:101298601:objective",
+          "text": "Every microscopic system, whether biological or synthetic, carries a unique mechanical signature reflecting its structure, function, and state.",
+          "source_url": "https://cordis.europa.eu/project/id/101298601",
+          "source_updated_at": "2026-06-29 10:39:19"
+        },
+        {
+          "id": "project:101298601:objective:sentence:3",
+          "project_id": "101298601",
+          "passage_id": "project:101298601:objective",
+          "text": "M-BARC introduces the first mechanical barcoding platform, a universal, non-invasive, label-free sensor that reads intrinsic mechanical signatures at single-cell precision and population-level throughput.",
+          "source_url": "https://cordis.europa.eu/project/id/101298601",
+          "source_updated_at": "2026-06-29 10:39:19"
+        }
+      ]
+    },
+    {
+      "id": "101298601:capability",
+      "project_id": "101298601",
+      "split": "train",
+      "kind": "capability",
+      "query": "Look for complementary device architectures that combine acoustics with photonic readout for mechanical signatures, avoiding chemical labels and aiming for high throughput at single-cell precision.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101298601:objective:sentence:4",
+          "project_id": "101298601",
+          "passage_id": "project:101298601:objective",
+          "text": "The platform uniquely integrates microring lasers, acoustics, and microfluidics into a compact device.",
+          "source_url": "https://cordis.europa.eu/project/id/101298601",
+          "source_updated_at": "2026-06-29 10:39:19"
+        },
+        {
+          "id": "project:101298601:objective:sentence:5",
+          "project_id": "101298601",
+          "passage_id": "project:101298601:objective",
+          "text": "Subtle mechanical responses are converted into precise optical signals, producing a “mechanical barcode” that identifies cells, particles, and soft microstructures.",
+          "source_url": "https://cordis.europa.eu/project/id/101298601",
+          "source_updated_at": "2026-06-29 10:39:19"
+        }
+      ]
+    },
+    {
+      "id": "101137301:similarity",
+      "project_id": "101137301",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Find related research on community-based integrated prevention and monitoring frameworks for age-related cognitive decline, using alternative wording like longitudinal digital care pathways and risk prediction.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101137301:objective:sentence:0",
+          "project_id": "101137301",
+          "passage_id": "project:101137301:objective",
+          "text": "COMFORTAGE is a joint effort of medical experts (i.e., neurologists, psychiatrists, neuropsychologists, nurses, memory clinics), social scientists and humanists, technical experts (i.e., data scientists, AI experts, robotic experts) and Digital Innovation Hubs to establish a pan European framework for Community-based, Integrated and People-Centric prevention, monitoring and progression managing solutions for age-related diseases and disabilities.",
+          "source_url": "https://cordis.europa.eu/project/id/101137301",
+          "source_updated_at": "2026-11-02 11:38:41"
+        },
+        {
+          "id": "project:101137301:objective:sentence:4",
+          "project_id": "101137301",
+          "passage_id": "project:101137301:objective",
+          "text": "COMFORTAGE will become a catalyst to help prevent, monitor, and manage progression of age-related diseases and disabilities, especially of dementia and frailty, based on high-end research and analysis of the utilization of the aforementioned technologies.",
+          "source_url": "https://cordis.europa.eu/project/id/101137301",
+          "source_updated_at": "2026-11-02 11:38:41"
+        }
+      ]
+    },
+    {
+      "id": "101137301:capability",
+      "project_id": "101137301",
+      "split": "train",
+      "kind": "capability",
+      "query": "Seek complementary approaches for harmonizing diverse data sources into standardized longitudinal records (e.g., sensor/wearable data into holistic health records) for AI prediction and explainability.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101137301:objective:sentence:3",
+          "project_id": "101137301",
+          "passage_id": "project:101137301:objective",
+          "text": "COMFORTAGE will facilitate the integration, harmonization, and management of a host of different data sources, including biobanks, cohorts, medical records, longitudinal observational studies, real-world data about patients, as well of alternative secondary data sources, such as sensors, wearables and mobiles in a standardized structure called Holistic Health Records (HHRs).",
+          "source_url": "https://cordis.europa.eu/project/id/101137301",
+          "source_updated_at": "2026-11-02 11:38:41"
+        },
+        {
+          "id": "project:101137301:objective:sentence:1",
+          "project_id": "101137301",
+          "passage_id": "project:101137301:objective",
+          "text": "The project’s framework will be empowered by a unique combination and integration of: (i) Medical/clinical innovations (e.g., novel approaches to risk factor analysis and personalized prediction, AI-based medical devices, integrated data sources of age-related clinical evidence, and evidence-based Healthcare Technology Assessment (HTA)),  (ii) Cutting edge AI innovations (e.g., explainable AI (XAI), secure AI, serious games, Patient Digital Twins, Virtual Assistive technologies) for trusted, accurate, secure and personalized clinical decision making, (iii) Digital Innovation Hubs (e.g.",
+          "source_url": "https://cordis.europa.eu/project/id/101137301",
+          "source_updated_at": "2026-11-02 11:38:41"
+        }
+      ]
+    },
+    {
+      "id": "101139182:similarity",
+      "project_id": "101139182",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Search for work on AI-assisted control/orchestration in future optical-wireless 6G networks, using alternative terms like multi-band resource scheduling and autonomous network management.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101139182:objective:sentence:4",
+          "project_id": "101139182",
+          "passage_id": "project:101139182:objective",
+          "text": "AMB3 focuses on AI-assisted control and orchestration of resources for the multi-band, heterogeneous 6G-EWOC network concept and AI-based applications development for autonomous vehicles.",
+          "source_url": "https://cordis.europa.eu/project/id/101139182",
+          "source_updated_at": "2026-09-15 14:31:06"
+        },
+        {
+          "id": "project:101139182:objective:sentence:5",
+          "project_id": "101139182",
+          "passage_id": "project:101139182:objective",
+          "text": "Up to 17 KPIs are expected to be validated at three final demonstrations.In conclusion, 6G-EWOC search to develop an AI-enhanced fibre-wireless optical 6G network in support of connected mobility by creating a new access network for high mobility scenarios and expanding the reach of 6G through the integration of optical and wireless technologies, free space optics, and joint communication and sensing.",
+          "source_url": "https://cordis.europa.eu/project/id/101139182",
+          "source_updated_at": "2026-09-15 14:31:06"
+        }
+      ]
+    },
+    {
+      "id": "101139182:capability",
+      "project_id": "101139182",
+      "split": "train",
+      "kind": "capability",
+      "query": "Identify complementary studies on integrated communication-and-sensing for high mobility using joint lidar/radar concepts and free-space optics, focusing on positioning/localization and network reach extension.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101139182:objective:sentence:1",
+          "project_id": "101139182",
+          "passage_id": "project:101139182:objective",
+          "text": "It is addressing Key Societal Value indicators (KVI) defined by the Work Programme and developing KV enablers such as services for coordination, precise positioning and localization, multi-agent supporting network architecture and joint communication and sensing.",
+          "source_url": "https://cordis.europa.eu/project/id/101139182",
+          "source_updated_at": "2026-09-15 14:31:06"
+        },
+        {
+          "id": "project:101139182:objective:sentence:2",
+          "project_id": "101139182",
+          "passage_id": "project:101139182:objective",
+          "text": "The three ambitions of 6G-EWOC focus on: AMB1, Optical Wireless Communications (OWC) for V2V and high-rate (Gb/s) V2I applications, chip-scale optical beamformers, and developing connected laser/radio detection, ranging, and communication (Lidar/Radar).",
+          "source_url": "https://cordis.europa.eu/project/id/101139182",
+          "source_updated_at": "2026-09-15 14:31:06"
+        }
+      ]
+    },
+    {
+      "id": "101165611:similarity",
+      "project_id": "101165611",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Find related enzymology/natural products biosynthesis studies that use different terminology for non-canonical gene clusters and evade canonical genome mining, such as “hidden” biosynthetic pathways.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101165611:objective:sentence:4",
+          "project_id": "101165611",
+          "passage_id": "project:101165611:objective",
+          "text": "Non-canonical BGCs associated with NPs that are not biosynthesized following textbook biosynthetic knowledge evade detection by state-of-the-art genome mining algorithms.",
+          "source_url": "https://cordis.europa.eu/project/id/101165611",
+          "source_updated_at": "2024-11-28 18:39:00"
+        },
+        {
+          "id": "project:101165611:objective:sentence:2",
+          "project_id": "101165611",
+          "passage_id": "project:101165611:objective",
+          "text": "According to the central dogma of bacterial NP biosynthesis all transformations responsible for the formation and modification of a NP scaffold are carried out by enzymes encoded in a biosynthetic gene cluster (BGC).Sophisticated genome mining algorithms have been developed to identify NP BGCs in microbial genome sequences.",
+          "source_url": "https://cordis.europa.eu/project/id/101165611",
+          "source_updated_at": "2024-11-28 18:39:00"
+        }
+      ]
+    },
+    {
+      "id": "101165611:capability",
+      "project_id": "101165611",
+      "split": "train",
+      "kind": "capability",
+      "query": "Seek complementary evidence and modeling approaches for non-enzymatic reactions in specialized micro-compartments and how compartmentalization enables spontaneous transformations in bacteria.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101165611:objective:sentence:6",
+          "project_id": "101165611",
+          "passage_id": "project:101165611:objective",
+          "text": "Bacteria likely employ specialized micro-compartments to facilitate these spontaneous reactions.The ComBiNE team will develop machine learning-based genome mining algorithms to systematically identify and characterize alkaloid BGCs that currently elude detection.",
+          "source_url": "https://cordis.europa.eu/project/id/101165611",
+          "source_updated_at": "2024-11-28 18:39:00"
+        },
+        {
+          "id": "project:101165611:objective:sentence:9",
+          "project_id": "101165611",
+          "passage_id": "project:101165611:objective",
+          "text": "We will establish a model system to study the level of compartmentalization necessary to facilitate spontaneous reactions.",
+          "source_url": "https://cordis.europa.eu/project/id/101165611",
+          "source_updated_at": "2024-11-28 18:39:00"
+        }
+      ]
+    },
+    {
+      "id": "101287766:similarity",
+      "project_id": "101287766",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Look for similar disease stratification research that addresses clinical heterogeneity by combining harmonized phenotyping with multi-omics biomarker discovery, using terms like mechanistic subtyping.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101287766:objective:sentence:2",
+          "project_id": "101287766",
+          "passage_id": "project:101287766:objective",
+          "text": "Clinical heterogeneity and the absence of specific diagnostic tests lead to long delays in diagnosis, lack of effective therapies, and a socioeconomic burden exceeding €40 billion annually in Europe.DISCOVER-ME will deliver the first clinically actionable, biologically validated stratification framework for ME/CFS.",
+          "source_url": "https://cordis.europa.eu/project/id/101287766",
+          "source_updated_at": "2026-09-15 14:14:16"
+        },
+        {
+          "id": "project:101287766:objective:sentence:3",
+          "project_id": "101287766",
+          "passage_id": "project:101287766:objective",
+          "text": "Through harmonised clinical phenotyping of 2,000 patients and multi-omics profiling of >900 samples from five European biobanks, the project will identify, validate, and prioritise biomarkers across (epi)genetic, immune, metabolic, neuroendocrine, and vascular domains.",
+          "source_url": "https://cordis.europa.eu/project/id/101287766",
+          "source_updated_at": "2026-09-15 14:14:16"
+        }
+      ]
+    },
+    {
+      "id": "101287766:capability",
+      "project_id": "101287766",
+      "split": "train",
+      "kind": "capability",
+      "query": "Identify complementary frameworks that integrate biological mechanisms with digital twin or systems-level disease maps and AI-assisted stratification, to enable in silico testing of therapeutic hypotheses.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101287766:objective:sentence:4",
+          "project_id": "101287766",
+          "passage_id": "project:101287766:objective",
+          "text": "This large-scale, reproducible approach overcomes decades of fragmented, underpowered studies that have stalled progress.Three innovations set DISCOVER-ME apart: (i) a robust biomarker discovery and validation pipeline; (ii) the first systems-level taxonomy of ME/CFS grounded in mechanistic disease drivers and supported by AI-assisted stratification; and (iii) open-access disease maps and digital twin models that combine biological mechanisms with social and economic determinants of health, enabling in silico testing of therapeutic hypotheses.",
+          "source_url": "https://cordis.europa.eu/project/id/101287766",
+          "source_updated_at": "2026-09-15 14:14:16"
+        },
+        {
+          "id": "project:101287766:objective:sentence:6",
+          "project_id": "101287766",
+          "passage_id": "project:101287766:objective",
+          "text": "By integrating patient, clinical, and biological perspectives, DISCOVER-ME will deliver evidence and tools directly relevant to patients, clinicians, and health systems.",
+          "source_url": "https://cordis.europa.eu/project/id/101287766",
+          "source_updated_at": "2026-09-15 14:14:16"
+        }
+      ]
+    },
+    {
+      "id": "948334:similarity",
+      "project_id": "948334",
+      "split": "train",
+      "kind": "similarity",
+      "query": "Find studies on DNA-based nanomaterials with structural control for quantitative modulation of immune signaling, using different wording like immune engineering with programmable DNA architectures.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:948334:objective:sentence:4",
+          "project_id": "948334",
+          "passage_id": "project:948334:objective",
+          "text": "DNA-based nanomaterials have the potential to change our current bioengineering standards due to their inherent architectural uniformity and nanometer control of functionalization, allowing for a quantitative analysis of material parameters on cell activation.",
+          "source_url": "https://cordis.europa.eu/project/id/948334",
+          "source_updated_at": "2025-07-16 09:54:07"
+        },
+        {
+          "id": "project:948334:objective:sentence:8",
+          "project_id": "948334",
+          "passage_id": "project:948334:objective",
+          "text": "We apply our approach on two important signaling pathways involved in immunology: TLR9 as Th1 trigger for vaccine adjuvants and innate cGAS inhibition to fight autoimmunity.",
+          "source_url": "https://cordis.europa.eu/project/id/948334",
+          "source_updated_at": "2025-07-16 09:54:07"
+        }
+      ]
+    },
+    {
+      "id": "948334:capability",
+      "project_id": "948334",
+      "split": "train",
+      "kind": "capability",
+      "query": "Search for methods combining label-free microscopy with pathway-specific activation markers to quantify stimulus-driven intracellular immune pathway manipulation by engineered geometry.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:948334:objective:sentence:7",
+          "project_id": "948334",
+          "passage_id": "project:948334:objective",
+          "text": "Our approach stands out in its controlled-by-nature strategy: 1) we exclusively use materials derived from cellular building blocks; that 2) respond to stimuli generated without artificial intervention, 3) that we quantify using pathway specific activation markers and 4) image via label-free microscopy to track inherent structural changes in physical material properties.",
+          "source_url": "https://cordis.europa.eu/project/id/948334",
+          "source_updated_at": "2025-07-16 09:54:07"
+        },
+        {
+          "id": "project:948334:objective:sentence:5",
+          "project_id": "948334",
+          "passage_id": "project:948334:objective",
+          "text": "The goal of this ERC proposal is to use structural geometry of DNA-based materials to provoke controlled intracellular manipulation of immune signaling via the hierarchical and spatial organization of constitutive DNA binding proteins.",
+          "source_url": "https://cordis.europa.eu/project/id/948334",
+          "source_updated_at": "2025-07-16 09:54:07"
+        }
+      ]
+    },
+    {
+      "id": "101095823:similarity",
+      "project_id": "101095823",
+      "split": "validation",
+      "kind": "similarity",
+      "query": "Investigate how enslaved people exercised agency and shaped political, social, economic, and cultural change across the ancient Mediterranean world using multilingual textual and archaeological evidence.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101095823:objective:sentence:1",
+          "project_id": "101095823",
+          "passage_id": "project:101095823:objective",
+          "text": "It will examine the multiple identities of enslaved persons, the communities and networks that they created or participated in, and how slave agency brought about major political, social, economic and cultural changes in the ancient world.",
+          "source_url": "https://cordis.europa.eu/project/id/101095823",
+          "source_updated_at": "2023-07-07 16:20:21"
+        },
+        {
+          "id": "project:101095823:objective:sentence:4",
+          "project_id": "101095823",
+          "passage_id": "project:101095823:objective",
+          "text": "SLaVEgents is the first project to examine together all ancient slaveries from Mesopotamia to the Atlantic, and include sources in the full range of ancient languages (Assyrian, Babylonian, Hebrew, Aramaic, Phoenician, Egyptian, Greek, Latin) and the relevant archaeological data.",
+          "source_url": "https://cordis.europa.eu/project/id/101095823",
+          "source_updated_at": "2023-07-07 16:20:21"
+        }
+      ]
+    },
+    {
+      "id": "101095823:capability",
+      "project_id": "101095823",
+      "split": "validation",
+      "kind": "capability",
+      "query": "Look for studies using large-scale digital prosopography and linked open data to enable quantitative and qualitative analysis of historical actors attested across many sources.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101095823:objective:sentence:5",
+          "project_id": "101095823",
+          "passage_id": "project:101095823:objective",
+          "text": "The research team – composed of the PI, eight senior researchers, seven post-doctoral researchers and three PhD candidates – will construct a large-scale digital prosopography of all attested ancient slaves which will include all relevant sources in the original and in English translation.",
+          "source_url": "https://cordis.europa.eu/project/id/101095823",
+          "source_updated_at": "2023-07-07 16:20:21"
+        },
+        {
+          "id": "project:101095823:objective:sentence:6",
+          "project_id": "101095823",
+          "passage_id": "project:101095823:objective",
+          "text": "The Linked Open Data created by the digital prosopography will enable new forms of quantitative and qualitative research and will make a significant contribution to Digital Humanities.",
+          "source_url": "https://cordis.europa.eu/project/id/101095823",
+          "source_updated_at": "2023-07-07 16:20:21"
+        }
+      ]
+    },
+    {
+      "id": "101210982:similarity",
+      "project_id": "101210982",
+      "split": "validation",
+      "kind": "similarity",
+      "query": "Find related work on sensing control signals for assistive devices using EMG from nonstandard muscle innervation, especially when spinal injury disrupts normative interaction with the environment.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101210982:objective:sentence:1",
+          "project_id": "101210982",
+          "passage_id": "project:101210982:objective",
+          "text": "The higher the injury to the spine, via contusion or disease progress, the greater the disconnect from the normative wayof operating in the world.",
+          "source_url": "https://cordis.europa.eu/project/id/101210982",
+          "source_updated_at": "2025-04-22 16:23:07"
+        },
+        {
+          "id": "project:101210982:objective:sentence:5",
+          "project_id": "101210982",
+          "passage_id": "project:101210982:objective",
+          "text": "Even more significant though, functional innervation of these periauricularmuscles remain even after the highest spinal cord injury.By sensing the electromyography (EMG) signal resulting from these vestigial periauricular muscles and relaying that signal to anexternal controller via a wirelessly powered implanted EMG sensing and backscatter communication device, one can provide exactlythis revolutionary additional control vector without sacrificing a single otherwise commonly accessible facial motor control unit.",
+          "source_url": "https://cordis.europa.eu/project/id/101210982",
+          "source_updated_at": "2025-04-22 16:23:07"
+        }
+      ]
+    },
+    {
+      "id": "101210982:capability",
+      "project_id": "101210982",
+      "split": "validation",
+      "kind": "capability",
+      "query": "Seek complementary approaches that pair wireless power transfer with backscatter or battery-free sensing for EMG relaying to a controller, emphasizing SNR and data-rate tradeoffs.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101210982:objective:sentence:5",
+          "project_id": "101210982",
+          "passage_id": "project:101210982:objective",
+          "text": "Even more significant though, functional innervation of these periauricularmuscles remain even after the highest spinal cord injury.By sensing the electromyography (EMG) signal resulting from these vestigial periauricular muscles and relaying that signal to anexternal controller via a wirelessly powered implanted EMG sensing and backscatter communication device, one can provide exactlythis revolutionary additional control vector without sacrificing a single otherwise commonly accessible facial motor control unit.",
+          "source_url": "https://cordis.europa.eu/project/id/101210982",
+          "source_updated_at": "2025-04-22 16:23:07"
+        },
+        {
+          "id": "project:101210982:objective:sentence:6",
+          "project_id": "101210982",
+          "passage_id": "project:101210982:objective",
+          "text": "Theproposed SWIPT-PEMG will be minimally invasive, of miniscule size, be battery free, can transmit at data rates up to 2Mbps, isextremely low cost, and is predicted to improve SNR by 25 to 40% over existing wearable systems, thus we will provide controlwithout cumbersome electronics of EEG, without the invasive and perilous surgeries of ECOG, and without the massive powerdemands of both.",
+          "source_url": "https://cordis.europa.eu/project/id/101210982",
+          "source_updated_at": "2025-04-22 16:23:07"
+        }
+      ]
+    },
+    {
+      "id": "101153622:similarity",
+      "project_id": "101153622",
+      "split": "validation",
+      "kind": "similarity",
+      "query": "Identify prior research connecting acculturative stress and linguistic outcomes of migration with psychological well-being, considering how language practices relate to mental-health measures.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101153622:objective:sentence:1",
+          "project_id": "101153622",
+          "passage_id": "project:101153622:objective",
+          "text": "These may encompass certain levels of acculturative stress, which have an impact on migrants psychological well-being and are reflected, among other things, in the linguistic outcomes of migration.",
+          "source_url": "https://cordis.europa.eu/project/id/101153622",
+          "source_updated_at": "2024-09-06 17:36:05"
+        },
+        {
+          "id": "project:101153622:objective:sentence:0",
+          "project_id": "101153622",
+          "passage_id": "project:101153622:objective",
+          "text": "The critical challenges posed by the growing migratory movements, in terms of linguistic and cultural collisions, raise the need to deeper understand the acculturation processes faced by groups of migrants while settling in a new social and cultural context.",
+          "source_url": "https://cordis.europa.eu/project/id/101153622",
+          "source_updated_at": "2024-09-06 17:36:05"
+        }
+      ]
+    },
+    {
+      "id": "101153622:capability",
+      "project_id": "101153622",
+      "split": "validation",
+      "kind": "capability",
+      "query": "Search for methods that assess bilingualism or language contact phenomena through real interaction data and advanced multivariate analysis rather than self-rated language competence.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101153622:objective:sentence:2",
+          "project_id": "101153622",
+          "passage_id": "project:101153622:objective",
+          "text": "Previous studies demonstrated a positive link between bilingualism and higher well-being levels, though only considering self-assessed language competence and use, lacking empirical support from real communicative interactions.",
+          "source_url": "https://cordis.europa.eu/project/id/101153622",
+          "source_updated_at": "2024-09-06 17:36:05"
+        },
+        {
+          "id": "project:101153622:objective:sentence:3",
+          "project_id": "101153622",
+          "passage_id": "project:101153622:objective",
+          "text": "Thus, the LINCARE project aims to establish whether specific language contact phenomena, found in interaction and typical in migration contexts, can serve as a reliable tool to assess levels of well-being in immigrant groups, by investigating their relation with cultural and socio-psychological aspects, through advanced multivariate analysis techniques.",
+          "source_url": "https://cordis.europa.eu/project/id/101153622",
+          "source_updated_at": "2024-09-06 17:36:05"
+        }
+      ]
+    },
+    {
+      "id": "101097215:similarity",
+      "project_id": "101097215",
+      "split": "validation",
+      "kind": "similarity",
+      "query": "Find existing luminescence dating studies using feldspar and charge-transport modeling to quantify Earth surface process rates across broad spatial and temporal scales.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101097215:objective:sentence:3",
+          "project_id": "101097215",
+          "passage_id": "project:101097215:objective",
+          "text": "Recently, luminescence dating techniques based on feldspar, the most dominant mineral in Earths crust, have shown a unique potential to quantify rates over such scales.",
+          "source_url": "https://cordis.europa.eu/project/id/101097215",
+          "source_updated_at": "2023-07-13 18:36:53"
+        },
+        {
+          "id": "project:101097215:objective:sentence:4",
+          "project_id": "101097215",
+          "passage_id": "project:101097215:objective",
+          "text": "These techniques rely on mathematical models of charge transport in feldspar when exposed to ionising radiation, heat and light in Earth surface environments.",
+          "source_url": "https://cordis.europa.eu/project/id/101097215",
+          "source_updated_at": "2023-07-13 18:36:53"
+        }
+      ]
+    },
+    {
+      "id": "101097215:capability",
+      "project_id": "101097215",
+      "split": "validation",
+      "kind": "capability",
+      "query": "Look for work that attempts to directly observe trapped-electron dynamics (spatial/temporal evolution) to validate first-principles mathematical charge-transport models in luminescence.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101097215:objective:sentence:7",
+          "project_id": "101097215",
+          "passage_id": "project:101097215:objective",
+          "text": "Using our recent breakthrough discovery which enables imaging of trapped electrons, LUMIN will for the first time: a) observe the spatial and temporal evolution of atomic states participating in luminescence, b) develop a unified mathematical model of charge transport in feldspar from first principles, and c) validate this model for measuring rates of Earth surface processes.",
+          "source_url": "https://cordis.europa.eu/project/id/101097215",
+          "source_updated_at": "2023-07-13 18:36:53"
+        },
+        {
+          "id": "project:101097215:objective:sentence:5",
+          "project_id": "101097215",
+          "passage_id": "project:101097215:objective",
+          "text": "However, despite extensive efforts, our models yield inconsistent results, and remain controversial because of our inability to observe these charge transfer processes.",
+          "source_url": "https://cordis.europa.eu/project/id/101097215",
+          "source_updated_at": "2023-07-13 18:36:53"
+        }
+      ]
+    },
+    {
+      "id": "101136140:similarity",
+      "project_id": "101136140",
+      "split": "validation",
+      "kind": "similarity",
+      "query": "Investigate studies on hybrid solar setups that combine solar thermal and photovoltaic for mid-temperature industrial heat and power demand up to ~250°C.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101136140:objective:sentence:0",
+          "project_id": "101136140",
+          "passage_id": "project:101136140:objective",
+          "text": "INDHEAP project will demonstrate at TRL7 that it is worth considering solar thermal (ST) and photovoltaic (PV) energies in combination to address the heat and power needs of mid temperature industrial processes, up to 250°C.",
+          "source_url": "https://cordis.europa.eu/project/id/101136140",
+          "source_updated_at": "2026-05-04 10:24:51"
+        },
+        {
+          "id": "project:101136140:objective:sentence:2",
+          "project_id": "101136140",
+          "passage_id": "project:101136140:objective",
+          "text": "The project will rely on the development of specific methodology and tools, tested on different case studies from industrial project’s partners, as to : 1)  reduce heat and power peak demands with an optimization of the current energy efficiency for the industrial process, (best use of waste heat and analyse of demand’s elasticity)2) define the best share between ST and PV based on technical-eco-environmental criteria3) define the ST-PV hybrid system’s architecture, the presizing of components, and the global control maximizing the use of solar heat and power.  4) develop the specific components for the best integration and use of ST and PV plants in synergy, e.g. the flexible e-TES, but also PV panels integration enablers, low cost / mid temperature solar collectors and a smart hybrid controller for heat and power joined management.A prototype (ST up to 300 kWth, PV up to 20 kWp, e-TES up to 1 MWh) will be installed on an industrial process of lubricants blending, owned by Total Energies in Spain, to validate the concept at TRL7 with a one year test campaign.",
+          "source_url": "https://cordis.europa.eu/project/id/101136140",
+          "source_updated_at": "2026-05-04 10:24:51"
+        }
+      ]
+    },
+    {
+      "id": "101136140:capability",
+      "project_id": "101136140",
+      "split": "validation",
+      "kind": "capability",
+      "query": "Seek complementary modeling and control frameworks for flexible thermal energy storage integrated with electric heaters, including demand elasticity, ST/PV energy split, and hybrid controller optimization.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101136140:objective:sentence:1",
+          "project_id": "101136140",
+          "passage_id": "project:101136140:objective",
+          "text": "As for it, INDHEAP will highlight the synergy between the different technologies with the development and integration of a core flexible Thermal Energy Storage, boosted by electric heaters (named e-TES) that is the key for a rational use of thermal and electrical solar renewable energy.",
+          "source_url": "https://cordis.europa.eu/project/id/101136140",
+          "source_updated_at": "2026-05-04 10:24:51"
+        },
+        {
+          "id": "project:101136140:objective:sentence:2",
+          "project_id": "101136140",
+          "passage_id": "project:101136140:objective",
+          "text": "The project will rely on the development of specific methodology and tools, tested on different case studies from industrial project’s partners, as to : 1)  reduce heat and power peak demands with an optimization of the current energy efficiency for the industrial process, (best use of waste heat and analyse of demand’s elasticity)2) define the best share between ST and PV based on technical-eco-environmental criteria3) define the ST-PV hybrid system’s architecture, the presizing of components, and the global control maximizing the use of solar heat and power.  4) develop the specific components for the best integration and use of ST and PV plants in synergy, e.g. the flexible e-TES, but also PV panels integration enablers, low cost / mid temperature solar collectors and a smart hybrid controller for heat and power joined management.A prototype (ST up to 300 kWth, PV up to 20 kWp, e-TES up to 1 MWh) will be installed on an industrial process of lubricants blending, owned by Total Energies in Spain, to validate the concept at TRL7 with a one year test campaign.",
+          "source_url": "https://cordis.europa.eu/project/id/101136140",
+          "source_updated_at": "2026-05-04 10:24:51"
+        }
+      ]
+    },
+    {
+      "id": "101039904:similarity",
+      "project_id": "101039904",
+      "split": "validation",
+      "kind": "similarity",
+      "query": "Find historical analyses of philosophical migrations where European thinkers moved to the U.S. in the 1930s and reshaped local intellectual debates, especially involving empiricist traditions.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101039904:objective:sentence:0",
+          "project_id": "101039904",
+          "passage_id": "project:101039904:objective",
+          "text": "In the 1930s, hundreds of European academics fled to the United States, escaping the quickly deteriorating political situation on the continent.",
+          "source_url": "https://cordis.europa.eu/project/id/101039904",
+          "source_updated_at": "2022-08-17 18:32:52"
+        },
+        {
+          "id": "project:101039904:objective:sentence:2",
+          "project_id": "101039904",
+          "passage_id": "project:101039904:objective",
+          "text": "Especially the first group would have a tremendous impact on American philosophy.",
+          "source_url": "https://cordis.europa.eu/project/id/101039904",
+          "source_updated_at": "2022-08-17 18:32:52"
+        }
+      ]
+    },
+    {
+      "id": "101039904:capability",
+      "project_id": "101039904",
+      "split": "validation",
+      "kind": "capability",
+      "query": "Look for approaches that combine quantitative bibliometric analysis of thousands of journal publications with qualitative archival study of key institutions to explain shifts in a “local” reception.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101039904:objective:sentence:8",
+          "project_id": "101039904",
+          "passage_id": "project:101039904:objective",
+          "text": "This project shifts the perspective from the migrant philosophers to the local philosophical climate by 1) quantitatively analyzing thousands of American journal publications and 2) qualitatively examining the archives of dozens of key U.S. philosophers and institutions.Today, it seems natural to carve up the philosophical landscape into an 'analytic' and a 'continental' tradition.",
+          "source_url": "https://cordis.europa.eu/project/id/101039904",
+          "source_updated_at": "2022-08-17 18:32:52"
+        },
+        {
+          "id": "project:101039904:objective:sentence:10",
+          "project_id": "101039904",
+          "passage_id": "project:101039904:objective",
+          "text": "In studying the unique American melting pot of philosophical schools (e.g. pragmatism, logical empiricism, phenomenology, critical theory), this project offers a broader, unifying perspective on 20th-century philosophy, thereby transcending the school-based barriers that have often shaped its historiography.",
+          "source_url": "https://cordis.europa.eu/project/id/101039904",
+          "source_updated_at": "2022-08-17 18:32:52"
+        }
+      ]
+    },
+    {
+      "id": "101134958:similarity",
+      "project_id": "101134958",
+      "split": "validation",
+      "kind": "similarity",
+      "query": "Investigate research on circular strategies to reduce plastic pollution in the food packaging system, addressing refuse/reduce/redesign/reuse/recycle pathways and their environmental impacts.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101134958:objective:sentence:1",
+          "project_id": "101134958",
+          "passage_id": "project:101134958:objective",
+          "text": "We aim to do this by producing strategies for circular food plastic packaging with Refuse, Reduce, Redesign, Reuse and Recycle approaches.",
+          "source_url": "https://cordis.europa.eu/project/id/101134958",
+          "source_updated_at": "2026-10-12 22:54:06"
+        },
+        {
+          "id": "project:101134958:objective:sentence:2",
+          "project_id": "101134958",
+          "passage_id": "project:101134958:objective",
+          "text": "Our goal is to enhance sustainable and circular use of plastic food packaging and decrease the amount of generated waste while reducing the environmental impact.",
+          "source_url": "https://cordis.europa.eu/project/id/101134958",
+          "source_updated_at": "2026-10-12 22:54:06"
+        }
+      ]
+    },
+    {
+      "id": "101134958:capability",
+      "project_id": "101134958",
+      "split": "validation",
+      "kind": "capability",
+      "query": "Search for studies quantifying ecological impacts of littered food packaging across ecosystems using biological sentinel organisms, coupled with enablers/barriers analyses for technological and consumer interventions.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101134958:objective:sentence:4",
+          "project_id": "101134958",
+          "passage_id": "project:101134958:objective",
+          "text": "We will quantify the effect of littered plastic food packaging on the environment with analysis of different ecosystems, biological organizational levels and key sentinel organisms.",
+          "source_url": "https://cordis.europa.eu/project/id/101134958",
+          "source_updated_at": "2026-10-12 22:54:06"
+        },
+        {
+          "id": "project:101134958:objective:sentence:5",
+          "project_id": "101134958",
+          "passage_id": "project:101134958:objective",
+          "text": "This deeper understanding is an important part together with different state-of-the-art and comprehensive enablers and barriers analysis for the technological developments, business strategies and consumer studies done in the project.",
+          "source_url": "https://cordis.europa.eu/project/id/101134958",
+          "source_updated_at": "2026-10-12 22:54:06"
+        }
+      ]
+    },
+    {
+      "id": "101116348:similarity",
+      "project_id": "101116348",
+      "split": "validation",
+      "kind": "similarity",
+      "query": "Find empirical or theoretical work on gatekeeper platforms where marketplace operators also compete within the platform, focusing on self-preferencing and its consequences for innovation.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101116348:objective:sentence:1",
+          "project_id": "101116348",
+          "passage_id": "project:101116348:objective",
+          "text": "In 2021, the App Store alone facilitated transactions worth over EUR 511 Bn, which equals the GDP of Sweden.However, app market operators have also attracted severe scrutiny from regulators due to their integrated gatekeeper structure: they operate a marketplace while also competing within them with their own apps.",
+          "source_url": "https://cordis.europa.eu/project/id/101116348",
+          "source_updated_at": "2025-09-24 11:24:26"
+        },
+        {
+          "id": "project:101116348:objective:sentence:2",
+          "project_id": "101116348",
+          "passage_id": "project:101116348:objective",
+          "text": "This gives app market operators an incentive for self-preferencing: they promote their own apps over third-party apps, consequently distorting competition and harming app innovation.Uncertainty remains regarding how self-preferencing can effectively be counteracted with public policy interventions.",
+          "source_url": "https://cordis.europa.eu/project/id/101116348",
+          "source_updated_at": "2025-09-24 11:24:26"
+        }
+      ]
+    },
+    {
+      "id": "101116348:capability",
+      "project_id": "101116348",
+      "split": "validation",
+      "kind": "capability",
+      "query": "Look for designs using quasi-experimental policy changes and product-level time-series market data to evaluate which interventions counteract self-preferencing and restore developers’ incentives.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101116348:objective:sentence:4",
+          "project_id": "101116348",
+          "passage_id": "project:101116348:objective",
+          "text": "This uncertainty is problematic because app markets represent a complex node of the digital economy where regulatory interference—if not done “right”—can likewise harm innovation.This project will empirically evaluate which public-policy interventions against self-preferencing are effective in restoring app developers’ innovation incentives.",
+          "source_url": "https://cordis.europa.eu/project/id/101116348",
+          "source_updated_at": "2025-09-24 11:24:26"
+        },
+        {
+          "id": "project:101116348:objective:sentence:5",
+          "project_id": "101116348",
+          "passage_id": "project:101116348:objective",
+          "text": "It will (i) explain the effects, conditions, and mechanisms through which the interventions function and compare, (ii) permit a validation of existing theory, and (iii) aid stakeholders and government agencies in developing appropriate strategies.To achieve this objective, this project will (i) conduct four in-depth quasi-experimental studies, (ii) which exploit plausibly exogenous policy-changes against self-preferencing, (iii) leverage unique time-series product-level data from mobile app markets, and (iv) integrate the findings into a holistic understanding using measurement and analyses protocols.",
+          "source_url": "https://cordis.europa.eu/project/id/101116348",
+          "source_updated_at": "2025-09-24 11:24:26"
+        }
+      ]
+    },
+    {
+      "id": "101182025:similarity",
+      "project_id": "101182025",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Find prior studies that refine food- or supply-chain footprint accounting models to improve scientific robustness and real-world usability for regulatory/business decisions, using different model names or frameworks.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101182025:objective:sentence:0",
+          "project_id": "101182025",
+          "passage_id": "project:101182025:objective",
+          "text": "There is a recognized and urgent need for better food footprint data to accurately inform the sustainable food system transition as the current knowledge infrastructure is inadequate both in terms of scientific robustness and real-world suitability for regulatory and business decision support.",
+          "source_url": "https://cordis.europa.eu/project/id/101182025",
+          "source_updated_at": "2026-09-29 15:43:11"
+        },
+        {
+          "id": "project:101182025:objective:sentence:3",
+          "project_id": "101182025",
+          "passage_id": "project:101182025:objective",
+          "text": "Work in GREENGROCER: 1) improves the scientific depth by revisiting long standing weak areas including on subnational supply chain specificity, reliability information, and novel and neglected products and impacts such as spices, seaweed, insect protein, cellular agriculture, cold chain energy use, and seafloor disturbance; 2) makes foundation-strengthening investments that take all models towards full compliance with the EU’s Product Environmental Footprint standards and improve FAIRness and interoperability; and 3) promotes exploitation through multi-stakeholder dialogue between food system researchers, industry, and regulators aimed at prioritising pain points and supporting effective regulation.",
+          "source_url": "https://cordis.europa.eu/project/id/101182025",
+          "source_updated_at": "2026-09-29 15:43:11"
+        }
+      ]
+    },
+    {
+      "id": "101182025:capability",
+      "project_id": "101182025",
+      "split": "test",
+      "kind": "capability",
+      "query": "Investigate work that improves FAIRness/interoperability and model compliance for environmental footprint standards, including approaches to strengthen subnational supply-chain specificity and reliability info.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101182025:objective:sentence:3",
+          "project_id": "101182025",
+          "passage_id": "project:101182025:objective",
+          "text": "Work in GREENGROCER: 1) improves the scientific depth by revisiting long standing weak areas including on subnational supply chain specificity, reliability information, and novel and neglected products and impacts such as spices, seaweed, insect protein, cellular agriculture, cold chain energy use, and seafloor disturbance; 2) makes foundation-strengthening investments that take all models towards full compliance with the EU’s Product Environmental Footprint standards and improve FAIRness and interoperability; and 3) promotes exploitation through multi-stakeholder dialogue between food system researchers, industry, and regulators aimed at prioritising pain points and supporting effective regulation.",
+          "source_url": "https://cordis.europa.eu/project/id/101182025",
+          "source_updated_at": "2026-09-29 15:43:11"
+        },
+        {
+          "id": "project:101182025:objective:sentence:0",
+          "project_id": "101182025",
+          "passage_id": "project:101182025:objective",
+          "text": "There is a recognized and urgent need for better food footprint data to accurately inform the sustainable food system transition as the current knowledge infrastructure is inadequate both in terms of scientific robustness and real-world suitability for regulatory and business decision support.",
+          "source_url": "https://cordis.europa.eu/project/id/101182025",
+          "source_updated_at": "2026-09-29 15:43:11"
+        }
+      ]
+    },
+    {
+      "id": "101281016:similarity",
+      "project_id": "101281016",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Locate research on “policy amnesia” or learning failures in global environmental governance, especially concerning repeated underperformance of market-based instruments and mechanisms behind poor uptake of lessons.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101281016:objective:sentence:1",
+          "project_id": "101281016",
+          "passage_id": "project:101281016:objective",
+          "text": "Policymakers increasingly turn to market-based instruments to mobilise private finance, yet four decades of experimentation have produced repeated failures.",
+          "source_url": "https://cordis.europa.eu/project/id/101281016",
+          "source_updated_at": "2026-04-20 16:01:00"
+        },
+        {
+          "id": "project:101281016:objective:sentence:2",
+          "project_id": "101281016",
+          "passage_id": "project:101281016:objective",
+          "text": "Why, then, do global biodiversity policy actors continue to rely on instruments that so consistently underperform?AMNEBIOGOV proposes that this persistence is rooted in amnesic governance: the systematic erosion of institutional memory that prevents learning from past failures.",
+          "source_url": "https://cordis.europa.eu/project/id/101281016",
+          "source_updated_at": "2026-04-20 16:01:00"
+        }
+      ]
+    },
+    {
+      "id": "101281016:capability",
+      "project_id": "101281016",
+      "split": "test",
+      "kind": "capability",
+      "query": "Look for complementary studies using career-trajectory mapping, document analysis, and interviews to trace knowledge loss drivers like actor turnover, future bias, and organisational design in transnational initiatives.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101281016:objective:sentence:3",
+          "project_id": "101281016",
+          "passage_id": "project:101281016:objective",
+          "text": "The project examines two flagship transnational initiatives — the Biodiversity Credit Alliance (BCA) and the International Advisory Panel on Biodiversity Credits (IAPB) — to investigate three dimensions of knowledge loss: (i) turnover of actors, (ii) future bias, and (iii) experimental organisational design.",
+          "source_url": "https://cordis.europa.eu/project/id/101281016",
+          "source_updated_at": "2026-04-20 16:01:00"
+        },
+        {
+          "id": "project:101281016:objective:sentence:4",
+          "project_id": "101281016",
+          "passage_id": "project:101281016:objective",
+          "text": "Using career trajectory mapping, document analysis, and interviews, it will trace who drives these initiatives, and whether past lessons are acknowledged, overlooked, or structurally forgotten — and under what conditions learning may still occur.The project will generate a novel theory of amnesic governance, create a unique dataset on international biodiversity credit actors, and produce high-impact publications.",
+          "source_url": "https://cordis.europa.eu/project/id/101281016",
+          "source_updated_at": "2026-04-20 16:01:00"
+        }
+      ]
+    },
+    {
+      "id": "101043986:similarity",
+      "project_id": "101043986",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Search for cognition studies testing universal vs convergent mechanisms using probabilistic inference biases (e.g., base-rate neglect), expressed with different terms for inference, decision-making, or cognitive signatures.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101043986:objective:sentence:4",
+          "project_id": "101043986",
+          "passage_id": "project:101043986:objective",
+          "text": "UNI PROB takes advantage of decades of research on probabilistic inference, a central, but imperfect aspect of human cognition, to overcome these challenges.",
+          "source_url": "https://cordis.europa.eu/project/id/101043986",
+          "source_updated_at": "2023-04-05 13:25:47"
+        },
+        {
+          "id": "project:101043986:objective:sentence:5",
+          "project_id": "101043986",
+          "passage_id": "project:101043986:objective",
+          "text": "To test for mechanistic convergence, UNI PROB will use the cognitive biases and errors humans show in their probabilistic inferences (e.g. the conjunction fallacy, base rate neglect and the hot hand fallacy) as diagnostic signatures for the presence of a similar cognitive system in a species demonstrating the best performances on probabilistic inference tasks of any animal tested to date: the kea parrot.",
+          "source_url": "https://cordis.europa.eu/project/id/101043986",
+          "source_updated_at": "2023-04-05 13:25:47"
+        }
+      ]
+    },
+    {
+      "id": "101043986:capability",
+      "project_id": "101043986",
+      "split": "test",
+      "kind": "capability",
+      "query": "Find methodological approaches that separate shared ancestry from convergent evolution when comparing cognition across species, e.g., using phylogenetic controls and non-verbal inference problems.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101043986:objective:sentence:3",
+          "project_id": "101043986",
+          "passage_id": "project:101043986:objective",
+          "text": "However, to unlock the potential of this model system we need to robustly test whether mechanistic convergence has occurred between the minds of birds and humans (the convergent mind hypothesis) and rule out cognitive similarities between birds and humans due to shared ancestry (the ancestral mind hypothesis).",
+          "source_url": "https://cordis.europa.eu/project/id/101043986",
+          "source_updated_at": "2023-04-05 13:25:47"
+        },
+        {
+          "id": "project:101043986:objective:sentence:6",
+          "project_id": "101043986",
+          "passage_id": "project:101043986:objective",
+          "text": "To test for shared ancestry, UNI PROB will present novel, non-verbal probabilistic inference problems not only to humans and kea, but also to a phylogenetic control for shared ancestry: rats.",
+          "source_url": "https://cordis.europa.eu/project/id/101043986",
+          "source_updated_at": "2023-04-05 13:25:47"
+        }
+      ]
+    },
+    {
+      "id": "101274539:similarity",
+      "project_id": "101274539",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Identify metabolic engineering literature on fungal fermentation for producing multiple valuable compounds in one biomass, using different wording for synchronous co-production or dual-pathway engineering.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101274539:objective:sentence:2",
+          "project_id": "101274539",
+          "passage_id": "project:101274539:objective",
+          "text": "This project, FvSynBio, pioneers the metabolic engineering of fungi to enable the synchronous bioproduction of haemoglobin (Hb) and mycoprotein within a single biomass.",
+          "source_url": "https://cordis.europa.eu/project/id/101274539",
+          "source_updated_at": "2026-03-31 14:50:40"
+        },
+        {
+          "id": "project:101274539:objective:sentence:3",
+          "project_id": "101274539",
+          "passage_id": "project:101274539:objective",
+          "text": "By integrating advanced CRISPR/Cas9 and synthetic biology tools, the project will construct stable genetic modules, optimise metabolic pathways and fermentation processes, and validate scalability and economic viability through techno-economic assessment.",
+          "source_url": "https://cordis.europa.eu/project/id/101274539",
+          "source_updated_at": "2026-03-31 14:50:40"
+        }
+      ]
+    },
+    {
+      "id": "101274539:capability",
+      "project_id": "101274539",
+      "split": "test",
+      "kind": "capability",
+      "query": "Investigate techno-economic assessment methods used to validate fermentation process scalability and economic viability for engineered strains, focusing on eliminating blending steps and improving product quality constraints.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101274539:objective:sentence:3",
+          "project_id": "101274539",
+          "passage_id": "project:101274539:objective",
+          "text": "By integrating advanced CRISPR/Cas9 and synthetic biology tools, the project will construct stable genetic modules, optimise metabolic pathways and fermentation processes, and validate scalability and economic viability through techno-economic assessment.",
+          "source_url": "https://cordis.europa.eu/project/id/101274539",
+          "source_updated_at": "2026-03-31 14:50:40"
+        },
+        {
+          "id": "project:101274539:objective:sentence:4",
+          "project_id": "101274539",
+          "passage_id": "project:101274539:objective",
+          "text": "This innovation eliminates blending steps, reduces production costs, and delivers meat substitutes with enhanced sensory and nutritional properties, including authentic red colour, meaty flavour, and improved iron nutrition.",
+          "source_url": "https://cordis.europa.eu/project/id/101274539",
+          "source_updated_at": "2026-03-31 14:50:40"
+        }
+      ]
+    },
+    {
+      "id": "101095426:similarity",
+      "project_id": "101095426",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Find work on European joint programming and long-horizon health research funding bodies aimed at boosting transnational collaboration, described with different terms such as networking, consortia, or shared calls.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101095426:objective:sentence:2",
+          "project_id": "101095426",
+          "passage_id": "project:101095426:objective",
+          "text": "ERA4Health brings the opportunity to increase EU transnational collaborative research funding by creating a funding body for joint programming in priority areas addressing EU Public Health Needs, with total duration of 12 years.",
+          "source_url": "https://cordis.europa.eu/project/id/101095426",
+          "source_updated_at": "2026-07-27 19:56:58"
+        },
+        {
+          "id": "project:101095426:objective:sentence:0",
+          "project_id": "101095426",
+          "passage_id": "project:101095426:objective",
+          "text": "Excellent EU programs push health R&I but are not sufficient.",
+          "source_url": "https://cordis.europa.eu/project/id/101095426",
+          "source_updated_at": "2026-07-27 19:56:58"
+        }
+      ]
+    },
+    {
+      "id": "101095426:capability",
+      "project_id": "101095426",
+      "split": "test",
+      "kind": "capability",
+      "query": "Look for complementary approaches to build capacity and overcome launch challenges for multi-country investigator-initiated clinical studies (IICS), including frameworks or mechanisms mentioned for joint calls.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101095426:objective:sentence:6",
+          "project_id": "101095426",
+          "passage_id": "project:101095426:objective",
+          "text": "In parallel, it will establish a supporting framework to overcome the challenges in launching international IICSs joint calls. .",
+          "source_url": "https://cordis.europa.eu/project/id/101095426",
+          "source_updated_at": "2026-07-27 19:56:58"
+        },
+        {
+          "id": "project:101095426:objective:sentence:8",
+          "project_id": "101095426",
+          "passage_id": "project:101095426:objective",
+          "text": "This Phase 2 of the Partnership will continue supporting relevant medical research and new knowledge generation in the research priority areas stablished in the ERA4Health long-term Strategic Research and Innovation Agenda (SRIA), with a particular focus devoted to support and fund multi-country Investigator-Initiated Clinical Studies (IICS).",
+          "source_url": "https://cordis.europa.eu/project/id/101095426",
+          "source_updated_at": "2026-07-27 19:56:58"
+        }
+      ]
+    },
+    {
+      "id": "101170985:similarity",
+      "project_id": "101170985",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Search for studies interfacing chemical catalysis with metabolic engineering to generate new metabolic products from sustainable feedstocks, using different phrasing such as hybrid chemo-bio pathways or metabolic compatibility.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101170985:objective:sentence:0",
+          "project_id": "101170985",
+          "passage_id": "project:101170985:objective",
+          "text": "The field of engineering biology aims to create new metabolic pathways to access chemical products from sustainable feedstocks via fermentation.",
+          "source_url": "https://cordis.europa.eu/project/id/101170985",
+          "source_updated_at": "2025-06-05 16:18:25"
+        },
+        {
+          "id": "project:101170985:objective:sentence:5",
+          "project_id": "101170985",
+          "passage_id": "project:101170985:objective",
+          "text": "To answer these questions, MICROCHEMIST and my ERC-CoG team will achieve a step-change in what is possible in this emerging field by interfacing chemo-catalysts with the metabolic function of new microorganisms and within new ambitious metabolic designs.",
+          "source_url": "https://cordis.europa.eu/project/id/101170985",
+          "source_updated_at": "2025-06-05 16:18:25"
+        }
+      ]
+    },
+    {
+      "id": "101170985:capability",
+      "project_id": "101170985",
+      "split": "test",
+      "kind": "capability",
+      "query": "Investigate biocompatible reaction design principles that integrate non-enzymatic reactions within cellular metabolism, including rules governing reaction success and integrating multiple metabolic pathways simultaneously.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101170985:objective:sentence:6",
+          "project_id": "101170985",
+          "passage_id": "project:101170985:objective",
+          "text": "This will open up entirely new directions of travel for biocompatible chemistry by (i) harnessing new metabolic chemistry (ii) interfacing multiple metabolic pathways simultaneously, (iii) uncovering the fundamental rules for biocompatible reaction success, and for the first time (iv) fully integrating non-enzymatic reactions within metabolism to create new metabolic products.",
+          "source_url": "https://cordis.europa.eu/project/id/101170985",
+          "source_updated_at": "2025-06-05 16:18:25"
+        },
+        {
+          "id": "project:101170985:objective:sentence:4",
+          "project_id": "101170985",
+          "passage_id": "project:101170985:objective",
+          "text": "This ambitious research has broken boundaries at the interface of chemical catalysis and metabolic engineering, yet the full transformative potential of biocompatible chemistry has still to be realised, and two key fundamental questions remain unanswered: can biocompatible chemistry be fully integrated with cellular metabolism and what are the rules governing biocompatibility?",
+          "source_url": "https://cordis.europa.eu/project/id/101170985",
+          "source_updated_at": "2025-06-05 16:18:25"
+        }
+      ]
+    },
+    {
+      "id": "101001429:similarity",
+      "project_id": "101001429",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Locate scholarship on domestic slavery and sexual exploitation in late antique/early medieval households, using alternative framing like household power, unfree vulnerability, or social practice analysis across regions.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101001429:objective:sentence:1",
+          "project_id": "101001429",
+          "passage_id": "project:101001429:objective",
+          "text": "As dynamic forces swept across these diverse societies and overturned longstanding customs, beliefs, and practices, the household stood firm as the fundamental unit of social organisation – a microcosm in which identities (male/female, slave/free, adult/child, local/foreign) were formed and reinforced.Unfree people living in these domestic contexts were particularly vulnerable to violence and exploitation.",
+          "source_url": "https://cordis.europa.eu/project/id/101001429",
+          "source_updated_at": "2026-04-06 15:42:03"
+        },
+        {
+          "id": "project:101001429:objective:sentence:0",
+          "project_id": "101001429",
+          "passage_id": "project:101001429:objective",
+          "text": "The sexual exploitation of the unfree within the households of the late- and post-Roman world profoundly affected wider society in ways that necessitate a large-scale, multi-contextual collaborative investigation.During this transformative period, Christianity established itself as the defining institution of the Latin West and Greek East; complex Islamicate societies emerged in the Near East, North Africa, and Spain; and Jewish communities developed a unique network across the region.",
+          "source_url": "https://cordis.europa.eu/project/id/101001429",
+          "source_updated_at": "2026-04-06 15:42:03"
+        }
+      ]
+    },
+    {
+      "id": "101001429:capability",
+      "project_id": "101001429",
+      "split": "test",
+      "kind": "capability",
+      "query": "Find complementary research strategies that reconstruct motivations/justifications from sources and compare practices across Muslim, Christian, and Jewish communities by treating the Mediterranean as one interconnected zone.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101001429:objective:sentence:3",
+          "project_id": "101001429",
+          "passage_id": "project:101001429:objective",
+          "text": "The shame associated with their sexual use at the hands of those who held power over them helped maintain the institution of domestic slavery and stabilise wider social hierarchies during an era of headlong change, though in ways that are only poorly understood.This research project will reconstruct the motivations and justifications behind the sexual exploitation of domestic slaves, identify how the lived experience in the household shaped the content of our sources, reveal how a common Roman inheritance impacted later practices, and explain the similarities and differences found within Muslim, Christian, and Jewish communities across the region.",
+          "source_url": "https://cordis.europa.eu/project/id/101001429",
+          "source_updated_at": "2026-04-06 15:42:03"
+        },
+        {
+          "id": "project:101001429:objective:sentence:4",
+          "project_id": "101001429",
+          "passage_id": "project:101001429:objective",
+          "text": "By approaching the sexual exploitation of slaves as a social practice with its own particular logic and rationale, and by analysing the whole of the greater Mediterranean world as a single, interconnected cultural zone, this project will overcome divides in scholarship to dramatically advance our understanding of slavery and wider society from the 4th to 9th centuries.",
+          "source_url": "https://cordis.europa.eu/project/id/101001429",
+          "source_updated_at": "2026-04-06 15:42:03"
+        }
+      ]
+    },
+    {
+      "id": "101054421:similarity",
+      "project_id": "101054421",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Identify macroeconomics papers that address household/firm heterogeneity beyond representative-agent models, using alternate language for aggregation, equilibrium dynamics, and shock transmission under frictions and lumpy adjustments.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101054421:objective:sentence:0",
+          "project_id": "101054421",
+          "passage_id": "project:101054421:objective",
+          "text": "A main challenge for modern macroeconomics is to understand the consequences of the sizeable heterogeneity across households and firms, a feature ignored by textbook representative-agent models.",
+          "source_url": "https://cordis.europa.eu/project/id/101054421",
+          "source_updated_at": "2022-08-02 08:42:27"
+        },
+        {
+          "id": "project:101054421:objective:sentence:1",
+          "project_id": "101054421",
+          "passage_id": "project:101054421:objective",
+          "text": "Important questions arise on the role that such heterogeneity plays in the workings of the economy and its ability to respond to shocks in the presence of frictions and lumpy behavior (infrequent large adjustments), as is the case for durable purchases, technology adoption, portfolio adjustments, investment and price re-setting.",
+          "source_url": "https://cordis.europa.eu/project/id/101054421",
+          "source_updated_at": "2022-08-02 08:42:27"
+        }
+      ]
+    },
+    {
+      "id": "101054421:capability",
+      "project_id": "101054421",
+      "split": "test",
+      "kind": "capability",
+      "query": "Investigate dynamic methods for analyzing strategic complementarities and network effects in dynamic models with heterogeneity, including how to quantify amplification of nonneutrality or policy like CBDC introductions.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101054421:objective:sentence:6",
+          "project_id": "101054421",
+          "passage_id": "project:101054421:objective",
+          "text": "Applications concern investment, labor and housing markets, inequality and growth, and new-keynesian models.Second, a rigorous analysis of dynamic strategic complementarities and network effects.",
+          "source_url": "https://cordis.europa.eu/project/id/101054421",
+          "source_updated_at": "2022-08-02 08:42:27"
+        },
+        {
+          "id": "project:101054421:objective:sentence:10",
+          "project_id": "101054421",
+          "passage_id": "project:101054421:objective",
+          "text": "Several applications, including the amplification of monetary nonneutrality, and the dynamic network effects of introducing e.g. central bank digital currency, will be explored.",
+          "source_url": "https://cordis.europa.eu/project/id/101054421",
+          "source_updated_at": "2022-08-02 08:42:27"
+        }
+      ]
+    },
+    {
+      "id": "101076433:similarity",
+      "project_id": "101076433",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Look for social-science papers using the same idea of policy heterogeneity via preexisting differences, exploring “winners/losers” and adaptation mechanisms with alternative wording and frameworks.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101076433:objective:sentence:2",
+          "project_id": "101076433",
+          "passage_id": "project:101076433:objective",
+          "text": "Though a growing literature has investigated how different environmental policies produce winners and losers through differences in costs and benefits between individuals, less is known about the causes of varying adaption to new policies.",
+          "source_url": "https://cordis.europa.eu/project/id/101076433",
+          "source_updated_at": "2022-12-16 14:32:10"
+        },
+        {
+          "id": "project:101076433:objective:sentence:4",
+          "project_id": "101076433",
+          "passage_id": "project:101076433:objective",
+          "text": "The goal of DEEP is to provide new knowledge of how existing differences interact with environmental policies in shaping choices, with consequences for policy effectiveness and the evolution of disparities among households and firms.",
+          "source_url": "https://cordis.europa.eu/project/id/101076433",
+          "source_updated_at": "2022-12-16 14:32:10"
+        }
+      ]
+    },
+    {
+      "id": "101076433:capability",
+      "project_id": "101076433",
+      "split": "test",
+      "kind": "capability",
+      "query": "Find studies using dynamic decision models with adjustment frictions (e.g., irreversible choices like location) to explain unequal adaptation to policy changes and resulting distributional effects.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101076433:objective:sentence:3",
+          "project_id": "101076433",
+          "passage_id": "project:101076433:objective",
+          "text": "In the context of environmental policy, there are no studies of how the \"hand of the past\" determines the ability to adapt through choices that are not easily reversed, such as location, and exposure to wealth effects from revaluation through existing endowments at the individual or firm level.",
+          "source_url": "https://cordis.europa.eu/project/id/101076433",
+          "source_updated_at": "2022-12-16 14:32:10"
+        },
+        {
+          "id": "project:101076433:objective:sentence:5",
+          "project_id": "101076433",
+          "passage_id": "project:101076433:objective",
+          "text": "The key to achieve this is the construction of novel and exceptionally ambitious models of decisions that affect outcomes over time, combined with data of unparalleled detail on choices, outcomes, income and assets of individuals, households and firms in settings featuring rich and highly relevant policy interventions.",
+          "source_url": "https://cordis.europa.eu/project/id/101076433",
+          "source_updated_at": "2022-12-16 14:32:10"
+        }
+      ]
+    },
+    {
+      "id": "101044355:similarity",
+      "project_id": "101044355",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Identify photochemical or photocatalytic hydrogen-atom-transfer C(sp3)–H functionalization in flow literature, described with different terms for selectivity, decatungstate, and gaseous reagents.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101044355:objective:sentence:4",
+          "project_id": "101044355",
+          "passage_id": "project:101044355:objective",
+          "text": "Herein, I propose a novel approach that combines both chemical and technological tools and is based on a continuous-flow photocatalytic Hydrogen Atom Transfer (HAT) that uses cheap decatungstate to activate these C(sp3)–H bonds selectively.",
+          "source_url": "https://cordis.europa.eu/project/id/101044355",
+          "source_updated_at": "2026-02-23 17:17:38"
+        },
+        {
+          "id": "project:101044355:objective:sentence:10",
+          "project_id": "101044355",
+          "passage_id": "project:101044355:objective",
+          "text": "Moreover, I envision that a combination of continuous-flow, automation technology and machine learning will provide a much-needed technological impact, enabling the development of unique screening tools for the reproducible functionalization of organic molecules.",
+          "source_url": "https://cordis.europa.eu/project/id/101044355",
+          "source_updated_at": "2026-02-23 17:17:38"
+        }
+      ]
+    },
+    {
+      "id": "101044355:capability",
+      "project_id": "101044355",
+      "split": "test",
+      "kind": "capability",
+      "query": "Search for complementary approaches combining continuous-flow photocatalysis with automation/screening and machine-learning-driven method development for reproducible C–H transformations.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101044355:objective:sentence:10",
+          "project_id": "101044355",
+          "passage_id": "project:101044355:objective",
+          "text": "Moreover, I envision that a combination of continuous-flow, automation technology and machine learning will provide a much-needed technological impact, enabling the development of unique screening tools for the reproducible functionalization of organic molecules.",
+          "source_url": "https://cordis.europa.eu/project/id/101044355",
+          "source_updated_at": "2026-02-23 17:17:38"
+        },
+        {
+          "id": "project:101044355:objective:sentence:11",
+          "project_id": "101044355",
+          "passage_id": "project:101044355:objective",
+          "text": "The synthetic methods and technological tools will provide a breakthrough in the selective functionalization of strong C(sp3)–H bonds in both gaseous alkanes and biologically active molecules.",
+          "source_url": "https://cordis.europa.eu/project/id/101044355",
+          "source_updated_at": "2026-02-23 17:17:38"
+        }
+      ]
+    },
+    {
+      "id": "101002330:similarity",
+      "project_id": "101002330",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Find ocean-history or science-policy studies that treat a sea area as a changing “object of analysis,” using different terminology for integration/division and long-term strategy formation.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101002330:objective:sentence:6",
+          "project_id": "101002330",
+          "passage_id": "project:101002330:objective",
+          "text": "Its main hypothesis is that science and strategy jointly made the Mediterranean depths into an object of analysis and a political space, which in turn shaped science and strategy in the region.",
+          "source_url": "https://cordis.europa.eu/project/id/101002330",
+          "source_updated_at": "2025-01-22 15:04:48"
+        },
+        {
+          "id": "project:101002330:objective:sentence:2",
+          "project_id": "101002330",
+          "passage_id": "project:101002330:objective",
+          "text": "Answers to how to manage the region depend on ideas and perceptions of integration and division of the basin and its peoples.",
+          "source_url": "https://cordis.europa.eu/project/id/101002330",
+          "source_updated_at": "2025-01-22 15:04:48"
+        }
+      ]
+    },
+    {
+      "id": "101002330:capability",
+      "project_id": "101002330",
+      "split": "test",
+      "kind": "capability",
+      "query": "Look for complementary work on digital, transnational methodologies that build databases for geospatial/visual analyses to reconstruct discovery of deep layers and timelines.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101002330:objective:sentence:9",
+          "project_id": "101002330",
+          "passage_id": "project:101002330:objective",
+          "text": "This requires an innovative interdisciplinary, transnational and digital methodology.",
+          "source_url": "https://cordis.europa.eu/project/id/101002330",
+          "source_updated_at": "2025-01-22 15:04:48"
+        },
+        {
+          "id": "project:101002330:objective:sentence:11",
+          "project_id": "101002330",
+          "passage_id": "project:101002330:objective",
+          "text": "The availability of digital tools for creating a database that facilitates geospatial and visual analyses make the project timely.",
+          "source_url": "https://cordis.europa.eu/project/id/101002330",
+          "source_updated_at": "2025-01-22 15:04:48"
+        }
+      ]
+    },
+    {
+      "id": "101094065:similarity",
+      "project_id": "101094065",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Search for multi-use marine space research that combines offshore wind with low-trophic aquaculture, using different terms for IMTA, co-use governance, and demonstration pilots.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101094065:objective:sentence:0",
+          "project_id": "101094065",
+          "passage_id": "project:101094065:objective",
+          "text": "Expansion of low trophic aquaculture (LTA) for increasing seafood production are faced with opportunities in unexploited regions and environments and maximizing benefits of marine space by considering low impact multi-use (MU) of space such as combining wind farm areas and integrated multi-trophic aquaculture (IMTA).",
+          "source_url": "https://cordis.europa.eu/project/id/101094065",
+          "source_updated_at": "2026-08-25 11:10:10"
+        },
+        {
+          "id": "project:101094065:objective:sentence:2",
+          "project_id": "101094065",
+          "passage_id": "project:101094065:objective",
+          "text": "OLAMUR will establish three pilot demonstration sites where seaweed and blue mussels will be grown within windfarms or in the vicinity of a trout farm.",
+          "source_url": "https://cordis.europa.eu/project/id/101094065",
+          "source_updated_at": "2026-08-25 11:10:10"
+        }
+      ]
+    },
+    {
+      "id": "101094065:capability",
+      "project_id": "101094065",
+      "split": "test",
+      "kind": "capability",
+      "query": "Find studies describing data-based decision support services and monitoring/simulation pipelines for policymakers to upscale low-impact co-use of marine resources.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101094065:objective:sentence:4",
+          "project_id": "101094065",
+          "passage_id": "project:101094065:objective",
+          "text": "All data, information, products and standards for establishing, operating and evaluating will be monitored, simulated, stored and customized as an “OLAMUR digital MU-LTA farm service”.",
+          "source_url": "https://cordis.europa.eu/project/id/101094065",
+          "source_updated_at": "2026-08-25 11:10:10"
+        },
+        {
+          "id": "project:101094065:objective:sentence:7",
+          "project_id": "101094065",
+          "passage_id": "project:101094065:objective",
+          "text": "A data-based service system will be developed for policymakers for knowledge-based decisions, and innovative governance/policy arrangements will be developed towards achieving a holistic, effective and sustainable solution for multiple uses.",
+          "source_url": "https://cordis.europa.eu/project/id/101094065",
+          "source_updated_at": "2026-08-25 11:10:10"
+        }
+      ]
+    },
+    {
+      "id": "101134888:similarity",
+      "project_id": "101134888",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Identify agriculture-focused geospatial “data cube” and Earth-observation platforms for food-security monitoring, using different phrasing for scalable real-time satellite analytics.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101134888:objective:sentence:1",
+          "project_id": "101134888",
+          "passage_id": "project:101134888:objective",
+          "text": "Based on European and four national multidimensional datasets, an automated pipeline regarding the data acquisition, storage, and pre-processing, the developed platform will handle several open and commercial satellite datasets while employing in (near) real-time several server-side algorithms for time-series analysis and value-added geospatial maps.",
+          "source_url": "https://cordis.europa.eu/project/id/101134888",
+          "source_updated_at": "2026-10-02 15:56:44"
+        },
+        {
+          "id": "project:101134888:objective:sentence:0",
+          "project_id": "101134888",
+          "passage_id": "project:101134888:objective",
+          "text": "Nostradamus, in line with the Farm to Fork strategy, the Common Agricultural Policy, and the European strategy for data, will design, develop, and evaluate a scalable and robust platform for the online and real-time harvesting of valuable information derived from different data sources for developing several agricultural applications.",
+          "source_url": "https://cordis.europa.eu/project/id/101134888",
+          "source_updated_at": "2026-10-02 15:56:44"
+        }
+      ]
+    },
+    {
+      "id": "101134888:capability",
+      "project_id": "101134888",
+      "split": "test",
+      "kind": "capability",
+      "query": "Look for complementary architectures combining automated data acquisition/preprocessing with server-side time-series algorithms to generate actionable geospatial maps for operational optimization.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101134888:objective:sentence:1",
+          "project_id": "101134888",
+          "passage_id": "project:101134888:objective",
+          "text": "Based on European and four national multidimensional datasets, an automated pipeline regarding the data acquisition, storage, and pre-processing, the developed platform will handle several open and commercial satellite datasets while employing in (near) real-time several server-side algorithms for time-series analysis and value-added geospatial maps.",
+          "source_url": "https://cordis.europa.eu/project/id/101134888",
+          "source_updated_at": "2026-10-02 15:56:44"
+        },
+        {
+          "id": "project:101134888:objective:sentence:3",
+          "project_id": "101134888",
+          "passage_id": "project:101134888:objective",
+          "text": "Leveraging data from various sources that enable real-time data collection and analysis, farmers will be provided with actionable insights to optimize their operations and improve their yields, reducing agricultural inputs' utilization, which will boost EU resilience, independence, and ecological ambitions for agriculture.",
+          "source_url": "https://cordis.europa.eu/project/id/101134888",
+          "source_updated_at": "2026-10-02 15:56:44"
+        }
+      ]
+    },
+    {
+      "id": "101070948:similarity",
+      "project_id": "101070948",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Search for synthetic-biology approaches using cyanobacteria or photosynthetic systems to convert solar energy into hydrogen, described with alternative terms for electron focusing and photobioreactor engineering.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101070948:objective:sentence:0",
+          "project_id": "101070948",
+          "passage_id": "project:101070948:objective",
+          "text": "We propose a disruptive technology based on synthetic biology, we call photosynthetic electron focusing, for the efficient production of hydrogen using low-cost photosynthetic bacteria (cyanobacteria) genetically re-engineered to exclusively direct the solar energy to hydrogen.",
+          "source_url": "https://cordis.europa.eu/project/id/101070948",
+          "source_updated_at": "2026-04-24 14:07:11"
+        },
+        {
+          "id": "project:101070948:objective:sentence:7",
+          "project_id": "101070948",
+          "passage_id": "project:101070948:objective",
+          "text": "We will validate our engineered cyanobacterium in a custom 1,300 L photobioreactor, which will be able to produce validated innovative green H2 production technology.",
+          "source_url": "https://cordis.europa.eu/project/id/101070948",
+          "source_updated_at": "2026-04-24 14:07:11"
+        }
+      ]
+    },
+    {
+      "id": "101070948:capability",
+      "project_id": "101070948",
+      "split": "test",
+      "kind": "capability",
+      "query": "Find complementary research on contained, large-scale photobioreactors and scalable fermentation-like production routes for renewable hydrogen, including cost-reduction via simpler fabrication.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101070948:objective:sentence:6",
+          "project_id": "101070948",
+          "passage_id": "project:101070948:objective",
+          "text": "It will also employ contained bioreactors, constructed with simple fabrication technologies, which are decreasing in cost (e.g., the cost of 3D printing materials is decreasing much faster than the cost of microfabrication).",
+          "source_url": "https://cordis.europa.eu/project/id/101070948",
+          "source_updated_at": "2026-04-24 14:07:11"
+        },
+        {
+          "id": "project:101070948:objective:sentence:5",
+          "project_id": "101070948",
+          "passage_id": "project:101070948:objective",
+          "text": "Our biological route involves using fermentation-like technologies, with expertise available in many sectors such as the food industry.",
+          "source_url": "https://cordis.europa.eu/project/id/101070948",
+          "source_updated_at": "2026-04-24 14:07:11"
+        }
+      ]
+    },
+    {
+      "id": "101207192:similarity",
+      "project_id": "101207192",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Identify neuroscience studies mapping proprioceptive/motor representations across imaging modalities, using different language for body maps, somatotopy, and sensory substitution.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101207192:objective:sentence:3",
+          "project_id": "101207192",
+          "passage_id": "project:101207192:objective",
+          "text": "I will pursue this ambitious goal through three interleaved objectives (Obj). (Obj1) I will adopt fMRI topographic methods to define proprioceptive/motor maps (henceforth called body maps) in the brain of four different populations: healthy, hemiplegic (outgoing and ingoing phases), low vision (secondment), and amputees (placement) people.",
+          "source_url": "https://cordis.europa.eu/project/id/101207192",
+          "source_updated_at": "2026-03-04 13:45:13"
+        },
+        {
+          "id": "project:101207192:objective:sentence:7",
+          "project_id": "101207192",
+          "passage_id": "project:101207192:objective",
+          "text": "Overall, results will tell us whether vision is able to act as a sensory substitution for proprioception and will elucidate the neural correlates of this mechanism.",
+          "source_url": "https://cordis.europa.eu/project/id/101207192",
+          "source_updated_at": "2026-03-04 13:45:13"
+        }
+      ]
+    },
+    {
+      "id": "101207192:capability",
+      "project_id": "101207192",
+      "split": "test",
+      "kind": "capability",
+      "query": "Look for complementary methods that combine human neuroimaging (e.g., fMRI/fNIRS) with single-neuron recordings in animals to decode sensory modality and action type.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101207192:objective:sentence:2",
+          "project_id": "101207192",
+          "passage_id": "project:101207192:objective",
+          "text": "It will avail of the unique opportunity of comparing results in humans (fMRI and fNIRS) with neuron activity recorded in monkeys, providing an extensive understanding of the phenomenon.",
+          "source_url": "https://cordis.europa.eu/project/id/101207192",
+          "source_updated_at": "2026-03-04 13:45:13"
+        },
+        {
+          "id": "project:101207192:objective:sentence:6",
+          "project_id": "101207192",
+          "passage_id": "project:101207192:objective",
+          "text": "Finally (Obj3), I will decode neurons activity of monkeys performing reaching and grasping tasks with and without visual input, to understand the possibility of predicting the type of action and sensory modality used to perform it.",
+          "source_url": "https://cordis.europa.eu/project/id/101207192",
+          "source_updated_at": "2026-03-04 13:45:13"
+        }
+      ]
+    },
+    {
+      "id": "101081878:similarity",
+      "project_id": "101081878",
+      "split": "test",
+      "kind": "similarity",
+      "query": "Search for agricultural breeding research on legumes that frames work as improving breeding methodologies/governance and delivering genetic progress, using different terminology for transfer and platform networks.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101081878:objective:sentence:0",
+          "project_id": "101081878",
+          "passage_id": "project:101081878:objective",
+          "text": "The aim of BELIS is (i) to increase the competitiveness of the EU and Associated Countries legume breeding industry by improving the methodologies and the governance structures of the breeding sector; (ii) to design conditions that allow an efficient delivery of the achieved genetic progress to the breeders and seed industry, and to the other actors (registration offices, extension services, feed and food industry, farmers).",
+          "source_url": "https://cordis.europa.eu/project/id/101081878",
+          "source_updated_at": "2026-08-25 11:00:43"
+        },
+        {
+          "id": "project:101081878:objective:sentence:2",
+          "project_id": "101081878",
+          "passage_id": "project:101081878:objective",
+          "text": "BELIS has three main objectives: (1) To develop tools and methodologies for cost-effective breeding programmes and deliver proofs of concept, with and for breeders, (2) To facilitate the economic and regulatory environment: variety registration, variety recommendation and business models, (3) To implement an efficient, ambitious and durable transfer of innovation through the BELIS platform that includes a network of breeders and actors from scientific research, extension services and seed, food and feed industries, as well as a training portfolio.",
+          "source_url": "https://cordis.europa.eu/project/id/101081878",
+          "source_updated_at": "2026-08-25 11:00:43"
+        }
+      ]
+    },
+    {
+      "id": "101081878:capability",
+      "project_id": "101081878",
+      "split": "test",
+      "kind": "capability",
+      "query": "Find studies on cost-effective breeding-program tools and durable innovation transfer mechanisms across breeders, seed/registration, extension, and feed/food stakeholders.",
+      "supporting_source_sentences": [
+        {
+          "id": "project:101081878:objective:sentence:2",
+          "project_id": "101081878",
+          "passage_id": "project:101081878:objective",
+          "text": "BELIS has three main objectives: (1) To develop tools and methodologies for cost-effective breeding programmes and deliver proofs of concept, with and for breeders, (2) To facilitate the economic and regulatory environment: variety registration, variety recommendation and business models, (3) To implement an efficient, ambitious and durable transfer of innovation through the BELIS platform that includes a network of breeders and actors from scientific research, extension services and seed, food and feed industries, as well as a training portfolio.",
+          "source_url": "https://cordis.europa.eu/project/id/101081878",
+          "source_updated_at": "2026-08-25 11:00:43"
+        },
+        {
+          "id": "project:101081878:objective:sentence:0",
+          "project_id": "101081878",
+          "passage_id": "project:101081878:objective",
+          "text": "The aim of BELIS is (i) to increase the competitiveness of the EU and Associated Countries legume breeding industry by improving the methodologies and the governance structures of the breeding sector; (ii) to design conditions that allow an efficient delivery of the achieved genetic progress to the breeders and seed industry, and to the other actors (registration offices, extension services, feed and food industry, farmers).",
+          "source_url": "https://cordis.europa.eu/project/id/101081878",
+          "source_updated_at": "2026-08-25 11:00:43"
+        }
+      ]
+    }
+  ]
+}

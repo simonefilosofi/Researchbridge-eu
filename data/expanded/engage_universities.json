@@ -1,0 +1,145 @@
+{
+  "version": "engage-eu-cohort-1",
+  "checked_at": "2026-11-18",
+  "membership_source_url": "https://www.engageuniversity.eu/partners/",
+  "scope": "Nine partner universities plus University of St.Gallen, listed separately as associated higher-education partner since 2025.",
+  "identity_policy": "Explicit reviewed CORDIS organisation ID + exact source name + country. This is a selection registry, not a cross-registry canonical identity merge. Separate component institutions are not automatically included.",
+  "universities": [
+    {
+      "id": "mannheim",
+      "name": "University of Mannheim",
+      "country": "DE",
+      "alliance_status": "partner_university",
+      "cordis_entities": [
+        {
+          "organisation_id": "999878135",
+          "source_name": "UNIVERSITAET MANNHEIM",
+          "relationship": "direct institution"
+        }
+      ]
+    },
+    {
+      "id": "luiss",
+      "name": "Luiss University",
+      "country": "IT",
+      "alliance_status": "partner_university",
+      "cordis_entities": [
+        {
+          "organisation_id": "999914510",
+          "source_name": "LUISS LIBERA UNIVERSITA INTERNAZIONALE DEGLI STUDI SOCIALI GUIDO CARLI",
+          "relationship": "direct institution"
+        }
+      ]
+    },
+    {
+      "id": "nhh",
+      "name": "NHH Norwegian School of Economics",
+      "country": "NO",
+      "alliance_status": "partner_university",
+      "cordis_entities": [
+        {
+          "organisation_id": "998230590",
+          "source_name": "NORGES HANDELSHOYSKOLE",
+          "relationship": "direct institution"
+        }
+      ]
+    },
+    {
+      "id": "tilburg",
+      "name": "Tilburg University",
+      "country": "NL",
+      "alliance_status": "partner_university",
+      "cordis_entities": [
+        {
+          "organisation_id": "999899475",
+          "source_name": "TILBURG UNIVERSITY- UNIVERSITEIT VAN TILBURG",
+          "relationship": "direct institution"
+        }
+      ]
+    },
+    {
+      "id": "unwe",
+      "name": "University of National and World Economy",
+      "country": "BG",
+      "alliance_status": "partner_university",
+      "cordis_entities": [
+        {
+          "organisation_id": "999875128",
+          "source_name": "UNIVERSITY OF NATIONAL AND WORLD ECONOMY",
+          "relationship": "direct institution"
+        }
+      ]
+    },
+    {
+      "id": "toulouse-capitole",
+      "name": "University of Toulouse Capitole",
+      "country": "FR",
+      "alliance_status": "partner_university",
+      "cordis_entities": [
+        {
+          "organisation_id": "883736155",
+          "source_name": "UNIVERSITE TOULOUSE CAPITOLE",
+          "relationship": "direct institution"
+        },
+        {
+          "organisation_id": "999836522",
+          "source_name": "UNIVERSITE TOULOUSE 1 CAPITOLE",
+          "relationship": "historical institution name; retained separately"
+        }
+      ],
+      "identity_context_source_url": "https://www.ut-capitole.fr/home/the-university/the-university-history"
+    },
+    {
+      "id": "wu-vienna",
+      "name": "WU Vienna University of Economics and Business",
+      "country": "AT",
+      "alliance_status": "partner_university",
+      "cordis_entities": [
+        {
+          "organisation_id": "999616138",
+          "source_name": "WIRTSCHAFTSUNIVERSITAT WIEN",
+          "relationship": "direct institution"
+        }
+      ]
+    },
+    {
+      "id": "hanken",
+      "name": "Hanken School of Economics",
+      "country": "FI",
+      "alliance_status": "partner_university",
+      "cordis_entities": [
+        {
+          "organisation_id": "986118976",
+          "source_name": "SVENSKA HANDELSHOGSKOLAN",
+          "relationship": "direct institution"
+        }
+      ]
+    },
+    {
+      "id": "ramon-llull",
+      "name": "Ramon Llull University",
+      "country": "ES",
+      "alliance_status": "partner_university",
+      "cordis_entities": [
+        {
+          "organisation_id": "999874255",
+          "source_name": "UNIVERSITAT RAMON LLULL FUNDACIO",
+          "relationship": "direct institution"
+        }
+      ]
+    },
+    {
+      "id": "st-gallen",
+      "name": "University of St.Gallen",
+      "country": "CH",
+      "alliance_status": "associated_higher_education_partner",
+      "cordis_entities": [
+        {
+          "organisation_id": "999861742",
+          "source_name": "UNIVERSITAET ST. GALLEN",
+          "relationship": "direct institution"
+        }
+      ]
+    }
+  ]
+}

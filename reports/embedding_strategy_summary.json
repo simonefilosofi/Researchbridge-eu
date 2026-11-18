@@ -1,0 +1,85 @@
+{
+  "status": "representation_comparison_completed_expanded_profile_available",
+  "selected_dense_representation": "full_abstract",
+  "candidate_projects": 2095,
+  "queries": 96,
+  "validation_queries": 16,
+  "test_queries": 32,
+  "test": {
+    "full_abstract": {
+      "queries": 32,
+      "hit_at_1": 0.78125,
+      "known_positive_recall_at_5": 0.90625,
+      "mrr_at_10": 0.8239583333333333
+    },
+    "sliding_window": {
+      "queries": 32,
+      "hit_at_1": 0.75,
+      "known_positive_recall_at_5": 0.90625,
+      "mrr_at_10": 0.8081597222222222
+    },
+    "bm25_full_abstract": {
+      "queries": 32,
+      "hit_at_1": 0.96875,
+      "known_positive_recall_at_5": 1.0,
+      "mrr_at_10": 0.9791666666666666
+    },
+    "query_adapter": {
+      "queries": 32,
+      "hit_at_1": 0.78125,
+      "known_positive_recall_at_5": 0.9375,
+      "mrr_at_10": 0.8263020833333333
+    }
+  },
+  "vector_counts": {
+    "full_abstract": 2095,
+    "sliding_window": 3965
+  },
+  "query_adapter_enabled": false,
+  "adapter_decision": "No validation MRR improvement; tiny exploratory test change does not justify enabling.",
+  "bm25_finding": "Lexical full-abstract baseline outperformed both dense variants on source-derived queries; no dense-retrieval superiority claim.",
+  "cost_usd": 0.08157014,
+  "physical_requests": 262,
+  "unknown_usage": 0,
+  "ceiling_usd": 0.75,
+  "cost_by_job": {
+    "system_development_v2": {
+      "requests": 33,
+      "cost_usd": 0.01768007
+    },
+    "index": {
+      "requests": 31,
+      "cost_usd": 0.0043599599999999995
+    },
+    "strategy_build": {
+      "requests": 159,
+      "cost_usd": 0.04166207999999999
+    },
+    "system_development_v4": {
+      "requests": 8,
+      "cost_usd": 0.00424194
+    },
+    "system_development_v3": {
+      "requests": 17,
+      "cost_usd": 0.00879303
+    },
+    "system_development": {
+      "requests": 13,
+      "cost_usd": 0.00481858
+    },
+    "industry_index": {
+      "requests": 1,
+      "cost_usd": 1.448e-05
+    }
+  },
+  "orphan_paid_responses_not_consumed": 1,
+  "cancelled_before_dispatch_reservations": 2,
+  "limitations": [
+    "Source-derived synthetic known-positive labels; not expert collaboration relevance.",
+    "Some queries retain distinctive source vocabulary.",
+    "Other retrieved projects can be relevant; labels are not exhaustive.",
+    "Expanded end-to-end runs are development and targeted regression, not independent final benchmarking.",
+    "Verifier labels remain fallible; a live browser review overclassified a plan-based proposed contribution as contradicted. Human source review remains necessary.",
+    "Browser QA has a separate local application ledger; excluded from this experiment cost."
+  ]
+}

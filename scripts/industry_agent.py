@@ -5,15 +5,17 @@ from pathlib import Path
 import time
 try:
     from .industry_knowledge import IndustryKnowledge, SECTORS, evidence_progress
+    from .coverage_messages import explain_coverage_gaps
     from .openai_client import load_environment, structured_response
     from .rag_pilot import object_schema, array_schema
 except ImportError:
     from industry_knowledge import IndustryKnowledge, SECTORS, evidence_progress
+    from coverage_messages import explain_coverage_gaps
     from openai_client import load_environment, structured_response
     from rag_pilot import object_schema, array_schema
 
 PLAN=object_schema({'action':{'type':'string','enum':['search_knowledge','read_source','finish']},
-    'query':{'type':'string'},'sector':{'type':'string','enum':list(SECTORS)},
+    'query':{'type':'string','maxLength':350},'sector':{'type':'string','enum':list(SECTORS)},
     'source_ids':array_schema({'type':'string'},4),'reason':{'type':'string'}})
 PLAN_PROMPT='''Investigate European industry applications for the stated research. Choose one action.
 Scientific context, when provided, contains provisional academic leads and limitations; preserve them and never treat them as market evidence.
@@ -150,6 +152,7 @@ def run_industry_agent(task,goal,knowledge=None,model=None,max_models=8,max_tool
             result.update(status=findings['status'],findings=findings);break
     except (ValueError,RuntimeError,OSError,KeyError) as error:result.update(status='incomplete',error=str(error),findings=None)
     finally:
+        if result['status']=='insufficient_evidence':result['coverage_explanations']=explain_coverage_gaps(['industry'])
         result['counts']={'model_calls':len(attempts),'tool_calls':tools_used};result['seconds']=round(time.monotonic()-started,3)
     return result
 

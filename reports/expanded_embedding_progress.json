@@ -1,0 +1,11 @@
+{
+  "status": "partial_index_held_for_strategy_review",
+  "physical_requests": 31,
+  "completed_passage_embeddings": 992,
+  "reused_passage_embeddings": 75,
+  "expanded_passages": 3965,
+  "estimated_cost_usd": 0.00435996,
+  "unknown_usage": 0,
+  "cancelled_undispatched_reservations": 1,
+  "note": "No further indexing, adaptation or expanded profile activated. Cached vectors reusable for compatible strategies."
+}

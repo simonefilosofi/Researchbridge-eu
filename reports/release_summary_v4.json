@@ -1,0 +1,11 @@
+{
+  "status": "development_and_final_completed",
+  "selected_architecture": "A1",
+  "source_policy": "Frozen uncommitted snapshot, explicitly authorized by user.",
+  "combined_evaluation_cost_usd": 0.35500739,
+  "ceiling_usd": 0.5,
+  "final_cases_consumed": true,
+  "expansion_policy": "Separate experimental variant; no fine-tuning or selection against the six final cases.",
+  "human_grades": "pending",
+  "judge_policy": "Supplementary model; fixed applicability; no ad hoc replacement grades."
+}

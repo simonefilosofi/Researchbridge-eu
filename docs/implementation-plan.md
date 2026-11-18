@@ -3,6 +3,27 @@
 **Approach:** Build from scratch with minimal, readable Python code.  
 **Architecture:** L4 coordinator, scientific collaboration and industry investigation specialists, plus a selectively invoked critical verifier; small L5 controls around the working flow.  
 **Delivery:** Three-day local course prototype with a review after each phase.  
+
+## Current delivery status — 18 November 2026
+
+This status supersedes the historical milestone notes below. V4 development comparison, the selected-configuration freeze, original final evaluation and supplementary separate-model source grading are complete. The HTML interface was implemented afterward and tested through the user-started server. The full suite passes 205 tests, including expansion and contact-enrichment controls. See [release evidence](release-evaluation-v4.md) and [interface setup](interface.md).
+
+Final requested-workflow outcomes: L4 6/6; same-tools single agent 4/6. Supplementary judge acceptability: 5/6 versus 4/6. Selected L4 reviews completed 4/4 applicable final cases. These different measures must not be collapsed into an accuracy percentage. Human source-based grades, independent teammate setup reproduction and a systematic outreach-content quality assessment remain open.
+
+V4 is identified by its archived working-tree snapshot and release hashes, not its base commit alone. The user explicitly authorised proceeding without committing. No commit is required retrospectively to report these runs; preserve the snapshot and failures. The original six final prompts are now consumed and cannot be used to select later prompts, models or embedding adapters.
+
+The interface gate is complete for the local course prototype: live investigation, selected review and editable model drafting; recorded review/template/edit/approval/mock receipt; stale approval rejected after edits; desktop and phone-sized rendering. No real email or public deployment occurred. Restart the user-owned Python server after backend changes; the agent does not stop that process.
+
+The optional **expanded profile is now implemented and indexed**: 2,095 projects, using one full-abstract vector per project, and 25 industry evidence notes across five bounded themes. Run `python3 scripts/web_app.py --profile expanded`; the default remains the evaluated V4 baseline. The expanded variant does not inherit V4 quality scores. All **205 tests pass**. See [embedding comparison and expanded integration results](embedding-strategy-results.md).
+
+On 32 fresh synthetic known-project recovery queries, full abstracts and sliding windows both recovered 29/32 target projects in the top five; BM25 recovered 32/32. Full abstracts use 2,095 rather than 3,965 vectors. The optional query adapter remains disabled: it did not improve validation. The full expansion experiment cost $0.08157014; browser QA uses a separate ledger. Human content grades and teammate reproduction remain open.
+
+Remaining gates: independent expanded content assessment, teammate setup reproduction, and manual maintenance of the expanded evidence/contact registries. Monthly refresh capability exists, but the new expanded profile is not automatically refreshed or scheduled. No full encoder fine-tuning or general semantic advantage is established.
+
+### Historical milestone log
+
+The following status notes describe what was true at each earlier stage; their pending-work statements are historical.
+
 **Status:** Source collection, a persistent SQLite catalogue, BM25 retrieval and a 250-project/477-passage semantic RAG pilot are implemented. Real OpenAI experiments use cached `text-embedding-3-small` and inexpensive `gpt-5.4-nano-2026-03-17`; see [pilot results](rag-pilot.md). Retrieval results are mixed. The revised two-step workflow fixes observed clarification and source-selection failures on reused development cases; relationship labels and full claim support still require work. See `scripts/research_workflow.py` and `reports/research_workflow_evaluation.json`. **Single-agent update:** A bounded scientific investigator now chooses academic searches and original-source reads and proposes contributions/next steps; see [implementation and known failures](scientific-agent.md). Source/ID controls are tested. The output contract now attaches the user task and capability evidence in code; the explicit-profile path is ready for review. Free-text clarification and independent proposal-quality evaluation remain open. **Outreach update:** Editable drafts and exact-version-approved mock submission are now implemented (see the milestone below); independent clarification, factual-support and proposal-usefulness gates remain open for final evaluation. The coordination milestone below adds control behaviour without claiming a quality advantage. BM25 remains the lexical baseline. Full-catalogue embedding and independent quality evaluation remain pending.
 **Optional adaptation experiment:** A linear query adapter over frozen OpenAI embeddings has been trained and tested on project-disjoint synthetic queries. One of 40 test ranks improved; no top-five gain and BM25 already ties its top-one result. The application remains unchanged. See [methods and limitations](embedding-adaptation.md). Full encoder fine-tuning has not been performed.
 **Acceptance update:** Five synthetic explicit-profile cases were frozen and run. Initial automated checks passed 3/5; after explicit-intent and repeated-read fixes, all 5/5 pass. Assistant content review qualifies three cases for citation coverage or data/framework prerequisites; independent review remains pending. See [acceptance results](scientific-acceptance.md).
@@ -585,14 +606,14 @@ Do not add a second model, Jev, a framework or a database just to increase appar
 
 - [ ] University-centred source feasibility study and domain-specific corpus gate completed.
 - [ ] New codebase independent of the previous application.
-- [ ] Complete backend workflow and evaluation runnable from scripts without a browser.
-- [ ] Fresh HTML/CSS/JavaScript implemented last over the same backend functions; no separate infrastructure services.
+- [x] Complete backend workflow and evaluation runnable from scripts without a browser.
+- [x] Fresh HTML/CSS/JavaScript implemented last over the same backend functions; no separate infrastructure services.
 - [ ] European discovery scope explicitly configured; country/location evidenced and programme eligibility checked separately.
-- [ ] Broad European institution/project catalogue with documented snapshot counts and coverage gaps.
+- [x] Broad European institution/project catalogue with documented snapshot counts and coverage gaps.
 - [ ] Separate curated evaluation evidence across several European countries, with versioned passages, dates and bounded refresh.
 - [ ] BM25 lexical baseline retained and measured.
-- [ ] Source-preserving passages, cached embeddings and semantic retrieval implemented with documented coverage/cost.
-- [ ] Complete RAG: retrieved evidence supplied to one LLM for grounded generation, citations, unknowns and clarification.
+- [x] Source-preserving passages, cached embeddings and semantic retrieval implemented with documented coverage/cost.
+- [x] Complete RAG: retrieved evidence supplied to one LLM for grounded generation, citations, unknowns and clarification.
 - [ ] Fair BM25-versus-embedding retrieval and grounded-answer comparison on the same corpus.
 - [x] Coordinator and distinct scientific/industry roles with conditional delegation and enforced retrieval scopes.
 - [ ] Selective versioned critical verification, evaluated separately from the two-specialist configuration.
@@ -603,7 +624,7 @@ Do not add a second model, Jev, a framework or a database just to increase appar
 - [x] Editable draft and exact-message user approval.
 - [x] Default mock submission; truthful accepted/failed/unknown states.
 - [x] Shared limits, persistent history and tested recovery.
-- [ ] Ten development cases, separate final cases and results.
+- [x] Ten development cases, separate final cases and results.
 - [ ] Simple setup, pinned dependencies and explainable code.
 
 ## 13. References
@@ -617,7 +638,7 @@ Do not add a second model, Jev, a framework or a database just to increase appar
 - [Sentence Transformers search](https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html).
 - [Python SQLite](https://docs.python.org/3/library/sqlite3.html) and [SMTP](https://docs.python.org/3/library/smtplib.html).
 
-Implemented backend capabilities and their development checks are recorded above. Independent quality assessment, a fair architecture comparison, teammate setup reproduction and the final HTML interface remain incomplete. Development control checks do not establish project usefulness or L4 superiority.
+The current status at the top records completed V4 comparison, final evaluation and browser integration. Independent human quality assessment and teammate setup reproduction remain incomplete. Development control checks do not establish project usefulness or L4 superiority.
 
 
 ### Development v2 candidate after the first paid comparison
@@ -639,3 +660,48 @@ Next: independent quality review of both versions, then a separate bounded inter
 Implemented role-specific action enums for the single-agent planner and claim-specific status enums for the verifier. Factual/mixed claims retain supported; future hypotheses cannot select it. Source-read authorization, scope checks, duplicate/missing-claim checks and human approval remain unchanged. See [development-controls-v3.md](development-controls-v3.md). All 169 tests pass. No added dependency, paid request or held-out execution.
 
 The original v1 and v2 freezes remain unchanged; the active candidate freeze is `data/evaluation/evaluation_freeze_manifest_v3.json`, referencing v2 and reusing its evidence/model/case assets. Next: commit the reviewed candidate, check live schema acceptance on development cases in a fresh output directory, then compare completeness, source-based quality and cost without overwriting earlier runs. Independent quality grades remain pending; no v3 improvement percentage is claimed from offline tests.
+
+
+### Completed v3 evaluation and supplementary model grading
+
+V3 was committed as `50ef7a0b7e9428419d1b85a0d2e6b77e875cda47` and evaluated without changing executable code during the run. L4 achieved 10/10 structural outcomes; A0 achieved 8/10 with two overlength-query failures. Verification completed 5/6; the failed review hit the planner output-token limit with an unfinished whitespace-heavy string. The v2 invalid support labels for hypotheses did not recur. These are technical findings, not independent factual accuracy.
+
+At the user's request, separate-model supplementary source-based grading was run on twenty anonymised investigation outputs. The first judge produced seventeen valid assessments and three invalid ones, plus rubric-applicability mistakes. A declared post-hoc second-model pass used the same answers, prompt, rubric and sources, produced twenty valid assessments, and still had applicability conflicts. Preserve both rounds and do not call their raw pass counts product accuracy. Total generation plus both rounds cost $0.26799443, with 152 provider requests and no unknown usage, under the combined $0.50 ceiling.
+
+See [v3 results](development-comparison-v3.md) and [supplementary grading](supplementary-grading-v3.md). Next: adjudicate applicability/representation issues, align planner query constraints with tool input limits, and diagnose the incomplete verifier planner output. No new candidate has yet been implemented for those failures. Human grading, selected-verification content grading, common paid drafting samples, held-out execution, teammate reproduction and the final HTML interface remain pending. All 169 tests pass; no final-case execution or real outreach occurred.
+
+
+### Development v4 candidate: requested reliability follow-ups
+
+Implemented all four follow-ups from the v3 review: investigator query `maxLength=350`, a verifier finish decision without unused query fields under the same 500-token planner allowance, role-specific readable evidence-gap explanations preserved in evaluation export, and a separate assistant adjudication of the twenty original investigation outputs. See [reliability-update-v4.md](reliability-update-v4.md) and [assistant_adjudication_v3.json](../reports/assistant_adjudication_v3.json). The assistant review is unblinded and retrospective, not independent human grading; both model judging passes and human templates remain unchanged.
+
+The exact failed verifier response is retained as a regression fixture and still fails closed. All 175 offline tests pass. V4 uses a new preparation freeze referencing unchanged v3 evidence/model/case assets and current source hashes. No new API calls, dependencies, real outreach or held-out execution. The candidate must be committed before a fresh development-only compatibility/regression run; no claim of live improvement or final backend readiness is made yet.
+
+
+### Targeted v4 live regression completed without commit
+
+At the user's explicit instruction, evaluation proceeded from an archived working-tree snapshot rather than requiring a commit. The normal CLI default remains unchanged; this run records source hashes, pending paths, base commit and the actual uncommitted code snapshot. No executable code changed during the run. D01, D05 and D10 ran once per architecture: six structural outcomes met, two applicable verifier reviews completed, one not-applicable record, 34 physical requests and $0.01525310 estimated cost under a $0.15 ceiling, with no uncertain usage. See [regression-v4.md](regression-v4.md).
+
+This is a targeted development compatibility/regression result, not a full benchmark or semantic accuracy score. Earlier outputs and all source/model/assistant grades remain unchanged; no new quality grades, final cases or real outreach. Full candidate comparison, final configuration selection, held-out evaluation, teammate reproduction and the final HTML interface remain separate pending work.
+
+
+### Completed V4 evaluation and local interface
+
+The full comparison and original final evaluation are complete without replacing failed outputs. The separate-model grading policy was frozen before final grading. All generation and judging cost $0.35500739; browser QA has a separate application ledger. See the current status above and [complete methods/results](release-evaluation-v4.md). The interface uses the same backend functions and preserves exact-message approval, source freshness and mock-only submission. Broader coverage remains a separate version.
+
+
+### ENGAGE.EU cohort preparation
+
+All ten alliance institutions are explicitly mapped to retained CORDIS organisation entries, with St.Gallen labelled as associated higher-education partner. A separate corpus preserves the original 2,000 projects and adds 95 unique eligible projects: 2,095 projects / 3,965 passages, including 104 unique ENGAGE.EU projects. No theme quota limits the added cohort. The source snapshot is dated 16 November; eligibility is computed as of 18 November. The corpus is not yet embedded or integrated. See [counts, provenance and reproduction](engage-university-coverage.md). V4 sources, code and results remain intact.
+
+
+### Academic contact enrichment
+
+A separate database now retains 36 selected published email routes and 27 page routes across 24 universities, including all ten ENGAGE.EU institutions. Exact entity links and topic guards support contact suggestions; provenance and official-page recheck requirements remain visible. These are primarily intermediary offices, not universal project-team contacts. Existing ETH/Helsinki routes are retained. No real messages were sent. The HTML backend imports the database at startup, so the user-owned server needs a restart to activate it. Broader contact coverage, project-specific PI discovery and monthly integration for the new registry remain pending. See [source research and operational details](academic-contact-research.md).
+
+
+### Course-aligned embedding representation comparison
+
+The agreed direction is to compare full-abstract embeddings against the existing 220-word/35-word-overlap windows on the same 2,095 projects and fresh cases, keeping the embedding model fixed. Sentence-level Small-2-Big is conditional; a query adapter comes after baseline representation selection. See [protocol direction, cost and time estimates](embedding-strategy-comparison.md). The combined expansion API ceiling remains $0.75, including $0.00435996 already spent on the reusable partial index. Proposed case splits must be frozen before rankings; original final cases cannot select settings. The partial index is not an activated expanded profile.
+
+The final expanded browser policy check exposed a remaining planner error: an unreturned industry source ID was blocked, leaving the run incomplete. Academic discovery, contact suggestions and an editable unapproved template worked. See [retained browser evidence](embedding-strategy-results.md). Expanded reliability and independent content grading remain open.

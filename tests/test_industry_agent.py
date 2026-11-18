@@ -3,7 +3,7 @@ import copy
 import unittest
 from unittest.mock import patch
 from scripts.industry_knowledge import IndustryKnowledge
-from scripts.industry_agent import attach_findings, run_industry_agent
+from scripts.industry_agent import attach_findings, run_industry_agent, PLAN
 
 
 class IndustryAgentTests(unittest.TestCase):
@@ -18,6 +18,13 @@ class IndustryAgentTests(unittest.TestCase):
             'validation_questions':['What workflow is used?','What incremental benefit matters?','Who decides on procurement?'],
             'next_validation_step':'Confirm data access and compare with the existing solution.',
             'unknowns':['Willingness to pay is unknown.']}]}
+
+    def test_planner_query_bound_matches_actual_industry_tool_boundary(self):
+        from scripts.scientific_agent import PLAN_SCHEMA
+        self.assertEqual(PLAN['properties']['query']['maxLength'],350)
+        self.assertEqual(PLAN_SCHEMA['properties']['query']['maxLength'],350)
+        self.knowledge.search_knowledge('heat '+'x'*345,'heat_pumps')
+        with self.assertRaises(ValueError):self.knowledge.search_knowledge('heat '+'x'*346,'heat_pumps')
 
     def test_academic_entity_types_cannot_be_requested(self):
         with self.assertRaises(ValueError):self.knowledge.search_knowledge('heat pump','heat_pumps',entity_types=['research_project'])
@@ -50,6 +57,7 @@ class IndustryAgentTests(unittest.TestCase):
             result=run_industry_agent('Medieval musical notation','Explore industry potential',self.knowledge,model='test')
         self.assertEqual(result['status'],'insufficient_evidence');self.assertEqual(result['findings']['opportunities'],[])
         self.assertEqual(model.call_count,1)
+        self.assertIn('does not establish',result['coverage_explanations'][0]['explanation'])
 
     def test_discovered_constraint_omission_gets_one_bounded_read_opportunity(self):
         hits=self.knowledge.search_knowledge('heat pump remote monitoring','heat_pumps')['results']

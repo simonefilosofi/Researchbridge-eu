@@ -38,3 +38,8 @@ All 169 tests pass. New regressions inspect the actual schemas sent through the 
 The active preparation freeze is `data/evaluation/evaluation_freeze_manifest_v3.json`. It records current source hashes and references the original v2 manifest hash, reusing identical evidence/case/model assets. The paid runner remains blocked on a committed clean tree. No paid calls, held-out execution or changes to the previous evaluation artifacts were made for this implementation.
 
 After committing this candidate, first check provider acceptance and behaviour on predeclared development cases in a new output directory. Preserve failures and account for all spending. A full same-case comparison and independent source-based grades are needed before claiming improved completion or usefulness. Stronger-model experiments and data expansion remain separate variants.
+
+
+## Subsequent execution status
+
+This candidate was committed and evaluated. The preparation sections above are retained as the pre-execution record. See [development-comparison-v3.md](development-comparison-v3.md) for actual completion/cost results and [supplementary-grading-v3.md](supplementary-grading-v3.md) for both model judging passes and remaining adjudication issues. No independent human scores have been assigned.

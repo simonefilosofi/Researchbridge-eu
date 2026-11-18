@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "matching_policy": "Exact retained organisation name AND country; no inferred project-team relationship.",
+  "entities": [
+    {
+      "entity_id": "university:mannheim",
+      "name": "University of Mannheim",
+      "country": "DE",
+      "source_names": [
+        "UNIVERSITAET MANNHEIM"
+      ],
+      "organisation_ids": [
+        "999878135"
+      ]
+    },
+    {
+      "entity_id": "university:luiss",
+      "name": "Luiss University",
+      "country": "IT",
+      "source_names": [
+        "LUISS LIBERA UNIVERSITA INTERNAZIONALE DEGLI STUDI SOCIALI GUIDO CARLI"
+      ],
+      "organisation_ids": [
+        "999914510"
+      ]
+    },
+    {
+      "entity_id": "university:nhh",
+      "name": "NHH Norwegian School of Economics",
+      "country": "NO",
+      "source_names": [
+        "NORGES HANDELSHOYSKOLE"
+      ],
+      "organisation_ids": [
+        "998230590"
+      ]
+    },
+    {
+      "entity_id": "university:tilburg",
+      "name": "Tilburg University",
+      "country": "NL",
+      "source_names": [
+        "TILBURG UNIVERSITY- UNIVERSITEIT VAN TILBURG"
+      ],
+      "organisation_ids": [
+        "999899475"
+      ]
+    },
+    {
+      "entity_id": "university:unwe",
+      "name": "University of National and World Economy",
+      "country": "BG",
+      "source_names": [
+        "UNIVERSITY OF NATIONAL AND WORLD ECONOMY"
+      ],
+      "organisation_ids": [
+        "999875128"
+      ]
+    },
+    {
+      "entity_id": "university:toulouse-capitole",
+      "name": "University of Toulouse Capitole",
+      "country": "FR",
+      "source_names": [
+        "UNIVERSITE TOULOUSE CAPITOLE",
+        "UNIVERSITE TOULOUSE 1 CAPITOLE"
+      ],
+      "organisation_ids": [
+        "883736155",
+        "999836522"
+      ]
+    },
+    {
+      "entity_id": "university:wu-vienna",
+      "name": "WU Vienna University of Economics and Business",
+      "country": "AT",
+      "source_names": [
+        "WIRTSCHAFTSUNIVERSITAT WIEN"
+      ],
+      "organisation_ids": [
+        "999616138"
+      ]
+    },
+    {
+      "entity_id": "university:hanken",
+      "name": "Hanken School of Economics",
+      "country": "FI",
+      "source_names": [
+        "SVENSKA HANDELSHOGSKOLAN"
+      ],
+      "organisation_ids": [
+        "986118976"
+      ]
+    },
+    {
+      "entity_id": "university:ramon-llull",
+      "name": "Ramon Llull University",
+      "country": "ES",
+      "source_names": [
+        "UNIVERSITAT RAMON LLULL FUNDACIO"
+      ],
+      "organisation_ids": [
+        "999874255"
+      ]
+    },
+    {
+      "entity_id": "university:st-gallen",
+      "name": "University of St.Gallen",
+      "country": "CH",
+      "source_names": [
+        "UNIVERSITAET ST. GALLEN"
+      ],
+      "organisation_ids": [
+        "999861742"
+      ]
+    },
+    {
+      "entity_id": "university:tudelft",
+      "name": "TU Delft",
+      "country": "NL",
+      "source_names": [
+        "TECHNISCHE UNIVERSITEIT DELFT"
+      ],
+      "organisation_ids": [
+        "999977366"
+      ]
+    },
+    {
+      "entity_id": "university:kth",
+      "name": "KTH Royal Institute of Technology",
+      "country": "SE",
+      "source_names": [
+        "KUNGLIGA TEKNISKA HOEGSKOLAN"
+      ],
+      "organisation_ids": [
+        "999990946"
+      ]
+    },
+    {
+      "entity_id": "university:oxford",
+      "name": "University of Oxford",
+      "country": "GB",
+      "source_names": [
+        "THE CHANCELLOR, MASTERS AND SCHOLARS OF THE UNIVERSITY OF OXFORD"
+      ],
+      "organisation_ids": [
+        "999984350"
+      ]
+    },
+    {
+      "entity_id": "university:polito",
+      "name": "Politecnico di Torino",
+      "country": "IT",
+      "source_names": [
+        "POLITECNICO DI TORINO"
+      ],
+      "organisation_ids": [
+        "999977754"
+      ]
+    },
+    {
+      "entity_id": "university:kuleuven",
+      "name": "KU Leuven",
+      "country": "BE",
+      "source_names": [
+        "KATHOLIEKE UNIVERSITEIT LEUVEN"
+      ],
+      "organisation_ids": [
+        "999991334"
+      ]
+    },
+    {
+      "entity_id": "university:cambridge",
+      "name": "University of Cambridge",
+      "country": "GB",
+      "source_names": [
+        "THE CHANCELLOR MASTERS AND SCHOLARS OF THE UNIVERSITY OF CAMBRIDGE"
+      ],
+      "organisation_ids": [
+        "999977172"
+      ]
+    },
+    {
+      "entity_id": "university:manchester",
+      "name": "University of Manchester",
+      "country": "GB",
+      "source_names": [
+        "THE UNIVERSITY OF MANCHESTER"
+      ],
+      "organisation_ids": [
+        "999903840"
+      ]
+    },
+    {
+      "entity_id": "university:epfl",
+      "name": "EPFL",
+      "country": "CH",
+      "source_names": [
+        "ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE"
+      ],
+      "organisation_ids": [
+        "999973971"
+      ]
+    },
+    {
+      "entity_id": "university:polimi",
+      "name": "Politecnico di Milano",
+      "country": "IT",
+      "source_names": [
+        "POLITECNICO DI MILANO"
+      ],
+      "organisation_ids": [
+        "999879881"
+      ]
+    },
+    {
+      "entity_id": "university:lund",
+      "name": "Lund University",
+      "country": "SE",
+      "source_names": [
+        "LUNDS UNIVERSITET"
+      ],
+      "organisation_ids": [
+        "999901318"
+      ]
+    },
+    {
+      "entity_id": "university:chalmers",
+      "name": "Chalmers University of Technology",
+      "country": "SE",
+      "source_names": [
+        "CHALMERS TEKNISKA HOGSKOLA AKTIEBOLAG",
+        "CHALMERS TEKNISKA HOGSKOLA AB"
+      ],
+      "organisation_ids": [
+        "999980373"
+      ]
+    },
+    {
+      "entity_id": "university:groningen",
+      "name": "University of Groningen",
+      "country": "NL",
+      "source_names": [
+        "RIJKSUNIVERSITEIT GRONINGEN"
+      ],
+      "organisation_ids": [
+        "999989782"
+      ]
+    },
+    {
+      "entity_id": "university:dtu",
+      "name": "Technical University of Denmark",
+      "country": "DK",
+      "source_names": [
+        "DANMARKS TEKNISKE UNIVERSITET"
+      ],
+      "organisation_ids": [
+        "999990655"
+      ]
+    },
+    {
+      "entity_id": "university:ghent",
+      "name": "Ghent University",
+      "country": "BE",
+      "source_names": [
+        "UNIVERSITEIT GENT"
+      ],
+      "organisation_ids": [
+        "999986096"
+      ]
+    },
+    {
+      "entity_id": "eth-zurich",
+      "name": "ETH Zurich",
+      "country": "CH",
+      "source_names": [
+        "EIDGENOESSISCHE TECHNISCHE HOCHSCHULE ZUERICH"
+      ],
+      "organisation_ids": [
+        "999979015"
+      ]
+    },
+    {
+      "entity_id": "helsinki-fbbs",
+      "name": "University of Helsinki",
+      "country": "FI",
+      "source_names": [
+        "HELSINGIN YLIOPISTO"
+      ],
+      "organisation_ids": [
+        "999994535"
+      ]
+    }
+  ]
+}

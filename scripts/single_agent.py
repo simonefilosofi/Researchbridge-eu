@@ -8,6 +8,7 @@ try:
     from .industry_knowledge import IndustryKnowledge, evidence_progress
     from .research_workflow import source_sentences
     from .rag_pilot import object_schema, array_schema
+    from .coverage_messages import explain_coverage_gaps
     from .openai_client import structured_response, load_environment
     from .execution_budget import RunBudget, budget_scope
 except ImportError:
@@ -17,11 +18,12 @@ except ImportError:
     from industry_knowledge import IndustryKnowledge, evidence_progress
     from research_workflow import source_sentences
     from rag_pilot import object_schema, array_schema
+    from coverage_messages import explain_coverage_gaps
     from openai_client import structured_response, load_environment
     from execution_budget import RunBudget, budget_scope
 
 PLAN=object_schema({'action':{'type':'string','enum':['search_academic','read_academic','search_industry','read_industry','finish']},
-    'query':{'type':'string'},'project_id':{'type':'string'},'source_ids':array_schema({'type':'string'},4),
+    'query':{'type':'string','maxLength':350},'project_id':{'type':'string'},'source_ids':array_schema({'type':'string'},4),
     'sector':{'type':'string','enum':['heat_pumps','forest_inventory','other']},'reason':{'type':'string'}})
 PLAN_PROMPT='''You are one investigator linking European academic research and possible industry applications.
 Choose a search/read action or finish. The intake contains the requested scope. Use academic tools only
@@ -164,6 +166,7 @@ def run_single_agent(request,academic=None,industry=None,budget=None,model=None)
                     'read_sources':context if role=='scientific' else records}
             result.update(status='completed',findings={role:result['specialists'][role]['findings'] for role in sorted(roles)},
                 coverage_gaps=[role for role in sorted(roles) if result['specialists'][role]['status']=='insufficient_evidence'])
+            result['coverage_explanations']=explain_coverage_gaps(result['coverage_gaps'])
             budget.timeout()
     except (ValueError,RuntimeError,OSError,KeyError,sqlite3.Error) as error:result.update(status='incomplete',error=str(error))
     finally:result['budget']=budget.snapshot()
