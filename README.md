@@ -1,5 +1,15 @@
 # ResearchBridge EU
 
+## Latest adaptation experiment — 18 November 2026
+
+A local CPU LoRA run on SmolLM2-135M-Instruct is complete: 54 training examples, 12 validation examples and 24 test examples from disjoint source projects. The selected trained checkpoint did not improve constrained-label accuracy (8/24 before and after); macro-F1 fell from 0.256 to 0.167 and predictions collapsed to contradicted. The adapter is disabled; Nano remains unchanged. Paid API/hosted GPU cost was $0. The measured run phase took 154 seconds; all 225 tests pass. See [method, negative result and limitations](docs/verifier-finetuning-experiment.md).
+
+
+## Latest model comparison — 18 November 2026
+
+The expanded configuration at `5601488` was frozen for a paired Nano/Mini development comparison. Nano completed 3/3 discovery-and-review workflows and matched 5/6 controlled labels; Mini completed 1/3 workflows and matched 6/6 labels. Retain Nano as the application default: Mini showed a narrow interpretation benefit but worse completion under the same contract. Total new cost was $0.10029814, including supplementary grading. All 221 tests pass. These small diagnostic results do not establish general model superiority. See [methods, failures, grades and costs](docs/generation-model-comparison.md).
+
+
 ## Latest focused evidence check — 18 November 2026
 
 The expanded prototype now distinguishes requested attributes from source-stated work and reviews material parts of mixed claims. Two fresh discovery probes completed; controlled verification matched 5/6 predeclared labels, including both missing-attribute cases. One numeric contradiction remains mislabelled, and supplementary Mini grades contain inconsistencies. All 218 tests pass. New API cost: $0.06198999. This is a focused development checkpoint, not perfect verification or a new general accuracy score. See [implementation, results and limits](docs/evidence-qualification.md).
@@ -156,3 +166,9 @@ A v3 candidate now restricts planner action choices to the intake scope and bind
 A v4 candidate aligns planner queries with tool length limits, uses a compact verifier finish/search decision, and exports explicit evidence-gap explanations. A separate retrospective assistant source adjudication is saved without changing model/human grade records. All 175 offline tests pass. A user-authorized live regression from an archived uncommitted snapshot completed all six selected investigations and both applicable verifier reviews for $0.01525310. This is a targeted compatibility check; full v4 comparison and final held-out evaluation remain pending.
 
 The final expanded browser policy check exposed a remaining planner error: an unreturned industry source ID was blocked, leaving the run incomplete. Academic discovery, contact suggestions and an editable unapproved template worked. See [retained browser evidence](docs/embedding-strategy-results.md). Expanded reliability and independent content grading remain open.
+
+Market research status: [contact and description collection](docs/market-contact-research.md), including the full candidate queue and the distinction between extracted evidence and inspected profiles.
+
+Latest market research: [full remaining-name search, data coverage and unresolved fields](docs/market-contact-research-v2.md).
+
+Market corpus selection: [description eligibility, independent contact readiness and retained enrichment data](docs/market-corpus-selection.md).

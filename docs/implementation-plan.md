@@ -1,5 +1,45 @@
 # ResearchBridge EU implementation plan
 
+## Latest market corpus gate — 18 November 2026
+
+Description quality and identity review determine matching eligibility; email availability only determines contact readiness. Keep all 5,705 description candidates, including 1,086 without email. Preserve 398 email-only records in enrichment and exclude them from retrieval. The first selected corpus has 28 inspected descriptions; 12 inspected identities and 5,665 other description leads remain pending. Three contact states support reviewed email, an official page/form, or further contact research. Emails are metadata outside passage text, no recipient is approved automatically, and no new dense embeddings or production integration were added. See [selection policy, data files and verification](market-corpus-selection.md).
+
+
+## Latest full remaining-name research pass — 18 November 2026
+
+All 15,016 records outside the existing 40 inspected profiles received a named web-search attempt; 1,256 temporary search failures were retried. Consolidation now yields description leads for 5,705 candidate records and public email leads for 5,017. This includes unreviewed website matches; inspected coverage remains 40 profiles. Public emails remain unestablished for 10,039 records and descriptions for 9,351, with every gap retained. All candidates keep the source-listed current-project portal form fallback. No guessed emails, automatic approvals, new embeddings, production RAG integration or real sending were added. See [method, final counts, full queue and limitations](market-contact-research-v2.md).
+
+
+## Latest market contact research — 18 November 2026
+
+The source-backed market snapshot now has 40 inspected profiles, 41 role-labelled email routes and one official-form fallback. A bounded website collection plus targeted research yields combined description evidence for 1,120 candidates and public email evidence for 683, including unreviewed extraction. The full 15,056-record queue distinguishes 13,037 records still needing website discovery, 822 unresolved source-site fetches, 1,157 unreviewed website observations and 40 inspected profiles with gaps. These are not completed or fully recommendation-ready profiles for the whole pool. All links remain audited against the dated academic-project rules. No dense embeddings or production market-agent integration have been added. See [research, coverage and outstanding checks](market-contact-research.md).
+
+
+## Current-link audit and profile evidence — 18 November 2026
+
+All 15,056 candidates pass a source-catalogue audit of current academic project links (247,895 links; zero failures, as-of date rules rather than live activity confirmation). A separate market-profile snapshot now recovers source websites for 2,016 candidates, project contact forms for 15,056, and 22,555 current/historical project descriptions. An initial four-entity official-site pilot adds five role-labelled public email routes and one typed portfolio example; the remaining 15,052 await official-site review. Research participation and EU grant fields are never classified as equity investment. The source pool exceeds the earlier discovery target, but the reviewed-profile target remains open. New passages are staged in FTS5; no dense embeddings or application integration have been added. See [fields, evidence types, RAG design and remaining gates](market-profile-enrichment.md).
+
+
+## Catalogue-wide partnership discovery — 18 November 2026
+
+Scope includes all retained university and research-institute records, not only ENGAGE.EU. A separate CORDIS discovery database now retains 7,595 academic source records; 3,856 have private-sector co-participants, yielding 15,056 private candidates across 5,548 scheduled projects. These source IDs are not independently verified legal entities. Co-participation is a typed consortium relationship, not a bilateral agreement or verified market fit. Historical-only academics remain in the directory with zero scheduled links. Official-source identity, remit and contact enrichment is still required; these leads add zero recommendation-ready profiles. The 149 university-page leads remain separate. See [scope, commands, counts and limits](catalogue-market-links.md).
+
+
+## Active next phase — market entity matching
+
+The next product priority is source-backed matching to companies, investors/angels, consultants and technology-transfer intermediaries. Discover roughly 400–600 candidates and target at least 200 reviewed European market profiles across the five supported themes, with the first 40–50 supporting backend development while collection continues; record mandates, operating regions, maturity fit, documented university relationships and appropriate public contact routes. Then implement filtered retrieval/ranking, connect the existing market agent and reviewed mock outreach, and evaluate on fresh cases. University-linked entities are the first discovery priority: 149 source-documented relationship leads across the ten ENGAGE registry entries have been saved, with profile enrichment still pending. Interface changes come last. This is not yet broad recommendation-ready market coverage. See [phases, data contract and acceptance gates](market-matching-implementation.md).
+
+
+## Latest adaptation experiment — 18 November 2026
+
+A local CPU LoRA run on SmolLM2-135M-Instruct is complete: 54 training examples, 12 validation examples and 24 test examples from disjoint source projects. The selected trained checkpoint did not improve constrained-label accuracy (8/24 before and after); macro-F1 fell from 0.256 to 0.167 and predictions collapsed to contradicted. The adapter is disabled; Nano remains unchanged. Paid API/hosted GPU cost was $0. The measured run phase took 154 seconds; all 225 tests pass. See [method, negative result and limitations](verifier-finetuning-experiment.md).
+
+
+## Latest model comparison — 18 November 2026
+
+The expanded configuration at `5601488` was frozen for a paired Nano/Mini development comparison. Nano completed 3/3 discovery-and-review workflows and matched 5/6 controlled labels; Mini completed 1/3 workflows and matched 6/6 labels. Retain Nano as the application default: Mini showed a narrow interpretation benefit but worse completion under the same contract. Total new cost was $0.10029814, including supplementary grading. All 221 tests pass. These small diagnostic results do not establish general model superiority. See [methods, failures, grades and costs](generation-model-comparison.md).
+
+
 ## Latest focused evidence check — 18 November 2026
 
 The expanded prototype now distinguishes requested attributes from source-stated work and reviews material parts of mixed claims. Two fresh discovery probes completed; controlled verification matched 5/6 predeclared labels, including both missing-attribute cases. One numeric contradiction remains mislabelled, and supplementary Mini grades contain inconsistencies. All 218 tests pass. New API cost: $0.06198999. This is a focused development checkpoint, not perfect verification or a new general accuracy score. See [implementation, results and limits](evidence-qualification.md).

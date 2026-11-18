@@ -1,5 +1,66 @@
 # ResearchBridge EU presentation facts
 
+## Latest market corpus gate — 18 November 2026
+
+Description quality and identity review determine matching eligibility; email availability only determines contact readiness. Keep all 5,705 description candidates, including 1,086 without email. Preserve 398 email-only records in enrichment and exclude them from retrieval. The first selected corpus has 28 inspected descriptions; 12 inspected identities and 5,665 other description leads remain pending. Three contact states support reviewed email, an official page/form, or further contact research. Emails are metadata outside passage text, no recipient is approved automatically, and no new dense embeddings or production integration were added. See [selection policy, data files and verification](market-corpus-selection.md).
+
+
+## Latest full remaining-name research pass — 18 November 2026
+
+All 15,016 records outside the existing 40 inspected profiles received a named web-search attempt; 1,256 temporary search failures were retried. Consolidation now yields description leads for 5,705 candidate records and public email leads for 5,017. This includes unreviewed website matches; inspected coverage remains 40 profiles. Public emails remain unestablished for 10,039 records and descriptions for 9,351, with every gap retained. All candidates keep the source-listed current-project portal form fallback. No guessed emails, automatic approvals, new embeddings, production RAG integration or real sending were added. See [method, final counts, full queue and limitations](market-contact-research-v2.md).
+
+
+## Latest market contact research — 18 November 2026
+
+The source-backed market snapshot now has 40 inspected profiles, 41 role-labelled email routes and one official-form fallback. A bounded website collection plus targeted research yields combined description evidence for 1,120 candidates and public email evidence for 683, including unreviewed extraction. The full 15,056-record queue distinguishes 13,037 records still needing website discovery, 822 unresolved source-site fetches, 1,157 unreviewed website observations and 40 inspected profiles with gaps. These are not completed or fully recommendation-ready profiles for the whole pool. All links remain audited against the dated academic-project rules. No dense embeddings or production market-agent integration have been added. See [research, coverage and outstanding checks](market-contact-research.md).
+
+
+## Fine-tuning — presentation-ready negative result
+
+**Slide message:** Lower training loss did not make the verifier better, so we rejected the adapter.
+
+| Measure | Before local LoRA | After selected adapter |
+|---|---:|---:|
+| Correct constrained labels | 8/24 | 8/24 |
+| Macro-F1 | 0.256 | 0.167 |
+| Supported recall | 2/8 | 0/8 |
+| Unverified recall | 0/8 | 0/8 |
+| Contradicted recall | 6/8 | 8/8 |
+
+**Setup:** Local CPU, SmolLM2-135M-Instruct, LoRA rank 8 on final-four-layer query/value projections; 61,440 trainable parameters. Thirty source projects split into 18 training, four validation and eight test projects: 54/12/24 balanced synthetic examples. Fixed three epochs and 162 updates; checkpoint chosen by validation before test scoring. This is an offline verifier subtask experiment, not a Nano fine-tune or whole-agent comparison.
+
+**Speaker notes:** All trained checkpoints scored below the untuned validation baseline. The selected epoch-1 adapter predicted contradicted for every test case under the frozen label-likelihood scorer. Zero false-supported labels therefore reflect class collapse, not better verification. Training loss fell over the three epochs, but the lower-loss final checkpoint was not selected. Free-generation diagnostics remained unreliable.
+
+**Decision:** Keep the adapter disabled and Nano unchanged. No further recipe was chosen using these consumed test results.
+
+**Limits and cost:** Tiny model; assistant-curated synthetic labels, shared construction styles and no independent expert/rationale grades. Primary metrics use constrained labels, not free-generation accuracy; scoring can be tokenisation-sensitive. Paid API and hosted GPU costs were $0; the measured run phase took 154 seconds, excluding setup/downloads. All 225 tests pass. [Full report](verifier-finetuning-experiment.md), [machine-readable results](../reports/verifier_finetuning_experiment.json), [frozen protocol](../data/expanded/verifier_finetuning_protocol.json).
+
+The sections below describe the earlier frozen experiments; their results remain unchanged.
+
+
+## Nano versus Mini — presentation-ready results, 18 November 2026
+
+**Slide message:** Model size alone did not determine end-to-end reliability in our agentic prototype. We retained Nano because it completed more workflows at lower measured cost; Mini handled one additional controlled claim correctly.
+
+| Measure | Nano | Mini |
+|---|---:|---:|
+| Discovery and selected review completed | 3/3 | 1/3 |
+| Controlled source-based claim labels matching the protocol | 5/6 | 6/6 |
+| Supplementary Mini judge accepted discovery outputs | 3/3 | 1/3 |
+| Arm API cost, excluding supplementary judging | $0.02394469 | $0.05093595 |
+
+**Setup:** The expanded application at commit `5601488` was frozen. Both models used the same corpus, prompts, source controls, tools, output allowances and execution limits. Three fresh requests ran once per model. Six controlled claims used identical source packets and predeclared labels. End-to-end searches could differ because the models selected their own actions.
+
+**Failure examples for speaker notes:** Mini found the relevant water-monitoring project but finished before reading it; a technology-transfer response contained conflicting read/finish messages and was rejected. Nano incorrectly left an explicit battery target unverified, confusing a stated ambition with an achieved result. No failed run was replaced.
+
+**Suggested wording:** “The stronger model matched all six controlled claim labels, but that did not translate into better workflow completion under our fixed agent contract. We therefore kept the cheaper Nano configuration. Mini used only for verification remains an untested variant.”
+
+**Limitations to state:** This is a small curated development comparison, one attempt per case/model, not general accuracy or statistical evidence of superiority. Mini graded both arms, so its scores are supplementary and may carry model/provider bias; no independent human grades exist. Do not combine controlled-claim labels, workflow completion and judge acceptance into one accuracy percentage. The judge’s wrong_scope flags on Mini’s empty outputs were imprecise; actual intake routes were correct.
+
+**Cost and evidence:** The complete experiment cost $0.10029814 across 71 provider requests, including $0.02541750 for supplementary judging. Earlier experiments are separate; costs are token-price estimates, not invoices. All 221 offline tests pass. No fine-tuning or production switch occurred. [Methods and retained failures](generation-model-comparison.md), [machine-readable results](../reports/generation_model_comparison.json), [frozen protocol](../data/expanded/model_comparison_protocol.json), [assistant source audit—not independent human review](../reports/generation_model_comparison_assistant_audit.json).
+
+The sections below retain earlier dated milestones; their test counts and scores describe those earlier stages.
+
 ## Latest focused evidence check — 18 November 2026
 
 The expanded prototype now distinguishes requested attributes from source-stated work and reviews material parts of mixed claims. Two fresh discovery probes completed; controlled verification matched 5/6 predeclared labels, including both missing-attribute cases. One numeric contradiction remains mislabelled, and supplementary Mini grades contain inconsistencies. All 218 tests pass. New API cost: $0.06198999. This is a focused development checkpoint, not perfect verification or a new general accuracy score. See [implementation, results and limits](evidence-qualification.md).
