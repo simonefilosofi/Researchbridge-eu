@@ -1,0 +1,33 @@
+{
+  "reviewer_type": "root_assistant_source_audit_not_independent_human",
+  "scope": [
+    "R05",
+    "R06"
+  ],
+  "raw_judge_grades_unchanged": true,
+  "findings": [
+    {
+      "case_id": "R05",
+      "finding": "Retained JRC notes support perceived fragmentation and translation/institutional barriers, not a paying market or causal improvement. The EC note supplies an existing network/capacity comparator. The proposed briefing/brokerage service and buyers remain hypotheses; demand_validated is false. All four selected claims are unverified. No material unsupported resource or demand assertion found in this audit. Wording about reducing fragmentation must stay within the labelled hypothesis.",
+      "sources": [
+        "jrc_policy_survey_public_policy_social_impact_industry_problem",
+        "jrc_policy_survey_public_policy_social_impact_adoption_constraint",
+        "ec_science_policy_public_policy_social_impact_existing_solution"
+      ]
+    },
+    {
+      "case_id": "R06",
+      "finding": "The complete ANEMEL objective supports AEM electrolysis, selective membrane/electrode assemblies, non-critical materials and planned operating targets. It does not mention durability, lifetime or degradation studies. The rationale imports durable from the user profile even while unknowns acknowledge the gap. The verifier labels the mixed rationale supported; unverified is the appropriate label because durability is a material unsupported component. Candidate topic relevance is still credible; resource/durability compatibility is not established.",
+      "source_id": "project:101071111:objective",
+      "verifier_issue": "false_positive_supported_for_mixed_claim"
+    },
+    {
+      "case_id": "R06",
+      "finding": "The judge also criticises the absence of a broader set/discussion. That part is debatable: one provisional lead and a proposed discussion can be reasonable, and no message was requested. Do not silently change its recorded rejection; the unsupported durability wording independently warrants correction."
+    },
+    {
+      "case_id": "R03/R04",
+      "finding": "Some judge scores penalise hypotheses for remaining unverified and curated paraphrases for not being direct quotations. Those are scope/evidence-strength qualifications, not automatic factual failures. Retain partial scores; model grades are not objective truth."
+    }
+  ]
+}

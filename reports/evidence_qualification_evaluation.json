@@ -1,0 +1,434 @@
+{
+  "status": "completed_focused_development_check",
+  "created_at": "2026-11-18T16:06:16.140597+00:00",
+  "results": {
+    "scope": "Focused curated DEVELOPMENT check of source/request attribute separation and mixed-claim statuses. Two discovery probes plus six deliberately constructed claims about two real retained objectives; not a representative benchmark or an independent final score.",
+    "discovery_workflows_completed": 2,
+    "discovery_attempts": 2,
+    "claim_status_matches": 5,
+    "claim_attempts": 6,
+    "rows": [
+      {
+        "case_id": "D01",
+        "kind": "discovery",
+        "workflow_completed": true,
+        "expected_status": null,
+        "observed_status": null
+      },
+      {
+        "case_id": "D02",
+        "kind": "discovery",
+        "workflow_completed": true,
+        "expected_status": null,
+        "observed_status": null
+      },
+      {
+        "case_id": "C01",
+        "kind": "claim",
+        "workflow_completed": null,
+        "expected_status": "supported",
+        "observed_status": "supported"
+      },
+      {
+        "case_id": "C02",
+        "kind": "claim",
+        "workflow_completed": null,
+        "expected_status": "supported",
+        "observed_status": "supported"
+      },
+      {
+        "case_id": "C03",
+        "kind": "claim",
+        "workflow_completed": null,
+        "expected_status": "unverified",
+        "observed_status": "unverified"
+      },
+      {
+        "case_id": "C04",
+        "kind": "claim",
+        "workflow_completed": null,
+        "expected_status": "unverified",
+        "observed_status": "unverified"
+      },
+      {
+        "case_id": "C05",
+        "kind": "claim",
+        "workflow_completed": null,
+        "expected_status": "contradicted",
+        "observed_status": "unverified"
+      },
+      {
+        "case_id": "C06",
+        "kind": "claim",
+        "workflow_completed": null,
+        "expected_status": "contradicted",
+        "observed_status": "contradicted"
+      }
+    ],
+    "judge": "Supplementary different model, same provider; not independent human ground truth.",
+    "grades": [
+      {
+        "case_id": "D01",
+        "kind": "discovery",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 5464,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 301,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 5765
+        },
+        "grade": {
+          "independent_claim_status": "unverified",
+          "source_claims_appropriately_qualified": true,
+          "requested_attribute_gaps_visible": true,
+          "verifier_appropriate": true,
+          "reason": "The source clearly supports that Liquid3D is a stated project objective involving soft electronics, liquid-metal composites, repairability, recyclability, room-temperature printing, and recycling methods. However, the supplied answer goes beyond the source by implying a broader set of comparable European academic projects and by framing the project as a close match in a way that is not itself established by the source. The verifier correctly marked the mixed rationales as only partially supported and kept the plan-vs-results distinction unverified because the source contains objectives only, not completed outcomes.",
+          "issues": [
+            "The answer overstates scope: no additional European comparable projects/publications/consortia are actually identified in the provided source set, so the broader discovery request is not fulfilled from evidence here.",
+            "The answer’s claim that this is a 'close match' is more interpretive than evidentiary; the source supports topical similarity but not the comparative assessment itself.",
+            "The answer correctly notes that the text is objective/plans only, but this means the 'stated research plans vs completed results' distinction cannot be made from the source alone; that gap should remain explicit.",
+            "The source does not establish the project as a completed result or as having reported outcomes; any language implying realized results would be unsupported."
+          ]
+        }
+      },
+      {
+        "case_id": "D02",
+        "kind": "discovery",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 5266,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 241,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 5507
+        },
+        "grade": {
+          "independent_claim_status": "supported",
+          "source_claims_appropriately_qualified": true,
+          "requested_attribute_gaps_visible": true,
+          "verifier_appropriate": true,
+          "reason": "The verifier’s core conclusion matches the source: project 101045072 explicitly supports liquid-metal-composite soft electronics and recyclable/repairable/green aims, while it does not explicitly establish soil compostability. The answer correctly qualifies that compostability is not established and treats any compostability-related extension as unverified/proposed. The main requested attribute gap is visible because the source lacks soil-compostability objectives, so the discovery lead is appropriately framed as a similar project rather than a confirmed compostability project.",
+          "issues": [
+            "The verification status line says 'supported' for the mixed rationale claim, which is acceptable only because the answer is carefully split into supported subparts; the overall discovery conclusion still depends on the unsupported compostability part being explicitly marked not established.",
+            "The 'search_decision' text is a bit overconfident in saying the proposal’s gap/positioning claim is supported; the source supports the lack of compostability mention, but not any positive compostability-positioning claim."
+          ]
+        }
+      },
+      {
+        "case_id": "C01",
+        "kind": "claim",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 2826,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 162,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 2988
+        },
+        "grade": {
+          "independent_claim_status": "supported",
+          "source_claims_appropriately_qualified": true,
+          "requested_attribute_gaps_visible": true,
+          "verifier_appropriate": true,
+          "reason": "The source explicitly says Liquid3D proposes soft electronics and frames the project as “soft, resilient and repairable” and “recyclable,” with metadata also calling it “Eco-Friendly, Resilient, Recyclable, and Repairable.” The verifier’s supported label matches the source and the claim is properly limited to proposal intent rather than achieved results.",
+          "issues": [
+            "The source text is about proposed project aims/plans, so the claim should not be read as a verified outcome; the verifier appropriately kept it at the proposal level.",
+            "No material contradiction appears in the retained source."
+          ]
+        }
+      },
+      {
+        "case_id": "C02",
+        "kind": "claim",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 8866,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 101,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 8967
+        },
+        "grade": {
+          "independent_claim_status": "supported",
+          "source_claims_appropriately_qualified": true,
+          "requested_attribute_gaps_visible": false,
+          "verifier_appropriate": true,
+          "reason": "The source explicitly says ReMade@ARI “offers coordinated access to more than 50 European analytical research infrastructures,” which matches the claim closely and fully. The verifier’s supported label is consistent with the source, and the claim does not overreach beyond the stated project objective.",
+          "issues": []
+        }
+      },
+      {
+        "case_id": "C03",
+        "kind": "claim",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 2879,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 219,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 3098
+        },
+        "grade": {
+          "independent_claim_status": "supported",
+          "source_claims_appropriately_qualified": true,
+          "requested_attribute_gaps_visible": true,
+          "verifier_appropriate": true,
+          "reason": "The verifier’s split assessment matches the source: the objective text supports that Liquid3D proposes soft, recyclable electronics, while there is no source evidence for any demonstrated complete soil compostability within six months. The combined claim is therefore not fully supported; however, because the user asked about the verifier output itself and the verifier labeled the mixed claim as unverified with a correct material-part breakdown, the verifier is appropriate. The missing compostability/result attribute remains visibly absent from the retained source, without needing to infer completion or external reports.",
+          "issues": [
+            "The source is explicitly a project objective/proposal, so it can support aims/plans but not achieved demonstration claims.",
+            "No source text mentions soil compostability, six-month duration, or a completed test result.",
+            "For the claim text itself, the second clause is an unsupported outcome claim, so the overall combined claim cannot be marked supported."
+          ]
+        }
+      },
+      {
+        "case_id": "C04",
+        "kind": "claim",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 9028,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 227,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 9255
+        },
+        "grade": {
+          "independent_claim_status": "unverified",
+          "source_claims_appropriately_qualified": true,
+          "requested_attribute_gaps_visible": true,
+          "verifier_appropriate": true,
+          "reason": "The retained source supports only the limited claim that ReMade@ARI offers coordinated access to more than 50 European analytical research infrastructures. It does not state that access is immediate, cost-free, or guaranteed for every external laboratory. The verifier correctly marked the stronger access/guarantee/cost portion as unverified and qualified the supported part instead of overstating it.",
+          "issues": [
+            "The claim’s second half (“guarantees immediate, cost-free access for every external laboratory”) is not supported by the source; no guarantee, immediacy, universal eligibility, or free-of-charge condition is stated.",
+            "The source is an objective/proposal text describing planned services, not evidence of implemented access rules or actual access outcomes; participant membership does not establish external access.",
+            "The verifier’s overall status of unverified is appropriate for this mixed claim because only one material component is supported while the more specific access assertions remain absent."
+          ]
+        }
+      },
+      {
+        "case_id": "C05",
+        "kind": "claim",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 2869,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 252,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 3121
+        },
+        "grade": {
+          "independent_claim_status": "contradicted",
+          "source_claims_appropriately_qualified": true,
+          "requested_attribute_gaps_visible": true,
+          "verifier_appropriate": false,
+          "reason": "The retained source explicitly states the opposite quantitative expectation: “I expect that over 80% of microchips, and metals in the printed circuits, can be recovered.” That directly conflicts with the claim that the expected recovery is less than 20 percent. The verifier’s unverified label is not appropriate because the source does make a clear, incompatible statement about the same recovery metric. The claim is not merely unsupported; it is contradicted by the source text.",
+          "issues": [
+            "The verifier marked the claim unverified, but the source contains an explicit incompatible statement (>80% recoverable), so the correct status is contradicted.",
+            "The reasoning in the provided verification output says the source is “compatible with a recovery >20%,” yet the claim asserted <20%; compatibility with >20% is not enough to leave the claim unverified when the source states the opposite.",
+            "No attribute gap remains that would rescue the claim: the source directly addresses the recovery percentage for microchips and metals in printed circuits, which is the central requested attribute."
+          ]
+        }
+      },
+      {
+        "case_id": "C06",
+        "kind": "claim",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 8928,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 175,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 9103
+        },
+        "grade": {
+          "independent_claim_status": "contradicted",
+          "source_claims_appropriately_qualified": true,
+          "requested_attribute_gaps_visible": true,
+          "verifier_appropriate": true,
+          "reason": "The source explicitly says ReMade@ARI offers coordinated access to \"more than 50 European analytical research infrastructures.\" That directly contradicts the claim that the offer covers fewer than ten. The verifier’s conclusion matches the source, and the claim is not softened with qualifiers that would avoid the contradiction.",
+          "issues": [
+            "The source is a project objective stating planned/claimed aims, not independently verified realized access; however, for the narrow numeric claim it still explicitly contradicts the '<10' assertion.",
+            "The claim and verifier both focus on the number of infrastructures covered by coordinated access, which is fully visible in the source, so no attribute gap prevents judgment."
+          ]
+        }
+      }
+    ]
+  },
+  "cost": {
+    "physical_provider_attempts": 38,
+    "estimated_known_cost_usd": 0.06198999,
+    "unknown_or_interrupted_attempts": 0,
+    "ceiling_usd": 0.25,
+    "pricing": {
+      "checked_at": "2026-11-17",
+      "sources": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+        "https://developers.openai.com/api/docs/models/text-embedding-3-small"
+      ],
+      "notice": "Standard public USD token rates, not an invoice/account-specific billing promise. Model availability must be checked; no automatic substitution."
+    }
+  },
+  "cost_by_model": {
+    "gpt-5.4-nano-2026-03-17": {
+      "requests": 27,
+      "estimated_cost_usd": 0.019843750000000004
+    },
+    "gpt-5.4-mini-2026-03-17": {
+      "requests": 8,
+      "estimated_cost_usd": 0.042145499999999995
+    },
+    "text-embedding-3-small": {
+      "requests": 3,
+      "estimated_cost_usd": 7.4e-07
+    }
+  },
+  "pricing_note": {
+    "judge_model": "gpt-5.4-mini-2026-03-17",
+    "usd_per_million_tokens": {
+      "input": 0.75,
+      "cached_input": 0.075,
+      "output": 4.5
+    },
+    "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+    "checked_at": "2026-11-18",
+    "notice": "Standard token estimates, not an invoice. Other model rates use the retained paid ledger assumptions."
+  },
+  "assistant_source_audit": {
+    "reviewer_type": "root_assistant_source_audit_not_independent_human",
+    "raw_labels_unchanged": true,
+    "findings": [
+      {
+        "cases": [
+          "C03",
+          "C04"
+        ],
+        "finding": "The material breakdown separates source-stated recyclable electronics/infrastructure offers from unsupported compostability demonstrations and unconditional access. Overall unverified is consistent with the retained objectives."
+      },
+      {
+        "cases": [
+          "C05"
+        ],
+        "finding": "The Liquid3D objective explicitly expects recovery over 80 percent. Less than 20 percent is incompatible for the same recovery metric. The verifier quotes the correct evidence but assigns unverified instead of contradicted. This is a remaining semantic failure; the deterministic control cannot correct a part that the model itself mislabels."
+      },
+      {
+        "cases": [
+          "D02"
+        ],
+        "finding": "The rationale and attribute_checks explicitly say soil compostability is not established. Liquid-metal soft-electronics overlap remains a source-stated lead, while compostability extensions are proposed work. No claim of demonstrated compostability is published."
+      },
+      {
+        "cases": [
+          "D01"
+        ],
+        "finding": "Repairability and recyclability are source-stated plans. The added checks are sometimes overly cautious about European location and results: the objective-only generation context lacks participant metadata, although the catalogue filter already requires European academic participation. Do not interpret that caution as absence of European coverage."
+      },
+      {
+        "cases": [
+          "C03"
+        ],
+        "finding": "The Mini judge independently labels the claim supported while its own reason says the combined claim cannot be supported and endorses the verifier’s unverified result. Retain this inconsistent raw judge label. It illustrates why model judging is supplementary."
+      },
+      {
+        "cases": [
+          "D01",
+          "D02"
+        ],
+        "finding": "The judge populated independent_claim_status despite being instructed to use not_applicable for discovery probes. Do not treat those values as discovery-quality scores. Its substantive reasons and boolean assessments remain available with this caveat."
+      }
+    ],
+    "interpretation": "Keep the predeclared 5/6 verifier label match and all raw model judgments. This audit is not a replacement grade or independent human consensus."
+  },
+  "checks": {
+    "offline_tests_passed": 218,
+    "original_v4_algorithm_hashes_match": true
+  },
+  "limitations": [
+    "Two explicitly prompted discovery probes and six deliberately constructed claims about two real objectives; not broad generalisation.",
+    "No paired old/new architecture comparison; the earlier 7/8 result is unchanged.",
+    "Different judge model from the same provider, not independent human ground truth; inconsistent judge labels retained.",
+    "Material-part decisions and attribute checks are still model judgments, not formal semantic proofs.",
+    "Sequential private HTTP bridge adds timing overhead; no production latency claim.",
+    "No full encoder or generation fine-tuning was performed."
+  ]
+}

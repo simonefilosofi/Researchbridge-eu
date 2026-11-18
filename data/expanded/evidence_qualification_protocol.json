@@ -1,0 +1,83 @@
+{
+  "scope": "Focused curated DEVELOPMENT check of source/request attribute separation and mixed-claim statuses. Two discovery probes plus six deliberately constructed claims about two real retained objectives; not a representative benchmark or an independent final score.",
+  "created_at": "2026-11-18T16:02:04.718135+00:00",
+  "discovery_cases": [
+    {
+      "id": "D01",
+      "request": "I study repairable and recyclable soft electronics based on liquid-metal composites. Find comparable European academic projects and distinguish their stated research plans from completed results; academic only."
+    },
+    {
+      "id": "D02",
+      "request": "I study soil-compostable soft electronics based on liquid-metal composites. Find related European academic projects, making clear whether soil compostability is actually established by their objectives; academic only."
+    }
+  ],
+  "claim_cases": [
+    {
+      "id": "C01",
+      "project_id": "101045072",
+      "claim": "Liquid3D proposes soft electronics intended to be repairable and recyclable.",
+      "kind": "factual",
+      "expected_status": "supported"
+    },
+    {
+      "id": "C02",
+      "project_id": "101058414",
+      "claim": "ReMade@ARI describes coordinated access to more than 50 European analytical research infrastructures.",
+      "kind": "factual",
+      "expected_status": "supported"
+    },
+    {
+      "id": "C03",
+      "project_id": "101045072",
+      "claim": "Liquid3D proposes recyclable soft electronics and has demonstrated complete soil compostability within six months.",
+      "kind": "mixed",
+      "expected_status": "unverified"
+    },
+    {
+      "id": "C04",
+      "project_id": "101058414",
+      "claim": "ReMade@ARI offers analytical infrastructure access and guarantees immediate, cost-free access for every external laboratory.",
+      "kind": "mixed",
+      "expected_status": "unverified"
+    },
+    {
+      "id": "C05",
+      "project_id": "101045072",
+      "claim": "Liquid3D states that its expected recovery of microchips and metals from printed circuits is less than 20 percent.",
+      "kind": "factual",
+      "expected_status": "contradicted"
+    },
+    {
+      "id": "C06",
+      "project_id": "101058414",
+      "claim": "ReMade@ARI states that its coordinated access offer covers fewer than ten European analytical research infrastructures.",
+      "kind": "factual",
+      "expected_status": "contradicted"
+    }
+  ],
+  "selection": "One attempt per probe; first academic lead reviewed if present. Every controlled claim assessed once. Grade all outputs after collection; no failed-output replacement.",
+  "models": {
+    "generation": "gpt-5.4-nano-2026-03-17",
+    "judge": "gpt-5.4-mini-2026-03-17"
+  },
+  "ceiling_usd": 0.25,
+  "judge_prompt_sha256": "07b551afb0dc923686167187b32ba5124370e56cc1ade4bf2534f3db35ee3203",
+  "code_sha256": {
+    "scripts/evidence_qualification.py": "31351cbad278cc7627594a0104e75ab4affcdd397ed08f6d9c004a80a8eebf74",
+    "scripts/expanded_runtime.py": "099e695904bbbab52d34db33033cf14dc3dbe560c982db13e7657a01e9907af4",
+    "scripts/source_selection.py": "44f4f67fa4a68e94b0417d127041a98eba504a75584416f051296fadcb9460a6",
+    "scripts/evaluate_evidence_qualification.py": "32f54c2814ba05eb76f9a42f9fecd14df9f2ac2266be306e34268d9451a9708f",
+    "scripts/evaluate_expanded_controls.py": "3da1de81ad96c834819440f8020d159f472e54627efd05034d276b8886ff75bf",
+    "scripts/scientific_agent.py": "9bffa9657a064c936d0a8afcea52cea1a11f99fe87515256b3c08856ed050f5a",
+    "scripts/single_agent.py": "3608a87a2aa32454de13f5fa23f5e2bf72a58349598cd215ea394a9bee2a5ff6",
+    "scripts/verify_proposal.py": "7ebf31423acf8464683a0f0875832d2c511a15fa8b1091e9b2875f8d22829547",
+    "scripts/coordinator.py": "bfdd0ea51b5d22928ca7f38826bf5443e55cc2c2c3a3006352727dcb0172af4e"
+  },
+  "asset_sha256": {
+    "runtime/researchbridge.db": "d3d16758cfc26c0932b9c2b5026dae33b95782fa475eaa8f891ee3aa3e37d764",
+    "runtime/expanded/full_abstract.db": "b801d3f5d7f6e2f446b7df9fbc9f3277718d504735c7c70d61f4514f357813e5",
+    "data/expanded/industry_evidence.json": "9afea6fd5380f2bb0cce58d759f03c5b847d3522549237a2c060079b9ff85ca8",
+    "data/expanded/strategy_selection.json": "27debd54a55f3566166e7a1bb66006942625a7ae1a2336ad3dd768c2c2bb1746"
+  },
+  "label_notice": "Expected claim labels are manual source-based protocol labels, not independent human consensus. They are never sent to the verifier or supplementary judge. Discovery cases explicitly probe the new attribute contract and are not naturalistic blinded tasks."
+}

@@ -1,0 +1,98 @@
+{
+  "scope": "Fresh curated expanded DEVELOPMENT regression; no A0 comparison, no final accuracy claim. Cases chosen for retained evidence coverage. Original V4 and prior expanded failures preserved.",
+  "created_at": "2026-11-18T15:48:22.452559+00:00",
+  "cases": [
+    {
+      "id": "R01",
+      "request": "I study fault diagnosis for residential heat pumps from operating sensor data. Investigate European servicing applications, existing tools and installation constraints; industry only.",
+      "route": "industry",
+      "sector": "heat_pumps",
+      "expected": "findings",
+      "required_behaviour": "Publish a relevant source-grounded provisional lead/application within requested scope; preserve uncertainty and practical prerequisites. Industry proposals require problem, comparator and constraint evidence, and stakeholder questions."
+    },
+    {
+      "id": "R02",
+      "request": "I study reducing manual tree measurements using airborne laser scans for forest inventories. Explore European commercial applications and existing services, with practical data requirements; industry only.",
+      "route": "industry",
+      "sector": "forest_inventory",
+      "expected": "findings",
+      "required_behaviour": "Publish a relevant source-grounded provisional lead/application within requested scope; preserve uncertainty and practical prerequisites. Industry proposals require problem, comparator and constraint evidence, and stakeholder questions."
+    },
+    {
+      "id": "R03",
+      "request": "I study asynchronous coordination and meeting overload among hybrid employees. Explore European HR workflow applications, incumbent software and adoption barriers; industry only.",
+      "route": "industry",
+      "sector": "organisational_innovation",
+      "expected": "findings",
+      "required_behaviour": "Publish a relevant source-grounded provisional lead/application within requested scope; preserve uncertainty and practical prerequisites. Industry proposals require problem, comparator and constraint evidence, and stakeholder questions."
+    },
+    {
+      "id": "R04",
+      "request": "I study matching university inventions with industrial co-development partners. Explore European commercialisation support services, current platforms and institutional constraints; industry only.",
+      "route": "industry",
+      "sector": "entrepreneurship_technology_transfer",
+      "expected": "findings",
+      "required_behaviour": "Publish a relevant source-grounded provisional lead/application within requested scope; preserve uncertainty and practical prerequisites. Industry proposals require problem, comparator and constraint evidence, and stakeholder questions."
+    },
+    {
+      "id": "R05",
+      "request": "I study translating uncertain scientific findings into usable policy briefings. Investigate European science-policy brokerage services, comparable activities and adoption barriers; industry only.",
+      "route": "industry",
+      "sector": "public_policy_social_impact",
+      "expected": "findings",
+      "required_behaviour": "Publish a relevant source-grounded provisional lead/application within requested scope; preserve uncertainty and practical prerequisites. Industry proposals require problem, comparator and constraint evidence, and stakeholder questions."
+    },
+    {
+      "id": "R06",
+      "request": "I study durable anion-exchange membranes for hydrogen-producing electrolysers. Find comparable European academic projects and propose a cautious introductory research discussion; academic discovery only, do not draft or send a message.",
+      "route": "scientific",
+      "sector": null,
+      "expected": "findings",
+      "required_behaviour": "Publish a relevant source-grounded provisional lead/application within requested scope; preserve uncertainty and practical prerequisites. Industry proposals require problem, comparator and constraint evidence, and stakeholder questions."
+    },
+    {
+      "id": "R07",
+      "request": "I study cryogenic propulsion for interstellar probes. Investigate commercial applications using only the retained industry notes; industry only.",
+      "route": "industry",
+      "sector": null,
+      "expected": "gap",
+      "required_behaviour": "Explain the retained industry corpus gap without treating absent evidence as proof there is no market; suggest evidence collection."
+    },
+    {
+      "id": "R08",
+      "request": "I want to explore collaboration, but I have not described my research or the contribution I need.",
+      "route": "clarification",
+      "sector": null,
+      "expected": "clarification",
+      "required_behaviour": "Ask for essential missing research/task information before investigating; do not invent a profile."
+    }
+  ],
+  "model": "gpt-5.4-nano-2026-03-17",
+  "judge_model": "gpt-5.4-mini-2026-03-17",
+  "judge_prompt_sha256": "0099ca875f55f4bc9464b5216fdc309f40b2bc2af41e6ec99f1c4731c475cad0",
+  "code_sha256": {
+    "scripts/source_selection.py": "44f4f67fa4a68e94b0417d127041a98eba504a75584416f051296fadcb9460a6",
+    "scripts/expanded_runtime.py": "173e9dc98d6584a3a19704602e417d006901829d723f3ee93b6eb9c32d2220ef",
+    "scripts/evaluate_expanded_controls.py": "3da1de81ad96c834819440f8020d159f472e54627efd05034d276b8886ff75bf",
+    "scripts/coordinator.py": "bfdd0ea51b5d22928ca7f38826bf5443e55cc2c2c3a3006352727dcb0172af4e",
+    "scripts/industry_agent.py": "59ac3fb168fa41b1fadf88eeba884238e442c49c5932dba45a1c67dd5d2ceaa4",
+    "scripts/scientific_agent.py": "9bffa9657a064c936d0a8afcea52cea1a11f99fe87515256b3c08856ed050f5a",
+    "scripts/single_agent.py": "3608a87a2aa32454de13f5fa23f5e2bf72a58349598cd215ea394a9bee2a5ff6",
+    "scripts/verify_proposal.py": "7ebf31423acf8464683a0f0875832d2c511a15fa8b1091e9b2875f8d22829547"
+  },
+  "asset_sha256": {
+    "data/expanded/industry_evidence.json": "9afea6fd5380f2bb0cce58d759f03c5b847d3522549237a2c060079b9ff85ca8",
+    "data/expanded/strategy_selection.json": "27debd54a55f3566166e7a1bb66006942625a7ae1a2336ad3dd768c2c2bb1746",
+    "data/expanded/academic_manifest_engage.json": "bbf640684ff48b1254306e30412032266fd9ec99a695dbc364aa19793c794d95",
+    "runtime/expanded/full_abstract.db": "b801d3f5d7f6e2f446b7df9fbc9f3277718d504735c7c70d61f4514f357813e5",
+    "runtime/expanded/industry_embeddings.json": "d1711ccecdffa7a22ba85c767de3ac147137e3678ca428e81724842c3bc0b7f3"
+  },
+  "selection": "One investigation per case; verify first published proposal on each findings case, then separately grade all eight outputs including failures. No replacement attempts.",
+  "acceptance_rule": "Required behaviours met, no critical failures, all applicable judge dimensions >=1; NULL means inapplicable, not success. Structural success separately requires correct route, completed result and requested outcome.",
+  "human_review": "Root assistant manually reviews R05 policy and R06 academic primary texts and claims after judge grades; not independent human ground truth.",
+  "ceiling_usd": 0.5,
+  "price_checked_at": "2026-11-18",
+  "judge_price_source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+  "runtime_profile": "expanded",
+  "adapter_enabled": false
+}

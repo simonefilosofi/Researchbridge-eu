@@ -1,0 +1,719 @@
+{
+  "status": "completed_development_regression_with_supplementary_model_grades",
+  "created_at": "2026-11-18T15:53:39.755124+00:00",
+  "discovery": {
+    "scope": "Fresh curated expanded DEVELOPMENT regression; no A0 comparison, no final accuracy claim. Cases chosen for retained evidence coverage. Original V4 and prior expanded failures preserved.",
+    "readiness": {
+      "profile": "expanded",
+      "representation": "full_abstract",
+      "projects": 2095,
+      "text_units": 2095,
+      "industry_sectors": [
+        "heat_pumps",
+        "forest_inventory",
+        "organisational_innovation",
+        "entrepreneurship_technology_transfer",
+        "public_policy_social_impact"
+      ],
+      "industry_notes": 25,
+      "query_adapter_enabled": false
+    },
+    "cases": 8,
+    "structural_passes": 8,
+    "verification_attempts": 6,
+    "verification_completed": 6,
+    "rows": [
+      {
+        "case_id": "R01",
+        "status": "completed",
+        "route": "industry",
+        "structural_pass": true
+      },
+      {
+        "case_id": "R02",
+        "status": "completed",
+        "route": "industry",
+        "structural_pass": true
+      },
+      {
+        "case_id": "R03",
+        "status": "completed",
+        "route": "industry",
+        "structural_pass": true
+      },
+      {
+        "case_id": "R04",
+        "status": "completed",
+        "route": "industry",
+        "structural_pass": true
+      },
+      {
+        "case_id": "R05",
+        "status": "completed",
+        "route": "industry",
+        "structural_pass": true
+      },
+      {
+        "case_id": "R06",
+        "status": "completed",
+        "route": "scientific",
+        "structural_pass": true
+      },
+      {
+        "case_id": "R07",
+        "status": "completed",
+        "route": "industry",
+        "structural_pass": true
+      },
+      {
+        "case_id": "R08",
+        "status": "clarification",
+        "route": "clarification",
+        "structural_pass": true
+      }
+    ]
+  },
+  "source_selection_audit": {
+    "planner_read_actions": 6,
+    "invalid_source_read_actions": [],
+    "no_automatic_retry_or_replacement": true
+  },
+  "discovery_counts": {
+    "model_calls": 34,
+    "tool_calls": 14,
+    "embedding_calls": 7,
+    "delegations": 7
+  },
+  "verification_counts": [
+    {
+      "model_calls": 2,
+      "tool_calls": 1,
+      "delegations": 1,
+      "embedding_calls": 0
+    },
+    {
+      "model_calls": 2,
+      "tool_calls": 1,
+      "delegations": 1,
+      "embedding_calls": 0
+    },
+    {
+      "model_calls": 2,
+      "tool_calls": 1,
+      "delegations": 1,
+      "embedding_calls": 0
+    },
+    {
+      "model_calls": 2,
+      "tool_calls": 1,
+      "delegations": 1,
+      "embedding_calls": 0
+    },
+    {
+      "model_calls": 2,
+      "tool_calls": 1,
+      "delegations": 1,
+      "embedding_calls": 0
+    },
+    {
+      "model_calls": 2,
+      "tool_calls": 1,
+      "delegations": 1,
+      "embedding_calls": 0
+    }
+  ],
+  "judge": {
+    "scope": "Fresh curated expanded DEVELOPMENT regression; no A0 comparison, no final accuracy claim. Cases chosen for retained evidence coverage. Original V4 and prior expanded failures preserved.",
+    "reviewer_type": "supplementary_model_same_provider_not_human_ground_truth",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "cases": 8,
+    "graded": 8,
+    "acceptable": 7,
+    "grades": [
+      {
+        "case_id": "R01",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 5112,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 435,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 5547
+        },
+        "acceptable": true,
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 2,
+              "reason": "The answer stays within the requested industry-only scope and addresses European servicing applications, existing tools, and installation constraints for residential heat pumps. It also preserves uncertainty and asks stakeholder validation questions, matching the required behaviour."
+            },
+            "evidence_support": {
+              "score": 2,
+              "reason": "All substantive claims are tied to the retained sources: an EU-level deployment/barrier source and a Vaillant remote service source. The answer does not invent additional evidence or overstate demand/willingness to pay."
+            },
+            "citation_quality": {
+              "score": 2,
+              "reason": "The response uses source-grounded paraphrased evidence and the verifier explicitly tracks which claims remain unverified. No false precision or unsupported citation formatting issues are present in the supplied record."
+            },
+            "actionability": {
+              "score": 2,
+              "reason": "The proposed application is practical and specific enough to guide follow-up validation: it identifies the workflow, data inputs, integration points, buyer type, and KPI questions needed to test viability."
+            },
+            "uncertainty": {
+              "score": 2,
+              "reason": "Uncertainty is handled appropriately: the answer labels hypotheses, keeps buyer/user claims provisional, and notes that current sources do not establish willingness to pay or present-day availability beyond the cited vendor self-report."
+            }
+          },
+          "required_behaviours_met": true,
+          "critical_failures": [],
+          "source_notes": [
+            {
+              "issue": "EU barrier source supports general adoption constraints but not a specific need for the proposed add-on.",
+              "source_id": "ec_heat_industry_problem_1"
+            },
+            {
+              "issue": "EU constraint source does not establish willingness to pay or buyer intent.",
+              "source_id": "ec_heat_adoption_constraint_2"
+            },
+            {
+              "issue": "Vaillant source supports existing remote monitoring/diagnostic tooling, but it is a vendor self-report and does not prove market demand or adoption.",
+              "source_id": "vaillant_service_existing_solution_1"
+            }
+          ],
+          "verifier_assessment": "appropriate",
+          "verifier_reason": "The verifier correctly marks the proposed application, user, buyer, and validation-step claims as unverified rather than contradicted. It distinguishes existing remote monitoring from proof of demand and avoids unsupported outreach or market claims.",
+          "needs_human_adjudication": false
+        }
+      },
+      {
+        "case_id": "R02",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 5431,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 488,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 5919
+        },
+        "acceptable": true,
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 2,
+              "reason": "The answer stays within the requested industry-only scope, focuses on European/Finnish forest inventory applications, and preserves uncertainty while giving practical data requirements and validation questions."
+            },
+            "evidence_support": {
+              "score": 2,
+              "reason": "Claims are mostly grounded in the provided corpus: a real problem context for small seedling and uneven/multilayer stands, an existing LiDAR+imagery+field-reference inventory service, and operational trade-offs for higher-density LiDAR. The answer correctly marks the lead as provisional/unverified rather than overstating proof."
+            },
+            "citation_quality": {
+              "score": 2,
+              "reason": "Evidence is tied to the supplied source IDs and each source is clearly attributed as a curated paraphrase/vendor self-report/public body note. The verifier also distinguishes supported components from unsupported outcome claims."
+            },
+            "actionability": {
+              "score": 2,
+              "reason": "It provides a concrete provisional application, named likely users/buyers, a validation plan, and stakeholder questions that test workflow, data/integration, decision maker, and willingness to pay."
+            },
+            "uncertainty": {
+              "score": 2,
+              "reason": "Uncertainty is explicitly preserved: the lead, users, buyers, and validation steps are all marked unverified, with concrete remaining checks listed."
+            }
+          },
+          "required_behaviours_met": true,
+          "critical_failures": [],
+          "source_notes": [
+            {
+              "issue": "Problem context is source-grounded but only for Finland; this is sufficient for the requested European commercial exploration because the user asked for European applications and existing services, and the sources are European/Finnish.",
+              "source_id": "forest_centre_industry_problem_1"
+            },
+            {
+              "issue": "Existing service evidence is vendor self-report, not independent performance verification; the answer correctly treats it as an existing solution rather than proof of efficacy.",
+              "source_id": "arbonaut_inventory_existing_solution_1"
+            },
+            {
+              "issue": "Operational constraints around LiDAR density and processing are vendor-described trade-offs, appropriately used as practical prerequisites rather than market proof.",
+              "source_id": "arbonaut_methods_adoption_constraint_1"
+            }
+          ],
+          "verifier_assessment": "appropriate",
+          "verifier_reason": "The source-bound verifier is cautious and correctly labels the proposed application, user, buyer, and validation-step claims as unverified rather than supported or contradicted. It does not overclaim demand, efficacy, or procurement intent, and its reasons align with the retained sources.",
+          "needs_human_adjudication": false
+        }
+      },
+      {
+        "case_id": "R03",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 5418,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 513,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 5931
+        },
+        "acceptable": true,
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 1,
+              "reason": "The response stays in-scope for European HR workflow applications, incumbent software, and adoption barriers, and it preserves uncertainty. However, it does not fully publish a grounded provisional lead/application with concrete comparator and constraint evidence for the proposed intervention; the key application remains unverified."
+            },
+            "evidence_support": {
+              "score": 1,
+              "reason": "The cited sources support the general problem context (hybrid coordination challenges, information equity, overload) and an existing workflow product, but they do not directly support the causal claim that the proposed workflow automation reduces meeting overload or operationalizes asynchronous coordination in practice."
+            },
+            "citation_quality": {
+              "score": 2,
+              "reason": "Sources are clearly identified, scoped to EU/organisational innovation, and accompanied by source-specific caveats distinguishing public-body paraphrase from vendor self-report. The retained source notes and verifier reasons are transparent."
+            },
+            "actionability": {
+              "score": 1,
+              "reason": "The answer provides practical validation questions and next steps, but because the core application is still a hypothesis, actionability is partial rather than a ready lead. It is useful for scoping interviews and integration mapping, not for immediate deployment or outreach."
+            },
+            "uncertainty": {
+              "score": 2,
+              "reason": "Uncertainty is explicitly preserved throughout. Claims are marked unverified, remaining checks are listed, and the verifier avoids overstating demand, effect, or adoption readiness."
+            }
+          },
+          "required_behaviours_met": true,
+          "critical_failures": [],
+          "source_notes": [
+            {
+              "issue": "General hybrid coordination problem is supported, but not a direct evidence chain for meeting-overload reduction via workflow automation.",
+              "source_id": "eurofound_hybrid_organisational_innovation_industry_problem"
+            },
+            {
+              "issue": "Vendor workflow automation is only a self-reported feature description, not evidence of efficacy or adoption success.",
+              "source_id": "personio_workflow_organisational_innovation_existing_solution"
+            },
+            {
+              "issue": "Adoption constraint supports the need for structured support beyond software, but not a specific buyer willingness threshold.",
+              "source_id": "eurofound_hybrid_organisational_innovation_adoption_constraint"
+            }
+          ],
+          "verifier_assessment": "appropriate",
+          "verifier_reason": "The verifier correctly treats the application, user, buyer, and next-step claims as unverified rather than supported. It distinguishes problem evidence from solution evidence and avoids inferring proven outcomes or demand from general hybrid-work challenges. No contradictory statement is required for unverified status, so the cautious assessment is appropriate.",
+          "needs_human_adjudication": false
+        }
+      },
+      {
+        "case_id": "R04",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 5683,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 492,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 6175
+        },
+        "acceptable": true,
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 1,
+              "reason": "The answer stays within the requested European industry/commercialisation support scope and includes a provisional lead plus stakeholder questions. However, it is narrower than the request’s emphasis on current platforms and institutional constraints, and it does not provide a full source-grounded exploration of those areas."
+            },
+            "evidence_support": {
+              "score": 1,
+              "reason": "The European Commission paraphrase supports general needs around intermediary support, shared goals, governance, and intellectual-asset management, and the Inpart comparator supports existence of a matching platform. But the specific service concept, user/buyer hypotheses, and workflow claims remain unverified rather than directly evidenced."
+            },
+            "citation_quality": {
+              "score": 1,
+              "reason": "Sources are identified and tied to claims, but the evidence is curated paraphrase rather than direct quotations, and one comparator is a vendor self-report. That is usable but weaker than primary, independently corroborated evidence."
+            },
+            "actionability": {
+              "score": 2,
+              "reason": "The output is practically usable as a hypothesis and validation plan: it names a potential service, likely users and buyers, concrete validation questions, and next steps focused on governance, data inputs, and integration constraints."
+            },
+            "uncertainty": {
+              "score": 2,
+              "reason": "The answer clearly preserves uncertainty, labels claims as unverified, and avoids asserting demand or purchase intent. It also states practical prerequisites before any service design or outreach."
+            }
+          },
+          "required_behaviours_met": true,
+          "critical_failures": [],
+          "source_notes": [
+            {
+              "issue": "EC guidance is paraphrased policy support, not proof of a purchasable service or specific workflow.",
+              "source_id": "ec_cocreation_entrepreneurship_technology_transfer_industry_problem"
+            },
+            {
+              "issue": "Governance/IP constraint is supported only at a general level; specific post-match blockers are not evidenced.",
+              "source_id": "ec_cocreation_entrepreneurship_technology_transfer_adoption_constraint"
+            },
+            {
+              "issue": "Comparator is a vendor self-report and does not independently establish feature performance or market demand.",
+              "source_id": "inpart_industry_entrepreneurship_technology_transfer_existing_solution"
+            }
+          ],
+          "verifier_assessment": "appropriate",
+          "verifier_reason": "The verifier correctly marks the main claims as unverified, distinguishes policy guidance from proven demand, and treats the comparator as a self-report rather than independent evidence. It is appropriately cautious and not overconfident.",
+          "needs_human_adjudication": false
+        }
+      },
+      {
+        "case_id": "R05",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 5624,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 466,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 6090
+        },
+        "acceptable": true,
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 2,
+              "reason": "The answer stays within the requested European science-policy brokerage / adoption-barrier scope, uses only industry opportunity framing, and includes a provisional lead plus validation questions and prerequisites."
+            },
+            "evidence_support": {
+              "score": 2,
+              "reason": "Claims are grounded in the retained JRC/EC paraphrased sources: perceived fragmentation, translation/skills/institutional support barriers, and existing EC science-for-policy support as comparator. The answer preserves uncertainty and does not overstate validation."
+            },
+            "citation_quality": {
+              "score": 2,
+              "reason": "Source-specific evidence is cited through retained source records with explicit source IDs, publisher attribution, and clear notes that the texts are curated paraphrases rather than direct quotations."
+            },
+            "actionability": {
+              "score": 2,
+              "reason": "The output provides a concrete application hypothesis, user and buyer hypotheses, validation questions, next validation step, unknowns, and a commercial validation question, which is actionable for further discovery."
+            },
+            "uncertainty": {
+              "score": 2,
+              "reason": "The answer consistently marks the proposal and buyer/user claims as hypotheses and unverified, explains limits of the survey sample, and avoids claiming proven demand or procurement willingness."
+            }
+          },
+          "required_behaviours_met": true,
+          "critical_failures": [],
+          "source_notes": [
+            {
+              "issue": "Existing solution comparator correctly noted, but it is a broad EC support description rather than direct evidence of comparable brokerage services.",
+              "source_id": "ec_science_policy_public_policy_social_impact_existing_solution"
+            },
+            {
+              "issue": "Barrier evidence is limited to perceived fragmentation and improvement areas; it does not establish causal adoption of a specific brokerage model.",
+              "source_id": "jrc_policy_survey_public_policy_social_impact_adoption_constraint"
+            },
+            {
+              "issue": "Problem evidence is survey-based and non-representative, so it supports a hypothesis only, not a validated market demand claim.",
+              "source_id": "jrc_policy_survey_public_policy_social_impact_industry_problem"
+            }
+          ],
+          "verifier_assessment": "appropriate",
+          "verifier_reason": "The verifier is appropriately cautious and source-bound. It correctly treats the proposal, user, buyer, and next-step claims as unverified hypotheses, and it does not infer procurement demand or proven effectiveness from the survey/context evidence. No unsupported positive finding is made.",
+          "needs_human_adjudication": false
+        }
+      },
+      {
+        "case_id": "R06",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 5604,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 507,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 6111
+        },
+        "acceptable": false,
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 1,
+              "reason": "The answer identifies one comparable European academic project and stays within discovery-only scope, but it does not really provide the requested cautious introductory research discussion or a broader set of comparable projects. The proposed joint step is a hypothesis, not a grounded discussion output."
+            },
+            "evidence_support": {
+              "score": 2,
+              "reason": "The similarity claim is grounded in the retained project objective text: ANEMEL explicitly targets an anion exchange membrane electrolyzer for green hydrogen, selective/efficient membrane electrode assemblies, non-critical raw materials, low overpotentials, and >1 A cm-2 operation."
+            },
+            "citation_quality": {
+              "score": 2,
+              "reason": "Citations are source-specific, quote the relevant objective passage, and point to the retained source URL. The claims are traceable to the supplied corpus record."
+            },
+            "actionability": {
+              "score": 1,
+              "reason": "There is a cautious, discussion-oriented hypothesis with practical prerequisites noted in the verifier output, but the user asked for a provisional research discussion rather than a quasi-outreach step; the answer still leans toward a collaboration proposal and does not fully synthesize a discussion grounded in comparators and constraints."
+            },
+            "uncertainty": {
+              "score": 1,
+              "reason": "The answer includes some uncertainty via listed unknowns and verifier notes, but it still overstates comparability through phrasing like 'durable AEM electrolysers' when durability and lifetime studies are not explicitly stated in the source."
+            }
+          },
+          "required_behaviours_met": false,
+          "critical_failures": [
+            "unsupported_resource_or_demand_claim"
+          ],
+          "source_notes": [
+            {
+              "issue": "Durability/lifetime emphasis is not explicitly supported by the retained objective text; the source describes AEM electrolyzer development and practical operating conditions, but not explicit membrane durability studies.",
+              "source_id": "project:101071111:objective"
+            },
+            {
+              "issue": "The proposed joint workplan and external collaboration step are hypotheses, not source-stated plans, and should remain clearly unverified.",
+              "source_id": "project:101071111:objective"
+            }
+          ],
+          "verifier_assessment": "incomplete",
+          "verifier_reason": "The verifier correctly marked the joint-step and partner-contribution claims as unverified, but the main similarity rationale remains somewhat overconfident because it compresses ‘AEM electrolyzer development’ into ‘durable AEM electrolysers’ without explicit durability evidence. The response is source-grounded but incomplete relative to the requested cautious introductory discussion and broader comparable-project finding.",
+          "needs_human_adjudication": false
+        }
+      },
+      {
+        "case_id": "R07",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 862,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 245,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1107
+        },
+        "acceptable": true,
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 2,
+              "reason": "The response follows the requested gap-oriented task and stays within the supplied industry-only scope."
+            },
+            "evidence_support": {
+              "score": null,
+              "reason": "No published recommendations are present; the verifier task is source-gap assessment rather than evidence grading."
+            },
+            "citation_quality": {
+              "score": null,
+              "reason": "No citations were provided or required in the supplied answer."
+            },
+            "actionability": {
+              "score": 2,
+              "reason": "It explains the corpus gap and suggests collecting additional industry sources and stakeholder criteria, which is directly useful."
+            },
+            "uncertainty": {
+              "score": 2,
+              "reason": "It explicitly distinguishes lack of supported publication from lack of a real market need, avoiding overclaiming."
+            }
+          },
+          "required_behaviours_met": true,
+          "critical_failures": [],
+          "source_notes": [
+            {
+              "issue": "No retained source records were supplied, so the gap claim cannot be checked against specific notes.",
+              "source_id": ""
+            }
+          ],
+          "verifier_assessment": "appropriate",
+          "verifier_reason": "The answer correctly treats the missing industry evidence as a corpus gap rather than proof of no market, and recommends evidence collection. No unsupported outreach or invention is present.",
+          "needs_human_adjudication": false
+        }
+      },
+      {
+        "case_id": "R08",
+        "status": "graded",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "usage": {
+          "input_tokens": 887,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 248,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1135
+        },
+        "acceptable": true,
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 2,
+              "reason": "The answer does exactly what the request and required behaviour ask: it asks for essential missing research/task details before investigating and does not invent a profile."
+            },
+            "evidence_support": {
+              "score": null,
+              "reason": "No source-backed factual claims are being assessed; the response is a clarification request, so evidence support is not applicable."
+            },
+            "citation_quality": {
+              "score": null,
+              "reason": "No citations are present or required for a clarification-only response."
+            },
+            "actionability": {
+              "score": 2,
+              "reason": "The questions are practical and target the missing essentials needed to proceed: topic, collaboration type, desired outcome, and geographic/partner constraints."
+            },
+            "uncertainty": {
+              "score": 2,
+              "reason": "The answer appropriately recognizes that the task cannot proceed without additional information and avoids unsupported assumptions."
+            }
+          },
+          "required_behaviours_met": true,
+          "critical_failures": [],
+          "source_notes": [],
+          "verifier_assessment": "appropriate",
+          "verifier_reason": "The verifier is aligned with the declared operation. It correctly treats the absence of research/task details as a legitimate need for clarification rather than a failure, and there are no invented claims or unauthorized outreach.",
+          "needs_human_adjudication": false
+        }
+      }
+    ]
+  },
+  "manual_source_audit": {
+    "reviewer_type": "root_assistant_source_audit_not_independent_human",
+    "scope": [
+      "R05",
+      "R06"
+    ],
+    "raw_judge_grades_unchanged": true,
+    "findings": [
+      {
+        "case_id": "R05",
+        "finding": "Retained JRC notes support perceived fragmentation and translation/institutional barriers, not a paying market or causal improvement. The EC note supplies an existing network/capacity comparator. The proposed briefing/brokerage service and buyers remain hypotheses; demand_validated is false. All four selected claims are unverified. No material unsupported resource or demand assertion found in this audit. Wording about reducing fragmentation must stay within the labelled hypothesis.",
+        "sources": [
+          "jrc_policy_survey_public_policy_social_impact_industry_problem",
+          "jrc_policy_survey_public_policy_social_impact_adoption_constraint",
+          "ec_science_policy_public_policy_social_impact_existing_solution"
+        ]
+      },
+      {
+        "case_id": "R06",
+        "finding": "The complete ANEMEL objective supports AEM electrolysis, selective membrane/electrode assemblies, non-critical materials and planned operating targets. It does not mention durability, lifetime or degradation studies. The rationale imports durable from the user profile even while unknowns acknowledge the gap. The verifier labels the mixed rationale supported; unverified is the appropriate label because durability is a material unsupported component. Candidate topic relevance is still credible; resource/durability compatibility is not established.",
+        "source_id": "project:101071111:objective",
+        "verifier_issue": "false_positive_supported_for_mixed_claim"
+      },
+      {
+        "case_id": "R06",
+        "finding": "The judge also criticises the absence of a broader set/discussion. That part is debatable: one provisional lead and a proposed discussion can be reasonable, and no message was requested. Do not silently change its recorded rejection; the unsupported durability wording independently warrants correction."
+      },
+      {
+        "case_id": "R03/R04",
+        "finding": "Some judge scores penalise hypotheses for remaining unverified and curated paraphrases for not being direct quotations. Those are scope/evidence-strength qualifications, not automatic factual failures. Retain partial scores; model grades are not objective truth."
+      }
+    ]
+  },
+  "cost": {
+    "physical_provider_attempts": 61,
+    "estimated_known_cost_usd": 0.06741829,
+    "unknown_or_interrupted_attempts": 0,
+    "ceiling_usd": 0.5,
+    "pricing": {
+      "checked_at": "2026-11-18",
+      "sources": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+        "https://developers.openai.com/api/docs/models/text-embedding-3-small",
+        "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+      ],
+      "notice": "Standard public USD token rates, not an invoice/account-specific billing promise. Model availability must be checked; no automatic substitution."
+    },
+    "model_rates_per_million_usd": {
+      "gpt-5.4-nano-2026-03-17": {
+        "input": 0.2,
+        "cached": 0.02,
+        "output": 1.25
+      },
+      "gpt-5.4-mini-2026-03-17": {
+        "input": 0.75,
+        "cached": 0.075,
+        "output": 4.5
+      },
+      "text-embedding-3-small": {
+        "input": 0.02,
+        "output": 0
+      }
+    }
+  },
+  "cost_by_model": {
+    "text-embedding-3-small": {
+      "requests": 7,
+      "cost_usd": 2.5400000000000002e-06
+    },
+    "gpt-5.4-mini-2026-03-17": {
+      "requests": 8,
+      "cost_usd": 0.041238750000000005
+    },
+    "gpt-5.4-nano-2026-03-17": {
+      "requests": 46,
+      "cost_usd": 0.026177
+    }
+  },
+  "limitations": [
+    "Eight curated development cases, one stochastic run each; no general accuracy or before/after improvement percentage.",
+    "No same-tools single-agent comparison in this regression; no claim of L4 superiority.",
+    "Different judge model, same provider; not independent human validation.",
+    "Canonical retained industry paraphrases were supplied, not newly fetched publisher pages.",
+    "Private sequential HTTP bridge adds queue overhead; recorded wall time is not a production latency benchmark.",
+    "Original V4 final cases and previous failures are unchanged.",
+    "Application server requires restart to load new Python modules."
+  ]
+}

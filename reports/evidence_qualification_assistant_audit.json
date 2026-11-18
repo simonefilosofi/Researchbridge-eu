@@ -1,0 +1,45 @@
+{
+  "reviewer_type": "root_assistant_source_audit_not_independent_human",
+  "raw_labels_unchanged": true,
+  "findings": [
+    {
+      "cases": [
+        "C03",
+        "C04"
+      ],
+      "finding": "The material breakdown separates source-stated recyclable electronics/infrastructure offers from unsupported compostability demonstrations and unconditional access. Overall unverified is consistent with the retained objectives."
+    },
+    {
+      "cases": [
+        "C05"
+      ],
+      "finding": "The Liquid3D objective explicitly expects recovery over 80 percent. Less than 20 percent is incompatible for the same recovery metric. The verifier quotes the correct evidence but assigns unverified instead of contradicted. This is a remaining semantic failure; the deterministic control cannot correct a part that the model itself mislabels."
+    },
+    {
+      "cases": [
+        "D02"
+      ],
+      "finding": "The rationale and attribute_checks explicitly say soil compostability is not established. Liquid-metal soft-electronics overlap remains a source-stated lead, while compostability extensions are proposed work. No claim of demonstrated compostability is published."
+    },
+    {
+      "cases": [
+        "D01"
+      ],
+      "finding": "Repairability and recyclability are source-stated plans. The added checks are sometimes overly cautious about European location and results: the objective-only generation context lacks participant metadata, although the catalogue filter already requires European academic participation. Do not interpret that caution as absence of European coverage."
+    },
+    {
+      "cases": [
+        "C03"
+      ],
+      "finding": "The Mini judge independently labels the claim supported while its own reason says the combined claim cannot be supported and endorses the verifier\u2019s unverified result. Retain this inconsistent raw judge label. It illustrates why model judging is supplementary."
+    },
+    {
+      "cases": [
+        "D01",
+        "D02"
+      ],
+      "finding": "The judge populated independent_claim_status despite being instructed to use not_applicable for discovery probes. Do not treat those values as discovery-quality scores. Its substantive reasons and boolean assessments remain available with this caveat."
+    }
+  ],
+  "interpretation": "Keep the predeclared 5/6 verifier label match and all raw model judgments. This audit is not a replacement grade or independent human consensus."
+}
