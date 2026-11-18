@@ -1,0 +1,25 @@
+{
+  "candidate_records": 15056,
+  "pool_categories": {
+    "description_and_email": 4619,
+    "neither": 8953,
+    "description_only": 1086,
+    "email_only": 398
+  },
+  "retained_description_review_pool": 5705,
+  "matching_eligible_descriptions": 28,
+  "selection_states": {
+    "description_and_identity_review_pending": 5665,
+    "excluded_no_description": 9351,
+    "eligible_description": 28,
+    "identity_pending": 12
+  },
+  "eligible_contact_states": {
+    "email_available_requires_review": 28
+  },
+  "unreviewed_email_leads_promoted": 0,
+  "recipient_approvals_created": 0,
+  "dense_embeddings_created": 0,
+  "production_agent_integration": false,
+  "policy": "Keep sourced descriptions with or without email. Only explicit description/identity review admits entity text to matching. Email-only records stay in enrichment. Contacts are metadata and require user review; no sending."
+}

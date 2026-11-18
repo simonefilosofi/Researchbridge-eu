@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-11-18T22:32:13.607210+00:00",
+  "inputs": {
+    "data/market/enrichment_queue_v2.jsonl.gz": "449a6e548741eb1608e8d4024fc9bf5d8f6e72a31ba8085451266860a71cf566",
+    "data/market/reviewed_entity_profiles.json": "edc789151a5ab5292dba63e9999206d547bdd6c13c9d53e9490390a886343a95"
+  },
+  "review_decisions": "data/market/corpus_review_decisions.json",
+  "review_decisions_sha256": "1d653cbb2965d66a3bfe58145c910a3afd56ee019eefe73725ebdc0a89961cb5",
+  "selector": "scripts/select_market_corpus.py",
+  "selector_sha256": "2a2730a9bb436e933ed25c733082330c57ee6ed61a48e585906a2527554ba65e",
+  "outputs": {
+    "data/market/matching_corpus.json": "13bcc623cd7d8ef48b1096de65a0b658886521e6deedb6532dad3efa553e6915",
+    "data/market/description_review_pool.jsonl.gz": "01c50c0ffc538e68e8873da405fd9dbf52d4a1fc2fcb8af0f80441f4a52f6149",
+    "runtime/market_corpus.db": "493e2b14a74ec012611389923ce788311dea7d9a19e40b622ba9511f89977aa6",
+    "reports/market_corpus_selection.json": "960dd8bb7098647ca379848c3e69f86a4a4aba9fdab9243146db5080c428aa64"
+  },
+  "policy": "Description and identity review determine matching eligibility. A missing email never excludes a reviewed description. No contacts in embedding text; no automatic approval, real sending or new dense embeddings."
+}

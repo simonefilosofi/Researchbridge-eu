@@ -1,0 +1,694 @@
+{
+  "version": 1,
+  "policy": "Useful sourced descriptions determine corpus eligibility. Email availability determines contact state only. Unreviewed identity or description never becomes eligible automatically.",
+  "reviews": [
+    {
+      "market_id": "cordis:999778419:DE",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "eurice_about",
+      "identity_source_ids": [
+        "eurice_imprint"
+      ],
+      "basis": "Official imprint matches source entity name and Germany; no independent registry verification. Related venture builders are separate organisations.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "5a2b16d6771c5685ad19826f54ddb323fd85b034fbff758dab082d50a74fd2df",
+      "source_sha256": {
+        "eurice_imprint": "0231d623294e47066798c66b1688ea0d93417c93a5f55c62cf876168280f6f0c",
+        "eurice_about": "6d8dd352f5e24c0efe3db25443be3d17864a84c2754fda81e9c609ed22889bd4"
+      }
+    },
+    {
+      "market_id": "cordis:908114874:BE",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "zabala_brussels",
+      "identity_source_ids": [
+        "zabala_legal"
+      ],
+      "basis": "Official legal notice identifies ZABALA BRUSSELS SPRL in Belgium. The Brussels office is a group route; it is not the Spanish subsidiary. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "a9402b4ddcb161e2449b49fc6d9aaa96dac9156b8d0e12ffa552c72a5c68f1ad",
+      "source_sha256": {
+        "zabala_legal": "2671e7c5c348da86b6a0035db9001fd1bff36f8a61db14511f27437558338094",
+        "zabala_brussels": "8db290d17f2fd1c5db847e92832be39cb83f2d29986215df23bdc704ddbba24a"
+      }
+    },
+    {
+      "market_id": "cordis:998325941:IT",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "deepblue_about",
+      "identity_source_ids": [
+        "deepblue_contact"
+      ],
+      "basis": "Official contact page identifies Deep Blue S.r.l. and Rome, Italy; name and country match CORDIS. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "e9de772855ec7c9c6313c9cea9bd55a1ac5469397e7c0bf11f8f82480030713a",
+      "source_sha256": {
+        "deepblue_about": "c5c82d20df57249fd37b043c27298a7ff5fd0d6411c08e9fda9e1ba4d3821e10",
+        "deepblue_contact": "a3e804150d3a7444f454ff7492f69cdf4fead852e64a38246aed3b2c4e6fe4cb"
+      }
+    },
+    {
+      "market_id": "cordis:960652402:NL",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "innoenergy_investors",
+      "identity_source_ids": [
+        "innoenergy_legal"
+      ],
+      "basis": "Official site terms identify KIC InnoEnergy SE in the Netherlands. Separate from similarly named Swiss innoEnergy GmbH and regional subsidiaries. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "62a5f381c3c9f9fa8f67a10f1ae5dfbedf5e116ed3362aa7dea63d841a9b7a66",
+      "source_sha256": {
+        "innoenergy_legal": "1d2659d70c6f3270dacfef8a3d73647f76f9e464c78598fb9dd59e12408744ec",
+        "innoenergy_contact": "9960d7a6f3223e3bcb535e22a5bf89b4bdaa6af9da204225519fa74e285cb8b7",
+        "innoenergy_investors": "fa9e06189feff0b349c05ee92e1bdcea220dc85a359b54ba337af7e7c2c43a86"
+      }
+    },
+    {
+      "market_id": "cordis:998454369:CH",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_bdb2aec4f4",
+      "identity_source_ids": [
+        "review2_bdb2aec4f4",
+        "review2_bdb2aec4f4"
+      ],
+      "basis": "Company footer names accelopment Schweiz AG; do not merge other offices into this legal source record. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "1091bde3e75608b625cc62846c87a80ea7bd7dc4234dd0b4c5fffe8a403e797e",
+      "source_sha256": {
+        "review2_bdb2aec4f4": "c2f8ce58adb705cc6995aeedd7695d54b64022fcd381303fe884de066342bedf"
+      }
+    },
+    {
+      "market_id": "cordis:998621694:NL",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_2bffcb02d6",
+      "identity_source_ids": [
+        "review2_2bffcb02d6",
+        "review2_2bffcb02d6"
+      ],
+      "basis": "Company page identifies MARIS B.V. in Nootdorp, the Netherlands. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "b23d5501618e5127a88b29de5ce2dd4cd4803c85eb45bf3e1f44d0eeb7801092",
+      "source_sha256": {
+        "review2_2bffcb02d6": "c3e0ef68ed1ee2ca717829d375b711a055c21929a797c8d004c3468841b23dc5"
+      }
+    },
+    {
+      "market_id": "cordis:999744081:NL",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_c0cb7d1c06",
+      "identity_source_ids": [
+        "review2_c0cb7d1c06",
+        "review2_c0cb7d1c06"
+      ],
+      "basis": "Site identifies Biomass Technology Group; use this office route rather than infer a direct researcher. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "6932649b029cae4dbe2db52194a84b5b09744efe624e9f204efbd0f55fac4b08",
+      "source_sha256": {
+        "review2_c0cb7d1c06": "27ecb36054e127db0422eb298fc47b724146b0ee9615531ccf37adfc28833c2d"
+      }
+    },
+    {
+      "market_id": "cordis:969470478:AT",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_505a28580e",
+      "identity_source_ids": [
+        "review2_505a28580e",
+        "review2_505a28580e_contact"
+      ],
+      "basis": "Official contact page identifies SYNYO GmbH in Vienna, Austria. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "1661064f1c665a962caa73d670d8fc97615517f9f7276b08896fffe5d6a2a6a7",
+      "source_sha256": {
+        "review2_505a28580e": "614eb4e60fd7da63e4419596661ac73a6f5074212c94a7283d1fed8016ad6b2e",
+        "review2_505a28580e_contact": "05aedc930c2933914fe0e7f389256c5907241efbde715ea8df9f4a3169ba0a6f"
+      }
+    },
+    {
+      "market_id": "cordis:999482666:DE",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_aaaa623fb6",
+      "identity_source_ids": [
+        "review2_aaaa623fb6",
+        "review2_aaaa623fb6"
+      ],
+      "basis": "Company footer identifies Rupprecht Consult Forschung & Beratung GmbH in Cologne. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "3f022d4dc90f7eeb951584702a394ca5b0c333444842b2c8a0ea8575cf0958ac",
+      "source_sha256": {
+        "review2_aaaa623fb6": "49d5fda924486004c17208eb4e664ba8630246cc3c868bfe7b8740d75b8c70a2"
+      }
+    },
+    {
+      "market_id": "cordis:969017973:CY",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_2ba862b215",
+      "identity_source_ids": [
+        "review2_2ba862b215",
+        "review2_2ba862b215_contact"
+      ],
+      "basis": "Official contact page identifies the Nicosia, Cyprus headquarters. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "110b6fd027e1a8efd5f2ff23069c6efd063025d971c2f4b91f4015dc482d1366",
+      "source_sha256": {
+        "review2_2ba862b215_contact": "4c9a286d0a29da37b1fa10123301876fa99459cd48588e6b5bbf48754b6b44c2",
+        "review2_2ba862b215": "03c44d636b0cf6cece35bd6f911f2a65066808842a6698ad89f6adde1dd21b5a"
+      }
+    },
+    {
+      "market_id": "cordis:953847464:ES",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_62753f5f52",
+      "identity_source_ids": [
+        "review2_62753f5f52",
+        "review2_62753f5f52"
+      ],
+      "basis": "Site description explicitly names INNCEINNMAT S.L.; CEINNMAT is its published brand. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "aceb7f113d7bb61c02673ac8a95034ff3f73cdb13ef48339e1605a2f4eb22ee7",
+      "source_sha256": {
+        "review2_62753f5f52": "c0592ccb300052c939d4e71ed204b11625529a6428468453d25f1bc180589837"
+      }
+    },
+    {
+      "market_id": "cordis:933962949:DK",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_14db1c6d66",
+      "identity_source_ids": [
+        "review2_14db1c6d66",
+        "review2_14db1c6d66_contact"
+      ],
+      "basis": "Contact page identifies Nordic Bioscience in Herlev, Denmark; the email domain differs from its website domain. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "6d82bfc637c5e63e797f7895d44af50da0c5a948c9a9375b3e293b7a7df4cfb2",
+      "source_sha256": {
+        "review2_14db1c6d66_contact": "8881f98a83d9c14993f40ab8d66848a9d6f6c955f04fe20a5e5e3fe0155c8837",
+        "review2_14db1c6d66": "8b832eaa59eaf2cbbb7f216fa3c4974efde563dca20298e3070ab2a209342de5"
+      }
+    },
+    {
+      "market_id": "cordis:970666488:ES",
+      "decision": "identity_pending",
+      "description_source_id": "review2_066706b05b",
+      "identity_source_ids": [
+        "review2_066706b05b",
+        "review2_066706b05b"
+      ],
+      "basis": "Official site lists a Barcelona address; contracting legal name should be confirmed before engagement. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "c0b96321cf145c96c5355ebb7478c55ef31cba7065d4f968c5d790ca544ee579",
+      "source_sha256": {
+        "review2_066706b05b": "e3dc897917a11bc8383459f05e8fb5a3effe103be43fae1c65fd2f7d904cdf0a"
+      }
+    },
+    {
+      "market_id": "cordis:999751744:GR",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_2d10b71642",
+      "identity_source_ids": [
+        "review2_2d10b71642",
+        "review2_2d10b71642"
+      ],
+      "basis": "Official site footer identifies Athens Technology Center S.A. in Athens. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "dc381e0b29d0c87dd209b30c9c8a4bc92b943f9fce5051f3df483298f5fc369e",
+      "source_sha256": {
+        "review2_2d10b71642": "c29baa8a95781bba48f8774ef8b6c54d2d4b3678343c79a814419aba90d5f578"
+      }
+    },
+    {
+      "market_id": "cordis:998081016:IT",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_6bb2a80f11",
+      "identity_source_ids": [
+        "review2_6bb2a80f11",
+        "review2_6bb2a80f11"
+      ],
+      "basis": "Official company footer identifies an Orbassano, Italy address and company registration details; certified legal mailbox excluded. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "47767fe479af14307cead320a9413a13d1c88f37879d53ebe0d3eb7edf7f06e6",
+      "source_sha256": {
+        "review2_6bb2a80f11": "c8da75e51fdeea1d52b5b2761ef7b95a8aaf379d81bb1cc2bcdd93a650464282"
+      }
+    },
+    {
+      "market_id": "cordis:900885658:IE",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_target_f6s_about",
+      "identity_source_ids": [
+        "review2_target_f6s_about",
+        "review2_target_f6s_home"
+      ],
+      "basis": "Official about page explicitly identifies F6S Network Ireland Limited with PIC 900885658; the separate nonprofit PIC is not merged. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "021edfe44f091010d4bdc0cced2205b72bfdf320379f84c5924856c0c4ede006",
+      "source_sha256": {
+        "review2_target_f6s_home": "1eef04b3a87786509e10c9b41b5309df6696ce8fc58b157f9807d1fb2dd49d38",
+        "review2_target_f6s_about": "a5383e81412dfa14372aa98b2fa74ebd6415b020072fb66b06d9e356ee0dcfd6"
+      }
+    },
+    {
+      "market_id": "cordis:984682406:FI",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_c7a958f063",
+      "identity_source_ids": [
+        "review2_c7a958f063",
+        "review2_target_arbonaut_proms"
+      ],
+      "basis": "Official ProMS page identifies Oy Arbonaut Ltd. in Joensuu, Finland; the contact is specific to ProMS. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "6d4989b70c1261c815f24d474888df24fa1f5f1370c58429e663129326bdce99",
+      "source_sha256": {
+        "review2_c7a958f063": "0eae37fe442bcadd5d8dbe2c145d5673b87f6d02897355e318a781a00df8da2b",
+        "review2_target_arbonaut_proms": "1e2d1e9e86bd7361ee236a2e3b3b37c935884d7a56c28fd42f3298c8cf41f239"
+      }
+    },
+    {
+      "market_id": "cordis:999568608:GR",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_target_qplan",
+      "identity_source_ids": [
+        "review2_target_qplan",
+        "review2_target_qplan"
+      ],
+      "basis": "Official site identifies a Thessaloniki address and company registration number; distinguish this domain from similarly named Q-PLAN organisations. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "dfc3d3b3ee02dafb8793eac244929febb1c8a0c9f1271dc856c542f7a1014cd5",
+      "source_sha256": {
+        "review2_target_qplan": "e784e1bd426f841fa6d9edd3bbfe9da605f3b6968fee2814a30696cedb7370d6"
+      }
+    },
+    {
+      "market_id": "cordis:912743326:ES",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_target_lomartov_home",
+      "identity_source_ids": [
+        "review2_target_lomartov_home",
+        "review2_target_lomartov_contact"
+      ],
+      "basis": "Official footer identifies LOMARTOV S.L. in Burjassot, Valencia, Spain. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "c9e51c21b110d3f56ce66a7e40e755dd1ef56f246c70517aef73d5b53994991c",
+      "source_sha256": {
+        "review2_target_lomartov_contact": "2274faf57df0abcfc1b7a6632f25b74b9f9ae00df35a8105535a2961aac8064b",
+        "review2_target_lomartov_home": "d88bc10e5ac2b0b10c58d46f59a604ee11d858aade24d32ef719ece026ddaa70"
+      }
+    },
+    {
+      "market_id": "cordis:999735157:IT",
+      "decision": "identity_pending",
+      "description_source_id": "review2_6b7ee6ce3f",
+      "identity_source_ids": [
+        "review2_6b7ee6ce3f",
+        "review2_6b7ee6ce3f_contact"
+      ],
+      "basis": "Official site matches the META Group brand; an independent legal-entity identity check remains open. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "c1000937c3570861d70442cbea4f3a299692b3082e356d8a898db0dccc911661",
+      "source_sha256": {
+        "review2_6b7ee6ce3f": "9a678620ec4bd925018f6f1886082ef96845b7154053b3a347f452e796b24d9f",
+        "review2_6b7ee6ce3f_contact": "31f7a3fb087fc6255a9e4b069b27f249462bf61d7f8034b0560053761bec27c8"
+      }
+    },
+    {
+      "market_id": "cordis:916965542:IT",
+      "decision": "identity_pending",
+      "description_source_id": "review2_bc16a4c5c6",
+      "identity_source_ids": [
+        "review2_bc16a4c5c6",
+        "review2_bc16a4c5c6"
+      ],
+      "basis": "Official STAM site provides the general company email; contracting entity should be confirmed. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "f5e11bd377c35bac59b5288f05ae78788af4ec7e947b93bc3fdf4f46c92415c6",
+      "source_sha256": {
+        "review2_bc16a4c5c6": "216deff8aa917b1d27968554fc7c47ee3b58afefc30d79d7b223bb32c74837c7"
+      }
+    },
+    {
+      "market_id": "cordis:999479368:PT",
+      "decision": "identity_pending",
+      "description_source_id": "review2_058c1a6830",
+      "identity_source_ids": [
+        "review2_058c1a6830",
+        "review2_058c1a6830"
+      ],
+      "basis": "Official SPI site matches the Portuguese innovation consultancy brand; distinguish its affiliated entities. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "5e68b7d3001c6aa7e4b9eff75c9488289ff46a1c63108c904c6c38063c7d8697",
+      "source_sha256": {
+        "review2_058c1a6830": "2abfe6ffcc99557e51925daae5e9de50251f98a19e51ff5e7dc75d9a34986dc8"
+      }
+    },
+    {
+      "market_id": "cordis:983764495:GR",
+      "decision": "identity_pending",
+      "description_source_id": "review2_52c6137e7c",
+      "identity_source_ids": [
+        "review2_52c6137e7c",
+        "review2_52c6137e7c"
+      ],
+      "basis": "Official site identifies the DIADIKASIA brand and a Chalandri, Greece address. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "b7627f0dd39a84bed08f482dcfb64dff104d97c3f57e43f94e41c6610c24141a",
+      "source_sha256": {
+        "review2_52c6137e7c": "a4b7a34833e25d82a3bf4bc2a4fb2a575f7be3368c87d6b14e593fde826a81cf"
+      }
+    },
+    {
+      "market_id": "cordis:996613600:IT",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_1c93740ef1",
+      "identity_source_ids": [
+        "review2_1c93740ef1",
+        "review2_1c93740ef1"
+      ],
+      "basis": "Official footer identifies Nextworks S.r.l. and Pisa, Italy. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "51344a8a8606acd77834e14013b85d7ef556502b5c81804c12456de45ad78c88",
+      "source_sha256": {
+        "review2_1c93740ef1": "14e3200ab3fe5512c33a62402cb7c0a804e46120e119399e5a4c8bd10738e23b"
+      }
+    },
+    {
+      "market_id": "cordis:967318339:CZ",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_d91dc84005",
+      "identity_source_ids": [
+        "review2_d91dc84005",
+        "review2_d91dc84005"
+      ],
+      "basis": "Official footer identifies FENIX TNT s.r.o. in Brno and lists Petra Colantonio as its contact. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "39a4d71be246dfa287ac56722fb0edb904f54461408ae51c6d239f55ccb18732",
+      "source_sha256": {
+        "review2_d91dc84005": "7485938cc06098b857f22e344f24ea0fb338a6bdf65e8adfc060a9caf99a554a"
+      }
+    },
+    {
+      "market_id": "cordis:952715183:HU",
+      "decision": "identity_pending",
+      "description_source_id": "review2_c6317f7e7a",
+      "identity_source_ids": [
+        "review2_c6317f7e7a",
+        "review2_c6317f7e7a"
+      ],
+      "basis": "Official site names Syreon Research Institute and a Budapest, Hungary address; legal-name translation remains to be confirmed. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "c69beb55686a0f93721ad19dadb13f88becc38615b23a2d79a99e8aae40b384e",
+      "source_sha256": {
+        "review2_c6317f7e7a": "66a32a822fe14f0aa4042016048ed720e5c367013c10e81259401baa40db514c"
+      }
+    },
+    {
+      "market_id": "cordis:953977056:GR",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_7520cc311c",
+      "identity_source_ids": [
+        "review2_7520cc311c",
+        "review2_7520cc311c"
+      ],
+      "basis": "Official Greek site identifies ADMIE and publishes a general contact in Athens. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "ce3c8196d45fa27c9e95e334e809a151b0a75aae908cc06bf49021027eb9ed36",
+      "source_sha256": {
+        "review2_7520cc311c": "a8678d57c98f21ac001969dfdcf60dc9600be3090501c94e590f76e0656ba0bc"
+      }
+    },
+    {
+      "market_id": "cordis:995146087:CH",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_079cf9fdc2",
+      "identity_source_ids": [
+        "review2_079cf9fdc2",
+        "review2_079cf9fdc2"
+      ],
+      "basis": "Official site identifies a Swiss laser supplier and a St-Blaise address; sales route is not a research-partnership commitment. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "b7b883b7edbb775f1c24b86fb1afc9705a26741ac6243eb8291c320af25dace0",
+      "source_sha256": {
+        "review2_079cf9fdc2": "ae82dacdd63c03f6b608fe227e1f27f2681494b51e845ce37973f89e335723c4"
+      }
+    },
+    {
+      "market_id": "cordis:952387032:ES",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_26e48a4c1a",
+      "identity_source_ids": [
+        "review2_26e48a4c1a",
+        "review2_26e48a4c1a"
+      ],
+      "basis": "Official site identifies INTIA S.A. and a Villava/Atarrabia, Navarra address. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "32f96cff0d384811bb9a67f67415a521ec739b29bce0c467483f05a7c7af4c79",
+      "source_sha256": {
+        "review2_26e48a4c1a": "58b9d33b8446fb23b50fa38f2d454769082b5852377d5c058c33aa83d6cddd9e"
+      }
+    },
+    {
+      "market_id": "cordis:998852651:DE",
+      "decision": "identity_pending",
+      "description_source_id": "review2_83d602f41c",
+      "identity_source_ids": [
+        "review2_83d602f41c",
+        "review2_83d602f41c"
+      ],
+      "basis": "Official site identifies the WIP Renewable Energies brand; contracting legal name should be confirmed against the CORDIS source record. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "6057c7f8667b95a2d285bddd9367f7985f42567724b18073d5f50bd94c4687b9",
+      "source_sha256": {
+        "review2_83d602f41c": "b5e190b38bdd087d81527fb7716cc9fdce226f7d90a4b9c1e57bf5b7ded28188"
+      }
+    },
+    {
+      "market_id": "cordis:999969509:PL",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_a18c71be3a",
+      "identity_source_ids": [
+        "review2_a18c71be3a",
+        "review2_a18c71be3a"
+      ],
+      "basis": "Official site provides Poznan company details and labels this address for marketing and sales; privacy officer route excluded. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "a893d465471664a64c2a44d97f851f31ebb92859e8e2c872259cb636040672f2",
+      "source_sha256": {
+        "review2_a18c71be3a": "72221cc275a542179546928d09030b82c17c81c0f691d2bade570284b4b2fce5"
+      }
+    },
+    {
+      "market_id": "cordis:989813803:IT",
+      "decision": "identity_pending",
+      "description_source_id": "review2_4e8265c634",
+      "identity_source_ids": [
+        "review2_4e8265c634",
+        "review2_4e8265c634"
+      ],
+      "basis": "Official IRIDRA site publishes this general company route; project-specific team and contracting identity need confirmation. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "14355a80f64c6b641a34ed7418f9a056279151c4f8a9745a16504576c7a84e8a",
+      "source_sha256": {
+        "review2_4e8265c634": "0a76a77718c3be32b69ed4524d68000274f7694fd6ed28d4e373267d922eff52"
+      }
+    },
+    {
+      "market_id": "cordis:986248277:NO",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_7591d6867e",
+      "identity_source_ids": [
+        "review2_7591d6867e",
+        "review2_7591d6867e"
+      ],
+      "basis": "Official site identifies Statnett and a Norwegian organisation number; general mailbox does not establish partnership availability. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "af2a83152d2667b98675a35e032209fbe524d8cd4181070f25084a241c58e6c1",
+      "source_sha256": {
+        "review2_7591d6867e": "1881e83028a895e9d06cce0b20e99f942663f676c84e1375d6e2dab553340612"
+      }
+    },
+    {
+      "market_id": "cordis:999791029:AT",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_ce8e83e37f",
+      "identity_source_ids": [
+        "review2_ce8e83e37f",
+        "review2_ce8e83e37f"
+      ],
+      "basis": "Official contact page explicitly labels the TTTech Computertechnik AG headquarters route; subsidiary mailboxes are not assigned to this entity. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "7d2a34f37ba138d0bf009ef468d8b8fbfad9bf367decb596fad5c291e91cfc00",
+      "source_sha256": {
+        "review2_ce8e83e37f": "98cf34e728996df62083500cd7f0bfab60a105e96297f62fc1a7966a79491349"
+      }
+    },
+    {
+      "market_id": "cordis:983268340:EE",
+      "decision": "identity_pending",
+      "description_source_id": "review2_2b1ed18243",
+      "identity_source_ids": [
+        "review2_2b1ed18243",
+        "review2_2b1ed18243"
+      ],
+      "basis": "Official group site lists an Estonia address. This is a group contact, not verification that every group service or the Finnish entity belongs to the Estonian CORDIS legal record. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "f52d8437085edfced03356ab62c46d16dcb68b89909beea0594945a01f5ef77f",
+      "source_sha256": {
+        "review2_2b1ed18243": "2d3ca041bdf229fab1205aba19ff01cc161bbffc5e1f33c0a362428070d3a186"
+      }
+    },
+    {
+      "market_id": "cordis:998188492:DE",
+      "decision": "identity_pending",
+      "description_source_id": "review2_49b133b522",
+      "identity_source_ids": [
+        "review2_49b133b522",
+        "review2_49b133b522"
+      ],
+      "basis": "Official about page identifies GreenDelta; legal identity and project-specific availability remain to be checked. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "080978d2e789199f47f0cff940a0db0eabb2593ef697e5386108c6a50aa4ee72",
+      "source_sha256": {
+        "review2_49b133b522": "f0db920439f0f436a1ef7613711b6ccbf190b6654f87cacdde42239ede25c2d8"
+      }
+    },
+    {
+      "market_id": "cordis:994705901:DE",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_1366c132ba",
+      "identity_source_ids": [
+        "review2_1366c132ba",
+        "review2_1366c132ba"
+      ],
+      "basis": "Official company page explicitly directs strategic partner programme enquiries to its sales address. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "de20c39ecde85f486ca34aa1989f96152a58a45e29ea76b80eb5c5634850554d",
+      "source_sha256": {
+        "review2_1366c132ba": "b94f96e55c1f3c9df5a6dcdefae531dfbbb7f65099c6ec7bb39e39f6fe261b14"
+      }
+    },
+    {
+      "market_id": "cordis:972502310:ES",
+      "decision": "identity_pending",
+      "description_source_id": "review2_647ca27ef7",
+      "identity_source_ids": [
+        "review2_647ca27ef7",
+        "review2_647ca27ef7"
+      ],
+      "basis": "Official Predictia site matches the CORDIS company brand; legal and contracting details need confirmation. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "80f8b146b18cc9af7873cb0ccb0e61e1d044ebaaaa2c54ced21ab1e4ffa287a4",
+      "source_sha256": {
+        "review2_647ca27ef7": "7da8f4a33b440a7545bf9f1df3bb6833f1359212840f0bec89840d111f16ed0c"
+      }
+    },
+    {
+      "market_id": "cordis:999477428:CZ",
+      "decision": "allow_description_for_discovery",
+      "description_source_id": "review2_0d8a5c0027",
+      "identity_source_ids": [
+        "review2_0d8a5c0027",
+        "review2_0d8a5c0027"
+      ],
+      "basis": "Official footer identifies ÚJV Řež a.s. and a Czech address. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "4876e7ddf8150a3861f7b558d2c7ab289b3517ad068b08d4fcb6c8d3d81d93c4",
+      "source_sha256": {
+        "review2_0d8a5c0027": "83fd29328f0590bcd28e9ec6b12d5f11c5affb01fbcc35694f382d65b92c24b8"
+      }
+    },
+    {
+      "market_id": "cordis:998162690:ES",
+      "decision": "identity_pending",
+      "description_source_id": "review2_a324459d47",
+      "identity_source_ids": [
+        "review2_a324459d47",
+        "review2_a324459d47"
+      ],
+      "basis": "Official PildoLabs site matches the source company brand; contracting legal entity should be confirmed. No independent registry verification.",
+      "reviewer": "assistant_reusing_retained_official_source_inspection",
+      "reviewed_at": "2026-11-18",
+      "scope": "Research discovery from an inspected official description; not independent legal verification, investor eligibility or approved outreach.",
+      "description_sha256": "cc2d5710b996bfba3052700169d62259ca400ac1029f33739cffcd5e6b5479d9",
+      "source_sha256": {
+        "review2_a324459d47": "45699d8c94bdda800cec0998d8a35b6a93f3ff9c0cec710b3858a5adb27a22cd"
+      }
+    }
+  ]
+}
