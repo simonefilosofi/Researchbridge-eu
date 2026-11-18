@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-11-18",
+  "builder": "scripts/build_market_coparticipation.py",
+  "inputs": {
+    "source_catalogue": {
+      "path": "runtime/researchbridge.db",
+      "sha256": "d3d16758cfc26c0932b9c2b5026dae33b95782fa475eaa8f891ee3aa3e37d764"
+    },
+    "source_corpus": {
+      "path": "runtime/expanded/full_abstract.db",
+      "sha256": "b801d3f5d7f6e2f446b7df9fbc9f3277718d504735c7c70d61f4514f357813e5"
+    }
+  },
+  "output": "runtime/market_catalogue.db",
+  "database_sha256": "e56840bda2aab862bb7a898f96385352e482c46b98817fec4b277c8c270f7aa5",
+  "scope": "All retained catalogue HES/REC academics; scheduled SIGNED projects with non-ended academic and PRC participation. No legal-entity, mandate or contact review implied."
+}

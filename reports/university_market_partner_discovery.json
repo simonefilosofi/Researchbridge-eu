@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-11-18T19:02:22.778595+00:00",
+  "relationship_records": 149,
+  "distinct_published_labels": 146,
+  "university_entries": 10,
+  "source_pages": 13,
+  "raw_http_archives": 8,
+  "web_reader_only_sources": 5,
+  "recommendation_ready_profiles": 0,
+  "by_university": {
+    "luiss": 30,
+    "mannheim": 24,
+    "nhh": 4,
+    "tilburg": 17,
+    "unwe": 1,
+    "toulouse-capitole": 2,
+    "wu-vienna": 3,
+    "hanken": 24,
+    "ramon-llull": 24,
+    "st-gallen": 20
+  },
+  "by_relationship_type": {
+    "association_member": 25,
+    "listed_industry_partner": 24,
+    "research_centre_partner": 8,
+    "academic_collaborative_centre_partner": 13,
+    "announced_cooperation_memorandum": 1,
+    "announced_framework_agreement": 2,
+    "teaching_programme_partner": 3,
+    "partner_programme_member": 8,
+    "branding_partner": 16,
+    "foundation_assembly_member": 24,
+    "disclosed_research_and_education_cooperation": 20,
+    "unit_listed_partner_unspecified": 5
+  },
+  "limits": [
+    "Source-documented links, not verified current contracts or interest.",
+    "Different units and relationship types must remain distinct; branding and membership are not research agreements.",
+    "Distinct published labels are not deduplicated legal entities; no count towards 200 reviewed profiles yet.",
+    "Sector fit, European operating remit, legal identity and company contact routes still need review.",
+    "No matching/index integration, model calls or outreach occurred."
+  ]
+}

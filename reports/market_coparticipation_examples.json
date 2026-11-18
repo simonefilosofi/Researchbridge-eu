@@ -1,0 +1,190 @@
+[
+  {
+    "academic": {
+      "id": "cordis:999993953:IT",
+      "name": "ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA",
+      "country": "IT",
+      "activity_types_json": "[\"HES\"]",
+      "scheduled_project_count": 290,
+      "expanded_project_count": 55,
+      "private_candidates": 1115
+    },
+    "links": {
+      "academic_id": "cordis:999993953:IT",
+      "ranking": "Shared-project count only, not topic/market fit. Entity/contact/mandate review pending.",
+      "notice": "CORDIS-listed co-participation on a scheduled SIGNED project; not proof of a bilateral agreement, current activity, willingness, investment mandate or contact suitability. HES/REC/PRC are source classifications.",
+      "candidates": [
+        {
+          "id": "cordis:999908787:DE",
+          "name": "ROBERT BOSCH CAR MULTIMEDIA GMBH",
+          "country": "DE",
+          "shared_projects": 8,
+          "project_examples": [
+            {
+              "project_id": "101070634",
+              "title": "A multiprocessor system on chip with in-memory neural processing unit",
+              "source_url": "https://cordis.europa.eu/project/id/101070634",
+              "start_date": "2022-09-01",
+              "end_date": "2027-02-28",
+              "source_updated_at": "2026-09-08 08:15:14",
+              "academic_participations_json": "[{\"name\": \"ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA\", \"activity_type\": \"HES\", \"role\": \"participant\", \"ended\": \"false\"}]",
+              "market_participations_json": "[{\"name\": \"ROBERT BOSCH CAR MULTIMEDIA GMBH\", \"activity_type\": \"PRC\", \"role\": \"participant\", \"ended\": \"false\"}]"
+            },
+            {
+              "project_id": "101139769",
+              "title": "DISTRIBUTED MULTI-SENSOR SYSTEMS FOR HUMAN SAFETY AND HEALTH",
+              "source_url": "https://cordis.europa.eu/project/id/101139769",
+              "start_date": "2024-05-01",
+              "end_date": "2027-04-30",
+              "source_updated_at": "2026-10-07 01:32:20",
+              "academic_participations_json": "[{\"name\": \"ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA\", \"activity_type\": \"HES\", \"role\": \"participant\", \"ended\": \"false\"}]",
+              "market_participations_json": "[{\"name\": \"ROBERT BOSCH CAR MULTIMEDIA GMBH\", \"activity_type\": \"PRC\", \"role\": \"participant\", \"ended\": \"false\"}]"
+            },
+            {
+              "project_id": "101139789",
+              "title": "Hardware Abstraction Layer for a European Software Defined Vehicle approach",
+              "source_url": "https://cordis.europa.eu/project/id/101139789",
+              "start_date": "2024-04-01",
+              "end_date": "2027-03-31",
+              "source_updated_at": "2026-09-29 15:38:51",
+              "academic_participations_json": "[{\"name\": \"ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA\", \"activity_type\": \"HES\", \"role\": \"participant\", \"ended\": \"false\"}]",
+              "market_participations_json": "[{\"name\": \"ROBERT BOSCH CAR MULTIMEDIA GMBH\", \"activity_type\": \"PRC\", \"role\": \"participant\", \"ended\": \"false\"}]"
+            }
+          ]
+        },
+        {
+          "id": "cordis:999977657:IT",
+          "name": "STMICROELECTRONICS SRL",
+          "country": "IT",
+          "shared_projects": 8,
+          "project_examples": [
+            {
+              "project_id": "101070634",
+              "title": "A multiprocessor system on chip with in-memory neural processing unit",
+              "source_url": "https://cordis.europa.eu/project/id/101070634",
+              "start_date": "2022-09-01",
+              "end_date": "2027-02-28",
+              "source_updated_at": "2026-09-08 08:15:14",
+              "academic_participations_json": "[{\"name\": \"ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA\", \"activity_type\": \"HES\", \"role\": \"participant\", \"ended\": \"false\"}]",
+              "market_participations_json": "[{\"name\": \"STMICROELECTRONICS SRL\", \"activity_type\": \"PRC\", \"role\": \"coordinator\", \"ended\": \"false\"}]"
+            },
+            {
+              "project_id": "101112338",
+              "title": "Reliable Powerdown for Industrial Drives",
+              "source_url": "https://cordis.europa.eu/project/id/101112338",
+              "start_date": "2023-09-01",
+              "end_date": "2027-04-30",
+              "source_updated_at": "2026-08-26 14:38:47",
+              "academic_participations_json": "[{\"name\": \"ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA\", \"activity_type\": \"HES\", \"role\": \"coordinator\", \"ended\": \"false\"}]",
+              "market_participations_json": "[{\"name\": \"STMICROELECTRONICS SRL\", \"activity_type\": \"PRC\", \"role\": \"participant\", \"ended\": \"false\"}]"
+            },
+            {
+              "project_id": "101139789",
+              "title": "Hardware Abstraction Layer for a European Software Defined Vehicle approach",
+              "source_url": "https://cordis.europa.eu/project/id/101139789",
+              "start_date": "2024-04-01",
+              "end_date": "2027-03-31",
+              "source_updated_at": "2026-09-29 15:38:51",
+              "academic_participations_json": "[{\"name\": \"ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA\", \"activity_type\": \"HES\", \"role\": \"participant\", \"ended\": \"false\"}]",
+              "market_participations_json": "[{\"name\": \"STMICROELECTRONICS SRL\", \"activity_type\": \"PRC\", \"role\": \"participant\", \"ended\": \"false\"}]"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "academic": {
+      "id": "cordis:999997930:FR",
+      "name": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+      "country": "FR",
+      "activity_types_json": "[\"REC\"]",
+      "scheduled_project_count": 1124,
+      "expanded_project_count": 0,
+      "private_candidates": 1771
+    },
+    "links": {
+      "academic_id": "cordis:999997930:FR",
+      "ranking": "Shared-project count only, not topic/market fit. Entity/contact/mandate review pending.",
+      "notice": "CORDIS-listed co-participation on a scheduled SIGNED project; not proof of a bilateral agreement, current activity, willingness, investment mandate or contact suitability. HES/REC/PRC are source classifications.",
+      "candidates": [
+        {
+          "id": "cordis:999751938:FR",
+          "name": "THALES",
+          "country": "FR",
+          "shared_projects": 18,
+          "project_examples": [
+            {
+              "project_id": "101070287",
+              "title": "Low power spintronics wireless autonomous node (SWAN) integrated circuits developed via spintronics technology accelerator platform",
+              "source_url": "https://cordis.europa.eu/project/id/101070287",
+              "start_date": "2022-10-01",
+              "end_date": "2027-03-31",
+              "source_updated_at": "2026-09-25 13:05:28",
+              "academic_participations_json": "[{\"name\": \"CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS\", \"activity_type\": \"REC\", \"role\": \"participant\", \"ended\": \"false\"}]",
+              "market_participations_json": "[{\"name\": \"THALES\", \"activity_type\": \"PRC\", \"role\": \"participant\", \"ended\": \"false\"}]"
+            },
+            {
+              "project_id": "101070506",
+              "title": "Next generation ultra-high-speed microwave  Photonic integrATed circuiTs using advancE hybRid iNtegration",
+              "source_url": "https://cordis.europa.eu/project/id/101070506",
+              "start_date": "2022-09-01",
+              "end_date": "2027-02-28",
+              "source_updated_at": "2026-06-17 15:51:57",
+              "academic_participations_json": "[{\"name\": \"CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS\", \"activity_type\": \"REC\", \"role\": \"participant\", \"ended\": \"false\"}]",
+              "market_participations_json": "[{\"name\": \"THALES\", \"activity_type\": \"PRC\", \"role\": \"coordinator\", \"ended\": \"false\"}]"
+            },
+            {
+              "project_id": "101099098",
+              "title": "ATomicallY Precise nanorIbbons QUAntum pLatform",
+              "source_url": "https://cordis.europa.eu/project/id/101099098",
+              "start_date": "2023-10-01",
+              "end_date": "2027-03-31",
+              "source_updated_at": "2025-11-03 17:04:03",
+              "academic_participations_json": "[{\"name\": \"CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS\", \"activity_type\": \"REC\", \"role\": \"coordinator\", \"ended\": \"false\"}]",
+              "market_participations_json": "[{\"name\": \"THALES\", \"activity_type\": \"PRC\", \"role\": \"participant\", \"ended\": \"false\"}]"
+            }
+          ]
+        },
+        {
+          "id": "cordis:999926829:FR",
+          "name": "ELECTRICITE DE FRANCE",
+          "country": "FR",
+          "shared_projects": 14,
+          "project_examples": [
+            {
+              "project_id": "101047028",
+              "title": "Novel Opaque Scintillator Technology for Nuclear Industry Imaging based on Anti-Matter Detection",
+              "source_url": "https://cordis.europa.eu/project/id/101047028",
+              "start_date": "2022-12-01",
+              "end_date": "2028-05-31",
+              "source_updated_at": "2026-09-10 01:39:25",
+              "academic_participations_json": "[{\"name\": \"CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS\", \"activity_type\": \"REC\", \"role\": \"coordinator\", \"ended\": \"false\"}]",
+              "market_participations_json": "[{\"name\": \"ELECTRICITE DE FRANCE\", \"activity_type\": \"PRC\", \"role\": \"participant\", \"ended\": \"false\"}]"
+            },
+            {
+              "project_id": "101059853",
+              "title": "Safety Analysis of SMR with PAssive Mitigation strategies - Severe Accident",
+              "source_url": "https://cordis.europa.eu/project/id/101059853",
+              "start_date": "2022-10-01",
+              "end_date": "2027-03-31",
+              "source_updated_at": "2026-11-03 15:10:44",
+              "academic_participations_json": "[{\"name\": \"CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS\", \"activity_type\": \"REC\", \"role\": \"participant\", \"ended\": \"false\"}]",
+              "market_participations_json": "[{\"name\": \"ELECTRICITE DE FRANCE\", \"activity_type\": \"PRC\", \"role\": \"participant\", \"ended\": \"false\"}]"
+            },
+            {
+              "project_id": "101060008",
+              "title": "eurOpean platForm For accEssing nucleaR R&d facilities",
+              "source_url": "https://cordis.europa.eu/project/id/101060008",
+              "start_date": "2022-09-01",
+              "end_date": "2026-12-31",
+              "source_updated_at": "2026-08-25 12:00:36",
+              "academic_participations_json": "[{\"name\": \"CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS\", \"activity_type\": \"REC\", \"role\": \"participant\", \"ended\": \"false\"}]",
+              "market_participations_json": "[{\"name\": \"ELECTRICITE DE FRANCE\", \"activity_type\": \"PRC\", \"role\": \"coordinator\", \"ended\": \"false\"}]"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-11-18",
+  "catalogue_built_at": "2026-11-16T19:39:27.871571+00:00",
+  "relationship_type": "cordis_project_co_participation",
+  "notice": "CORDIS-listed co-participation on a scheduled SIGNED project; not proof of a bilateral agreement, current activity, willingness, investment mandate or contact suitability. HES/REC/PRC are source classifications.",
+  "academic_source_name_country_pairs": 7711,
+  "academic_cordis_id_country_or_name_records": 7595,
+  "academic_records_with_scheduled_projects": 4312,
+  "academic_records_with_private_coparticipants": 3856,
+  "private_cordis_id_country_or_name_candidates": 15056,
+  "shared_scheduled_projects": 5548,
+  "project_level_links": 247895,
+  "distinct_academic_private_pairs": 219610,
+  "expanded_academic_name_country_pairs": 984,
+  "expanded_academic_records": 1009,
+  "expanded_academic_records_with_private_coparticipants": 941,
+  "ror_education_identity_records_separate_inventory": 5887,
+  "recommendation_ready_profiles": 0,
+  "identity_notice": "CORDIS IDs are source identifiers, not independently reverified legal entities. Name/country aliases are retained; ROR candidates are unverified. ROR and CORDIS totals overlap and must not be added.",
+  "coverage_notice": "All retained HES/REC catalogue institutions enter the directory, including historical-only records with zero active links. PRC candidates and links require dates, SIGNED status and participation not marked ended. Geography follows retained European participation files."
+}
