@@ -9,9 +9,9 @@ import sqlite3
 import threading
 from unittest.mock import patch
 try:
-    from . import coordinator,scientific_agent,single_agent,industry_agent,industry_knowledge,verify_proposal,coverage_messages,rag_pilot,openai_client
+    from . import evidence_qualification,source_selection,coordinator,scientific_agent,single_agent,industry_agent,industry_knowledge,verify_proposal,coverage_messages,rag_pilot,openai_client
 except ImportError:
-    import coordinator,scientific_agent,single_agent,industry_agent,industry_knowledge,verify_proposal,coverage_messages,rag_pilot,openai_client
+    import evidence_qualification,source_selection,coordinator,scientific_agent,single_agent,industry_agent,industry_knowledge,verify_proposal,coverage_messages,rag_pilot,openai_client
 ROOT=Path(__file__).resolve().parent.parent
 SECTORS=('heat_pumps','forest_inventory','organisational_innovation','entrepreneurship_technology_transfer','public_policy_social_impact','other')
 LOCK=threading.RLock()
@@ -108,6 +108,14 @@ def activate(profile='baseline'):
         messages=copy.deepcopy(coverage_messages.MESSAGES)
         messages['industry']['explanation']='No supported application can be published from evidence read in this run. This five-theme curated profile has narrow topic coverage; a gap is not absence of a real market need.'
         with ExitStack() as stack:
+            for module in (scientific_agent,industry_agent,single_agent):
+                stack.enter_context(patch.object(module,"structured_response",evidence_qualification.generation_response(source_selection.guarded_response(module.structured_response))))
+            for module in (scientific_agent,single_agent):
+                stack.enter_context(patch.object(module,'FINDINGS_SCHEMA',evidence_qualification.academic_schema(module.FINDINGS_SCHEMA)))
+                stack.enter_context(patch.object(module,'FINDINGS_PROMPT',module.FINDINGS_PROMPT+'\n'+evidence_qualification.ATTRIBUTE_PROMPT))
+                stack.enter_context(patch.object(module,'attach_proposals',evidence_qualification.attach_proposals(module.attach_proposals)))
+            stack.enter_context(patch.object(verify_proposal,'structured_response',evidence_qualification.verification_response(verify_proposal.structured_response)))
+            stack.enter_context(patch.object(verify_proposal,'FINAL_PROMPT',verify_proposal.FINAL_PROMPT+'\n'+evidence_qualification.VERIFY_PROMPT))
             for module in (coordinator,single_agent):stack.enter_context(patch.object(module,'route_request',route_request))
             for module in (coordinator,scientific_agent,single_agent):stack.enter_context(patch.object(module,'AcademicTools',ExpandedAcademicTools))
             for module in (coordinator,industry_agent,single_agent,verify_proposal):stack.enter_context(patch.object(module,'IndustryKnowledge',ExpandedIndustryKnowledge))
