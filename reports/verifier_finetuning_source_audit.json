@@ -1,0 +1,15 @@
+{
+  "reviewer_type": "root_assistant_source_and_result_audit_not_independent_human",
+  "findings": [
+    "All 30 objective texts were checked for exact equality with retained full-abstract database records; the selected numeric source fact is an exact substring. All original 250 pilot projects and 48 embedding-comparison seeds are excluded.",
+    "Claims and source-based reasons are assistant-curated and synthetic. Supported claims preserve source-bound plans/reported context; unverified cases add an unstated material resource/access/outcome assertion; contradictions change a stated quantity, direction, composition or capability. They are not independently expert-graded.",
+    "Split groups have 18/4/8 projects and 54/12/24 examples, with one example per class per project. Source separation does not eliminate shared wording and construction shortcuts.",
+    "Only the low-rank q/v matrices in the final four layers were trainable. The selected adapter has nonzero B updates. This is a real supervised weight-update experiment, not prompt editing or embedding adaptation.",
+    "All three trained checkpoints scored validation macro-F1 0.1667, below the untuned validation score 0.2491. Epoch 1 was selected among the tied trained candidates before test scoring. None qualified for production adoption.",
+    "Under the fixed conditional-mean label scoring, the adapted model predicted contradicted for every test example. Zero false-supported predictions therefore reflect class collapse, not better balanced verification.",
+    "The primary metric uses constrained label likelihoods rather than free-generation accuracy and can be sensitive to tokenisation/label scoring. It was frozen and kept identical before/after; no alternate scoring was selected after viewing test results.",
+    "Six fixed free-generation diagnostics produced valid JSON in 0/6 cases before and 1/6 after. Outputs remained repetitive and poorly grounded; one parseable correct status is not a validated rationale. These diagnostics were not used to select checkpoints.",
+    "The later epoch mean training loss improved from about 1.87 to 0.55, but the test adapter is the validation-selected epoch 1, not epoch 3. Training loss and checkpoint selection must not be conflated."
+  ],
+  "decision": "Do not deploy this adapter or replace Nano. Preserve the negative result; no further tuning on the consumed test set."
+}

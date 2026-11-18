@@ -1,0 +1,96 @@
+{
+  "status": "frozen_before_training_and_test_scoring",
+  "created_at": "2026-11-18T18:08:13.106347+00:00",
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "method": "Supervised low-rank q/v updates in final four attention layers; pretrained weights frozen.",
+  "rank": 8,
+  "alpha": 16,
+  "last_layers": 4,
+  "learning_rate": 0.001,
+  "epochs": 3,
+  "batch_size": 1,
+  "seed": 202611190,
+  "cpu_threads": 4,
+  "max_sequence_length": 1536,
+  "max_training_seconds": 1200,
+  "diagnostic_max_new_tokens": 160,
+  "checkpoint_selection": "Validation macro-F1, fewer false-supported predictions, accuracy, then earlier epoch. No test ranks observed.",
+  "evaluation": "Conditional mean label log-probabilities for the same three status strings, same prompt/scoring before and after. Separate six-example greedy-generation diagnostics.",
+  "dataset_hashes": {
+    "train.jsonl": "a5aa176d5b5907902930d8cc75bd828010ec404c1d88170ab5f95c6bd2fbe450",
+    "test.jsonl": "a7f1371370275ee9bfc865a9c59789780b72d619c25e64f3b46e1f3802647fed",
+    "validation.jsonl": "cf495c6af0ab7ce7322a776699879c03fae452dff759111b11766eec4a33276d",
+    "manifest.json": "24696eb263b504f6fffad8d63c663e277cf560af6765f6a502fd39ffca78c91a"
+  },
+  "model_hashes": {
+    "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+    "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+    "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+    "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+    "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+    "README.md": "4f97533ad95b1b2fea15fbc075c01b94578ebdd7c8138888fa43fa3abd530dc4"
+  },
+  "code_hashes": {
+    "scripts/prepare_verifier_finetuning.py": "59c9979790a598f100a6d21c3c6dbf54df03314c08e064732f9d6786310556c2",
+    "scripts/train_verifier_lora.py": "470a620cb8fa248cab73ecc8e1c3f9578cd6ab22d71c2beb9a350de077ce69e9"
+  },
+  "dataset": {
+    "projects": {
+      "train": [
+        "101075824",
+        "101082091",
+        "101172928",
+        "101098722",
+        "101334859",
+        "101122292",
+        "101102000",
+        "101082051",
+        "101060874",
+        "101296634",
+        "101190747",
+        "101130021",
+        "101136305",
+        "101297028",
+        "101096425",
+        "101261746",
+        "101270783",
+        "101270470"
+      ],
+      "validation": [
+        "101222310",
+        "101292437",
+        "101130676",
+        "101091915"
+      ],
+      "test": [
+        "101119786",
+        "945358",
+        "101151106",
+        "101114987",
+        "101186592",
+        "101181624",
+        "101137847",
+        "101131441"
+      ]
+    },
+    "examples": {
+      "train": 54,
+      "validation": 12,
+      "test": 24
+    },
+    "dataset_sha256": "ec6727626aff735fbb6c8c4c7a597d603496881f75b9886d300a2dab2ce9729a",
+    "prompt_sha256": "5d36f6e7449a82f9c41bbdb3c946c7b9ab203a023ec2e8bd15de5be982ecc13c",
+    "notice": "Balanced synthetic claims, assistant-curated labels, no independent expert consensus. Shared claim construction across splits can create stylistic shortcuts even with project separation."
+  },
+  "hardware": {
+    "chip": "Apple M4 Pro",
+    "memory_gb": 48,
+    "execution": "CPU; MLX/Metal import failed because sandbox has no accessible Metal device."
+  },
+  "exclusions": "All original 250 pilot project IDs and all 48 embedding-comparison seed projects excluded from every split; prior controlled-claim source projects excluded.",
+  "label_notice": "Assistant-reviewed synthetic source-based claims; not independent expert consensus. Shared construction styles may give shortcuts despite project-disjoint splits.",
+  "deployment_policy": "Offline experiment only. Do not replace Nano or inherit whole-agent benchmark scores.",
+  "spending": "No paid APIs or GPU hosting; model download and local compute only."
+}

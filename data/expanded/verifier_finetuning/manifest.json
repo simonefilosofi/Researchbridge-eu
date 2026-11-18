@@ -1,0 +1,48 @@
+{
+  "projects": {
+    "train": [
+      "101075824",
+      "101082091",
+      "101172928",
+      "101098722",
+      "101334859",
+      "101122292",
+      "101102000",
+      "101082051",
+      "101060874",
+      "101296634",
+      "101190747",
+      "101130021",
+      "101136305",
+      "101297028",
+      "101096425",
+      "101261746",
+      "101270783",
+      "101270470"
+    ],
+    "validation": [
+      "101222310",
+      "101292437",
+      "101130676",
+      "101091915"
+    ],
+    "test": [
+      "101119786",
+      "945358",
+      "101151106",
+      "101114987",
+      "101186592",
+      "101181624",
+      "101137847",
+      "101131441"
+    ]
+  },
+  "examples": {
+    "train": 54,
+    "validation": 12,
+    "test": 24
+  },
+  "dataset_sha256": "ec6727626aff735fbb6c8c4c7a597d603496881f75b9886d300a2dab2ce9729a",
+  "prompt_sha256": "5d36f6e7449a82f9c41bbdb3c946c7b9ab203a023ec2e8bd15de5be982ecc13c",
+  "notice": "Balanced synthetic claims, assistant-curated labels, no independent expert consensus. Shared claim construction across splits can create stylistic shortcuts even with project separation."
+}
