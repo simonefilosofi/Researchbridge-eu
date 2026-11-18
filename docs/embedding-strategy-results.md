@@ -60,3 +60,7 @@ The combined experiment ledger records **$0.08157014 across 262 physical request
 Raw exact requests/responses, usage records, cancelled-reservation audit and the orphan-response reference are under ignored `runtime/expansion_experiment/`; per-case source-bound runs are under ignored `runtime/expanded_system_development*`. Tracked reports preserve validation/test ranks, per-kind results, adapter uncertainty and development failures. No real emails, commits or public deployment occurred.
 
 Reproduction uses the same retained corpus and local caches; provider-dependent commands cost money if cached content is missing. The comparison script refuses to overwrite measured reports or rerun a frozen test into the same output path. See [the design and cost plan](embedding-strategy-comparison.md). New data should receive a separate selection/evaluation, not silently overwrite these scores.
+
+## Follow-up source-selection controls
+
+A separately frozen follow-up implemented discovered-ID schema constraints and ran eight fresh development cases plus supplementary Mini grading. Structural completion was 8/8 and model acceptance 7/8; an unsupported academic durability assertion and verifier false positive remain. This does not replace the earlier failures or alter embedding scores. See [new results and source audit](source-selection-regression.md).

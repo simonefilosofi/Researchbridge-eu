@@ -1,12 +1,22 @@
 # ResearchBridge EU implementation plan
 
+## Latest focused evidence check — 18 November 2026
+
+The expanded prototype now distinguishes requested attributes from source-stated work and reviews material parts of mixed claims. Two fresh discovery probes completed; controlled verification matched 5/6 predeclared labels, including both missing-attribute cases. One numeric contradiction remains mislabelled, and supplementary Mini grades contain inconsistencies. All 218 tests pass. New API cost: $0.06198999. This is a focused development checkpoint, not perfect verification or a new general accuracy score. See [implementation, results and limits](evidence-qualification.md).
+
+
+## Latest reliability check — 18 November 2026
+
+The expanded planners now select only source IDs returned by their own searches. A fresh eight-case development regression passed 8/8 structural outcomes; all six selected reviews completed. A separate Mini judge accepted 7/8 outputs. The academic output imported an unsupported durability attribute from the user request, and the verifier missed it. All 212 tests pass. The new run cost $0.06741829. These are curated development results, not general accuracy or an L4 superiority claim. See [source-selection implementation, grades and retained failure](source-selection-regression.md).
+
+
 **Approach:** Build from scratch with minimal, readable Python code.  
 **Architecture:** L4 coordinator, scientific collaboration and industry investigation specialists, plus a selectively invoked critical verifier; small L5 controls around the working flow.  
 **Delivery:** Three-day local course prototype with a review after each phase.  
 
 ## Current delivery status — 18 November 2026
 
-This status supersedes the historical milestone notes below. V4 development comparison, the selected-configuration freeze, original final evaluation and supplementary separate-model source grading are complete. The HTML interface was implemented afterward and tested through the user-started server. The full suite passes 205 tests, including expansion and contact-enrichment controls. See [release evidence](release-evaluation-v4.md) and [interface setup](interface.md).
+This status supersedes the historical milestone notes below. V4 development comparison, the selected-configuration freeze, original final evaluation and supplementary separate-model source grading are complete. The HTML interface was implemented afterward and tested through the user-started server. The full suite passes 212 tests, including expansion and contact-enrichment controls. See [release evidence](release-evaluation-v4.md) and [interface setup](interface.md).
 
 Final requested-workflow outcomes: L4 6/6; same-tools single agent 4/6. Supplementary judge acceptability: 5/6 versus 4/6. Selected L4 reviews completed 4/4 applicable final cases. These different measures must not be collapsed into an accuracy percentage. Human source-based grades, independent teammate setup reproduction and a systematic outreach-content quality assessment remain open.
 
@@ -14,7 +24,7 @@ V4 is identified by its archived working-tree snapshot and release hashes, not i
 
 The interface gate is complete for the local course prototype: live investigation, selected review and editable model drafting; recorded review/template/edit/approval/mock receipt; stale approval rejected after edits; desktop and phone-sized rendering. No real email or public deployment occurred. Restart the user-owned Python server after backend changes; the agent does not stop that process.
 
-The optional **expanded profile is now implemented and indexed**: 2,095 projects, using one full-abstract vector per project, and 25 industry evidence notes across five bounded themes. Run `python3 scripts/web_app.py --profile expanded`; the default remains the evaluated V4 baseline. The expanded variant does not inherit V4 quality scores. All **205 tests pass**. See [embedding comparison and expanded integration results](embedding-strategy-results.md).
+The optional **expanded profile is now implemented and indexed**: 2,095 projects, using one full-abstract vector per project, and 25 industry evidence notes across five bounded themes. Run `python3 scripts/web_app.py --profile expanded`; the default remains the evaluated V4 baseline. The expanded variant does not inherit V4 quality scores. All **212 tests pass**. See [embedding comparison and expanded integration results](embedding-strategy-results.md).
 
 On 32 fresh synthetic known-project recovery queries, full abstracts and sliding windows both recovered 29/32 target projects in the top five; BM25 recovered 32/32. Full abstracts use 2,095 rather than 3,965 vectors. The optional query adapter remains disabled: it did not improve validation. The full expansion experiment cost $0.08157014; browser QA uses a separate ledger. Human content grades and teammate reproduction remain open.
 

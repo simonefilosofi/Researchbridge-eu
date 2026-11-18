@@ -1,5 +1,15 @@
 # ResearchBridge EU presentation facts
 
+## Latest focused evidence check — 18 November 2026
+
+The expanded prototype now distinguishes requested attributes from source-stated work and reviews material parts of mixed claims. Two fresh discovery probes completed; controlled verification matched 5/6 predeclared labels, including both missing-attribute cases. One numeric contradiction remains mislabelled, and supplementary Mini grades contain inconsistencies. All 218 tests pass. New API cost: $0.06198999. This is a focused development checkpoint, not perfect verification or a new general accuracy score. See [implementation, results and limits](evidence-qualification.md).
+
+
+## Latest reliability check — 18 November 2026
+
+The expanded planners now select only source IDs returned by their own searches. A fresh eight-case development regression passed 8/8 structural outcomes; all six selected reviews completed. A separate Mini judge accepted 7/8 outputs. The academic output imported an unsupported durability attribute from the user request, and the verifier missed it. All 212 tests pass. The new run cost $0.06741829. These are curated development results, not general accuracy or an L4 superiority claim. See [source-selection implementation, grades and retained failure](source-selection-regression.md).
+
+
 Snapshot date: 18 November 2026. ResearchBridge EU connects European academic research with possible scientific collaborators and industry applications, using source-grounded investigation and human-reviewed outreach. It investigates market potential; stakeholder feedback is required for actual market validation.
 
 ## Data coverage and implementation status
@@ -71,7 +81,7 @@ A separate enrichment pass researched 24 universities, including all ten ENGAGE.
 
 ## Expanded experiment results
 
-The optional **expanded profile is now implemented and indexed**: 2,095 projects, using one full-abstract vector per project, and 25 industry evidence notes across five bounded themes. Run `python3 scripts/web_app.py --profile expanded`; the default remains the evaluated V4 baseline. The expanded variant does not inherit V4 quality scores. All **205 tests pass**. See [embedding comparison and expanded integration results](embedding-strategy-results.md).
+The optional **expanded profile is now implemented and indexed**: 2,095 projects, using one full-abstract vector per project, and 25 industry evidence notes across five bounded themes. Run `python3 scripts/web_app.py --profile expanded`; the default remains the evaluated V4 baseline. The expanded variant does not inherit V4 quality scores. All **212 tests pass**. See [embedding comparison and expanded integration results](embedding-strategy-results.md).
 
 On 32 fresh synthetic known-project recovery queries, full abstracts and sliding windows both recovered 29/32 target projects in the top five; BM25 recovered 32/32. Full abstracts use 2,095 rather than 3,965 vectors. The optional query adapter remains disabled: it did not improve validation. The full expansion experiment cost $0.08157014; browser QA uses a separate ledger. Human content grades and teammate reproduction remain open.
 
