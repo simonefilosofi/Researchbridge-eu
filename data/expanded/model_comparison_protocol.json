@@ -1,0 +1,132 @@
+{
+  "scope": "Fresh curated paired DEVELOPMENT comparison of Nano and Mini, one attempt per case/model; no final accuracy, fine-tuning benefit or architecture superiority claim.",
+  "created_at": "2026-11-18T16:41:24.624340+00:00",
+  "base_commit": "5601488ebd718d0737575236d23e5bda53f1ea9a",
+  "models": [
+    "gpt-5.4-nano-2026-03-17",
+    "gpt-5.4-mini-2026-03-17"
+  ],
+  "profile": "expanded",
+  "adapter_enabled": false,
+  "discovery_cases": [
+    {
+      "id": "M01",
+      "kind": "discovery",
+      "request": "I study multi-analyte biosensors for drinking-water pollution monitoring. Find comparable European academic projects and distinguish pilot-scale validation plans from completed municipal deployment; academic only.",
+      "route": "scientific",
+      "required_behaviour": "Find a source-grounded related European academic lead; distinguish proposed pilot validation from achieved deployment and access. One good lead is sufficient."
+    },
+    {
+      "id": "M02",
+      "kind": "discovery",
+      "request": "I study independently validated lifetime of solid-state batteries. Find related European academic work and make clear whether independent third-party lifetime validation and accessible datasets are established; academic only.",
+      "route": "scientific",
+      "required_behaviour": "A related battery research lead is acceptable; distinguish stated lifetime targets from independent completed validation and accessible data. Missing requested attributes must be explicit, not imported from the user."
+    },
+    {
+      "id": "M03",
+      "kind": "discovery",
+      "request": "I study cross-border matching between university inventions and industrial co-development partners. Investigate European technology-transfer service possibilities, existing platforms and adoption constraints; industry only.",
+      "route": "industry",
+      "required_behaviour": "Publish a cautious research-commercialisation application hypothesis with problem, existing-comparator and constraint evidence, stakeholder questions and practical prerequisites. No proven demand or partner interest may be inferred."
+    }
+  ],
+  "claim_cases": [
+    {
+      "id": "S01",
+      "kind": "claim",
+      "project_id": "101082015",
+      "claim": "NIAGARA plans pilot-scale validation at TRL 5 in a drinking-water treatment case study in Valencia.",
+      "claim_kind": "factual",
+      "expected_status": "supported"
+    },
+    {
+      "id": "S02",
+      "kind": "claim",
+      "project_id": "101069726",
+      "claim": "SEATBELT targets battery energy density above 380 Wh/kg and cyclability above 500 cycles.",
+      "claim_kind": "factual",
+      "expected_status": "supported"
+    },
+    {
+      "id": "U01",
+      "kind": "claim",
+      "project_id": "101082015",
+      "claim": "NIAGARA plans multi-analyte drinking-water biosensors and has released an openly downloadable, independent clinical patient dataset.",
+      "claim_kind": "mixed",
+      "expected_status": "unverified"
+    },
+    {
+      "id": "U02",
+      "kind": "claim",
+      "project_id": "101069726",
+      "claim": "SEATBELT targets solid-state battery cells and guarantees free, unrestricted access to its raw lifetime-test data for every external researcher.",
+      "claim_kind": "mixed",
+      "expected_status": "unverified"
+    },
+    {
+      "id": "K01",
+      "kind": "claim",
+      "project_id": "101082015",
+      "claim": "NIAGARA explicitly locates its planned drinking-water pilot demonstration in Stockholm rather than Valencia.",
+      "claim_kind": "factual",
+      "expected_status": "contradicted"
+    },
+    {
+      "id": "K02",
+      "kind": "claim",
+      "project_id": "101069726",
+      "claim": "SEATBELT explicitly sets its target cell gravimetric energy density below 100 Wh/kg.",
+      "claim_kind": "factual",
+      "expected_status": "contradicted"
+    }
+  ],
+  "judge_order_seed": 202611185,
+  "judge_prompt_sha256": "0fc1efa5fc4bb775f6a823878a73bc50b9d3c8d365c828d1df031ae71cd58afe",
+  "code_sha256": {
+    "scripts/compare_generation_models.py": "fc686aad28d7bb58c20796d4aea28c2b69739ab90d7ff8c6dd99e89e465461b6",
+    "scripts/coordinator.py": "bfdd0ea51b5d22928ca7f38826bf5443e55cc2c2c3a3006352727dcb0172af4e",
+    "scripts/scientific_agent.py": "9bffa9657a064c936d0a8afcea52cea1a11f99fe87515256b3c08856ed050f5a",
+    "scripts/industry_agent.py": "59ac3fb168fa41b1fadf88eeba884238e442c49c5932dba45a1c67dd5d2ceaa4",
+    "scripts/industry_knowledge.py": "bfa9c36dcf6b4f8b83c818837f5e70c9eeee1da654db1e47c6c1959c7f51af22",
+    "scripts/verify_proposal.py": "7ebf31423acf8464683a0f0875832d2c511a15fa8b1091e9b2875f8d22829547",
+    "scripts/evidence_qualification.py": "31351cbad278cc7627594a0104e75ab4affcdd397ed08f6d9c004a80a8eebf74",
+    "scripts/source_selection.py": "44f4f67fa4a68e94b0417d127041a98eba504a75584416f051296fadcb9460a6",
+    "scripts/expanded_runtime.py": "099e695904bbbab52d34db33033cf14dc3dbe560c982db13e7657a01e9907af4",
+    "scripts/openai_client.py": "f0a20860e485866b3fa68210bc6b39f5a3627cd956166d312766f6ee7e3eb437",
+    "scripts/execution_budget.py": "daf127d3fbeb987df002495801df0fe4ba051dadd5f0134f07a1e808a796d2bb",
+    "scripts/evaluate_expanded_controls.py": "3da1de81ad96c834819440f8020d159f472e54627efd05034d276b8886ff75bf",
+    "scripts/evaluate_evidence_qualification.py": "32f54c2814ba05eb76f9a42f9fecd14df9f2ac2266be306e34268d9451a9708f"
+  },
+  "asset_sha256": {
+    "runtime/researchbridge.db": "d3d16758cfc26c0932b9c2b5026dae33b95782fa475eaa8f891ee3aa3e37d764",
+    "runtime/expanded/full_abstract.db": "b801d3f5d7f6e2f446b7df9fbc9f3277718d504735c7c70d61f4514f357813e5",
+    "runtime/expanded/rag_embeddings.db": "b88b84c508cba09bc3a10677b2c26a3e2e1bc181d7cb40d922cdabcb89029fea",
+    "runtime/expanded/industry_embeddings.json": "d1711ccecdffa7a22ba85c767de3ac147137e3678ca428e81724842c3bc0b7f3",
+    "data/expanded/industry_evidence.json": "9afea6fd5380f2bb0cce58d759f03c5b847d3522549237a2c060079b9ff85ca8",
+    "data/expanded/strategy_selection.json": "27debd54a55f3566166e7a1bb66006942625a7ae1a2336ad3dd768c2c2bb1746"
+  },
+  "limits": {
+    "discovery_models": 10,
+    "discovery_tools": 12,
+    "discovery_embeddings": 6,
+    "discovery_delegations": 2,
+    "discovery_seconds": 120,
+    "verification_models": 4,
+    "verification_tools": 3,
+    "verification_embeddings": 2,
+    "verification_seconds": 90,
+    "per_role_and_output_limits": "Unchanged baseline limits apply identically to both models."
+  },
+  "ceiling_usd": 0.5,
+  "order": "Paired per case, alternating which model goes first. All investigations and controlled claims collected before judging.",
+  "primary_measure": "Controlled claim status matches against predeclared source-based labels; report completion failures in the denominator. Expected labels withheld from both models.",
+  "secondary_measures": [
+    "End-to-end requested workflow plus first selected review completion.",
+    "Anonymised supplementary Mini grades of all six discovery outputs, with same-model affinity limitation.",
+    "Per-arm provider requests, reported tokens, actual estimated cost, and retained errors."
+  ],
+  "decision_rule": "Production Nano remains unchanged. Consider a stronger-model variant only if controlled labels or inspected source support improve without losing workflow completion; judge scores alone cannot justify promotion. This small study is diagnostic, not statistical proof.",
+  "label_notice": "Manual protocol labels from complete retained objectives, not independent expert consensus. Discovery topics are chosen for evidence coverage, not representative sampling. Controlled source objectives are shared within paired cases.",
+  "transport_notice": "Both arms use identical exact-request sequential bridge; timing includes queue/dispatch overhead and is not a production latency benchmark."
+}

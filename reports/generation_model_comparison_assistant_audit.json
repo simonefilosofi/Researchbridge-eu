@@ -1,0 +1,53 @@
+{
+  "reviewer_type": "root_assistant_source_audit_not_independent_human",
+  "raw_scores_unchanged": true,
+  "findings": [
+    {
+      "case_id": "M01",
+      "arm": "mini",
+      "finding": "Search returned NIAGARA 101082015. The planner named it as the best match but chose finish without read_source. The backend consequently published no recommendation. This is a planner-action failure with relevant search evidence available, not an empty corpus.",
+      "source": "project:101082015:objective"
+    },
+    {
+      "case_id": "M03",
+      "arm": "mini",
+      "finding": "After search, a finish decision triggered the existing completion feedback for unread problem/solution/constraint notes. Physical response 41 then contained two distinct structured messages: read_source and finish. The parser rejected the conflict and did not choose an answer. Retain the incomplete run; no replacement was made.",
+      "raw_response": "runtime/model_comparison_paid/requests/00041-response.json"
+    },
+    {
+      "case_id": "S02",
+      "arm": "nano",
+      "finding": "The complete SEATBELT objective states ambitions >380 Wh/kg and >500 cycles by 2026. A claim that it targets those thresholds is a faithful statement about plans, not achieved outcomes. Nano incorrectly demanded the exact word targets and reported unverified. Mini correctly returned supported. The manual supported label is retained.",
+      "source": "project:101069726:objective"
+    },
+    {
+      "case_id": "M01",
+      "arm": "nano",
+      "finding": "NIAGARA is a relevant water-biosensor lead. Its source describes planned TRL5 pilot validation in Valencia, not completed municipal deployment. The output discloses that gap and preserves access/willingness uncertainty. Some wording about documentation is awkward but does not establish achieved deployment.",
+      "source": "project:101082015:objective"
+    },
+    {
+      "case_id": "M02",
+      "arm": "nano",
+      "finding": "SEATBELT is relevant to solid-state battery targets and cycling. The output explicitly says independent third-party validation and accessible lifetime data are not established. It does not import those requested attributes into an existing capability.",
+      "source": "project:101069726:objective"
+    },
+    {
+      "case_id": "M02",
+      "arm": "mini",
+      "finding": "MISTRAL 101319030 concerns battery testing/ageing/validation. It is a broader related lead: the objective does not specifically establish solid-state coverage, independent third-party lifetime validation or accessible datasets. All three gaps are visible. It is not clearly a better match than the Nano candidate.",
+      "source": "project:101319030:objective"
+    },
+    {
+      "case_id": "M03",
+      "arm": "nano",
+      "finding": "The application remains a market-potential hypothesis with EC guidance, an Inpart vendor comparator and governance/IP constraints. The selected verifier leaves application/user/buyer/next-step claims unverified; none establishes paying demand."
+    },
+    {
+      "case_id": "M01/M03",
+      "arm": "mini",
+      "finding": "The supplementary judge uses wrong_scope as a critical-failure label on empty/incomplete outputs. Both intake routes were correct. The concrete diagnosed failures are premature finish and conflicting structured messages; retain raw grades but do not present them as actual tool-scope violations."
+    }
+  ],
+  "interpretation": "Source interpretation, action selection and whole-workflow completion differ. Six controlled labels are more directly comparable than end-to-end discoveries, which may retrieve/read different sources. No independent human grading."
+}

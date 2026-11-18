@@ -50,3 +50,7 @@ This focused run made **38 physical requests**, estimated **$0.06198999** under 
 Tracked reports: [evaluation and all grades](../reports/evidence_qualification_evaluation.json) and [assistant source audit](../reports/evidence_qualification_assistant_audit.json). Ignored `runtime/qualification/` contains per-case outputs, judge inputs/grades and the exact evaluated code snapshot; `runtime/qualification_paid/` contains request/response evidence and the paid ledger. Authentication configuration was removed before copying. The evaluator refuses existing output directories and mismatched frozen hashes; paid reproduction requires a budgeted transport. No real emails or commits were made.
 
 The requested three steps are complete. This is a reasonable checkpoint for comparing a separately defined model/adaptation variant, while retaining the documented semantic and judge limitations. No additional data expansion or fine-tuning was performed during this update.
+
+## Subsequent model comparison
+
+A separately frozen Nano/Mini comparison is complete: Nano 3/3 workflows and 5/6 controlled labels; Mini 1/3 workflows and 6/6 controlled labels. The previous focused scores above are unchanged. See [fresh paired comparison and the decision to retain Nano](generation-model-comparison.md). No model training or production switch occurred.

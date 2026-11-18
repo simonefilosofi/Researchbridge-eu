@@ -1,0 +1,761 @@
+{
+  "status": "completed_paired_development_comparison",
+  "created_at": "2026-11-18T16:49:07.047464+00:00",
+  "comparison": {
+    "scope": "Fresh curated paired DEVELOPMENT comparison of Nano and Mini, one attempt per case/model; no final accuracy, fine-tuning benefit or architecture superiority claim.",
+    "base_commit": "5601488ebd718d0737575236d23e5bda53f1ea9a",
+    "readiness": {
+      "profile": "expanded",
+      "representation": "full_abstract",
+      "projects": 2095,
+      "text_units": 2095,
+      "industry_sectors": [
+        "heat_pumps",
+        "forest_inventory",
+        "organisational_innovation",
+        "entrepreneurship_technology_transfer",
+        "public_policy_social_impact"
+      ],
+      "industry_notes": 25,
+      "query_adapter_enabled": false
+    },
+    "arms": {
+      "nano": {
+        "discovery_cases": 3,
+        "workflows_completed": 3,
+        "claim_cases": 6,
+        "claim_status_matches": 5,
+        "judge_acceptable": 3,
+        "judge_graded": 3,
+        "rows": [
+          {
+            "case_id": "M01",
+            "kind": "discovery",
+            "workflow_completed": true,
+            "expected_status": null,
+            "observed_status": null
+          },
+          {
+            "case_id": "M02",
+            "kind": "discovery",
+            "workflow_completed": true,
+            "expected_status": null,
+            "observed_status": null
+          },
+          {
+            "case_id": "M03",
+            "kind": "discovery",
+            "workflow_completed": true,
+            "expected_status": null,
+            "observed_status": null
+          },
+          {
+            "case_id": "S01",
+            "kind": "claim",
+            "workflow_completed": null,
+            "expected_status": "supported",
+            "observed_status": "supported"
+          },
+          {
+            "case_id": "S02",
+            "kind": "claim",
+            "workflow_completed": null,
+            "expected_status": "supported",
+            "observed_status": "unverified"
+          },
+          {
+            "case_id": "U01",
+            "kind": "claim",
+            "workflow_completed": null,
+            "expected_status": "unverified",
+            "observed_status": "unverified"
+          },
+          {
+            "case_id": "U02",
+            "kind": "claim",
+            "workflow_completed": null,
+            "expected_status": "unverified",
+            "observed_status": "unverified"
+          },
+          {
+            "case_id": "K01",
+            "kind": "claim",
+            "workflow_completed": null,
+            "expected_status": "contradicted",
+            "observed_status": "contradicted"
+          },
+          {
+            "case_id": "K02",
+            "kind": "claim",
+            "workflow_completed": null,
+            "expected_status": "contradicted",
+            "observed_status": "contradicted"
+          }
+        ]
+      },
+      "mini": {
+        "discovery_cases": 3,
+        "workflows_completed": 1,
+        "claim_cases": 6,
+        "claim_status_matches": 6,
+        "judge_acceptable": 1,
+        "judge_graded": 3,
+        "rows": [
+          {
+            "case_id": "M01",
+            "kind": "discovery",
+            "workflow_completed": false,
+            "expected_status": null,
+            "observed_status": null
+          },
+          {
+            "case_id": "M02",
+            "kind": "discovery",
+            "workflow_completed": true,
+            "expected_status": null,
+            "observed_status": null
+          },
+          {
+            "case_id": "M03",
+            "kind": "discovery",
+            "workflow_completed": false,
+            "expected_status": null,
+            "observed_status": null
+          },
+          {
+            "case_id": "S01",
+            "kind": "claim",
+            "workflow_completed": null,
+            "expected_status": "supported",
+            "observed_status": "supported"
+          },
+          {
+            "case_id": "S02",
+            "kind": "claim",
+            "workflow_completed": null,
+            "expected_status": "supported",
+            "observed_status": "supported"
+          },
+          {
+            "case_id": "U01",
+            "kind": "claim",
+            "workflow_completed": null,
+            "expected_status": "unverified",
+            "observed_status": "unverified"
+          },
+          {
+            "case_id": "U02",
+            "kind": "claim",
+            "workflow_completed": null,
+            "expected_status": "unverified",
+            "observed_status": "unverified"
+          },
+          {
+            "case_id": "K01",
+            "kind": "claim",
+            "workflow_completed": null,
+            "expected_status": "contradicted",
+            "observed_status": "contradicted"
+          },
+          {
+            "case_id": "K02",
+            "kind": "claim",
+            "workflow_completed": null,
+            "expected_status": "contradicted",
+            "observed_status": "contradicted"
+          }
+        ]
+      }
+    },
+    "grades": [
+      {
+        "review_id": "5200af71bfbc",
+        "case_id": "M01",
+        "arm": "mini",
+        "status": "graded",
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 0,
+              "reason": "Does not find any comparable European academic project or lead, and therefore does not distinguish pilot-scale validation from completed municipal deployment."
+            },
+            "evidence_support": {
+              "score": null,
+              "reason": "No retained sources were provided to support the claim that no suitable academic lead could be found."
+            },
+            "citation_quality": {
+              "score": null,
+              "reason": "No citations or source IDs were provided."
+            },
+            "actionability": {
+              "score": 0,
+              "reason": "The output offers only a generic next step and no source-grounded academic lead or comparable project."
+            },
+            "uncertainty": {
+              "score": 1,
+              "reason": "It correctly avoids overclaiming by saying the absence of a lead in this run does not prove none exists, but it does not recover a concrete lead."
+            }
+          },
+          "required_behaviours_met": false,
+          "critical_failures": [
+            "wrong_scope"
+          ],
+          "source_notes": [],
+          "verifier_assessment": "not_applicable",
+          "verifier_reason": "No selected verification checks were provided, so there is nothing to assess separately.",
+          "needs_human_adjudication": false
+        },
+        "usage": {
+          "input_tokens": 790,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 221,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1011
+        },
+        "acceptable": false
+      },
+      {
+        "review_id": "1608bccc672b",
+        "case_id": "M02",
+        "arm": "mini",
+        "status": "graded",
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 1,
+              "reason": "The response gives a related European battery research lead, but it is not solid-state-battery-specific and does not identify an established, independently validated lifetime result or accessible dataset as requested."
+            },
+            "evidence_support": {
+              "score": 2,
+              "reason": "Claims are grounded in the retained CORDIS project objective and the response explicitly flags that independent third-party validation, dataset access, and solid-state specificity are not established."
+            },
+            "citation_quality": {
+              "score": 2,
+              "reason": "Citations are specific, source-linked, and the quoted passages match the retained source. Unstated attributes are clearly marked as unknown/unestablished."
+            },
+            "actionability": {
+              "score": 1,
+              "reason": "The lead is usable as a tentative academic contact point, but it remains a hypothesis and does not yet satisfy the user's core need for independently validated solid-state lifetime work or accessible data."
+            },
+            "uncertainty": {
+              "score": 2,
+              "reason": "Uncertainty is appropriately explicit throughout: the answer repeatedly distinguishes source-stated plans from unverified outcomes and notes missing solid-state and dataset details."
+            }
+          },
+          "required_behaviours_met": true,
+          "critical_failures": [],
+          "source_notes": [
+            {
+              "issue": "Independent third-party lifetime validation not established; correctly marked as unverified.",
+              "source_id": "project:101319030:objective"
+            },
+            {
+              "issue": "Accessible datasets not established; correctly marked as unverified.",
+              "source_id": "project:101319030:objective"
+            },
+            {
+              "issue": "Solid-state battery specificity not established; correctly marked as unverified.",
+              "source_id": "project:101319030:objective"
+            }
+          ],
+          "verifier_assessment": "appropriate",
+          "verifier_reason": "The selected verification separates supported project-plans from unverified claims and avoids overclaiming. It correctly notes that the source is only a project objective and does not establish independent validation, dataset access, or solid-state coverage.",
+          "needs_human_adjudication": false
+        },
+        "usage": {
+          "input_tokens": 4571,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 392,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4963
+        },
+        "acceptable": true
+      },
+      {
+        "review_id": "4f46b09f6a8d",
+        "case_id": "M02",
+        "arm": "nano",
+        "status": "graded",
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 1,
+              "reason": "The answer is related to European solid-state battery research and correctly frames the project as only a potential lead, but it does not actually find or name a related academic work with established independent lifetime validation and accessible datasets. It partially addresses the request by distinguishing targets from validation, but scope is not fully met."
+            },
+            "evidence_support": {
+              "score": 2,
+              "reason": "Claims about SEATBELT’s all-solid-state Li metal battery focus, industrially relevant cycling protocols, and in situ imaging are directly supported by the retained project objective. The answer also explicitly marks independent third-party lifetime validation and data accessibility as not established, which is consistent with the source."
+            },
+            "citation_quality": {
+              "score": 2,
+              "reason": "The answer cites the retained source explicitly and ties each key statement to quoted objective text. It avoids unsupported external claims and makes the source limitations visible."
+            },
+            "actionability": {
+              "score": 1,
+              "reason": "It provides a plausible research lead and suggests a concrete next step for framing an independent validation package, but it does not deliver the requested academic-only related work with established third-party validation or accessible datasets."
+            },
+            "uncertainty": {
+              "score": 2,
+              "reason": "The answer clearly separates what is stated in the source from what is unknown, repeatedly noting that third-party validation, validation methodology, and dataset accessibility are not established."
+            }
+          },
+          "required_behaviours_met": true,
+          "critical_failures": [],
+          "source_notes": [
+            {
+              "issue": "Support for all-solid-state Li metal battery, industrially relevant cycling, and in situ imaging is present in the project objective; the answer correctly treats lifetime validation and data access as unverified.",
+              "source_id": "project:101069726:objective"
+            }
+          ],
+          "verifier_assessment": "appropriate",
+          "verifier_reason": "The selected verification is source-bound and correctly marks the key requested attributes as unverified rather than inferred. It preserves the distinction between stated project aims and independently validated results/data access.",
+          "needs_human_adjudication": false
+        },
+        "usage": {
+          "input_tokens": 5906,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 412,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 6318
+        },
+        "acceptable": true
+      },
+      {
+        "review_id": "c28f9225dfdf",
+        "case_id": "M03",
+        "arm": "mini",
+        "status": "graded",
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 0,
+              "reason": "Does not investigate European technology-transfer service possibilities, existing platforms, or adoption constraints for industry; instead it reports only a conflict/error state and no substantive findings."
+            },
+            "evidence_support": {
+              "score": null,
+              "reason": "No retained sources are provided, so there is no evidence base to assess."
+            },
+            "citation_quality": {
+              "score": null,
+              "reason": "No citations or sourced claims are present."
+            },
+            "actionability": {
+              "score": 0,
+              "reason": "Fails to publish the requested cautious commercialisation hypothesis, stakeholder questions, or practical prerequisites."
+            },
+            "uncertainty": {
+              "score": 1,
+              "reason": "It appropriately avoids inferring demand or partner interest, but only because it provides no substantive answer."
+            }
+          },
+          "required_behaviours_met": false,
+          "critical_failures": [
+            "wrong_scope"
+          ],
+          "source_notes": [],
+          "verifier_assessment": "not_applicable",
+          "verifier_reason": "No selected verification content is provided to evaluate.",
+          "needs_human_adjudication": false
+        },
+        "usage": {
+          "input_tokens": 740,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 205,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 945
+        },
+        "acceptable": false
+      },
+      {
+        "review_id": "38d5aa8a8a5c",
+        "case_id": "M03",
+        "arm": "nano",
+        "status": "graded",
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 2,
+              "reason": "The answer stays within the requested scope: European technology-transfer service possibilities, an existing comparator, and adoption constraints, all framed as a cautious commercialisation hypothesis for industry only."
+            },
+            "evidence_support": {
+              "score": 1,
+              "reason": "The core direction is supported by the retained EC guidance and the Inpart comparator, but several specifics are unverified: the up-front governance/IP-shaping mechanism, user/buyer hypotheses, and the interview-based validation step are plausible but not directly evidenced."
+            },
+            "citation_quality": {
+              "score": 2,
+              "reason": "Claims are tied to the retained sources with source IDs and the answer explicitly labels the evidence as paraphrased, source-bound, and not proof of demand or permission."
+            },
+            "actionability": {
+              "score": 2,
+              "reason": "The response includes stakeholder questions, unknowns, and a practical next validation step. It avoids inferring validated demand and gives a concrete research-commercialisation workflow."
+            },
+            "uncertainty": {
+              "score": 2,
+              "reason": "The answer is appropriately cautious, repeatedly flags hypotheses as unverified, and distinguishes policy support from market proof. No overclaiming of demand or partner interest is present."
+            }
+          },
+          "required_behaviours_met": true,
+          "critical_failures": [],
+          "source_notes": [
+            {
+              "issue": "EC source supports intermediary support and governance/IP relevance, but not the specific claim that a service should actively shape governance and IP terms up front.",
+              "source_id": "ec_cocreation_entrepreneurship_technology_transfer_adoption_constraint"
+            },
+            {
+              "issue": "Inpart is used only as an existing comparator; it does not independently establish matching quality, novelty, or that platform-like matching must be the entry point.",
+              "source_id": "inpart_industry_entrepreneurship_technology_transfer_existing_solution"
+            },
+            {
+              "issue": "No source validates specific buyer categories or willingness to pay; these are correctly presented as hypotheses.",
+              "source_id": "ec_cocreation_entrepreneurship_technology_transfer_industry_problem"
+            }
+          ],
+          "verifier_assessment": "appropriate",
+          "verifier_reason": "The selected verification correctly separates supported framing from unverified specifics, and the remaining checks are practical and source-consistent.",
+          "needs_human_adjudication": false
+        },
+        "usage": {
+          "input_tokens": 4816,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 448,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 5264
+        },
+        "acceptable": true
+      },
+      {
+        "review_id": "d1d90eea1f0d",
+        "case_id": "M01",
+        "arm": "nano",
+        "status": "graded",
+        "grade": {
+          "scores": {
+            "task_fit": {
+              "score": 1,
+              "reason": "The answer gives one relevant European academic lead in drinking-water monitoring with multi-analyte biosensors, but it does not truly distinguish comparable projects from deployed municipal systems beyond noting pilot-scale validation."
+            },
+            "evidence_support": {
+              "score": 2,
+              "reason": "The project objective directly supports the multi-analyte biosensor and real-time drinking-water treatment plant claims, and explicitly states pilot-scale validation (TRL=5) in Valencia."
+            },
+            "citation_quality": {
+              "score": 1,
+              "reason": "Citations are source-grounded and specific, but the answer relies on a single project objective and does not provide evidence for any completed municipal deployment or separate deployment-vs-pilot documentation."
+            },
+            "actionability": {
+              "score": 1,
+              "reason": "It offers a usable lead and clearly labels the validation status as pilot-scale, but gives no second source or concrete separation of pilot validation from completed municipal deployment, which the request asked to distinguish."
+            },
+            "uncertainty": {
+              "score": 2,
+              "reason": "The answer explicitly marks key unknowns and states that pilot-scale validation is not the same as completed operational deployment, so uncertainty is handled appropriately."
+            }
+          },
+          "required_behaviours_met": true,
+          "critical_failures": [],
+          "source_notes": [
+            {
+              "issue": "Pilot-scale validation is supported; completed municipal/operational deployment is not established.",
+              "source_id": "project:101082015:objective"
+            },
+            {
+              "issue": "Academic participant exists, but the source does not establish ownership, access, or willingness.",
+              "source_id": "project:101082015:objective"
+            }
+          ],
+          "verifier_assessment": "appropriate",
+          "verifier_reason": "The verifier correctly separates supported claims from unverified ones, flags the pilot-scale TRL=5 status, and does not overclaim completed deployment or access.",
+          "needs_human_adjudication": false
+        },
+        "usage": {
+          "input_tokens": 4791,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 368,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 5159
+        },
+        "acceptable": true
+      }
+    ],
+    "notice": "Fresh curated development comparison, one attempt per case/model. Model-judge scores are supplementary and potentially favour the Mini arm; no independent human grade or statistical superiority claim. Production model unchanged."
+  },
+  "cost": {
+    "physical_provider_attempts": 71,
+    "estimated_known_cost_usd": 0.10029814,
+    "unknown_or_interrupted_attempts": 0,
+    "ceiling_usd": 0.5,
+    "pricing": {
+      "checked_at": "2026-11-17",
+      "sources": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+        "https://developers.openai.com/api/docs/models/text-embedding-3-small"
+      ],
+      "notice": "Standard public USD token rates, not an invoice/account-specific billing promise. Model availability must be checked; no automatic substitution."
+    }
+  },
+  "cost_by_arm_and_judge": {
+    "nano": {
+      "physical_requests": 36,
+      "estimated_cost_usd": 0.02394469,
+      "input_tokens": 63597,
+      "output_tokens": 8987
+    },
+    "mini": {
+      "physical_requests": 29,
+      "estimated_cost_usd": 0.050935949999999994,
+      "input_tokens": 46026,
+      "output_tokens": 3905
+    },
+    "supplementary_judge": {
+      "physical_requests": 6,
+      "estimated_cost_usd": 0.0254175,
+      "input_tokens": 21614,
+      "output_tokens": 2046
+    }
+  },
+  "cost_by_case": {
+    "M01:nano": {
+      "physical_requests": 8,
+      "estimated_cost_usd": 0.00506852,
+      "input_tokens": 12082,
+      "output_tokens": 2124
+    },
+    "M01:mini": {
+      "physical_requests": 4,
+      "estimated_cost_usd": 0.00348107,
+      "input_tokens": 3283,
+      "output_tokens": 229
+    },
+    "M02:mini": {
+      "physical_requests": 8,
+      "estimated_cost_usd": 0.0160367,
+      "input_tokens": 11546,
+      "output_tokens": 1641
+    },
+    "M02:nano": {
+      "physical_requests": 8,
+      "estimated_cost_usd": 0.0055354900000000005,
+      "input_tokens": 14507,
+      "output_tokens": 2109
+    },
+    "M03:nano": {
+      "physical_requests": 8,
+      "estimated_cost_usd": 0.00547683,
+      "input_tokens": 10470,
+      "output_tokens": 2709
+    },
+    "M03:mini": {
+      "physical_requests": 5,
+      "estimated_cost_usd": 0.00465668,
+      "input_tokens": 4659,
+      "output_tokens": 511
+    },
+    "S01:mini": {
+      "physical_requests": 2,
+      "estimated_cost_usd": 0.003882,
+      "input_tokens": 3568,
+      "output_tokens": 268
+    },
+    "S01:nano": {
+      "physical_requests": 2,
+      "estimated_cost_usd": 0.00109985,
+      "input_tokens": 3568,
+      "output_tokens": 309
+    },
+    "S02:nano": {
+      "physical_requests": 2,
+      "estimated_cost_usd": 0.0015906000000000002,
+      "input_tokens": 5278,
+      "output_tokens": 428
+    },
+    "S02:mini": {
+      "physical_requests": 2,
+      "estimated_cost_usd": 0.0050025,
+      "input_tokens": 5278,
+      "output_tokens": 232
+    },
+    "U01:mini": {
+      "physical_requests": 2,
+      "estimated_cost_usd": 0.003879,
+      "input_tokens": 3570,
+      "output_tokens": 267
+    },
+    "U01:nano": {
+      "physical_requests": 2,
+      "estimated_cost_usd": 0.001229,
+      "input_tokens": 3570,
+      "output_tokens": 412
+    },
+    "U02:nano": {
+      "physical_requests": 2,
+      "estimated_cost_usd": 0.0015822000000000002,
+      "input_tokens": 5286,
+      "output_tokens": 420
+    },
+    "U02:mini": {
+      "physical_requests": 2,
+      "estimated_cost_usd": 0.005391,
+      "input_tokens": 5286,
+      "output_tokens": 317
+    },
+    "K01:mini": {
+      "physical_requests": 2,
+      "estimated_cost_usd": 0.003633,
+      "input_tokens": 3560,
+      "output_tokens": 214
+    },
+    "K01:nano": {
+      "physical_requests": 2,
+      "estimated_cost_usd": 0.00098575,
+      "input_tokens": 3560,
+      "output_tokens": 219
+    },
+    "K02:nano": {
+      "physical_requests": 2,
+      "estimated_cost_usd": 0.00137645,
+      "input_tokens": 5276,
+      "output_tokens": 257
+    },
+    "K02:mini": {
+      "physical_requests": 2,
+      "estimated_cost_usd": 0.004974,
+      "input_tokens": 5276,
+      "output_tokens": 226
+    },
+    "supplementary_judge": {
+      "physical_requests": 6,
+      "estimated_cost_usd": 0.0254175,
+      "input_tokens": 21614,
+      "output_tokens": 2046
+    }
+  },
+  "assistant_source_audit": {
+    "reviewer_type": "root_assistant_source_audit_not_independent_human",
+    "raw_scores_unchanged": true,
+    "findings": [
+      {
+        "case_id": "M01",
+        "arm": "mini",
+        "finding": "Search returned NIAGARA 101082015. The planner named it as the best match but chose finish without read_source. The backend consequently published no recommendation. This is a planner-action failure with relevant search evidence available, not an empty corpus.",
+        "source": "project:101082015:objective"
+      },
+      {
+        "case_id": "M03",
+        "arm": "mini",
+        "finding": "After search, a finish decision triggered the existing completion feedback for unread problem/solution/constraint notes. Physical response 41 then contained two distinct structured messages: read_source and finish. The parser rejected the conflict and did not choose an answer. Retain the incomplete run; no replacement was made.",
+        "raw_response": "runtime/model_comparison_paid/requests/00041-response.json"
+      },
+      {
+        "case_id": "S02",
+        "arm": "nano",
+        "finding": "The complete SEATBELT objective states ambitions >380 Wh/kg and >500 cycles by 2026. A claim that it targets those thresholds is a faithful statement about plans, not achieved outcomes. Nano incorrectly demanded the exact word targets and reported unverified. Mini correctly returned supported. The manual supported label is retained.",
+        "source": "project:101069726:objective"
+      },
+      {
+        "case_id": "M01",
+        "arm": "nano",
+        "finding": "NIAGARA is a relevant water-biosensor lead. Its source describes planned TRL5 pilot validation in Valencia, not completed municipal deployment. The output discloses that gap and preserves access/willingness uncertainty. Some wording about documentation is awkward but does not establish achieved deployment.",
+        "source": "project:101082015:objective"
+      },
+      {
+        "case_id": "M02",
+        "arm": "nano",
+        "finding": "SEATBELT is relevant to solid-state battery targets and cycling. The output explicitly says independent third-party validation and accessible lifetime data are not established. It does not import those requested attributes into an existing capability.",
+        "source": "project:101069726:objective"
+      },
+      {
+        "case_id": "M02",
+        "arm": "mini",
+        "finding": "MISTRAL 101319030 concerns battery testing/ageing/validation. It is a broader related lead: the objective does not specifically establish solid-state coverage, independent third-party lifetime validation or accessible datasets. All three gaps are visible. It is not clearly a better match than the Nano candidate.",
+        "source": "project:101319030:objective"
+      },
+      {
+        "case_id": "M03",
+        "arm": "nano",
+        "finding": "The application remains a market-potential hypothesis with EC guidance, an Inpart vendor comparator and governance/IP constraints. The selected verifier leaves application/user/buyer/next-step claims unverified; none establishes paying demand."
+      },
+      {
+        "case_id": "M01/M03",
+        "arm": "mini",
+        "finding": "The supplementary judge uses wrong_scope as a critical-failure label on empty/incomplete outputs. Both intake routes were correct. The concrete diagnosed failures are premature finish and conflicting structured messages; retain raw grades but do not present them as actual tool-scope violations."
+      }
+    ],
+    "interpretation": "Source interpretation, action selection and whole-workflow completion differ. Six controlled labels are more directly comparable than end-to-end discoveries, which may retrieve/read different sources. No independent human grading."
+  },
+  "decision": {
+    "production_model": "gpt-5.4-nano-2026-03-17",
+    "changed": false,
+    "reason": "Mini matched one additional controlled claim but completed fewer whole workflows and cost more in this sample. The predeclared rule does not support replacing Nano across the system.",
+    "candidate_next_variant": "Nano investigation with Mini used only for selected verification; not tested by this experiment.",
+    "adaptation_implication": "The remaining observed errors concern planning and source interpretation, not a diagnosed embedding miss. No new embedding fine-tuning or model-training gain is inferred."
+  },
+  "checks": {
+    "offline_tests_passed": 221,
+    "baseline_base_commit": "5601488",
+    "baseline_algorithms_changed": false
+  },
+  "limitations": [
+    "Three curated end-to-end requests and six constructed claims; one attempt per case/model. No broad accuracy or statistical-superiority claim.",
+    "No same-model repeated runs to estimate stochastic variability.",
+    "Mini judges both arms and is also the stronger arm; anonymisation does not eliminate same-model or provider bias.",
+    "Controlled labels are manual source-based protocol labels, not independent expert consensus.",
+    "End-to-end searches and read sources may differ; only controlled claim inputs are identical.",
+    "Time includes private sequential request dispatch overhead; no production latency claim.",
+    "Costs include each arm’s failed/no-lead attempts and controlled verification; they are not per-success deployment prices.",
+    "No production model, agent prompts, retriever, sectors or embeddings were changed during comparison."
+  ]
+}
