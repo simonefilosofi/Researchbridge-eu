@@ -1,5 +1,6 @@
 """Local HTML application over the existing research, verification and mock-outreach backend."""
 import argparse
+import mimetypes
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import closing
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -13,13 +14,13 @@ try:
     from . import coordinator, verify_proposal, openai_client, outreach
     from .application_store import ApplicationStore, validate_message
     from .contacts import ContactBook
-    from . import academic_contacts, expanded_runtime
+    from . import academic_contacts, expanded_runtime, discovery_portal
     from .evaluation_transport import PaidLedger
 except ImportError:
     import coordinator, verify_proposal, openai_client, outreach
     from application_store import ApplicationStore, validate_message
     from contacts import ContactBook
-    import academic_contacts, expanded_runtime
+    import academic_contacts, expanded_runtime, discovery_portal
     from evaluation_transport import PaidLedger
 ROOT=Path(__file__).resolve().parent.parent
 DEMO_CASES={'D01':'Interpretable paediatric imaging','D05':'Label-efficient forest inventory','D06':'Heat-pump sensing: research and industry','D10':'A topic outside the pilot'}
@@ -39,6 +40,7 @@ class WebApplication:
         self.executor=ThreadPoolExecutor(max_workers=1)
         self.lock=threading.RLock();self.jobs={};self.keys={}
         self.ledger=PaidLedger(self.state/'provider_ledger',limit,openai_client.request)
+        self.portal=discovery_portal.DiscoveryPortal(ROOT,self.state/'discovery')
         self.store.recover();self.seed_contacts()
         academic_contacts.seed_contacts(self.store)
 
@@ -56,7 +58,7 @@ class WebApplication:
         return {'key_configured':env['key_configured'],'model':env['generation_model'],'ledger':self.ledger.summary(),
             'recorded_examples_available':source.exists(),'examples':[{'id':k,'title':v} for k,v in DEMO_CASES.items()],
             'data_notice':('Expanded profile: '+str(self.profile_info['projects'])+' curated projects; '+self.profile_info['representation']+' retrieval. Industry evidence covers five bounded themes; query adapter disabled.') if self.profile=='expanded' else 'Baseline V4: curated 250-project semantic pilot. Industry evidence covers heat pumps and forest inventory.',
-            'runtime_profile':self.profile_info,
+            'runtime_profile':self.profile_info,'portal_available':True,'market_profile_count':28,
             'simulation':True}
 
     def run(self,rid):
@@ -153,6 +155,9 @@ class WebApplication:
 
     def _api(self,path,data):
         key=data.get('request_id')
+        if path=='/api/extract-document':return discovery_portal.extract_document(data)
+        if path=='/api/discovery':return self.submit('portal_discovery',data,key,lambda:self.portal.discover(data),paid=data.get('mode','live')=='live')
+        if path=='/api/connection-draft':return self.submit('portal_email_draft',data,key,lambda:self.portal.draft(data),paid=data.get('mode','model')=='model')
         if path=='/api/investigate':
             text=data.get('request','')
             if not isinstance(text,str) or not 1<=len(text.strip())<=4000:raise ValueError('Describe the research task, up to 4000 characters.')
@@ -216,6 +221,10 @@ def handler(application):
                     with application.store.connection() as c:rows=[dict(r) for r in c.execute('SELECT id,kind,status,created_at FROM runs ORDER BY created_at DESC LIMIT 30')]
                     return self.send(200,{'runs':rows})
                 assets={'/':('index.html','text/html'),'/app.js':('app.js','text/javascript'),'/style.css':('style.css','text/css')}
+                if path.startswith('/assets/'):
+                    asset=(ROOT/'web'/path.lstrip('/')).resolve()
+                    if not asset.is_relative_to((ROOT/'web/assets').resolve()) or not asset.is_file():return self.send(404,{'error':'Not found.'})
+                    return self.send(200,asset.read_bytes(),mimetypes.guess_type(asset.name)[0] or 'application/octet-stream')
                 if path not in assets:return self.send(404,{'error':'Not found.'})
                 name,mime=assets[path];return self.send(200,(ROOT/'web'/name).read_bytes(),mime)
             except (ValueError,KeyError,OSError) as error:return self.send(400,{'error':str(error)})
@@ -223,7 +232,8 @@ def handler(application):
             if not self.local() or self.headers.get('X-ResearchBridge')!='1':return self.send(403,{'error':'Local application request required.'})
             try:
                 length=int(self.headers.get('Content-Length','0'))
-                if not 0<length<=20000 or self.headers.get('Content-Type','').split(';')[0]!='application/json':raise ValueError('A JSON object of at most 20 KB is required.')
+                maximum=3000000 if urlsplit(self.path).path=='/api/extract-document' else 120000
+                if not 0<length<=maximum or self.headers.get('Content-Type','').split(';')[0]!='application/json':raise ValueError('The request must be a JSON object within the endpoint size limit.')
                 data=json.loads(self.rfile.read(length))
                 if not isinstance(data,dict):raise ValueError('JSON object required.')
                 return self.send(200,application.api(urlsplit(self.path).path,data))
