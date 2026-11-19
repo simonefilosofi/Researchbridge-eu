@@ -1,0 +1,319 @@
+{
+  "photography": [
+    {
+      "file": "web/assets/research-architecture.jpg",
+      "source": "https://images.unsplash.com/photo-1487958449943-2429e8be8625",
+      "use": "Architectural background with a dark readability overlay; no institution association claimed."
+    },
+    {
+      "file": "web/assets/research-library.jpg",
+      "source": "https://images.unsplash.com/photo-1507842217343-583bb7270b66",
+      "use": "Library background with a dark readability overlay."
+    }
+  ],
+  "brand": "Original ResearchBridge bridge mark, implemented as SVG.",
+  "icons": [
+    {
+      "key": "mannheim",
+      "domain": "www.uni-mannheim.de",
+      "source": "https://www.google.com/s2/favicons?domain=www.uni-mannheim.de&sz=128",
+      "file": "web/assets/logos/mannheim.png",
+      "sha256": "6e1608e1cbd48b59354b91feb8d2f5a304fe7bf24fd870c348e53b4b875bff1b"
+    },
+    {
+      "key": "luiss",
+      "domain": "www.luiss.it",
+      "source": "https://www.google.com/s2/favicons?domain=www.luiss.it&sz=128",
+      "file": "web/assets/logos/luiss.png",
+      "sha256": "1f0bbc6b2d87130cdf91706d287c09023c83e90fbfeaa1904ba36ff9a07046c3"
+    },
+    {
+      "key": "toulouse-capitole",
+      "domain": "www.ut-capitole.fr",
+      "source": "https://www.google.com/s2/favicons?domain=www.ut-capitole.fr&sz=128",
+      "file": "web/assets/logos/toulouse-capitole.png",
+      "sha256": "99577380c455e0d8d7340e23f3c0d7f82d8db594656ba70be8130012e7954fd2"
+    },
+    {
+      "key": "wu-vienna",
+      "domain": "www.wu.ac.at",
+      "source": "https://www.google.com/s2/favicons?domain=www.wu.ac.at&sz=128",
+      "file": "web/assets/logos/wu-vienna.png",
+      "sha256": "c4f283af0ac1c43f0805cede254006b94e045dfae36d14aa8ecf63b5dc7775c8"
+    },
+    {
+      "key": "ramon-llull",
+      "domain": "www.url.edu",
+      "source": "https://www.google.com/s2/favicons?domain=www.url.edu&sz=128",
+      "file": "web/assets/logos/ramon-llull.png",
+      "sha256": "44f890f82eee9549752e4d50c736a55276ac743ab8b903ae2083a4633381625b"
+    },
+    {
+      "key": "st-gallen",
+      "domain": "www.unisg.ch",
+      "source": "https://www.google.com/s2/favicons?domain=www.unisg.ch&sz=128",
+      "file": "web/assets/logos/st-gallen.png",
+      "sha256": "967a904d110596183df8ba52548daa711ace8c7fb1a66650e591256edd37d9d4"
+    },
+    {
+      "key": "tudelft",
+      "domain": "www.tudelft.nl",
+      "source": "https://www.google.com/s2/favicons?domain=www.tudelft.nl&sz=128",
+      "file": "web/assets/logos/tudelft.png",
+      "sha256": "56eb708e9b96bf1e26562ea34ebf6c5587357d685bd125c43d092ef4b2b6ebe7"
+    },
+    {
+      "key": "kth",
+      "domain": "www.kth.se",
+      "source": "https://www.google.com/s2/favicons?domain=www.kth.se&sz=128",
+      "file": "web/assets/logos/kth.png",
+      "sha256": "ee32ce6ef8e40e3fd58f7badd42f876daa8fad98c45711f8f9dbeb551bbad864"
+    },
+    {
+      "key": "oxford",
+      "domain": "www.ox.ac.uk",
+      "source": "https://www.google.com/s2/favicons?domain=www.ox.ac.uk&sz=128",
+      "file": "web/assets/logos/oxford.png",
+      "sha256": "280a2450edb5f8449f7cba92aa6cbd7e8d2f778f152f897464dd47da80158f0f"
+    },
+    {
+      "key": "polito",
+      "domain": "www.polito.it",
+      "source": "https://www.google.com/s2/favicons?domain=www.polito.it&sz=128",
+      "file": "web/assets/logos/polito.png",
+      "sha256": "3712be198340075881c626ee8961bd2130bf2ef290b04b8c6fe055f4bc3a2830"
+    },
+    {
+      "key": "kuleuven",
+      "domain": "lrd.kuleuven.be",
+      "source": "https://www.google.com/s2/favicons?domain=lrd.kuleuven.be&sz=128",
+      "file": "web/assets/logos/kuleuven.png",
+      "sha256": "77bb37d50bc02dce8832def51bf405bb356b1b86d41276c1c45fa07dda1ec4dc"
+    },
+    {
+      "key": "epfl",
+      "domain": "www.epfl.ch",
+      "source": "https://www.google.com/s2/favicons?domain=www.epfl.ch&sz=128",
+      "file": "web/assets/logos/epfl.png",
+      "sha256": "e37be6ee9db5b9c3ed0806f060f7a00f13e68cdcaa50137fcedfdd7ebb2857fc"
+    },
+    {
+      "key": "polimi",
+      "domain": "www.polimi.it",
+      "source": "https://www.google.com/s2/favicons?domain=www.polimi.it&sz=128",
+      "file": "web/assets/logos/polimi.png",
+      "sha256": "6f84b824035a0e3f482e9cfce2586a03328538bb78b5c29f204e8082e5a24135"
+    },
+    {
+      "key": "lund",
+      "domain": "www.innovation.lu.se",
+      "source": "https://www.google.com/s2/favicons?domain=www.innovation.lu.se&sz=128",
+      "file": "web/assets/logos/lund.png",
+      "sha256": "2401afe8c72a8dd3dcfc8c57449c61eae6eafea38920423b05ef11658674ded6"
+    },
+    {
+      "key": "chalmers",
+      "domain": "www.chalmers.se",
+      "source": "https://www.google.com/s2/favicons?domain=www.chalmers.se&sz=128",
+      "file": "web/assets/logos/chalmers.png",
+      "sha256": "989d641c700b369f12bba647daa8328aa5afb93bd4bd3ecea984a0d07c206f82"
+    },
+    {
+      "key": "groningen",
+      "domain": "www.rug.nl",
+      "source": "https://www.google.com/s2/favicons?domain=www.rug.nl&sz=128",
+      "file": "web/assets/logos/groningen.png",
+      "sha256": "bd2aaf9b0d1846ccb55f3a1efe3d7f8d47aacdf2bb9d80ec63643ef0b5989ab9"
+    },
+    {
+      "key": "dtu",
+      "domain": "www.entrepreneurship.dtu.dk",
+      "source": "https://www.google.com/s2/favicons?domain=www.entrepreneurship.dtu.dk&sz=128",
+      "file": "web/assets/logos/dtu.png",
+      "sha256": "622def635bcb8c7b70650c0c1a79e00548c7563b5016ee79da4765f2723f72ed"
+    },
+    {
+      "key": "ghent",
+      "domain": "techtransfer.ugent.be",
+      "source": "https://www.google.com/s2/favicons?domain=techtransfer.ugent.be&sz=128",
+      "file": "web/assets/logos/ghent.png",
+      "sha256": "bb121404b30962ba70d5e94b5b2d6a7e58c199cf129088a86ab5841a1528a016"
+    },
+    {
+      "key": "cordis-900885658-IE",
+      "domain": "innovation.f6s.com",
+      "source": "https://www.google.com/s2/favicons?domain=innovation.f6s.com&sz=128",
+      "file": "web/assets/logos/cordis-900885658-IE.png",
+      "sha256": "6cd90b9aa59959f46ef2f4fa1fc3c20e194a420755834a59d6e2b66fd43cd3d0"
+    },
+    {
+      "key": "cordis-908114874-BE",
+      "domain": "www.zabala.eu",
+      "source": "https://www.google.com/s2/favicons?domain=www.zabala.eu&sz=128",
+      "file": "web/assets/logos/cordis-908114874-BE.png",
+      "sha256": "1471c0842d8022de238c45a7b067a16713b0300d107b8259ae933565b963df83"
+    },
+    {
+      "key": "cordis-912743326-ES",
+      "domain": "lomartov.com",
+      "source": "https://www.google.com/s2/favicons?domain=lomartov.com&sz=128",
+      "file": "web/assets/logos/cordis-912743326-ES.png",
+      "sha256": "de68421466aa0de40605ba45785c85ffc42b9df90f3aa13ee55aa2f53a30fe71"
+    },
+    {
+      "key": "cordis-933962949-DK",
+      "domain": "www.nordicbioscience.com",
+      "source": "https://www.google.com/s2/favicons?domain=www.nordicbioscience.com&sz=128",
+      "file": "web/assets/logos/cordis-933962949-DK.png",
+      "sha256": "a82ec31e41e7cbd2bc0e63f735291586dde1c0ec6d6da44e4c942aa12457bc40"
+    },
+    {
+      "key": "cordis-953847464-ES",
+      "domain": "ceinnmat.com",
+      "source": "https://www.google.com/s2/favicons?domain=ceinnmat.com&sz=128",
+      "file": "web/assets/logos/cordis-953847464-ES.png",
+      "sha256": "9ac95923b300d9012fc0e187dfa1504b8ed771cc082d7b90846ca53e29d23902"
+    },
+    {
+      "key": "cordis-953977056-GR",
+      "domain": "www.admie.gr",
+      "source": "https://www.google.com/s2/favicons?domain=www.admie.gr&sz=128",
+      "file": "web/assets/logos/cordis-953977056-GR.png",
+      "sha256": "8e3f2adc974c1dd26f316071e8865a0a87d9273dfef8382a5a2f5bff7141199e"
+    },
+    {
+      "key": "cordis-960652402-NL",
+      "domain": "innoenergy.com",
+      "source": "https://www.google.com/s2/favicons?domain=innoenergy.com&sz=128",
+      "file": "web/assets/logos/cordis-960652402-NL.png",
+      "sha256": "1d37aa8309a1c09318a58f91af05a4bb26dbd3ad98162ef890ddfff5db001e13"
+    },
+    {
+      "key": "cordis-967318339-CZ",
+      "domain": "www.fenixtnt.cz",
+      "source": "https://www.google.com/s2/favicons?domain=www.fenixtnt.cz&sz=128",
+      "file": "web/assets/logos/cordis-967318339-CZ.png",
+      "sha256": "4a24a6af6480f9dcff60150d1b627f8f267f65274fce12b4d0e61bccb73993d9"
+    },
+    {
+      "key": "cordis-969470478-AT",
+      "domain": "www.synyo.com",
+      "source": "https://www.google.com/s2/favicons?domain=www.synyo.com&sz=128",
+      "file": "web/assets/logos/cordis-969470478-AT.png",
+      "sha256": "16dee734196157d54cd161945539e7fc5d53db9d59efa24c54dc497461de1715"
+    },
+    {
+      "key": "cordis-984682406-FI",
+      "domain": "arbonaut.com",
+      "source": "https://www.google.com/s2/favicons?domain=arbonaut.com&sz=128",
+      "file": "web/assets/logos/cordis-984682406-FI.png",
+      "sha256": "57151b407bff44e4d9bc783c8b54fed9b8dc381327084fbb76f951309fefa7cd"
+    },
+    {
+      "key": "cordis-986248277-NO",
+      "domain": "www.statnett.no",
+      "source": "https://www.google.com/s2/favicons?domain=www.statnett.no&sz=128",
+      "file": "web/assets/logos/cordis-986248277-NO.png",
+      "sha256": "ae4596e1f7f60c5772361512b2cfa9c939a6bfe1a2a67905e123db4fa7cfacc1"
+    },
+    {
+      "key": "cordis-994705901-DE",
+      "domain": "www.menlosystems.com",
+      "source": "https://www.google.com/s2/favicons?domain=www.menlosystems.com&sz=128",
+      "file": "web/assets/logos/cordis-994705901-DE.png",
+      "sha256": "dbd0ecbbd8777564069fab1b13374c82723a25218450a1fffee7a9c79cfd7300"
+    },
+    {
+      "key": "cordis-995146087-CH",
+      "domain": "www.alpeslasers.ch",
+      "source": "https://www.google.com/s2/favicons?domain=www.alpeslasers.ch&sz=128",
+      "file": "web/assets/logos/cordis-995146087-CH.png",
+      "sha256": "55bbc22606b6fe8ec39569e94a4605dae699b6dc58461a6039c19f681c29ba91"
+    },
+    {
+      "key": "cordis-998081016-IT",
+      "domain": "www.hysytech.com",
+      "source": "https://www.google.com/s2/favicons?domain=www.hysytech.com&sz=128",
+      "file": "web/assets/logos/cordis-998081016-IT.png",
+      "sha256": "71979c6164527e3f16370f76617e648e3083794f5ad9fcc9c71746dc703bdc7a"
+    },
+    {
+      "key": "cordis-998325941-IT",
+      "domain": "dblue.it",
+      "source": "https://www.google.com/s2/favicons?domain=dblue.it&sz=128",
+      "file": "web/assets/logos/cordis-998325941-IT.png",
+      "sha256": "49f1a13f2770253e29f8fc18a57df875357b893811ea82b64e94feead431495e"
+    },
+    {
+      "key": "cordis-998454369-CH",
+      "domain": "accelopment.com",
+      "source": "https://www.google.com/s2/favicons?domain=accelopment.com&sz=128",
+      "file": "web/assets/logos/cordis-998454369-CH.png",
+      "sha256": "de85988b1358329f772f514fc5981bb21d8c00a589dd34b657d23aa8d1d3d725"
+    },
+    {
+      "key": "cordis-998621694-NL",
+      "domain": "www.maris.nl",
+      "source": "https://www.google.com/s2/favicons?domain=www.maris.nl&sz=128",
+      "file": "web/assets/logos/cordis-998621694-NL.png",
+      "sha256": "02a7973ba0158f0a31ffdf8a6172de365fed42965a1dd402b304be32f14c350d"
+    },
+    {
+      "key": "cordis-999477428-CZ",
+      "domain": "www.ujv.cz",
+      "source": "https://www.google.com/s2/favicons?domain=www.ujv.cz&sz=128",
+      "file": "web/assets/logos/cordis-999477428-CZ.png",
+      "sha256": "8b5ab789c3c69f67ec0ae4d4ecb1243e484675b7d42b57b7b79603f318721404"
+    },
+    {
+      "key": "cordis-999482666-DE",
+      "domain": "www.rupprecht-consult.eu",
+      "source": "https://www.google.com/s2/favicons?domain=www.rupprecht-consult.eu&sz=128",
+      "file": "web/assets/logos/cordis-999482666-DE.png",
+      "sha256": "f07977a6b6cfe40362bfcdf017ca8ed17c3e339ab999f391c821d68a11ae8aa9"
+    },
+    {
+      "key": "cordis-999568608-GR",
+      "domain": "qplan-intl.gr",
+      "source": "https://www.google.com/s2/favicons?domain=qplan-intl.gr&sz=128",
+      "file": "web/assets/logos/cordis-999568608-GR.png",
+      "sha256": "2f9734e70c06db52ffd917042eee4b6bb286bd9f24fc9e6076f05545216567da"
+    },
+    {
+      "key": "cordis-999744081-NL",
+      "domain": "www.btgworld.com",
+      "source": "https://www.google.com/s2/favicons?domain=www.btgworld.com&sz=128",
+      "file": "web/assets/logos/cordis-999744081-NL.png",
+      "sha256": "6d0f5e61d53af692436a0b2a27a874b8b2520e7290fc940721dfc291752b5ff1"
+    },
+    {
+      "key": "cordis-999751744-GR",
+      "domain": "atc.gr",
+      "source": "https://www.google.com/s2/favicons?domain=atc.gr&sz=128",
+      "file": "web/assets/logos/cordis-999751744-GR.png",
+      "sha256": "ebd18151f4d64d889dbdd921bfaf7656a75013996365e12f86e3fc62b7e8aeca"
+    },
+    {
+      "key": "cordis-999778419-DE",
+      "domain": "www.eurice.eu",
+      "source": "https://www.google.com/s2/favicons?domain=www.eurice.eu&sz=128",
+      "file": "web/assets/logos/cordis-999778419-DE.png",
+      "sha256": "2e01b1545deb620a4cac8c057e9449e46fd4c84523bcd83f49ac642d1d7d9af9"
+    },
+    {
+      "key": "cordis-999791029-AT",
+      "domain": "www.tttech.com",
+      "source": "https://www.google.com/s2/favicons?domain=www.tttech.com&sz=128",
+      "file": "web/assets/logos/cordis-999791029-AT.png",
+      "sha256": "848adc23dd42f47de9ace6a6766c68bafc9ce7d5a1252b523708aebf43d772ed"
+    },
+    {
+      "key": "cordis-999969509-PL",
+      "domain": "www.itti.com.pl",
+      "source": "https://www.google.com/s2/favicons?domain=www.itti.com.pl&sz=128",
+      "file": "web/assets/logos/cordis-999969509-PL.png",
+      "sha256": "428ce53bf5296e560f99f8661d3f27dd84d31a20f00bafac78c1ada507ae690a"
+    }
+  ],
+  "icon_notice": "Cached website favicons associated with inspected official domains. Missing icons fall back to clearly typographic initials; no affiliation or endorsement implied."
+}

@@ -1,0 +1,38 @@
+'use strict';
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const path=require('path');
+const root=path.resolve(__dirname,'..');
+const html=fs.readFileSync(path.join(root,'web/index.html'),'utf8');
+const nodes=new Map();
+function element(){return {value:'',checked:false,hidden:false,disabled:false,textContent:'',firstElementChild:{textContent:''},classList:{toggle(){},add(){},remove(){}},addEventListener(){},scrollIntoView(){},focus(){},append(){},replaceChildren(){},remove(){},click(){},setAttribute(){},files:[]};}
+for(const m of html.matchAll(/\bid="([^"]+)"/g)){assert(!nodes.has(m[1]),'duplicate ID');nodes.set(m[1],element());}
+const env={
+ console,TextEncoder,Blob,URL,Image:function(){env.lastImage=this;},btoa:s=>Buffer.from(s,'binary').toString('base64'),setTimeout:()=>0,
+ crypto:{randomUUID:()=> 'test-id'},navigator:{clipboard:{writeText:async()=>{}}},fetch:()=>new Promise(()=>{}),confirm:()=>false,
+ document:{getElementById:id=>{assert(nodes.has(id),'missing ID '+id);return nodes.get(id);},querySelectorAll:()=>[],createElement:()=>element(),body:{append(){},classList:{toggle(){},add(){}}}}
+};
+const context=vm.createContext(env);vm.runInContext(fs.readFileSync(path.join(root,'web/app.js'),'utf8'),context);
+function run(code){return vm.runInContext(code,context);}
+function setMessage(recipient='research@acme.eu',subject='Research on énergie',body='Hello,\nA focused question about heat pumps.'){nodes.get('recipient').value=recipient;nodes.get('subject').value=subject;nodes.get('email-body').value=body;nodes.get('message-reviewed').checked=true;run('state.reviewed=JSON.stringify(currentMessage())');}
+setMessage();assert.equal(run('validateEmailDraft().recipient'),'research@acme.eu');
+nodes.get('email-body').value+=' Edited';assert.throws(()=>run('validateEmailDraft()'),/Review this exact/);
+setMessage();nodes.get('recipient').value='someoneelse@acme.eu';assert.throws(()=>run('validateEmailDraft()'),/Review this exact/);
+setMessage();nodes.get('subject').value='Changed';assert.throws(()=>run('validateEmailDraft()'),/Review this exact/);
+setMessage('a@acme.eu\r\nCc: other@acme.eu');assert.throws(()=>run('validateEmailDraft()'),/one appropriate recipient/);
+setMessage('a@acme.eu','Subject\nBcc: x@acme.eu');assert.throws(()=>run('validateEmailDraft()'),/single line/);
+setMessage('a@acme.eu,b@acme.eu');assert.throws(()=>run('validateEmailDraft()'),/one appropriate recipient/);
+setMessage();const url=new URL(run('mailtoURL(validateEmailDraft())'));assert.equal(url.searchParams.get('subject'),'Research on énergie');assert.equal(url.searchParams.get('body'),'Hello,\r\nA focused question about heat pumps.');assert.equal(url.searchParams.get('cc'),null);
+setMessage('a@acme.eu','Subject','A question?cc=other@acme.eu & helpful context');const malicious=new URL(run('mailtoURL(validateEmailDraft())'));assert.equal(malicious.searchParams.get('cc'),null);assert(malicious.searchParams.get('body').includes('?cc='));
+setMessage();const eml=run('eml(validateEmailDraft())');assert(eml.startsWith('X-Unsent: 1\r\nTo: research@acme.eu\r\n'));assert(eml.includes('Subject: =?UTF-8?B?'));assert(eml.includes('Content-Type: text/plain; charset=UTF-8'));
+nodes.get('message-reviewed').checked=false;run('exportControls()');assert(nodes.get('open-email').disabled);assert(nodes.get('download-email').disabled);
+assert(!fs.readFileSync(path.join(root,'web/app.js'),'utf8').includes('.innerHTML'),'untrusted strings must remain textContent');
+run("mark({name:'University',logo_url:'/assets/organisations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.svg',logo_kind:'official_logo'})");assert.equal(env.lastImage.alt,'University logo');const image=env.lastImage;run("mark({name:'Untrusted',logo_url:'https://elsewhere.eu/logo.svg'})");assert.equal(env.lastImage,image);run("mark({name:'University',logo_url:'/assets/organisations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.png',logo_kind:'website_icon'})");assert.equal(env.lastImage.alt,'University website icon');
+(async()=>{
+ let calls=0;env.fetch=async()=>{calls++;return {ok:false,json:async()=>({error:'Unknown operation.'})};};
+ run('state.config={key_configured:true};controls()');assert(nodes.get('discover-button').disabled);assert(nodes.get('sample-button').disabled);assert(nodes.get('research-file').disabled);
+ nodes.get('abstract').value='Research text must survive a stale-service warning.';
+ await assert.rejects(run("api('/api/discovery',{})"),/page is newer/);assert.equal(calls,0);assert.equal(nodes.get('abstract').value,'Research text must survive a stale-service warning.');
+ run('state.config={portal_available:true,key_configured:true};controls()');assert(!nodes.get('discover-button').disabled);assert(!nodes.get('research-file').disabled);
+ await assert.rejects(run("api('/api/discovery',{})"),/Ctrl\+C/);assert.equal(calls,1);
+ console.log('Frontend contract: 19 email, image and stale-service checks passed. No email app opened.');
+})().catch(e=>{console.error(e);process.exitCode=1;});
