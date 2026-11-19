@@ -1,5 +1,9 @@
 # ResearchBridge EU
 
+## Research discovery workspace
+
+The new HTML interface supports abstracts/documents, academic and market source matches, detail popups, shortlists and editable email-app drafts. Start with `./run.sh` after stopping the previous server, then open `http://127.0.0.1:8765`. See [workflow, checks and known verification limits](docs/research-portal-interface.md). Nothing is sent automatically.
+
 ## Latest adaptation experiment — 18 November 2026
 
 A local CPU LoRA run on SmolLM2-135M-Instruct is complete: 54 training examples, 12 validation examples and 24 test examples from disjoint source projects. The selected trained checkpoint did not improve constrained-label accuracy (8/24 before and after); macro-F1 fell from 0.256 to 0.167 and predictions collapsed to contradicted. The adapter is disabled; Nano remains unchanged. Paid API/hosted GPU cost was $0. The measured run phase took 154 seconds; all 225 tests pass. See [method, negative result and limitations](docs/verifier-finetuning-experiment.md).
@@ -172,3 +176,5 @@ Market research status: [contact and description collection](docs/market-contact
 Latest market research: [full remaining-name search, data coverage and unresolved fields](docs/market-contact-research-v2.md).
 
 Market corpus selection: [description eligibility, independent contact readiness and retained enrichment data](docs/market-corpus-selection.md).
+
+Organisation branding: [logo research and coverage](docs/organisation-logo-research.md) records all 54 curated logos, four further inspected universities and the wider catalogue audit. Full-database coverage remains incomplete; candidates and website icons are distinguished from verified logos.

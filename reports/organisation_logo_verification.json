@@ -1,0 +1,92 @@
+{
+  "mode": "local_bm25_no_model_calls",
+  "inspected_profiles": 58,
+  "registry_source_records": 28537,
+  "selected_asset_files": 7861,
+  "missing_asset_files": [],
+  "smoke_matches": 14,
+  "smoke_matches_with_images": 14,
+  "smoke_brands": [
+    {
+      "name": "UNIVERSITY OF STUTTGART",
+      "kind": "academic",
+      "logo_kind": "official_logo"
+    },
+    {
+      "name": "KTH Royal Institute of Technology",
+      "kind": "academic",
+      "logo_kind": "official_logo"
+    },
+    {
+      "name": "Technical University of Denmark",
+      "kind": "academic",
+      "logo_kind": "official_logo"
+    },
+    {
+      "name": "ELLINIKO MESOGEIAKO PANEPISTIMIO",
+      "kind": "academic",
+      "logo_kind": "official_logo"
+    },
+    {
+      "name": "SYDDANSK UNIVERSITET",
+      "kind": "academic",
+      "logo_kind": "official_logo"
+    },
+    {
+      "name": "Politecnico di Milano",
+      "kind": "academic",
+      "logo_kind": "official_logo"
+    },
+    {
+      "name": "BRUNEL UNIVERSITY LONDON",
+      "kind": "academic",
+      "logo_kind": "official_logo"
+    },
+    {
+      "name": "KIC InnoEnergy SE",
+      "kind": "market",
+      "logo_kind": "official_logo"
+    },
+    {
+      "name": "\u00daJV \u0158e\u017e a.s.",
+      "kind": "market",
+      "logo_kind": "official_logo"
+    },
+    {
+      "name": "INNCEINNMAT S.L. (CEINNMAT)",
+      "kind": "market",
+      "logo_kind": "official_logo"
+    },
+    {
+      "name": "HYSYTECH S.r.l.",
+      "kind": "market",
+      "logo_kind": "official_logo"
+    },
+    {
+      "name": "Alpes Lasers S.A.",
+      "kind": "market",
+      "logo_kind": "official_logo"
+    },
+    {
+      "name": "Menlo Systems GmbH",
+      "kind": "market",
+      "logo_kind": "official_logo"
+    },
+    {
+      "name": "LOMARTOV S.L.",
+      "kind": "market",
+      "logo_kind": "official_logo"
+    }
+  ],
+  "frozen_core_hashes_checked": 36,
+  "changed_frozen_files": [],
+  "browser_visual_test_completed": false,
+  "emails_sent": 0,
+  "commits_created": 0,
+  "python_tests": 267,
+  "python_tests_passed": true,
+  "frontend_contract_checks": 15,
+  "frontend_contract_checks_passed": true,
+  "js_syntax_check_passed": true,
+  "git_diff_check_passed": true
+}

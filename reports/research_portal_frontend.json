@@ -1,0 +1,31 @@
+{
+  "created_at": "2026-11-19T06:16:11.260796+00:00",
+  "status": "implemented_browser_and_live_provider_verification_pending",
+  "python_tests_passed": 260,
+  "javascript_contract_checks_passed": 12,
+  "academic_corpus_projects": 2095,
+  "selected_market_profiles": 28,
+  "valid_cached_website_icons": 43,
+  "local_smoke": {
+    "academic_organisations": 7,
+    "market_organisations": 7,
+    "mode": "local BM25 retrieval; no AI reasoning",
+    "draft": "source-prefilled editable template"
+  },
+  "live_model_probe": "blocked by execution environment connection failure",
+  "new_preview_server": "blocked by local port binding permissions",
+  "browser_qa": "native browser tool timed out; headless Chrome unavailable in sandbox",
+  "mail_app_opened": false,
+  "messages_sent": 0,
+  "commits_created": 0,
+  "old_server_stopped": false,
+  "new_backend_requires_server_restart": true,
+  "frozen_core_changed": false,
+  "source_sha256": {
+    "scripts/discovery_portal.py": "791ff947b589a7836585178b8cfc4b8bd69e93b77aec3136eb4d042fc7984493",
+    "scripts/web_app.py": "c5bc4f7dc7659c0cb838b4b4942b3f95865262644a644a7a24807e7b82ae000c",
+    "web/index.html": "b451eda2e95b0e2734869ed4eb35903a1d8cec9c4bff4668096310e86987f39b",
+    "web/style.css": "86f62276794281f1972a64b0b69c1c1e67074e97f1b70c8bf396985d4885024e",
+    "web/app.js": "144d23f5d886cc8abcdc0cabe56ba2dcf3c765658be958ca2127781abd625622"
+  }
+}

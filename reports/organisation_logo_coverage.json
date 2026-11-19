@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-11-19T09:01:27.148641+00:00",
+  "scope": "CORDIS academic/private source IDs and retained ROR education IDs. Overlapping real organisations remain separate source records; totals are not unique organisations.",
+  "source_records": 28537,
+  "source_sites": 16402,
+  "records_with_full_logo_candidates": 9321,
+  "records_with_any_image": 14935,
+  "status_counts": {
+    "identity_review_needed": 6092,
+    "source_linked_logo_candidate": 3538,
+    "no_usable_asset": 2315,
+    "website_icon_only": 5213,
+    "official_logo_inspected": 92,
+    "no_source_website": 11287
+  },
+  "by_role": {
+    "academic": {
+      "identity_review_needed": 1175,
+      "source_linked_logo_candidate": 866,
+      "no_usable_asset": 921,
+      "website_icon_only": 1395,
+      "official_logo_inspected": 37,
+      "no_source_website": 3201
+    },
+    "market": {
+      "identity_review_needed": 4840,
+      "no_source_website": 8015,
+      "no_usable_asset": 586,
+      "website_icon_only": 989,
+      "official_logo_inspected": 28,
+      "source_linked_logo_candidate": 598
+    },
+    "ror_education": {
+      "website_icon_only": 2829,
+      "official_logo_inspected": 27,
+      "no_usable_asset": 808,
+      "source_linked_logo_candidate": 2074,
+      "no_source_website": 71,
+      "identity_review_needed": 78
+    }
+  },
+  "signature_checked_assets": 23377,
+  "published_asset_files": 7861,
+  "published_asset_bytes": 147572108,
+  "inspected_profiles": 58,
+  "quarantined_shared_image_hashes": 5,
+  "download_failures": {
+    "http_or_download_failure": 3268,
+    "unsupported_or_unsafe_image": 346
+  },
+  "inspected_override_source_records": 92,
+  "academic_website_search": {
+    "search_results_identity_pending": 458,
+    "search_rate_limited": 2816
+  },
+  "notes": [
+    "Source records overlap; totals are not unique legal organisations.",
+    "Automated header image candidates are not visually reviewed logos. Icons remain icons.",
+    "Unreviewed name-discovered websites never receive display eligibility.",
+    "All retained source records have a status; unresolved records are not claimed complete.",
+    "Source website association does not imply affiliation, endorsement or logo-use permission."
+  ]
+}
