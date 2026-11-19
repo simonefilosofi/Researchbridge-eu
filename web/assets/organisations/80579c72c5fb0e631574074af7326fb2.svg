@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <style>
+      .st1 { fill: url(#lg0-l); }
+      .st0 { fill: url(#lg1-l); }
+      @media (prefers-color-scheme: dark) {
+        .st1 { fill: url(#lg0-d); }
+        .st0 { fill: url(#lg1-d); }
+      }
+    </style>
+    <linearGradient id="lg0-l" x1="0" y1="24" x2="32" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00474c"/>
+      <stop offset=".22" stop-color="#00474c" stop-opacity=".85"/>
+      <stop offset=".61" stop-color="#00474c" stop-opacity=".47"/>
+      <stop offset="1" stop-color="#00474c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lg1-l" x1="0" y1="8" x2="32" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00474c" stop-opacity="0"/>
+      <stop offset=".66" stop-color="#00474c"/>
+    </linearGradient>
+    <linearGradient id="lg0-d" x1="0" y1="24" x2="32" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ebe9df"/>
+      <stop offset=".09" stop-color="#ebe9df" stop-opacity=".95"/>
+      <stop offset=".25" stop-color="#ebe9df" stop-opacity=".83"/>
+      <stop offset=".47" stop-color="#ebe9df" stop-opacity=".62"/>
+      <stop offset=".72" stop-color="#ebe9df" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#ebe9df" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lg1-d" x1="0" y1="8" x2="32" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ebe9df" stop-opacity="0"/>
+      <stop offset=".66" stop-color="#ebe9df"/>
+    </linearGradient>
+  </defs>
+  <path class="st1" d="M4.51,16c0,6.17,6.16,11.17,13.76,11.17,7.27,0,13.22-4.57,13.73-10.36-.42,8.46-7.42,15.2-15.99,15.2C7.17,32,0,24.84,0,16h4.51Z"/>
+  <path class="st0" d="M15.99,0C7.42,0,.42,6.73,0,15.2.51,9.4,6.46,4.83,13.73,4.83s13.76,5,13.76,11.17h4.51C32,7.16,24.83,0,15.99,0Z"/>
+</svg>

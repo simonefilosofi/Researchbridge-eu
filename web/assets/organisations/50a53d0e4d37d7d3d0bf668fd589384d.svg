@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Layer_1"
+   viewBox="0 0 613.53 238.95719"
+   version="1.1"
+   sodipodi:docname="IRI-UL-logo-header-new.svg"
+   width="613.53003"
+   height="238.9572"
+   inkscape:version="1.2.2 (732a01da63, 2022-12-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview65"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.6064365"
+     inkscape:cx="264.24947"
+     inkscape:cy="119.5192"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="3832"
+     inkscape:window-y="567"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="Layer_1" />
+  <defs
+     id="defs42">
+    <style
+       id="style2">.cls-1{fill:url(#New_Gradient_Swatch_copy);}.cls-2{fill:url(#linear-gradient-2);}.cls-3{fill:url(#New_Gradient_Swatch_copy-4);}.cls-4{fill:url(#linear-gradient-4);}.cls-5{fill:url(#New_Gradient_Swatch_copy-3);}.cls-6{fill:url(#linear-gradient-3);}.cls-7{fill:url(#linear-gradient-5);}.cls-8{fill:url(#New_Gradient_Swatch_copy-2);}.cls-9{fill:url(#linear-gradient-6);}.cls-10{fill:url(#linear-gradient);}</style>
+    <linearGradient
+       id="linear-gradient"
+       x1="370.34"
+       y1="225.27"
+       x2="483.85999"
+       y2="111.75"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-62.37,-49.98)">
+      <stop
+         offset="0"
+         stop-color="#058083"
+         id="stop4" />
+      <stop
+         offset="1"
+         stop-color="#58abc0"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       id="linear-gradient-2"
+       x1="530.07001"
+       y1="169.35001"
+       x2="675.90002"
+       y2="169.35001"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-62.37,-49.98)">
+      <stop
+         offset="0"
+         stop-color="#ff9a69"
+         id="stop9" />
+      <stop
+         offset="1"
+         stop-color="#d83935"
+         id="stop11" />
+    </linearGradient>
+    <linearGradient
+       id="New_Gradient_Swatch_copy"
+       x1="76.410004"
+       y1="148.66"
+       x2="191.83"
+       y2="148.66"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#008183"
+         id="stop14" />
+      <stop
+         offset=".17"
+         stop-color="#038285"
+         id="stop16" />
+      <stop
+         offset=".33"
+         stop-color="#0f888e"
+         id="stop18" />
+      <stop
+         offset=".5"
+         stop-color="#23929c"
+         id="stop20" />
+      <stop
+         offset=".66"
+         stop-color="#3ea0af"
+         id="stop22" />
+      <stop
+         offset=".82"
+         stop-color="#62b2c9"
+         id="stop24" />
+      <stop
+         offset=".98"
+         stop-color="#8dc7e8"
+         id="stop26" />
+      <stop
+         offset="1"
+         stop-color="#94cbed"
+         id="stop28" />
+    </linearGradient>
+    <linearGradient
+       id="New_Gradient_Swatch_copy-2"
+       x1="68.849998"
+       y1="143.14999"
+       x2="161.72"
+       y2="143.14999"
+       xlink:href="#New_Gradient_Swatch_copy"
+       gradientTransform="translate(-62.37,-49.98)" />
+    <linearGradient
+       id="linear-gradient-3"
+       x1="211.24001"
+       y1="164.89"
+       x2="297.39999"
+       y2="164.89"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#ff8f74"
+         id="stop32" />
+      <stop
+         offset="1"
+         stop-color="#d8353d"
+         id="stop34" />
+    </linearGradient>
+    <linearGradient
+       id="New_Gradient_Swatch_copy-3"
+       x1="62.380001"
+       y1="135.97"
+       x2="132.97"
+       y2="135.97"
+       xlink:href="#New_Gradient_Swatch_copy"
+       gradientTransform="translate(-62.37,-49.98)" />
+    <linearGradient
+       id="New_Gradient_Swatch_copy-4"
+       x1="84.43"
+       y1="162.45"
+       x2="225.58"
+       y2="162.45"
+       xlink:href="#New_Gradient_Swatch_copy"
+       gradientTransform="translate(-62.37,-49.98)" />
+    <linearGradient
+       id="linear-gradient-4"
+       x1="128.63"
+       y1="203.16"
+       x2="299.75"
+       y2="203.16"
+       xlink:href="#linear-gradient-3"
+       gradientTransform="translate(-62.37,-49.98)" />
+    <linearGradient
+       id="linear-gradient-5"
+       x1="94.110001"
+       y1="214.5"
+       x2="210.63"
+       y2="214.5"
+       xlink:href="#linear-gradient-3"
+       gradientTransform="translate(-62.37,-49.98)" />
+    <linearGradient
+       id="linear-gradient-6"
+       x1="113.25"
+       y1="210.05"
+       x2="237.53999"
+       y2="210.05"
+       xlink:href="#linear-gradient-3"
+       gradientTransform="translate(-62.37,-49.98)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#New_Gradient_Swatch_copy"
+       id="linearGradient294"
+       gradientUnits="userSpaceOnUse"
+       x1="76.410004"
+       y1="148.66"
+       x2="191.83"
+       y2="148.66"
+       gradientTransform="translate(-62.37,-49.98)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linear-gradient-3"
+       id="linearGradient296"
+       gradientUnits="userSpaceOnUse"
+       x1="211.24001"
+       y1="164.89"
+       x2="297.39999"
+       y2="164.89"
+       gradientTransform="translate(-62.37,-49.98)" />
+  </defs>
+  <path
+     class="cls-10"
+     d="m 299.51,70.24 h 12.88 v 96.59 h -12.88 z m 28.39,0 h 41.3 c 17.22,0 30.24,12.6 30.24,29.4 0,15.54 -11.34,27.3 -26.88,28.69 l 13.02,18.62 c 3.78,5.32 8.4,7.84 13.72,7.84 h 3.22 v 12.04 h -4.62 c -10.5,0 -18.62,-4.48 -24.22,-13.86 l -16.24,-24.49 h -16.66 v 38.35 H 327.9 Z m 12.88,12.04 v 34.99 h 28.28 c 9.8,0 17.22,-7.42 17.22,-17.5 0,-10.08 -7.42,-17.5 -17.22,-17.5 h -28.28 z m 76.29,-12.04 h 12.88 v 96.59 h -12.88 z"
+     id="path44"
+     style="fill:url(#linear-gradient)" />
+  <path
+     class="cls-2"
+     d="M 467.7,130.29 V 70.24 h 3.64 v 60.05 c 0,19.73 14.84,34.71 34.58,34.71 19.74,0 34.71,-14.98 34.71,-34.71 V 70.24 h 3.5 v 60.05 c 0,21.83 -16.38,38.21 -38.21,38.21 -21.83,0 -38.22,-16.38 -38.22,-38.21 z m 89.7,-60.05 h 3.64 v 93.23 h 52.49 v 3.36 H 557.4 Z"
+     id="path46"
+     style="fill:url(#linear-gradient-2)" />
+  <path
+     class="cls-1"
+     d="m 27,112.84 c 2.56,-6.15 5.86,-11.89 9.82,-17.08 C 49.27,79.43 67.57,69.3 85.26,59.51 91.5,56.06 97.95,52.49 104.03,48.71 112.15,43.66 121.11,37.23 126.07,27.87 131.99,16.67 129.42,6.23 124.19,0.7 120.54,0.22 116.83,0 113.15,0 c -5.45,0 -10.82,0.5 -15.8,1.38 0,0 0,0.01 0.01,0.02 6.29,10.38 7.89,26.75 -20.22,45.79 -2.29,1.55 -4.42,2.98 -6.42,4.32 -17.7,11.89 -25.03,16.81 -39.98,36.41 -3.86,5.06 -7.09,10.68 -9.59,16.68 -10.33,24.81 -9.35,57.83 2.55,86.22 1.67,2.25 3.43,4.44 5.25,6.56 -10.77,-28.67 -11.62,-61.33 -1.96,-84.53 z"
+     id="path48"
+     style="fill:url(#linearGradient294)" />
+  <path
+     class="cls-8"
+     d="M 19.5,103.89 C 22.06,97.74 25.36,92 29.32,86.81 44.45,66.97 51.85,62 69.72,50 c 2,-1.34 4.12,-2.77 6.41,-4.32 C 91,35.61 106.48,19.91 95.82,2.31 95.7,2.11 95.67,1.88 95.71,1.66 95.11,1.78 94.5,1.9 93.91,2.03 86.08,3.76 78.23,6.44 70.64,9.91 77.43,24.01 63.33,36.36 48.42,49.42 42.22,54.85 35.82,60.46 30.44,66.51 17.33,81.25 9.25,100.49 7.07,122.16 c -1.75,17.37 0.4,36.05 5.89,51.31 1.96,3.85 4.12,7.58 6.46,11.18 -9.54,-27.18 -9.62,-57.5 0.07,-80.77 z"
+     id="path50"
+     style="fill:url(#New_Gradient_Swatch_copy-2)" />
+  <path
+     class="cls-6"
+     d="m 235.03,107.65 c 0,-16.05 -4.76,-31.75 -12.68,-45.63 -2.52,-4.41 -5.36,-8.63 -8.51,-12.61 -1.4,-1.77 -2.86,-3.49 -4.38,-5.16 -1.32,-1.45 -3.07,-2.79 -4.21,-4.37 11.23,15.54 16.39,37.29 16.41,67.96 0.02,22.64 -8.87,43.8 -25.02,59.58 -7.6,7.43 -16.43,13.29 -25.54,17.16 -8.93,3.94 -15.86,4.96 -21.27,5.22 -0.33,0.02 -0.65,0.03 -0.98,0.05 1.33,0.06 2.66,0.1 3.99,0.1 45.31,0 82.18,-36.91 82.18,-82.29 z"
+     id="path52"
+     style="fill:url(#linearGradient296)" />
+  <path
+     class="cls-5"
+     d="M 5.28,122 C 7.5,99.95 15.74,80.36 29.1,65.33 34.55,59.2 41,53.55 47.24,48.08 62.24,34.94 75.23,23.56 69.01,10.68 60.65,14.66 52.66,19.6 45.45,25.31 16.99,47.86 0,82.99 0,119.28 c 0,14.75 2.68,28.91 7.59,42 C 4.81,148.74 3.97,135 5.28,121.99 Z"
+     id="path54"
+     style="fill:url(#New_Gradient_Swatch_copy-3)" />
+  <path
+     class="cls-3"
+     d="m 29.94,157.35 c 0.17,-15.19 5.57,-31.23 14.1,-41.86 16.88,-21.03 34.74,-25.82 52.01,-30.44 4.03,-1.08 8.24,-2.02 12.7,-3.01 6.17,-1.37 12.61,-2.8 18.84,-4.73 0.61,-0.21 1.22,-0.41 1.82,-0.58 11.57,-3.78 22.22,-9.42 28.73,-19.73 3.14,-4.97 4.89,-11.04 5.06,-17.58 0.31,-11.9 -3.72,-21.39 -11.99,-28.22 -6.52,-5.39 -15.16,-8.59 -24.35,-10.12 4.71,6.28 6.59,16.64 0.79,27.61 -5.15,9.75 -14.36,16.35 -22.68,21.53 -6.12,3.81 -12.59,7.39 -18.85,10.85 -17.53,9.7 -35.66,19.74 -47.88,35.77 -3.86,5.06 -7.09,10.68 -9.59,16.68 -10,24.01 -8.52,58.41 3.76,87.69 8.36,8.93 18.08,16.59 28.84,22.62 -22.44,-19.34 -31.62,-39.11 -31.32,-66.5 z"
+     id="path56"
+     style="fill:url(#New_Gradient_Swatch_copy-4)" />
+  <path
+     class="cls-4"
+     d="m 236.82,108.3 c -0.35,46.07 -37.88,83.43 -83.96,83.43 -9.65,0 -19.12,-1.63 -28.13,-4.83 -0.17,-0.06 -0.3,-0.16 -0.4,-0.29 -22.55,-7.93 -39.19,-29.4 -39.19,-53.88 0,-12.16 5.66,-25.14 15.92,-36.56 5.24,-5.83 11.36,-10.87 17.41,-14.49 -2.86,0.69 -5.71,1.33 -8.52,1.96 -0.07,0.07 -0.14,0.13 -0.23,0.17 -15.89,7.65 -28.15,20.75 -34.33,30.44 -14.73,23.14 -7.82,45.28 -5.35,51.52 5.91,14.93 14.78,24.41 29.68,31.71 10.62,5.2 22.64,5.7 34.27,6.17 6.88,0.28 13.39,0.55 19.44,1.76 5.13,1.02 21.95,5.44 23.27,19.27 8.94,-4.82 17.2,-10.8 24.58,-17.88 11.44,-10.99 20.4,-24.12 26.63,-39.02 6.29,-15.04 9.47,-31.13 9.47,-47.82 0,-3.9 -0.19,-7.79 -0.57,-11.65 z"
+     id="path58"
+     style="fill:url(#linear-gradient-4)" />
+  <path
+     class="cls-7"
+     d="m 140.02,227.48 c -5.87,-2.26 -12.93,-2.91 -20.41,-3.59 -11.7,-1.07 -24.95,-2.29 -36.69,-10.13 -18.2,-12.17 -27.85,-25.34 -32.27,-44.04 -3.72,-15.77 -0.61,-37.67 7.56,-53.26 5.03,-9.6 14.76,-19.12 26.77,-26.39 -13.31,4.2 -26.74,10.61 -39.54,26.55 -8.29,10.33 -13.54,25.94 -13.7,40.74 -0.32,29.31 10.48,49.73 37.27,70.47 13.32,6.24 27.99,10.09 43.49,11 0.03,0 0.05,0 0.08,0.01 12.33,0.51 24.31,-0.65 35.67,-3.37 -1.44,-3.67 -4.34,-6.5 -8.24,-8 z"
+     id="path60"
+     style="fill:url(#linear-gradient-5)" />
+  <path
+     class="cls-9"
+     d="m 153.08,207.16 c -5.91,-1.18 -12.35,-1.44 -19.16,-1.72 -11.81,-0.49 -24.03,-0.99 -34.99,-6.35 -15.34,-7.51 -24.48,-17.28 -30.56,-32.66 -2.55,-6.44 -9.67,-29.29 5.51,-53.14 5.58,-8.77 16.04,-20.26 29.63,-28.2 -2.4,0.55 -4.73,1.11 -6.99,1.72 -1.21,0.33 -2.43,0.65 -3.65,0.98 -14.89,7.39 -27.25,18.41 -33.07,29.52 -7.99,15.24 -11.03,36.63 -7.4,52.01 4.3,18.22 13.72,31.07 31.52,42.96 11.36,7.59 24.37,8.78 35.85,9.83 7.61,0.7 14.79,1.35 20.89,3.7 4.46,1.72 7.75,4.99 9.34,9.24 8.82,-2.25 17.25,-5.45 25.16,-9.56 -0.13,-0.14 -0.23,-0.32 -0.24,-0.53 -1.13,-12.69 -17.01,-16.83 -21.85,-17.79 z"
+     id="path62"
+     style="fill:url(#linear-gradient-6)" />
+</svg>

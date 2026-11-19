@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #232856;
+      }
+
+      .cls-2 {
+        fill: #e20e18;
+      }
+
+      .cls-3 {
+        fill: #448ecc;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" x="0" width="29.54" height="151.8"></rect>
+  <rect class="cls-1" x="0" y="180.1" width="29.54" height="151.8"></rect>
+  <rect class="cls-1" x="0" y="360.2" width="29.54" height="151.8"></rect>
+  <rect class="cls-1" x="99.38" y="0" width="49.23" height="151.8"></rect>
+  <rect class="cls-1" x="99.38" y="180.1" width="49.23" height="151.8"></rect>
+  <rect class="cls-1" x="98.23" y="360.2" width="49.23" height="151.8"></rect>
+  <rect class="cls-2" x="212.69" y="0" width="19.1" height="151.8"></rect>
+  <rect class="cls-2" x="212.69" y="180.1" width="19.1" height="151.8"></rect>
+  <rect class="cls-1" x="212.69" y="360.2" width="19.1" height="151.8"></rect>
+  <rect class="cls-3" x="304.1" y="0" width="32.72" height="151.8"></rect>
+  <rect class="cls-2" x="304.1" y="180.1" width="32.72" height="151.8"></rect>
+  <rect class="cls-1" x="304.1" y="360.2" width="32.72" height="151.8"></rect>
+  <rect class="cls-3" x="405.06" y="0" width="27.27" height="151.8"></rect>
+  <rect class="cls-2" x="405.06" y="180.1" width="27.27" height="151.8"></rect>
+  <rect class="cls-1" x="405.06" y="360.2" width="27.27" height="151.8"></rect>
+  <rect class="cls-2" x="502.15" y="180.1" width="9.85" height="151.8"></rect>
+  <rect class="cls-1" x="502.15" y="360.2" width="9.85" height="151.8"></rect>
+  <rect class="cls-3" x="502.15" y="0" width="9.85" height="151.8"></rect>
+</svg>

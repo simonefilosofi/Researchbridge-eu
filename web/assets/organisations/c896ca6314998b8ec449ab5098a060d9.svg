@@ -1,0 +1,47 @@
+<svg id="Logo_IUL" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="145" height="65.067" viewBox="0 0 145 65.067">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rettangolo_1103" data-name="Rettangolo 1103" width="145" height="65.067" fill="none"/>
+    </clipPath>
+  </defs>
+  <rect id="Rettangolo_1097" data-name="Rettangolo 1097" width="14.789" height="50.618" transform="translate(33.918 6.736)" fill="#005393"/>
+  <g id="Raggruppa_2735" data-name="Raggruppa 2735">
+    <g id="Raggruppa_2734" data-name="Raggruppa 2734" clip-path="url(#clip-path)">
+      <path id="Tracciato_296" data-name="Tracciato 296" d="M137.853,46.485V17.974h14.7V46.931c0,6.7,2.435,12.356,10.875,12.356S174.3,53.631,174.3,46.931V17.974H189V46.485c0,14.739-7.481,23.224-25.575,23.224s-25.576-8.485-25.576-23.224" transform="translate(-86.19 -11.238)" fill="#005393"/>
+      <path id="Tracciato_297" data-name="Tracciato 297" d="M297.009,17.975V58.4h24.444v10.2H282.22V17.975Z" transform="translate(-176.453 -11.238)" fill="#005393"/>
+      <path id="Tracciato_298" data-name="Tracciato 298" d="M6.145,33.473A63.15,63.15,0,0,1,31.64,57.34c-1.7-2.472-11.635-15.757-31.64-24L.738,0A47.051,47.051,0,0,1,6.811,3.391Z" fill="#b60013"/>
+      <path id="Tracciato_299" data-name="Tracciato 299" d="M36.609,34.15c7.8,6.888,12.805,19.265,14.312,23.618C48.754,53.4,41.905,40.983,30.836,34.021L31.574.684a56.441,56.441,0,0,1,5.685,4.1Z" transform="translate(-19.28 -0.428)" fill="#b60013"/>
+      <path id="Tracciato_300" data-name="Tracciato 300" d="M69.452,58.192c-.528-2.752-3.311-15.723-8.975-23.516l.738-33.337s8.473,10.481,8.174,23.993l.068,32.836Z" transform="translate(-37.812 -0.837)" fill="#b60013"/>
+      <path id="Tracciato_301" data-name="Tracciato 301" d="M94.256,161.928v2.451a1.738,1.738,0,0,1-1.852,1.913,1.785,1.785,0,0,1-1.9-1.913v-2.451h.8v2.451a1.049,1.049,0,0,0,1.106,1.179c.666,0,1.045-.446,1.045-1.179v-2.451Z" transform="translate(-56.585 -101.243)" fill="#005393"/>
+      <path id="Tracciato_302" data-name="Tracciato 302" d="M105.385,164.79v-2.879h.807v4.278h-.654l-2.274-2.848v2.848h-.807v-4.278h.654Z" transform="translate(-64.06 -101.232)" fill="#005393"/>
+      <rect id="Rettangolo_1098" data-name="Rettangolo 1098" width="0.801" height="4.278" transform="translate(42.915 60.679)" fill="#005393"/>
+      <path id="Tracciato_303" data-name="Tracciato 303" d="M120.094,166.208h-.837l-1.779-4.3h.9l1.29,3.331,1.3-3.331h.9Z" transform="translate(-73.451 -101.232)" fill="#005393"/>
+      <path id="Tracciato_304" data-name="Tracciato 304" d="M133.239,166.19h-3.2v-4.278h3.2v.782h-2.4v.984h2.317v.752h-2.317v.966h2.4Z" transform="translate(-81.303 -101.232)" fill="#005393"/>
+      <path id="Tracciato_305" data-name="Tracciato 305" d="M144.051,166.18h-.923l-1.241-1.43h-.819v1.43h-.807V161.9c.679,0,1.357.006,2.035.006a1.418,1.418,0,0,1,1.54,1.418,1.269,1.269,0,0,1-1.082,1.345l1.3,1.461Zm-2.983-3.527v1.369H142.3a.686.686,0,1,0,0-1.369Z" transform="translate(-87.696 -101.223)" fill="#005393"/>
+      <path id="Tracciato_306" data-name="Tracciato 306" d="M153.5,162.7a1.225,1.225,0,0,0-1.014-.477c-.6,0-.886.25-.886.568,0,.373.44.477.954.538.892.11,1.723.342,1.723,1.363,0,.954-.843,1.363-1.8,1.363A1.777,1.777,0,0,1,150.619,165l.672-.348a1.219,1.219,0,0,0,1.2.678c.507,0,.984-.177.984-.642,0-.4-.422-.569-.99-.63-.874-.1-1.681-.336-1.681-1.3,0-.88.868-1.24,1.656-1.247a1.729,1.729,0,0,1,1.681.85Z" transform="translate(-94.172 -100.988)" fill="#005393"/>
+      <rect id="Rettangolo_1099" data-name="Rettangolo 1099" width="0.801" height="4.278" transform="translate(60.609 60.679)" fill="#005393"/>
+      <path id="Tracciato_307" data-name="Tracciato 307" d="M166.23,162.645h-1.357v-.733h3.521v.733h-1.357v3.545h-.807Z" transform="translate(-103.084 -101.232)" fill="#005393"/>
+      <path id="Tracciato_308" data-name="Tracciato 308" d="M176.44,163.2H174.2l-.367.807h-.874l1.919-4.278h.88l1.919,4.278h-.88Zm-2.152-4.779h.88l.452.831v.036h-.66l-.672-.837Zm1.033,2.206-.795,1.821h1.589Z" transform="translate(-108.142 -99.051)" fill="#005393"/>
+      <path id="Tracciato_309" data-name="Tracciato 309" d="M188.964,162.645h-1.357v-.733h3.521v.733h-1.357v3.545h-.807Z" transform="translate(-117.298 -101.232)" fill="#005393"/>
+      <path id="Tracciato_310" data-name="Tracciato 310" d="M201.216,166.19h-3.2v-4.278h3.2v.782h-2.4v.984h2.317v.752h-2.317v.966h2.4Z" transform="translate(-123.804 -101.232)" fill="#005393"/>
+      <path id="Tracciato_311" data-name="Tracciato 311" d="M209.046,161.911v3.533h2.2v.746h-3.007v-4.278Z" transform="translate(-130.198 -101.232)" fill="#005393"/>
+      <path id="Tracciato_312" data-name="Tracciato 312" d="M220.477,166.19h-3.2v-4.278h3.2v.782h-2.4v.984h2.317v.752h-2.317v.966h2.4Z" transform="translate(-135.847 -101.232)" fill="#005393"/>
+      <path id="Tracciato_313" data-name="Tracciato 313" d="M231.222,163.1l-1.393,1.858h-.159l-1.363-1.864v3.111H227.5v-4.278h.929l1.338,1.84,1.339-1.84h.923v4.278h-.807Z" transform="translate(-142.241 -101.243)" fill="#005393"/>
+      <path id="Tracciato_314" data-name="Tracciato 314" d="M243.846,165.383h-2.237l-.367.807h-.874l1.919-4.278h.88l1.919,4.278h-.88Zm-1.119-2.573-.794,1.821h1.589Z" transform="translate(-150.286 -101.233)" fill="#005393"/>
+      <path id="Tracciato_315" data-name="Tracciato 315" d="M253.012,162.645h-1.357v-.733h3.521v.733h-1.357v3.545h-.807Z" transform="translate(-157.343 -101.232)" fill="#005393"/>
+      <rect id="Rettangolo_1100" data-name="Rettangolo 1100" width="0.8" height="4.278" transform="translate(98.211 60.679)" fill="#005393"/>
+      <path id="Tracciato_316" data-name="Tracciato 316" d="M269.525,165.509a2.255,2.255,0,0,1-1.626.636,2.1,2.1,0,0,1-2.267-2.206,2.154,2.154,0,0,1,2.267-2.255,2.208,2.208,0,0,1,1.571.654l-.538.519a1.468,1.468,0,0,0-1.033-.4,1.4,1.4,0,0,0-1.473,1.485,1.372,1.372,0,0,0,1.473,1.448,1.577,1.577,0,0,0,1.076-.434Z" transform="translate(-166.082 -101.09)" fill="#005393"/>
+      <path id="Tracciato_317" data-name="Tracciato 317" d="M279.254,165.383h-2.237l-.367.807h-.874l1.919-4.278h.88l1.919,4.278h-.88Zm-1.119-2.573-.795,1.821h1.589Z" transform="translate(-172.424 -101.233)" fill="#005393"/>
+      <path id="Tracciato_318" data-name="Tracciato 318" d="M295.775,164.013a2.026,2.026,0,0,1-2.139,2.176h-1.68v-4.278h1.68a2.02,2.02,0,0,1,2.139,2.1m-3.019,1.4h.88a1.369,1.369,0,0,0,0-2.738h-.88Z" transform="translate(-182.54 -101.232)" fill="#005393"/>
+      <path id="Tracciato_319" data-name="Tracciato 319" d="M306.786,166.19h-3.2v-4.278h3.2v.782h-2.4v.984H306.7v.752h-2.317v.966h2.4Z" transform="translate(-189.811 -101.232)" fill="#005393"/>
+      <path id="Tracciato_320" data-name="Tracciato 320" d="M316.392,162.752a1.64,1.64,0,0,0-1.088-.428,1.459,1.459,0,0,0-1.473,1.577,1.354,1.354,0,0,0,1.473,1.43,1.423,1.423,0,0,0,.966-.342v-.758h-1.094v-.721h1.834v1.8a2.13,2.13,0,0,1-1.705.77,2.062,2.062,0,0,1-2.261-2.182,2.176,2.176,0,0,1,2.261-2.316,2.259,2.259,0,0,1,1.589.654Z" transform="translate(-195.725 -101.028)" fill="#005393"/>
+      <path id="Tracciato_321" data-name="Tracciato 321" d="M326.016,161.911v3.533h2.2v.746h-3.007v-4.278Z" transform="translate(-203.332 -101.232)" fill="#005393"/>
+      <rect id="Rettangolo_1101" data-name="Rettangolo 1101" width="0.8" height="4.278" transform="translate(125.264 60.679)" fill="#005393"/>
+      <path id="Tracciato_322" data-name="Tracciato 322" d="M343.785,162.7a1.225,1.225,0,0,0-1.014-.477c-.6,0-.886.25-.886.568,0,.373.44.477.954.538.892.11,1.723.342,1.723,1.363,0,.954-.843,1.363-1.8,1.363A1.777,1.777,0,0,1,340.9,165l.672-.348a1.219,1.219,0,0,0,1.2.678c.507,0,.984-.177.984-.642,0-.4-.422-.569-.99-.63-.874-.1-1.681-.336-1.681-1.3,0-.88.868-1.24,1.656-1.247a1.729,1.729,0,0,1,1.681.85Z" transform="translate(-213.142 -100.988)" fill="#005393"/>
+      <path id="Tracciato_323" data-name="Tracciato 323" d="M352.286,162.645h-1.357v-.733h3.521v.733h-1.357v3.545h-.807Z" transform="translate(-219.412 -101.232)" fill="#005393"/>
+      <path id="Tracciato_324" data-name="Tracciato 324" d="M364.942,161.928v2.451a1.738,1.738,0,0,1-1.852,1.913,1.785,1.785,0,0,1-1.9-1.913v-2.451h.8v2.451a1.049,1.049,0,0,0,1.107,1.179c.666,0,1.045-.446,1.045-1.179v-2.451Z" transform="translate(-225.827 -101.243)" fill="#005393"/>
+      <path id="Tracciato_325" data-name="Tracciato 325" d="M376.963,164.013a2.026,2.026,0,0,1-2.139,2.176h-1.68v-4.278h1.68a2.02,2.02,0,0,1,2.139,2.1m-3.019,1.4h.88a1.369,1.369,0,0,0,0-2.738h-.88Z" transform="translate(-233.301 -101.232)" fill="#005393"/>
+      <rect id="Rettangolo_1102" data-name="Rettangolo 1102" width="0.8" height="4.278" transform="translate(144.199 60.679)" fill="#005393"/>
+    </g>
+  </g>
+</svg>

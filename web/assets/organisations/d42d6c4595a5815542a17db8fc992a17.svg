@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196.881" height="34.857" viewBox="0 0 196.881 34.857">
+  <defs>
+    <style>
+      .bosal-logo-fill-el {
+        fill: #ff0a07;
+      }
+    </style>
+  </defs>
+  <g id="bosal_logo" data-name="Group Bosal logo" transform="translate(-745.009 -371.143)">
+    <path id="logo-b" data-name="Path B" class="bosal-logo-fill-el" d="M757.4,371.143H745.009V406h41.639V381.009H757.4Zm16.851,16.428v11.013H757.4V387.571Z"/>
+    <path id="logo-o" data-name="Path O" class="bosal-logo-fill-el" d="M791.131,406H832.77V381.009H791.131Zm12.394-18.429h16.851v11.013H803.525Z"/>
+    <path id="logo-s" data-name="Path S" class="bosal-logo-fill-el" d="M837.252,395.824H866.5v2.759H837.252V406h41.639V390.331H849.646v-2.76h29.245v-6.562H837.252Z"/>
+    <path id="logo-a" data-name="Path A" class="bosal-logo-fill-el" d="M883.374,387.571h29.245v2.76H883.374V406h41.639V381.009H883.374Zm29.245,11.013H895.768v-2.76h16.851Z"/>
+    <rect id="logo-l" data-name="Path L" class="bosal-logo-fill-el" width="12.394" height="34.857" transform="translate(929.496 371.143)"/>
+  </g>
+</svg>
