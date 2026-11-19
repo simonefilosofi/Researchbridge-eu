@@ -4,10 +4,10 @@ const path=require('path');
 const root=path.resolve(__dirname,'..');
 const html=fs.readFileSync(path.join(root,'web/index.html'),'utf8');
 const nodes=new Map();
-function element(){return {value:'',checked:false,hidden:false,disabled:false,textContent:'',firstElementChild:{textContent:''},classList:{toggle(){},add(){},remove(){}},addEventListener(){},scrollIntoView(){},focus(){},append(){},replaceChildren(){},remove(){},click(){},setAttribute(){},files:[]};}
+function element(){return {value:'',checked:false,hidden:false,disabled:false,textContent:'',children:[],firstElementChild:{textContent:''},classList:{toggle(){},add(){},remove(){}},addEventListener(){},scrollIntoView(){},focus(){},append(...items){this.children.push(...items);},replaceChildren(...items){this.children=items;this.textContent='';},remove(){},click(){},setAttribute(){},files:[]};}
 for(const m of html.matchAll(/\bid="([^"]+)"/g)){assert(!nodes.has(m[1]),'duplicate ID');nodes.set(m[1],element());}
 const env={
- console,TextEncoder,Blob,URL,Image:function(){env.lastImage=this;},btoa:s=>Buffer.from(s,'binary').toString('base64'),setTimeout:()=>0,
+ console,TextEncoder,Blob,URL,Image:function(){env.lastImage=this;Object.defineProperty(this,'src',{set(value){this.requestedSource=value;this.handlersReady=typeof this.onload==='function'&&typeof this.onerror==='function';if(this.loading==='lazy')return;if(env.imageFailure)this.onerror?.();else this.onload?.();}});},btoa:s=>Buffer.from(s,'binary').toString('base64'),setTimeout:()=>0,
  crypto:{randomUUID:()=> 'test-id'},navigator:{clipboard:{writeText:async()=>{}}},fetch:()=>new Promise(()=>{}),confirm:()=>false,
  document:{getElementById:id=>{assert(nodes.has(id),'missing ID '+id);return nodes.get(id);},querySelectorAll:()=>[],createElement:()=>element(),body:{append(){},classList:{toggle(){},add(){}}}}
 };
@@ -27,6 +27,8 @@ setMessage();const eml=run('eml(validateEmailDraft())');assert(eml.startsWith('X
 nodes.get('message-reviewed').checked=false;run('exportControls()');assert(nodes.get('open-email').disabled);assert(nodes.get('download-email').disabled);
 assert(!fs.readFileSync(path.join(root,'web/app.js'),'utf8').includes('.innerHTML'),'untrusted strings must remain textContent');
 run("mark({name:'University',logo_url:'/assets/organisations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.svg',logo_kind:'official_logo'})");assert.equal(env.lastImage.alt,'University logo');const image=env.lastImage;run("mark({name:'Untrusted',logo_url:'https://elsewhere.eu/logo.svg'})");assert.equal(env.lastImage,image);run("mark({name:'University',logo_url:'/assets/organisations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.png',logo_kind:'website_icon'})");assert.equal(env.lastImage.alt,'University website icon');
+const loadedMark=run("mark({name:'Example University',logo_url:'/assets/organisations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.png',logo_kind:'official_logo'})");assert.equal(loadedMark.children.length,1,'detached logo must load without depending on DOM visibility');assert.equal(loadedMark.children[0],env.lastImage);assert(env.lastImage.handlersReady,'handlers must be registered before assigning the source');
+env.imageFailure=true;const failedMark=run("mark({name:'Example University',logo_url:'/assets/organisations/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.png',logo_kind:'official_logo'})");assert.equal(failedMark.textContent,'EU');assert.equal(failedMark.children.length,0);env.imageFailure=false;
 (async()=>{
  let calls=0;env.fetch=async()=>{calls++;return {ok:false,json:async()=>({error:'Unknown operation.'})};};
  run('state.config={key_configured:true};controls()');assert(nodes.get('discover-button').disabled);assert(nodes.get('sample-button').disabled);assert(nodes.get('research-file').disabled);
@@ -34,5 +36,5 @@ run("mark({name:'University',logo_url:'/assets/organisations/aaaaaaaaaaaaaaaaaaa
  await assert.rejects(run("api('/api/discovery',{})"),/page is newer/);assert.equal(calls,0);assert.equal(nodes.get('abstract').value,'Research text must survive a stale-service warning.');
  run('state.config={portal_available:true,key_configured:true};controls()');assert(!nodes.get('discover-button').disabled);assert(!nodes.get('research-file').disabled);
  await assert.rejects(run("api('/api/discovery',{})"),/Ctrl\+C/);assert.equal(calls,1);
- console.log('Frontend contract: 19 email, image and stale-service checks passed. No email app opened.');
+ console.log('Frontend contract: 22 email, image and stale-service checks passed. No email app opened.');
 })().catch(e=>{console.error(e);process.exitCode=1;});
