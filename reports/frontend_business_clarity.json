@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-11-21T22:10:44.522235+00:00",
+  "scope": "Frontend business clarity and partner-to-email discoverability; no backend behaviour change",
+  "message": {
+    "audience": "Researchers and university innovation teams",
+    "input": "Research abstract or document",
+    "outcomes": [
+      "Potential research collaborators",
+      "Potential industry and commercialisation partners",
+      "Sourced fit explanations and personalised email drafts"
+    ]
+  },
+  "browser": {
+    "type": "Chrome extension",
+    "desktop_viewport": [
+      1728,
+      902
+    ],
+    "mobile_viewport": [
+      390,
+      844
+    ],
+    "mobile_horizontal_overflow": false,
+    "local_example_real_retrieval": true,
+    "logos_rendered": true,
+    "direct_card_to_drafting": true,
+    "editable_template_created": true,
+    "review_enables_handoff": true,
+    "edit_invalidates_review": true
+  },
+  "checks": {
+    "frontend_contract_scenarios": 25,
+    "frontend_contract_passed": true,
+    "javascript_syntax_passed": true,
+    "http_contract_tests": 2,
+    "http_contract_passed": true,
+    "frozen_core_hashes_checked": 36,
+    "changed_frozen_files": []
+  },
+  "not_tested": [
+    "Live model matching and drafting in the browser",
+    "External email client handoff"
+  ],
+  "model_calls": 0,
+  "emails_sent": 0,
+  "commits_created": 0,
+  "screenshots": [
+    "docs/frontend-business-clarity-desktop.jpg",
+    "docs/frontend-business-clarity-mobile.jpg"
+  ]
+}

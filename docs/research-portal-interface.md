@@ -2,6 +2,16 @@
 
 Implemented 19 November 2026, without commits. This is a new portal adapter over the retained source corpora; it does not inherit the frozen V4 evaluation scores.
 
+## Business clarity update - 21 November 2026
+
+The landing page now states the service's purpose directly: **find potential partners for your research**. The first screen names the intended users (researchers and university innovation teams), the input (an abstract), and the outputs (a sourced shortlist and tailored email drafts). The three outcome cards explain academic collaboration, industry connections and personalised outreach. Coverage counts remain available in the information dialog, which is also reachable from the mobile footer. No demand, partnership availability, time saving or willingness to pay is claimed as established.
+
+The match cards have explicit Shortlist and Draft email buttons. Draft email adds the chosen match to the shortlist and opens its introduction workspace, preserving any previously edited draft. A visible results-toolbar action also supports preparing multiple selected emails. All draft review and user-controlled sending protections remain intact.
+
+Chrome checks covered the real local source-search example, rendered organisation logos, direct card-to-email navigation, an editable template with a sourced recipient, approval enabling the handoff control and a subject edit disabling it again. The landing page was visually inspected at 1728 x 902 and 390 x 844; the mobile document has no horizontal overflow. These checks used no model calls and sent no messages. Live model matching/drafting and external email-client handoff were not part of this frontend pass.
+
+Checks passed: 25 frontend contract scenarios, JavaScript syntax, two HTTP contract tests and git whitespace checks. Desktop and mobile previews are in `docs/frontend-business-clarity-desktop.jpg` and `docs/frontend-business-clarity-mobile.jpg`. See `reports/frontend_business_clarity.json` for the retained check summary. The retrieval algorithms, source corpora and frozen V4 core were not changed; this interface change does not inherit V4 quality scores.
+
 ## Start / reload
 
 The existing Python server must be restarted to load new endpoints and asset handling. In its Terminal, press Ctrl+C, then run:
@@ -13,7 +23,7 @@ cd /Users/simonefilosofi/Desktop/Researchbridge-eu
 
 Open `http://127.0.0.1:8765`. The launcher uses the expanded profile. Its default model-cost ceiling remains $0.50; the existing local environment and provider ledger are reused. Optional CLI arguments work through the launcher, for example `./run.sh --port 8766`.
 
-This environment could read the already-running server, but could not bind a new localhost port. The old process was not killed. Browser control timed out; installed Chrome also could not render in the sandbox. A live-model probe could not connect from the execution environment. Consequently, no full browser or successful live-provider end-to-end pass is claimed. In-process workflow tests and DOM/client contract checks passed. A normal user-started server is required for the final visual and live check.
+During the initial 19 November implementation, this environment could read the already-running server, but could not bind a new localhost port. The old process was not killed. Browser control timed out; installed Chrome also could not render in the sandbox. A live-model probe could not connect from the execution environment. Consequently, no full browser or successful live-provider end-to-end pass is claimed. In-process workflow tests and DOM/client contract checks passed. A normal user-started server is required for the final visual and live check.
 
 ## Experience
 
@@ -44,4 +54,4 @@ Discovery snapshots are stored locally under the existing web-state directory's 
 - Client checks cover stale approval after edits, recipient/subject injection, Unicode subject encoding, CRLF body preservation, mailto query isolation and RFC822 draft headers.
 - All 36 frozen V4 core hashes remain unchanged. No real email, commit or public deployment occurred.
 
-Graphical desktop/mobile rendering, successful live matching/drafting and an actual external-mail-client handoff still need verification in a normal local session. The page is responsive by CSS and has static DOM checks; that is not a claim of completed browser QA.
+The initial 19 November implementation had no completed browser QA. The 21 November checks above now cover desktop/mobile rendering and the local discovery/template workflow. Successful live model matching/drafting and external email-client handoff remain separate verification tasks.
