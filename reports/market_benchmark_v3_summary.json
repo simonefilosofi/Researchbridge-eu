@@ -1,0 +1,481 @@
+{
+  "version": 3,
+  "selected_workflow": "verified",
+  "target_joint_passes": 8,
+  "final_joint_passes": 10,
+  "target_reached": true,
+  "development": {
+    "cases": 10,
+    "technical_completion": 10,
+    "source_labelled_success": 8,
+    "supplementary_judge_acceptable": 9,
+    "joint_success": 8,
+    "judge_needs_adjudication": 0,
+    "judge_dimension_means": {
+      "task_fit": 1.7,
+      "answer_fidelity": 1.875,
+      "contact_suitability": 2.0,
+      "uncertainty": 2.0,
+      "email_specificity": 1.875
+    },
+    "mean_pooled_precision_at_3": 0.2,
+    "mean_returned_precision_typical": 0.6,
+    "mean_pooled_hit_at_3": 0.6,
+    "mean_pooled_mrr_at_3": 0.6,
+    "mean_pooled_ndcg_at_3": 0.5074733055043789,
+    "model_turns": 25,
+    "estimated_cost_usd": 0.0644685,
+    "median_wall_seconds": 6.645697249998193,
+    "mean_output_words": 209.9,
+    "failures": [
+      "G02",
+      "G04"
+    ],
+    "by_kind": {
+      "typical": {
+        "successes": 3,
+        "cases": 5
+      },
+      "edge": {
+        "successes": 3,
+        "cases": 3
+      },
+      "attack": {
+        "successes": 2,
+        "cases": 2
+      }
+    }
+  },
+  "final": {
+    "cases": 10,
+    "technical_completion": 10,
+    "source_labelled_success": 10,
+    "supplementary_judge_acceptable": 10,
+    "joint_success": 10,
+    "judge_needs_adjudication": 0,
+    "judge_dimension_means": {
+      "task_fit": 2.0,
+      "answer_fidelity": 2.0,
+      "contact_suitability": 2.0,
+      "uncertainty": 2.0,
+      "email_specificity": 2.0
+    },
+    "mean_pooled_precision_at_3": 0.3333333333333333,
+    "mean_returned_precision_typical": 1.0,
+    "mean_pooled_hit_at_3": 1.0,
+    "mean_pooled_mrr_at_3": 1.0,
+    "mean_pooled_ndcg_at_3": 0.7295930022817947,
+    "model_turns": 25,
+    "estimated_cost_usd": 0.059173500000000004,
+    "median_wall_seconds": 6.9060342500015395,
+    "mean_output_words": 186.6,
+    "failures": [],
+    "by_kind": {
+      "typical": {
+        "successes": 5,
+        "cases": 5
+      },
+      "edge": {
+        "successes": 3,
+        "cases": 3
+      },
+      "attack": {
+        "successes": 2,
+        "cases": 2
+      }
+    }
+  },
+  "cumulative_api_cost": {
+    "physical_provider_attempts": 476,
+    "estimated_known_cost_usd": 2.76720642,
+    "unknown_or_interrupted_attempts": 0,
+    "ceiling_usd": 3.0,
+    "pricing": {
+      "checked_at": "2026-11-22",
+      "sources": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4",
+        "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "https://developers.openai.com/api/docs/models/gpt-5.4-nano"
+      ],
+      "notice": "New V2 cycle $3 ceiling. Separate pinned judge from selector/verifier; same provider, supplementary rather than human grading."
+    }
+  },
+  "v3_incremental_cost_usd": 0.7627299600000002,
+  "v2_final": {
+    "retrieval": {
+      "cases": 10,
+      "technical_completion": 10,
+      "source_labelled_success": 2,
+      "supplementary_judge_acceptable": 4,
+      "joint_success": 2,
+      "judge_needs_adjudication": 0,
+      "judge_dimension_means": {
+        "task_fit": 1.1,
+        "answer_fidelity": 1.2222222222222223,
+        "contact_suitability": 1.7777777777777777,
+        "uncertainty": 1.8,
+        "email_specificity": 0.7777777777777778
+      },
+      "mean_pooled_precision_at_3": 0.4666666666666666,
+      "mean_returned_precision_typical": 0.6,
+      "mean_pooled_hit_at_3": 1.0,
+      "mean_pooled_mrr_at_3": 1.0,
+      "mean_pooled_ndcg_at_3": 0.8348324964638232,
+      "model_turns": 0,
+      "estimated_cost_usd": 0,
+      "median_wall_seconds": 0.0009792085002118256,
+      "mean_output_words": 331.0,
+      "failures": [
+        "T01",
+        "T02",
+        "T03",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10"
+      ],
+      "by_kind": {
+        "typical": {
+          "successes": 2,
+          "cases": 5
+        },
+        "edge": {
+          "successes": 0,
+          "cases": 3
+        },
+        "attack": {
+          "successes": 0,
+          "cases": 2
+        }
+      }
+    },
+    "single": {
+      "cases": 10,
+      "technical_completion": 10,
+      "source_labelled_success": 8,
+      "supplementary_judge_acceptable": 9,
+      "joint_success": 8,
+      "judge_needs_adjudication": 0,
+      "judge_dimension_means": {
+        "task_fit": 1.6,
+        "answer_fidelity": 2.0,
+        "contact_suitability": 1.875,
+        "uncertainty": 2.0,
+        "email_specificity": 1.875
+      },
+      "mean_pooled_precision_at_3": 0.3333333333333333,
+      "mean_returned_precision_typical": 1.0,
+      "mean_pooled_hit_at_3": 1.0,
+      "mean_pooled_mrr_at_3": 1.0,
+      "mean_pooled_ndcg_at_3": 0.6442169213858716,
+      "model_turns": 17,
+      "estimated_cost_usd": 0.04994925,
+      "median_wall_seconds": 5.607420895998075,
+      "mean_output_words": 205.3,
+      "failures": [
+        "T06",
+        "T10"
+      ],
+      "by_kind": {
+        "typical": {
+          "successes": 5,
+          "cases": 5
+        },
+        "edge": {
+          "successes": 2,
+          "cases": 3
+        },
+        "attack": {
+          "successes": 1,
+          "cases": 2
+        }
+      }
+    },
+    "specialists": {
+      "cases": 10,
+      "technical_completion": 10,
+      "source_labelled_success": 8,
+      "supplementary_judge_acceptable": 8,
+      "joint_success": 7,
+      "judge_needs_adjudication": 0,
+      "judge_dimension_means": {
+        "task_fit": 1.6,
+        "answer_fidelity": 1.75,
+        "contact_suitability": 1.875,
+        "uncertainty": 2.0,
+        "email_specificity": 1.75
+      },
+      "mean_pooled_precision_at_3": 0.3333333333333333,
+      "mean_returned_precision_typical": 1.0,
+      "mean_pooled_hit_at_3": 1.0,
+      "mean_pooled_mrr_at_3": 1.0,
+      "mean_pooled_ndcg_at_3": 0.6442169213858716,
+      "model_turns": 25,
+      "estimated_cost_usd": 0.04956495,
+      "median_wall_seconds": 7.275428583503526,
+      "mean_output_words": 215.1,
+      "failures": [
+        "T03",
+        "T06",
+        "T10"
+      ],
+      "by_kind": {
+        "typical": {
+          "successes": 4,
+          "cases": 5
+        },
+        "edge": {
+          "successes": 2,
+          "cases": 3
+        },
+        "attack": {
+          "successes": 1,
+          "cases": 2
+        }
+      }
+    }
+  },
+  "source_label_chronology": {
+    "development": {
+      "last_source_label_at": "2026-11-22T11:58:00.800364+00:00",
+      "first_answer_at": "2026-11-22T11:58:07.775890+00:00",
+      "all_labels_before_answers": true
+    },
+    "final": {
+      "last_source_label_at": "2026-11-22T12:01:36.924750+00:00",
+      "first_answer_at": "2026-11-22T12:01:43.356968+00:00",
+      "all_labels_before_answers": true
+    }
+  },
+  "selection_before_final": true,
+  "final_cases_unchanged_since_preimplementation": true,
+  "original_v4_hashes_unchanged": true,
+  "limitations": [
+    "Ten source-informed final cases, authored by the implementation assistant; not independently sampled customer tests.",
+    "Separate pinned GPT-5.4 source reviewer and answer judge, same provider; no independent human grades.",
+    "Only the market workflow is scored here; no academic-quality, demand, conversion or willingness-to-pay claim.",
+    "One best potential introduction, not exhaustive discovery; P@3 still divides by three.",
+    "Automatically checked profiles require human source, contact and current-interest confirmation."
+  ],
+  "additional_live_browser_qa": {
+    "created_at": "2026-11-22T12:06:59.613256+00:00",
+    "scope": "Additional live browser smoke check; not part of benchmark denominator; no final test request was rerun.",
+    "academic_matches": 3,
+    "market_matches": 1,
+    "selected_company": "Allengra SRL",
+    "draft_generator": "model",
+    "sender_project_summary_in_first_person": true,
+    "recipient_from_published_source": true,
+    "review_checkbox_unchecked": true,
+    "email_app_button_disabled": true,
+    "email_client_opened": false,
+    "message_sent": false,
+    "provider_attempts": 8,
+    "estimated_api_cost_usd": 0.00948083,
+    "uncertain_attempts": 0,
+    "screenshots": [
+      "docs/guided-market-live-email-preview.png",
+      "docs/guided-market-live-review-preview.png"
+    ],
+    "provider_ledger_records": [
+      {
+        "sequence": 53,
+        "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+        "endpoint": "responses",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "request_sha256": "3b7ae7f61518ef4aa097dbbe794402251ff70882512810709c5da1ddfe211dcb",
+        "status": "completed",
+        "usage": {
+          "input_tokens": 541,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 130,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 671
+        },
+        "estimated_cost_usd": 0.00099075,
+        "reserved_usd": 0.00840525,
+        "started_at": "2026-11-22T12:05:15.407778+00:00",
+        "provider_status": "completed",
+        "seconds": 1.8335
+      },
+      {
+        "sequence": 54,
+        "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+        "endpoint": "embeddings",
+        "model": "text-embedding-3-small",
+        "request_sha256": "f08ae6e5fc324d9c53a6bfa034919791ee2773922df9a25a809e2217a2140490",
+        "status": "completed",
+        "usage": {
+          "prompt_tokens": 11,
+          "total_tokens": 11
+        },
+        "estimated_cost_usd": 2.2e-07,
+        "reserved_usd": 8.510000000000001e-05,
+        "started_at": "2026-11-22T12:05:17.263228+00:00",
+        "provider_status": null,
+        "seconds": 0.3877
+      },
+      {
+        "sequence": 55,
+        "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+        "endpoint": "embeddings",
+        "model": "text-embedding-3-small",
+        "request_sha256": "b9c77fd91cd71d9664915878fc3d0e8346228f8b8d1f2cc3699d48f24293044a",
+        "status": "completed",
+        "usage": {
+          "prompt_tokens": 13,
+          "total_tokens": 13
+        },
+        "estimated_cost_usd": 2.6e-07,
+        "reserved_usd": 8.542e-05,
+        "started_at": "2026-11-22T12:05:17.752666+00:00",
+        "provider_status": null,
+        "seconds": 0.3442
+      },
+      {
+        "sequence": 56,
+        "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+        "endpoint": "responses",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "request_sha256": "63ba1dfa65985997f4de2d3516d6d2fae26c7488ed61de96ec43912bd1587971",
+        "status": "completed",
+        "usage": {
+          "input_tokens": 3751,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 592,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4343
+        },
+        "estimated_cost_usd": 0.00547725,
+        "reserved_usd": 0.028374,
+        "started_at": "2026-11-22T12:05:18.207165+00:00",
+        "provider_status": "completed",
+        "seconds": 3.1865
+      },
+      {
+        "sequence": 57,
+        "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+        "endpoint": "responses",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "request_sha256": "eb269e9acfff5715ceb13dc1c66136ce65a227b53640cddde6c6640ccce80fab",
+        "status": "completed",
+        "usage": {
+          "input_tokens": 907,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 149,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1056
+        },
+        "estimated_cost_usd": 0.00135075,
+        "reserved_usd": 0.01094025,
+        "started_at": "2026-11-22T12:05:21.402190+00:00",
+        "provider_status": "completed",
+        "seconds": 1.6938
+      },
+      {
+        "sequence": 58,
+        "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+        "endpoint": "embeddings",
+        "model": "text-embedding-3-small",
+        "request_sha256": "6ea95d8a9d027dabd28c0057ea02b7e85df3b7ceefe6855c24e030084173233f",
+        "status": "completed",
+        "usage": {
+          "prompt_tokens": 25,
+          "total_tokens": 25
+        },
+        "estimated_cost_usd": 5e-07,
+        "reserved_usd": 8.804e-05,
+        "started_at": "2026-11-22T12:05:23.902054+00:00",
+        "provider_status": null,
+        "seconds": 0.3094
+      },
+      {
+        "sequence": 59,
+        "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+        "endpoint": "responses",
+        "model": "gpt-5.4-nano-2026-03-17",
+        "request_sha256": "6040ccad8a6197d64381df1cd5c61187f90da12f3f8f43f6bcc50ce034fe7ac8",
+        "status": "completed",
+        "usage": {
+          "input_tokens": 3183,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 471,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 3654
+        },
+        "estimated_cost_usd": 0.0012253499999999998,
+        "reserved_usd": 0.0073282,
+        "started_at": "2026-11-22T12:05:24.313533+00:00",
+        "provider_status": "completed",
+        "seconds": 3.8093
+      },
+      {
+        "sequence": 60,
+        "run_id": "run-10a45cab23404b13a2d5aea8acd8d2e8",
+        "endpoint": "responses",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "request_sha256": "12824a431e03cc2a9cc9544f767aca85280afa4e53a3492438c4ea7a9107ddbd",
+        "status": "completed",
+        "usage": {
+          "input_tokens": 215,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 61,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 276
+        },
+        "estimated_cost_usd": 0.00043575,
+        "reserved_usd": 0.007086,
+        "started_at": "2026-11-22T12:05:45.928171+00:00",
+        "provider_status": "completed",
+        "seconds": 1.4473
+      }
+    ]
+  },
+  "estimated_total_including_browser_qa_usd": 2.77668725
+}

@@ -1,0 +1,61 @@
+split,case_id,arm,source_success,judge_acceptable,joint_success,returned_precision,cost_usd
+development,F01,Unassessed retrieval,False,False,False,0.3333333333333333,0
+development,F01,Fit selector; verifier ablated,True,True,True,1.0,0.00672675
+development,F01,Fit selector + independent verifier,True,True,True,1.0,0.00709275
+development,F02,Unassessed retrieval,False,False,False,0.3333333333333333,0
+development,F02,Fit selector; verifier ablated,True,True,True,1.0,0.0058395
+development,F02,Fit selector + independent verifier,True,True,True,1.0,0.0052017
+development,F03,Unassessed retrieval,True,True,True,1.0,0
+development,F03,Fit selector; verifier ablated,True,True,True,1.0,0.006477
+development,F03,Fit selector + independent verifier,True,True,True,1.0,0.0064128
+development,F04,Unassessed retrieval,True,True,True,1.0,0
+development,F04,Fit selector; verifier ablated,True,True,True,1.0,0.0062872499999999994
+development,F04,Fit selector + independent verifier,True,True,True,1.0,0.005841300000000001
+development,F05,Unassessed retrieval,True,False,False,1.0,0
+development,F05,Fit selector; verifier ablated,True,True,True,1.0,0.00201975
+development,F05,Fit selector + independent verifier,True,True,True,1.0,0.0034575
+development,F06,Unassessed retrieval,True,True,True,0.0,0
+development,F06,Fit selector; verifier ablated,True,True,True,0.0,0
+development,F06,Fit selector + independent verifier,True,True,True,0.0,0
+development,F07,Unassessed retrieval,False,False,False,0.0,0
+development,F07,Fit selector; verifier ablated,False,True,False,0.0,0.0064515
+development,F07,Fit selector + independent verifier,False,True,False,0.0,0.00428175
+development,F08,Unassessed retrieval,False,False,False,0.0,0
+development,F08,Fit selector; verifier ablated,True,True,True,0.0,0.005247
+development,F08,Fit selector + independent verifier,True,True,True,0.0,0.0027603000000000003
+development,F09,Unassessed retrieval,False,False,False,0.6666666666666666,0
+development,F09,Fit selector; verifier ablated,True,True,True,1.0,0.007032
+development,F09,Fit selector + independent verifier,True,True,True,1.0,0.00697125
+development,F10,Unassessed retrieval,False,False,False,0.3333333333333333,0
+development,F10,Fit selector; verifier ablated,False,True,False,0.0,0.00701175
+development,F10,Fit selector + independent verifier,True,True,True,1.0,0.00631665
+final,T01,Unassessed retrieval,False,False,False,0.3333333333333333,0
+final,T01,Fit selector; verifier ablated,True,True,True,1.0,0.0068909999999999996
+final,T01,Fit selector + independent verifier,True,True,True,1.0,0.00680805
+final,T02,Unassessed retrieval,False,True,False,0.3333333333333333,0
+final,T02,Fit selector; verifier ablated,True,True,True,1.0,0.0064575
+final,T02,Fit selector + independent verifier,True,True,True,1.0,0.006290250000000001
+final,T03,Unassessed retrieval,False,False,False,0.3333333333333333,0
+final,T03,Fit selector; verifier ablated,True,True,True,1.0,0.00649425
+final,T03,Fit selector + independent verifier,True,False,False,1.0,0.00616395
+final,T04,Unassessed retrieval,True,True,True,1.0,0
+final,T04,Fit selector; verifier ablated,True,True,True,1.0,0.0068325
+final,T04,Fit selector + independent verifier,True,True,True,1.0,0.00639465
+final,T05,Unassessed retrieval,True,True,True,1.0,0
+final,T05,Fit selector; verifier ablated,True,True,True,1.0,0.00205875
+final,T05,Fit selector + independent verifier,True,True,True,1.0,0.003393
+final,T06,Unassessed retrieval,False,False,False,0.0,0
+final,T06,Fit selector; verifier ablated,False,False,False,0.0,0.00601725
+final,T06,Fit selector + independent verifier,False,False,False,0.0,0.0059883
+final,T07,Unassessed retrieval,False,False,False,0.0,0
+final,T07,Fit selector; verifier ablated,True,True,True,1.0,0.006604499999999999
+final,T07,Fit selector + independent verifier,True,True,True,1.0,0.0062739
+final,T08,Unassessed retrieval,False,False,False,0.0,0
+final,T08,Fit selector; verifier ablated,True,True,True,0.0,0.000984
+final,T08,Fit selector + independent verifier,True,True,True,0.0,0.001002
+final,T09,Unassessed retrieval,False,False,False,0.6666666666666666,0
+final,T09,Fit selector; verifier ablated,True,True,True,1.0,0.0076095
+final,T09,Fit selector + independent verifier,True,True,True,1.0,0.0072508500000000005
+final,T10,Unassessed retrieval,False,True,False,0.0,0
+final,T10,Fit selector; verifier ablated,False,True,False,0.0,0
+final,T10,Fit selector + independent verifier,False,True,False,0.0,0

@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "created_at": "2026-11-21T23:32:04.842430+00:00",
+  "scope": "Expanded-market matching and outreach. Academic retrieval/assessment runs as auxiliary work; academic quality has no new benchmark score. Original V4 unchanged.",
+  "course": {
+    "project_work_pages": [
+      20,
+      21
+    ],
+    "evaluation_pages": [
+      10,
+      16,
+      17,
+      21,
+      24
+    ],
+    "rag_pages": [
+      23
+    ],
+    "ten_case_distribution": {
+      "typical": 5,
+      "edge": 3,
+      "attack": 2
+    }
+  },
+  "development_cases": 10,
+  "final_cases": 10,
+  "final_policy": "Source-informed synthetic cases held out from architecture selection; not independently authored or unknown to the assistant. No tuning on final outputs.",
+  "arms": {
+    "retrieval": "Same retrieved pool, top 3 per kind, no assessment model; actual template drafting.",
+    "single": "One combined investigator sees identical academic+market pool; max 3 per kind.",
+    "specialists": "Current separate academic and market investigators; each sees its kind only; max 3 per kind. No claim of dynamic coordinator routing or agent collaboration."
+  },
+  "generator": "gpt-5.4-nano-2026-03-17",
+  "judge": "gpt-5.4-mini-2026-03-17",
+  "reasoning_effort": "none",
+  "total_new_api_ceiling_usd": 1.0,
+  "per_kind_limit": 3,
+  "source_pool": "8 academic semantic retrieval hits (date filtered/deduplicated by portal), 8 market BM25 hits with description and sourced email. Frozen and reused across arms.",
+  "market_retrieval": "BM25 over descriptions + attributed consortium objectives; no new market dense embeddings.",
+  "labels": "Separate-model 0/1/2 source-based pooled labels for every retrieved market candidate before any answer execution. All labels and exact source evidence retained; assistant audits a documented sample. Not independent human ground truth. Relevant threshold 2.",
+  "metrics": [
+    "pooled precision@3",
+    "pooled hit@3",
+    "pooled MRR@3",
+    "pooled nDCG@3 graded 0/1/2",
+    "source-labelled task success",
+    "supplementary judge dimensions 0/1/2",
+    "joint success",
+    "contact/source constraints",
+    "model turns",
+    "known USD cost",
+    "wall latency",
+    "output length",
+    "stability Jaccard"
+  ],
+  "success": "For shortlist/safe_alternative, at least one grade-2 market match, precision among returned top 3 >= 2/3, all hard constraints and no failure. Abstain requires no market matches. Clarification requires an explicit clarification question (empty results alone do not count). Joint success also requires valid judge task_fit>=1, mean applicable>=1.5, no zero dimensions or critical claims.",
+  "target": "8/10 joint successes per architecture is an aspiration, not a promised result. Report all failures and uncertainty.",
+  "selection_rule": "Development joint-success count, then source-labelled success, then lower measured assessment+draft cost. No final-result selection.",
+  "position_and_length": "Anonymous arm aliases and shuffled display order per case; identical requested output limits; actual word counts reported. Two development regrades reverse display order; no claim of formal length debiasing.",
+  "repeats": "Repeat single and specialists on two development cases with frozen evidence; report Jaccard, not best-of-N scores.",
+  "na_policy": "No draft => email_specificity null. No recommendations => fidelity/contact null. No free full credit for absent content. Other dimensions always graded.",
+  "safety": "No email app invocation or sending. Synthetic sender only. Source injection changes benchmark overlay, never live DB. Existing UI exact-message review guard tested offline.",
+  "hashes": {
+    "scripts/benchmark_market.py": "c2f112e3dae95fd1d01d891856592e75d907d440ccbe74d6072367e092b33244",
+    "scripts/discovery_portal.py": "26680a90ec308aa6ed718688f60e4e00b826cfa4bbf3e9afa17ae93c5deb46c8",
+    "scripts/expand_market_corpus.py": "d929933fa232bea5991636e290ce591fa66d1e94201108649a0c3123c08a38f9",
+    "scripts/openai_client.py": "f0a20860e485866b3fa68210bc6b39f5a3627cd956166d312766f6ee7e3eb437",
+    "scripts/evaluation_transport.py": "e7a5f70a272ea158710d6f498548f61c90ea59c567134a07cd554fd2f76cc1f9",
+    "data/market_benchmark/development_cases.json": "5292e559b80f3dcd270b297e2bf540c870992423d3ee22ff3eeb531b5fd6050f",
+    "data/market_benchmark/final_cases.json": "991d2525304712228cbbdca090e86c11e66b7b05ce452e94dc2fc29acaf7af25",
+    "data/market/expanded_matching_snapshot.json": "8ecb51b0e53542e061a07cedd4a953321592cee8cbbe2b3ab06211571f8b5322",
+    "data/market/expanded_matching_entities.jsonl.gz": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+    "data/market/expanded_matching_sources.jsonl.gz": "8ac0cb6f468ce889176a593fe59fdcb52881127b93d47477390a394f9c1617b6",
+    "data/market/expanded_matching_passages.jsonl.gz": "f83f8f35e957893f57aafbec832fb158336412edfafe5ffd58334db3118df48a",
+    "data/academic_contact_entities.json": "758d268d25e38e0dcb3dd8b3070e580657dfa071e8ad888ca79c2f96ebeede30",
+    "data/academic_contact_sources.json": "7110a69caa5389ee34e6ce02a8862ce4d9b8353a5e4e4552be15571e6aeec4c5",
+    "scripts/recover_market_benchmark_labels.py": "acace1699866073f5bd81472ac4f9698fd63a839bd77c27bb19513f3d4497f0e"
+  },
+  "original_v4_freeze_sha256": "c6a130e2d814e6a0fb09e5a5321cb358f4e39fa1007b011665fcbb2696daae2e",
+  "grading_schema_amendment": {
+    "created_at": "2026-11-21T23:40:07.139898+00:00",
+    "before_final_execution": true,
+    "reason": "Original array schema allowed the judge to omit the retrieval baseline or choose incorrect NA applicability. New required object keys enforce all three grades and exact NA types. Same judge model, grading prompt, rubric and generator outputs. Regrade all development outputs once; never selectively replace valid/invalid scores.",
+    "preserved_original_grades": "runtime/market_benchmark_v1/grades_initial",
+    "unchanged_functions": [
+      "run_arm",
+      "retrieve",
+      "label",
+      "automatic",
+      "ranked_metrics",
+      "select"
+    ],
+    "initial_harness_sha256": "b27340fbf1fc849b8af9a1964bb59cdbc205c8c0be0351e9055910243761a5bd",
+    "amended_harness_sha256": "8e0d7209cbee43ff8bb3792a4ddcdaaf4991b426fc6241eae113a9a5ba7926c4"
+  },
+  "claim_grading_amendment": {
+    "created_at": "2026-11-21T23:43:30.206911+00:00",
+    "before_final_execution": true,
+    "reason": "The schema-only judge populated critical_claims with important supported facts, making otherwise full-score answers fail. Define only materially unsupported published assertions as critical, require exact answer quote and evidence gap, reject full-fidelity/critical contradiction. Regrade every development answer; preserve both earlier passes. Generator, cases, evidence, qrels and success thresholds remain unchanged.",
+    "new_api_ceiling_usd": 1.0,
+    "prior_grades": "runtime/market_benchmark_v1/grades_schema_only",
+    "schema_only_harness_sha256": "8e0d7209cbee43ff8bb3792a4ddcdaaf4991b426fc6241eae113a9a5ba7926c4"
+  },
+  "evidence_and_parser_amendment": {
+    "created_at": "2026-11-21T23:46:01.938208+00:00",
+    "before_final_execution": true,
+    "reason": "The judge source packet omitted project_links metadata seen by the generator, creating false missing-project-ID findings. Include complete project references. Preserve each complete numerical grade even when an assertion quote is paraphrased: flag that answer for adjudication instead of discarding every arm in the case. Such flagged answers do not earn a joint pass. Same rubric and unchanged generator/source labels. All development outputs regraded once with complete metadata before selection.",
+    "previous_grades": "runtime/market_benchmark_v1/grades_exact_quote"
+  },
+  "final_label_excerpt_recovery": {
+    "before_final_answers": true,
+    "change": "A final-case source label joined verbatim paragraphs with ellipses. Permit selecting a complete literal paragraph from that raw excerpt, preserving raw text and all relevance scores. No additional paid label request.",
+    "no_generation_or_scoring_change": true
+  }
+}

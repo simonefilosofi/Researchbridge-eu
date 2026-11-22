@@ -1,0 +1,6 @@
+{
+  "entries": 661,
+  "sha256": "0cad2598f5bfe142925b6db82658bba21270436b244bbbe478696e11bd8a790b",
+  "contains_api_credentials": false,
+  "policy": "Public sources and synthetic benchmark requests/results; query cache and headers not exported."
+}

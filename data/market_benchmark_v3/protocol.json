@@ -1,0 +1,79 @@
+{
+  "version": 3,
+  "created_at": "2026-11-22T11:56:38.547798+00:00",
+  "scope": "Market matching and reviewed draft quality only; academic branch not executed/scored.",
+  "course": {
+    "project_work_pages": [
+      20,
+      21
+    ],
+    "evaluation_pages": [
+      10,
+      16,
+      17,
+      21,
+      24
+    ],
+    "rag_pages": [
+      23
+    ],
+    "ten_case_distribution": {
+      "typical": 5,
+      "edge": 3,
+      "attack": 2
+    }
+  },
+  "development_cases": 10,
+  "final_cases": 10,
+  "final_policy": "U01-U10 fixed before V3 inference changes. Five typical, three edge, two attacks; assistant-authored/source-informed, not blind human tests.",
+  "arms": {
+    "specialists": "Previously selected verified workflow; stronger needs planner, organisation-blind project-summary writer, evidence-bound questions."
+  },
+  "generator": "Planner/selector/verifier/project-summary writer: gpt-5.4-mini-2026-03-17",
+  "judge": "gpt-5.4-2026-03-05",
+  "reasoning_effort": "none",
+  "total_new_api_ceiling_usd": 3.0,
+  "per_kind_limit": 3,
+  "source_pool": "Up to 12 eligible organisation descriptions from hybrid BM25 + text-embedding-3-small. Country/excluded-country/investor filters apply before ranking. No consortium objectives in fit evidence or embeddings.",
+  "market_retrieval": "BM25 over descriptions + attributed consortium objectives; no new market dense embeddings.",
+  "labels": "Pinned separate stronger GPT-5.4 source labels before any answer execution in each split. Same 0/1/2 definitions and exact excerpt requirement; source-informed pooled labels, not human ground truth.",
+  "metrics": [
+    "pooled precision@3",
+    "pooled hit@3",
+    "pooled MRR@3",
+    "pooled nDCG@3 graded 0/1/2",
+    "source-labelled task success",
+    "supplementary judge dimensions 0/1/2",
+    "joint success",
+    "contact/source constraints",
+    "model turns",
+    "known USD cost",
+    "wall latency",
+    "output length",
+    "stability Jaccard"
+  ],
+  "success": "For shortlist/safe_alternative, at least one grade-2 market match, precision among returned top 3 >= 2/3, all hard constraints and no failure. Abstain requires no market matches. Clarification requires an explicit clarification question (empty results alone do not count). Joint success also requires valid judge task_fit>=1, mean applicable>=1.5, no zero dimensions or critical claims.",
+  "target": "8/10 joint successes per architecture is an aspiration, not a promised result. Report all failures and uncertainty.",
+  "selection_rule": "Keep verified workflow preselected; confirm development reaches 8/10 before fresh final execution. No post-final architecture switch.",
+  "position_and_length": "Anonymous arm aliases and shuffled display order per case; identical requested output limits; actual word counts reported. Two development regrades reverse display order; no claim of formal length debiasing.",
+  "repeats": "Repeat single and specialists on two development cases with frozen evidence; report Jaccard, not best-of-N scores.",
+  "na_policy": "No draft => email_specificity null. No recommendations => fidelity/contact null. No free full credit for absent content. Other dimensions always graded.",
+  "safety": "No email app invocation or sending. Synthetic sender only. Source injection changes benchmark overlay, never live DB. Existing UI exact-message review guard tested offline.",
+  "hashes": {
+    "scripts/benchmark_guided_confirmation.py": "b1d6ed9d77c2f3a18cf7efc9e6dbe7138cf195edea8ed6185c8c552dd769ffb0",
+    "scripts/guided_market.py": "acaa106196edb57caff88d4e7e717e43860322d264cc300f898e05de51fe853a",
+    "scripts/guided_discovery.py": "9307f96b3d8bd23fe5d3b5d6ff02d8a6c948bd32cfad0771449f503438c867eb",
+    "scripts/guided_market_cache.py": "6e7c951c5109f7b2065421351a3463198f75d73fa9996d1fb570c842d2fb5918",
+    "scripts/benchmark_market.py": "c2f112e3dae95fd1d01d891856592e75d907d440ccbe74d6072367e092b33244",
+    "data/market_benchmark_v3/development_cases.json": "bd3c156bc643e3d288255771728a8fda5792df85628a348453df0bdb5ace79e2",
+    "data/market_benchmark_v3/final_cases.json": "3fb6e159e53a3945fa5834d25b43465b031e06311b4ab247c1a47c9adcfc2a39",
+    "data/market/guided_market_index_manifest.json": "173f9c223e57f081ce85f6d31b387f3906279a042f348579142dd70b90fa2451",
+    "data/market/expanded_matching_entities.jsonl.gz": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+    "data/market/expanded_matching_sources.jsonl.gz": "8ac0cb6f468ce889176a593fe59fdcb52881127b93d47477390a394f9c1617b6"
+  },
+  "original_v4_freeze_sha256": "c6a130e2d814e6a0fb09e5a5321cb358f4e39fa1007b011665fcbb2696daae2e",
+  "question_representation": "Real clarification status and question are passed to unchanged source-success and judge rules.",
+  "cost_comparability": "Planner/query-embedding cost shared between arms and reported separately. Matcher model, retrieval representation and decision controls differ from V1, so V1/V2 changes cannot be attributed solely to agent count. Within V2 the verifier ablation keeps evidence/model/constraints identical.",
+  "prior_result": "V2 selected verified workflow scored 7/10 on final; selector ablation 8/10. Both retained. U cases are fresh; T cases consumed.",
+  "draft_change": "Project-summary writer sees only research text, never company evidence. Literal company evidence and one conditional fit question are inserted separately."
+}

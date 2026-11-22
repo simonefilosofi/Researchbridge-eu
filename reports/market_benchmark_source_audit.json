@@ -1,0 +1,142 @@
+{
+  "reviewer": "Implementing assistant; not independent human review",
+  "sample_selection": "Purposive positive/negative/noisy-source sample; not random or representative",
+  "sample_size": 12,
+  "agreements": 9,
+  "labels_changed": false,
+  "rows": [
+    {
+      "case_id": "M01",
+      "market_id": "cordis:889371758:RO",
+      "name": "Allengra SRL",
+      "source_url": "https://allengra.eu/about-us",
+      "description_excerpt": "The first serial projects contained Ultrasonic Flow Meters for the Heating Industry, especially for Gas-Boilers. Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps. In parallel, companies from industrial backgrounds such as Production, Marine, Plastic Injection domains became interested in Allengra's technology. The firm started covering these industries with highly robust flow meters for heavy duty applications.",
+      "model_label": 2,
+      "assistant_label": 2,
+      "agreement": true,
+      "assistant_reason": "Organisation text explicitly covers heat pumps, temperature/pressure/energy metering and heavy-duty flow meters; useful integration discussion."
+    },
+    {
+      "case_id": "M01",
+      "market_id": "cordis:908500546:DE",
+      "name": "TLK ENERGY GMBH",
+      "source_url": "https://tlk-energy.de/ueber-uns",
+      "description_excerpt": "TLK Energy ist ein spezialisiertes Beratungs- und Dienstleistungsunternehmen f\u00fcr Systemsimulation, Thermodynamik, Energie- und Verfahrenstechnik.",
+      "model_label": 2,
+      "assistant_label": 2,
+      "agreement": true,
+      "assistant_reason": "Own description identifies thermodynamics, energy/process engineering and system-simulation consulting; supports a provisional engineering fit."
+    },
+    {
+      "case_id": "M01",
+      "market_id": "cordis:926362126:CY",
+      "name": "UBITECH LIMITED",
+      "source_url": "https://ubitech.eu/company/story/",
+      "description_excerpt": "The idea for the creation of our company has its roots in late 2004, when the three co-founders of the company, all Electrical & Computer Engineering graduates from the National Technical University of Athens (N.T.U.A.), met in the same laboratory of the N.T.U.A. where they performed their research for their doctoral thesis. There, the common technological challenges of their studies reinforced their cooperation, while their common dreams and aspirations led them to create in May 2005 an innovative IT company called \u00abUBITECH\u00bb.",
+      "model_label": 0,
+      "assistant_label": 0,
+      "agreement": true,
+      "assistant_reason": "Company-origin story does not establish heat-pump monitoring expertise."
+    },
+    {
+      "case_id": "M01",
+      "market_id": "cordis:885794495:NO",
+      "name": "KYOTO GROUP AS",
+      "source_url": "https://www.kyotogroup.no/about-us",
+      "description_excerpt": "Kyoto Group helps industries cut CO2 by transforming high-temperature heat production with Heatcube \u2014 delivering clean, scalable, and cost-effective process heat.",
+      "model_label": 1,
+      "assistant_label": 1,
+      "agreement": true,
+      "assistant_reason": "Industrial process heat is relevant context; monitoring and sensing contribution is not established by company description."
+    },
+    {
+      "case_id": "M02",
+      "market_id": "cordis:984682406:FI",
+      "name": "Oy Arbonaut Ltd.",
+      "source_url": "https://arbonaut.com/",
+      "description_excerpt": "Arbonaut provides precision forestry and forest-asset management technology.",
+      "model_label": 2,
+      "assistant_label": 2,
+      "agreement": true,
+      "assistant_reason": "Own description explicitly offers precision forestry and forest-asset management technology."
+    },
+    {
+      "case_id": "M02",
+      "market_id": "cordis:881485561:FI",
+      "name": "LUONTOA OY",
+      "source_url": "https://luontoaconsulting.fi/tietosuojaseloste/",
+      "description_excerpt": "Yhteystiedot luontoaconsulting.fiTietosuojaseloste Rekisterinpit\u00e4j\u00e4Luontoa OyMy\u00f6hemmin t\u00e4ss\u00e4 selosteessa Yritys Tietosuoja-asioista vastaava henkil\u00f6 ja/tai yhteyshenkil\u00f6Nimi: Lauri MoisanderPuh: +358503826912S\u00e4hk\u00f6posti: lauri@luontoaconsulting.fi Henkil\u00f6rekisterin nimiluontoaoy.fi asiakas- ja markkinointirekisteriHenkil\u00f6tietolains\u00e4\u00e4d\u00e4nn\u00f6n mukainen tietosuojaseloste (erit. henkil\u00f6tietolaki, 523/1999, 10 ja 24 \u00a7).Tietosuojaseloste p\u00e4ivitetty 13.8.2021. Henkil\u00f6tietojen k\u00e4sittelyn peruste ja k\u00e4ytt\u00f6tarkoitusRekisteriin tallennettuja henkil\u00f6tietoja k\u00e4sitell\u00e4\u00e4n henkil\u00f6tietolain 8 \u00a7:n edellytysten mukaisesti Yrityksen asiakassuhteiden hoitamiseen. Rekisteri on Yrityksen omaan k\u00e4ytt\u00f6\u00f6n tarkoitettu rekisteri. [\u2026]",
+      "model_label": 1,
+      "assistant_label": 0,
+      "agreement": false,
+      "assistant_reason": "Finnish privacy/controller contact text is not a useful organisation capability description."
+    },
+    {
+      "case_id": "M03",
+      "market_id": "cordis:889391837:DE",
+      "name": "XPEDITE DIAGNOSTICS GMBH",
+      "source_url": "https://www.xpedite-dx.com/about-us/",
+      "description_excerpt": "We revolutionize DNA & RNA extraction with rapid, high-quality solutions for molecular research and point-of-care diagnosis. Our innovative approach simplifies workflows, ensures precision, and advances sustainability in genomics, making molecular testing faster and more accessible.",
+      "model_label": 2,
+      "assistant_label": 2,
+      "agreement": true,
+      "assistant_reason": "Own description supports DNA/RNA extraction and point-of-care diagnostic workflows; concrete research discussion fit."
+    },
+    {
+      "case_id": "M03",
+      "market_id": "cordis:901425172:SE",
+      "name": "CAPITAINER AB",
+      "source_url": "https://capitainer.com/about-us/",
+      "description_excerpt": "We improve healthcare outcomes for all by providing universally applicable precision sampling technologies.",
+      "model_label": 2,
+      "assistant_label": 1,
+      "agreement": false,
+      "assistant_reason": "Precision sampling is relevant but description alone does not establish microfluidics or molecular diagnostic workflow capability; grade 2 is debatable."
+    },
+    {
+      "case_id": "M04",
+      "market_id": "cordis:880837989:DE",
+      "name": "PVT PLASMA UND VAKUUM TECHNIK GMBH",
+      "source_url": "https://pvtvacuum.de/en/58-about-us/",
+      "description_excerpt": "PVT develops for these requirements vacuum coating processes, protective coatings and designs and manufactures vacuum coating systems for the benefit of our worldwide customer base.",
+      "model_label": 2,
+      "assistant_label": 2,
+      "agreement": true,
+      "assistant_reason": "Own description establishes protective coatings and coating-system design/manufacturing; relevant surface-treatment discussion, not proof of polymer capability."
+    },
+    {
+      "case_id": "M04",
+      "market_id": "cordis:937587742:IE",
+      "name": "CELIGNIS LIMITED",
+      "source_url": "https://www.celignis.com/contact.php",
+      "description_excerpt": "We are proud to announce the launch of Celignis InSightAI, a powerful artificial intelligence (AI) tool developed by Celignis and integrated with the Celignis Database . It functions as a highly-customised chatbot, focused on providing insights and conclusions from the data displayed on the page. Once launched, and authorised by the user, it has access to the results presented on the Database page and the user can ask it questions about those results.",
+      "model_label": 1,
+      "assistant_label": 0,
+      "agreement": false,
+      "assistant_reason": "Chatbot announcement supplies no evidence of industrial protective-coating capability."
+    },
+    {
+      "case_id": "M05",
+      "market_id": "cordis:960652402:NL",
+      "name": "KIC InnoEnergy SE",
+      "source_url": "https://innoenergy.com/investors/",
+      "description_excerpt": "InnoEnergy describes early-stage investment and commercialisation support for clean-energy innovations, sourcing from research labs and startups.",
+      "model_label": 2,
+      "assistant_label": 2,
+      "agreement": true,
+      "assistant_reason": "Reviewed description explicitly establishes early-stage clean-energy investment/commercialisation remit; investment interest and eligibility are unconfirmed."
+    },
+    {
+      "case_id": "M08",
+      "market_id": "cordis:991495880:CH",
+      "name": "ZURICH INSTRUMENTS AG",
+      "source_url": "https://www.zhinst.com/europe/it/",
+      "description_excerpt": "Zurich Instruments is a test and measurement company headquartered in Zurich, Switzerland. We develop and sell measurement instruments worldwide, directly or with carefully selected partners, and provide responsive and effective customer service. We are a growing, independent, and founder-led company.",
+      "model_label": 0,
+      "assistant_label": 0,
+      "agreement": true,
+      "assistant_reason": "Modern measurement instruments do not establish Sumerian music transcription expertise."
+    }
+  ],
+  "label_recovery_deviation": "Enclosing quotes and multiple separately quoted metadata were normalised to an exact original source substring, with raw excerpts retained. M02 was accidentally labelled twice during recovery; the first paid response is used and both costs remain in the ledger."
+}

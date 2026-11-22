@@ -1,0 +1,27 @@
+{
+  "completed_at": "2026-11-22T00:08:42.248478+00:00",
+  "python_tests_passed": 281,
+  "frontend_contract_checks_passed": 25,
+  "portable_replay_recomputed_all_60_scores": true,
+  "all_current_source_hashes_match": true,
+  "original_v4_hashes_unchanged": 36,
+  "local_service_ready": true,
+  "eligible_market_profiles": 1366,
+  "final_pdf_pages": 4,
+  "visual_pages_reviewed": 4,
+  "real_emails_sent": 0,
+  "mail_clients_opened": 0,
+  "commits_created": 0,
+  "new_api_estimate_usd": 0.93945066,
+  "artifact_hashes": {
+    "docs/market-benchmark-results.md": "6d5b8dbe84d738b4bb1ffc3864a3f0f3f1daafe5634629f315e2a083b1eb5bcf",
+    "docs/market-benchmark-method.md": "15600d31f8a06b79b55d2af59b3c581a30b6d944e6776675968986c11ca9b935",
+    "docs/business-focus-and-pitch.md": "606c1f926fc601a081e4d084f82013f6f66022378122e0729caab7c83417b579",
+    "docs/market-demo-guide.md": "5cf139fda48edcc14ea3a29d6a1fa6546343e9902e18b816af8a28286cbca00f",
+    "reports/market_benchmark_summary.json": "c899b053cc8bf7bedf3afd15970be3ae8cd8259e55adc06a720235aa61fe7595",
+    "reports/market_benchmark_cases.csv": "80ae7816635c1baa90813fe7369b56f462ed76483042cfe941a43376b401fc20",
+    "reports/market_benchmark_failure_analysis.json": "9023b70d7d95ba1171e2d3875c532cb978068680bca9bc28a32d1d69d49a1643",
+    "data/market_benchmark/results.jsonl.gz": "ee177e9d8dfad2f4f50b4968a83df01335cc564576391e4d45597064bb76d5f8",
+    "output/pdf/researchbridge-eu-market-benchmark.pdf": "bec136fedabe40981b8f8dace7c6043426de4088fc4be2440e3b15ae3067c713"
+  }
+}

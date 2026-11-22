@@ -1,0 +1,8 @@
+{
+  "selected_architecture": "single",
+  "created_at": "2026-11-21T23:47:51.317201+00:00",
+  "rule": "Development joint-success count, then source-labelled success, then lower measured assessment+draft cost. No final-result selection.",
+  "development_summary_sha256": "153ad0c5e5cf96124665d04e88068b417b313522cf95f90f702569793595208c",
+  "final_outputs_exist": false,
+  "notice": "Selection frozen before final execution. No final result may change this selection."
+}

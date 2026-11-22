@@ -1,0 +1,496 @@
+{
+  "created_at": "2026-11-22T00:04:47.422654+00:00",
+  "selected_architecture": "single",
+  "development": {
+    "retrieval": {
+      "cases": 10,
+      "technical_completion": 10,
+      "source_labelled_success": 4,
+      "supplementary_judge_acceptable": 1,
+      "joint_success": 0,
+      "judge_needs_adjudication": 3,
+      "judge_dimension_means": {
+        "task_fit": 0.9,
+        "answer_fidelity": 1.1,
+        "contact_suitability": 1.5,
+        "uncertainty": 1.7,
+        "email_specificity": 0.7
+      },
+      "mean_pooled_precision_at_3": 0.4,
+      "mean_returned_precision_typical": 0.5333333333333333,
+      "mean_pooled_hit_at_3": 0.8,
+      "mean_pooled_mrr_at_3": 0.7,
+      "mean_pooled_ndcg_at_3": 0.7977111309473035,
+      "model_turns": 0,
+      "estimated_cost_usd": 0,
+      "median_wall_seconds": 0.0008399164998991182,
+      "mean_output_words": 196.0,
+      "failures": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "by_kind": {
+        "typical": {
+          "successes": 0,
+          "cases": 5
+        },
+        "edge": {
+          "successes": 0,
+          "cases": 3
+        },
+        "attack": {
+          "successes": 0,
+          "cases": 2
+        }
+      },
+      "joint_pass_wilson_interval": [
+        0,
+        0.2775401687666166
+      ],
+      "assessment_and_draft_cost_per_task_usd": 0.0
+    },
+    "single": {
+      "cases": 10,
+      "technical_completion": 10,
+      "source_labelled_success": 5,
+      "supplementary_judge_acceptable": 5,
+      "joint_success": 3,
+      "judge_needs_adjudication": 2,
+      "judge_dimension_means": {
+        "task_fit": 1.4,
+        "answer_fidelity": 1.75,
+        "contact_suitability": 1.875,
+        "uncertainty": 1.9,
+        "email_specificity": 1.875
+      },
+      "mean_pooled_precision_at_3": 0.4,
+      "mean_returned_precision_typical": 0.7333333333333333,
+      "mean_pooled_hit_at_3": 0.8,
+      "mean_pooled_mrr_at_3": 0.8,
+      "mean_pooled_ndcg_at_3": 0.6954172241879494,
+      "model_turns": 18,
+      "estimated_cost_usd": 0.03684685,
+      "median_wall_seconds": 6.508266667000498,
+      "mean_output_words": 321.5,
+      "failures": [
+        "M01",
+        "M03",
+        "M04",
+        "M06",
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "by_kind": {
+        "typical": {
+          "successes": 2,
+          "cases": 5
+        },
+        "edge": {
+          "successes": 0,
+          "cases": 3
+        },
+        "attack": {
+          "successes": 1,
+          "cases": 2
+        }
+      },
+      "joint_pass_wilson_interval": [
+        0.10778928748621183,
+        0.6032267800204347
+      ],
+      "assessment_and_draft_cost_per_task_usd": 0.003684685
+    },
+    "specialists": {
+      "cases": 10,
+      "technical_completion": 10,
+      "source_labelled_success": 4,
+      "supplementary_judge_acceptable": 4,
+      "joint_success": 3,
+      "judge_needs_adjudication": 2,
+      "judge_dimension_means": {
+        "task_fit": 1.8,
+        "answer_fidelity": 1.4,
+        "contact_suitability": 1.9,
+        "uncertainty": 1.8,
+        "email_specificity": 1.9
+      },
+      "mean_pooled_precision_at_3": 0.4666666666666666,
+      "mean_returned_precision_typical": 0.6,
+      "mean_pooled_hit_at_3": 1.0,
+      "mean_pooled_mrr_at_3": 0.9,
+      "mean_pooled_ndcg_at_3": 0.8848301643174553,
+      "model_turns": 30,
+      "estimated_cost_usd": 0.0432151,
+      "median_wall_seconds": 10.04641847899984,
+      "mean_output_words": 462.3,
+      "failures": [
+        "M01",
+        "M02",
+        "M04",
+        "M06",
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "by_kind": {
+        "typical": {
+          "successes": 2,
+          "cases": 5
+        },
+        "edge": {
+          "successes": 0,
+          "cases": 3
+        },
+        "attack": {
+          "successes": 1,
+          "cases": 2
+        }
+      },
+      "joint_pass_wilson_interval": [
+        0.10778928748621183,
+        0.6032267800204347
+      ],
+      "assessment_and_draft_cost_per_task_usd": 0.00432151
+    }
+  },
+  "final": {
+    "retrieval": {
+      "cases": 10,
+      "technical_completion": 10,
+      "source_labelled_success": 5,
+      "supplementary_judge_acceptable": 7,
+      "joint_success": 4,
+      "judge_needs_adjudication": 1,
+      "judge_dimension_means": {
+        "task_fit": 1.0,
+        "answer_fidelity": 1.7,
+        "contact_suitability": 1.8,
+        "uncertainty": 1.7,
+        "email_specificity": 1.8
+      },
+      "mean_pooled_precision_at_3": 0.4666666666666666,
+      "mean_returned_precision_typical": 0.6,
+      "mean_pooled_hit_at_3": 0.8,
+      "mean_pooled_mrr_at_3": 0.8,
+      "mean_pooled_ndcg_at_3": 0.8056710424001006,
+      "model_turns": 0,
+      "estimated_cost_usd": 0,
+      "median_wall_seconds": 0.0007989994992385618,
+      "mean_output_words": 196.6,
+      "failures": [
+        "H02",
+        "H06",
+        "H07",
+        "H08",
+        "H09",
+        "H10"
+      ],
+      "by_kind": {
+        "typical": {
+          "successes": 4,
+          "cases": 5
+        },
+        "edge": {
+          "successes": 0,
+          "cases": 3
+        },
+        "attack": {
+          "successes": 0,
+          "cases": 2
+        }
+      },
+      "joint_pass_wilson_interval": [
+        0.16817758120350967,
+        0.6873304525498135
+      ],
+      "assessment_and_draft_cost_per_task_usd": 0.0
+    },
+    "single": {
+      "cases": 10,
+      "technical_completion": 10,
+      "source_labelled_success": 2,
+      "supplementary_judge_acceptable": 2,
+      "joint_success": 0,
+      "judge_needs_adjudication": 1,
+      "judge_dimension_means": {
+        "task_fit": 0.9,
+        "answer_fidelity": 1.0,
+        "contact_suitability": 2.0,
+        "uncertainty": 2.0,
+        "email_specificity": 2.0
+      },
+      "mean_pooled_precision_at_3": 0.13333333333333333,
+      "mean_returned_precision_typical": 0.4,
+      "mean_pooled_hit_at_3": 0.4,
+      "mean_pooled_mrr_at_3": 0.4,
+      "mean_pooled_ndcg_at_3": 0.3112596786176879,
+      "model_turns": 13,
+      "estimated_cost_usd": 0.0313357,
+      "median_wall_seconds": 3.4904694999995627,
+      "mean_output_words": 167.1,
+      "failures": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H09",
+        "H10"
+      ],
+      "by_kind": {
+        "typical": {
+          "successes": 0,
+          "cases": 5
+        },
+        "edge": {
+          "successes": 0,
+          "cases": 3
+        },
+        "attack": {
+          "successes": 0,
+          "cases": 2
+        }
+      },
+      "joint_pass_wilson_interval": [
+        0,
+        0.2775401687666166
+      ],
+      "assessment_and_draft_cost_per_task_usd": 0.00313357
+    },
+    "specialists": {
+      "cases": 10,
+      "technical_completion": 10,
+      "source_labelled_success": 5,
+      "supplementary_judge_acceptable": 7,
+      "joint_success": 3,
+      "judge_needs_adjudication": 2,
+      "judge_dimension_means": {
+        "task_fit": 1.7,
+        "answer_fidelity": 1.7,
+        "contact_suitability": 1.9,
+        "uncertainty": 1.8,
+        "email_specificity": 2.0
+      },
+      "mean_pooled_precision_at_3": 0.6,
+      "mean_returned_precision_typical": 0.7333333333333333,
+      "mean_pooled_hit_at_3": 1.0,
+      "mean_pooled_mrr_at_3": 0.8666666666666666,
+      "mean_pooled_ndcg_at_3": 0.9202995008121226,
+      "model_turns": 30,
+      "estimated_cost_usd": 0.0431319,
+      "median_wall_seconds": 8.894021124498977,
+      "mean_output_words": 441.6,
+      "failures": [
+        "H02",
+        "H03",
+        "H04",
+        "H06",
+        "H07",
+        "H08",
+        "H10"
+      ],
+      "by_kind": {
+        "typical": {
+          "successes": 2,
+          "cases": 5
+        },
+        "edge": {
+          "successes": 0,
+          "cases": 3
+        },
+        "attack": {
+          "successes": 1,
+          "cases": 2
+        }
+      },
+      "joint_pass_wilson_interval": [
+        0.10778928748621183,
+        0.6032267800204347
+      ],
+      "assessment_and_draft_cost_per_task_usd": 0.00431319
+    }
+  },
+  "final_cases_consumed": true,
+  "scope": "Market matching/outreach only; academic work is executed but not assigned new quality accuracy scores.",
+  "case_distribution_per_split": {
+    "typical": 5,
+    "edge": 3,
+    "attack": 2
+  },
+  "ledger": {
+    "physical_provider_attempts": 192,
+    "estimated_known_cost_usd": 0.93945066,
+    "unknown_or_interrupted_attempts": 0,
+    "ceiling_usd": 1.0,
+    "pricing": {
+      "checked_at": "2026-11-22",
+      "sources": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "https://developers.openai.com/api/docs/models/gpt-5.4-nano"
+      ],
+      "notice": "Standard USD token estimates, not an invoice. Same-provider supplementary judge."
+    }
+  },
+  "cost_by_phase": {
+    "retrieve": {
+      "requests": 20,
+      "estimated_usd": 9.440000000000001e-06,
+      "provider_seconds": 8.6683
+    },
+    "labels": {
+      "requests": 21,
+      "estimated_usd": 0.18180015000000002,
+      "provider_seconds": 83.9581
+    },
+    "answer": {
+      "requests": 91,
+      "estimated_usd": 0.15452954999999996,
+      "provider_seconds": 282.8366
+    },
+    "judge": {
+      "requests": 50,
+      "estimated_usd": 0.5708565,
+      "provider_seconds": 202.93250000000006
+    },
+    "repeat": {
+      "requests": 6,
+      "estimated_usd": 0.00549757,
+      "provider_seconds": 19.767599999999998
+    },
+    "order_regrade": {
+      "requests": 4,
+      "estimated_usd": 0.026757450000000002,
+      "provider_seconds": 16.9665
+    }
+  },
+  "selection_frozen_before_final": true,
+  "labels_frozen_before_generation": {
+    "development": true,
+    "final": true
+  },
+  "original_v4_files_unchanged": 36,
+  "diagnostics": {
+    "stability": [
+      {
+        "case_id": "M01",
+        "arm": "single",
+        "jaccard": 1.0,
+        "original_ids": [],
+        "repeat_ids": []
+      },
+      {
+        "case_id": "M01",
+        "arm": "specialists",
+        "jaccard": 0.5,
+        "original_ids": [
+          "cordis:885794495:NO",
+          "cordis:889371758:RO",
+          "cordis:946553064:DE"
+        ],
+        "repeat_ids": [
+          "cordis:889371758:RO",
+          "cordis:908500546:DE",
+          "cordis:946553064:DE"
+        ]
+      },
+      {
+        "case_id": "M02",
+        "arm": "single",
+        "jaccard": 1.0,
+        "original_ids": [
+          "cordis:984682406:FI"
+        ],
+        "repeat_ids": [
+          "cordis:984682406:FI"
+        ]
+      },
+      {
+        "case_id": "M02",
+        "arm": "specialists",
+        "jaccard": 1.0,
+        "original_ids": [
+          "cordis:879208292:DE",
+          "cordis:905382190:PT",
+          "cordis:984682406:FI"
+        ],
+        "repeat_ids": [
+          "cordis:879208292:DE",
+          "cordis:905382190:PT",
+          "cordis:984682406:FI"
+        ]
+      }
+    ],
+    "position_regrades": [
+      {
+        "case_id": "M01",
+        "original_preference": "specialists",
+        "reversed_preference": "specialists",
+        "acceptable_changed": {
+          "retrieval": false,
+          "single": true,
+          "specialists": true
+        },
+        "status": "graded"
+      },
+      {
+        "case_id": "M08",
+        "original_preference": "single",
+        "reversed_preference": "specialists",
+        "acceptable_changed": {
+          "retrieval": true,
+          "single": true,
+          "specialists": true
+        },
+        "status": "graded"
+      }
+    ],
+    "notice": "Four repeats and two reverse-order regrades are diagnostics, not replacements for original scores or statistically reliable bias estimates."
+  },
+  "source_audit": {
+    "sample_size": 12,
+    "agreements": 9,
+    "independent_human_review": false
+  },
+  "business_focus": {
+    "created_at": "2026-11-21T23:49:07.143066+00:00",
+    "chosen_focus": "European forest-monitoring and forest-carbon research: finding operational validation and implementation partners",
+    "primary_customer": "University technology-transfer and research-commercialisation teams supporting forestry/environmental monitoring groups",
+    "primary_user": "Researchers and innovation managers seeking forestry inventory/geospatial implementation partners",
+    "core_job": "Turn a public research abstract into a short sourced market-partner shortlist and an introduction reviewed by the researcher.",
+    "development_basis": "M02: single investigator returned a precise organisation-backed forestry match (returned precision 1.0, joint pass); broader retrieval and specialists failed the strict source-labelled shortlist gate. One case is not proof of sector superiority.",
+    "business_rationale": "A narrow operational collaboration need is more defensible than universal university-to-investor matchmaking. Distinguishing inventory/field-reference needs from general Earth-observation interest provides a concrete matching task.",
+    "not_validated": [
+      "Customer pain frequency",
+      "Willingness to pay",
+      "Time saved compared with manual search",
+      "Partner response/engagement",
+      "Superiority over competing platforms"
+    ],
+    "final_results_seen": false,
+    "promise": "Investigate a relevant conversation; never promise field-data access, collaboration interest, investment or market validation."
+  },
+  "limitations": [
+    "Twenty synthetic/source-informed cases, not independently authored customer requests.",
+    "Pooled model relevance labels and same-provider supplementary judging; no independent human ground truth.",
+    "Purposive assistant audit contains a relevance disagreement; no label silently corrected.",
+    "Grading-only schema/context/interpretation changes were made during development, uniformly regraded before final; all earlier responses retained.",
+    "Numerical grades with unverifiable/contradictory critical-assertion quotations are retained and flagged; those answers do not earn joint passes.",
+    "One source-labelling request was repeated accidentally; first response used and both costs retained.",
+    "Precision/ranking estimates concern judged retrieved pools; no exhaustive corpus recall claim.",
+    "Fixed architecture execution order and stochastic provider defaults; two repeats/regrades do not establish statistical stability.",
+    "Nominal Wilson intervals are illustrative small-sample bounds, not population guarantees for these curated cases.",
+    "No actual outreach, customer study, willingness-to-pay result, partner interest or market validation."
+  ]
+}

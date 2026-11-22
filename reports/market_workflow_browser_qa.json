@@ -1,0 +1,219 @@
+{
+  "created_at": "2026-11-22T12:06:59.613256+00:00",
+  "scope": "Additional live browser smoke check; not part of benchmark denominator; no final test request was rerun.",
+  "academic_matches": 3,
+  "market_matches": 1,
+  "selected_company": "Allengra SRL",
+  "draft_generator": "model",
+  "sender_project_summary_in_first_person": true,
+  "recipient_from_published_source": true,
+  "review_checkbox_unchecked": true,
+  "email_app_button_disabled": true,
+  "email_client_opened": false,
+  "message_sent": false,
+  "provider_attempts": 8,
+  "estimated_api_cost_usd": 0.00948083,
+  "uncertain_attempts": 0,
+  "screenshots": [
+    "docs/guided-market-live-email-preview.png",
+    "docs/guided-market-live-review-preview.png"
+  ],
+  "provider_ledger_records": [
+    {
+      "sequence": 53,
+      "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+      "endpoint": "responses",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "request_sha256": "3b7ae7f61518ef4aa097dbbe794402251ff70882512810709c5da1ddfe211dcb",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 541,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 130,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 671
+      },
+      "estimated_cost_usd": 0.00099075,
+      "reserved_usd": 0.00840525,
+      "started_at": "2026-11-22T12:05:15.407778+00:00",
+      "provider_status": "completed",
+      "seconds": 1.8335
+    },
+    {
+      "sequence": 54,
+      "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+      "endpoint": "embeddings",
+      "model": "text-embedding-3-small",
+      "request_sha256": "f08ae6e5fc324d9c53a6bfa034919791ee2773922df9a25a809e2217a2140490",
+      "status": "completed",
+      "usage": {
+        "prompt_tokens": 11,
+        "total_tokens": 11
+      },
+      "estimated_cost_usd": 2.2e-07,
+      "reserved_usd": 8.510000000000001e-05,
+      "started_at": "2026-11-22T12:05:17.263228+00:00",
+      "provider_status": null,
+      "seconds": 0.3877
+    },
+    {
+      "sequence": 55,
+      "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+      "endpoint": "embeddings",
+      "model": "text-embedding-3-small",
+      "request_sha256": "b9c77fd91cd71d9664915878fc3d0e8346228f8b8d1f2cc3699d48f24293044a",
+      "status": "completed",
+      "usage": {
+        "prompt_tokens": 13,
+        "total_tokens": 13
+      },
+      "estimated_cost_usd": 2.6e-07,
+      "reserved_usd": 8.542e-05,
+      "started_at": "2026-11-22T12:05:17.752666+00:00",
+      "provider_status": null,
+      "seconds": 0.3442
+    },
+    {
+      "sequence": 56,
+      "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+      "endpoint": "responses",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "request_sha256": "63ba1dfa65985997f4de2d3516d6d2fae26c7488ed61de96ec43912bd1587971",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 3751,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 592,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4343
+      },
+      "estimated_cost_usd": 0.00547725,
+      "reserved_usd": 0.028374,
+      "started_at": "2026-11-22T12:05:18.207165+00:00",
+      "provider_status": "completed",
+      "seconds": 3.1865
+    },
+    {
+      "sequence": 57,
+      "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+      "endpoint": "responses",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "request_sha256": "eb269e9acfff5715ceb13dc1c66136ce65a227b53640cddde6c6640ccce80fab",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 907,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 149,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1056
+      },
+      "estimated_cost_usd": 0.00135075,
+      "reserved_usd": 0.01094025,
+      "started_at": "2026-11-22T12:05:21.402190+00:00",
+      "provider_status": "completed",
+      "seconds": 1.6938
+    },
+    {
+      "sequence": 58,
+      "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+      "endpoint": "embeddings",
+      "model": "text-embedding-3-small",
+      "request_sha256": "6ea95d8a9d027dabd28c0057ea02b7e85df3b7ceefe6855c24e030084173233f",
+      "status": "completed",
+      "usage": {
+        "prompt_tokens": 25,
+        "total_tokens": 25
+      },
+      "estimated_cost_usd": 5e-07,
+      "reserved_usd": 8.804e-05,
+      "started_at": "2026-11-22T12:05:23.902054+00:00",
+      "provider_status": null,
+      "seconds": 0.3094
+    },
+    {
+      "sequence": 59,
+      "run_id": "run-1789394038e84253a29a8a8f82a342f9",
+      "endpoint": "responses",
+      "model": "gpt-5.4-nano-2026-03-17",
+      "request_sha256": "6040ccad8a6197d64381df1cd5c61187f90da12f3f8f43f6bcc50ce034fe7ac8",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 3183,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 471,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3654
+      },
+      "estimated_cost_usd": 0.0012253499999999998,
+      "reserved_usd": 0.0073282,
+      "started_at": "2026-11-22T12:05:24.313533+00:00",
+      "provider_status": "completed",
+      "seconds": 3.8093
+    },
+    {
+      "sequence": 60,
+      "run_id": "run-10a45cab23404b13a2d5aea8acd8d2e8",
+      "endpoint": "responses",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "request_sha256": "12824a431e03cc2a9cc9544f767aca85280afa4e53a3492438c4ea7a9107ddbd",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 215,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 61,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 276
+      },
+      "estimated_cost_usd": 0.00043575,
+      "reserved_usd": 0.007086,
+      "started_at": "2026-11-22T12:05:45.928171+00:00",
+      "provider_status": "completed",
+      "seconds": 1.4473
+    }
+  ]
+}

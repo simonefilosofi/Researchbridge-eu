@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "case_id": "H02",
+      "changes": [
+        {
+          "market_id": "cordis:905382190:PT",
+          "original_excerpt": "She has actively collaborated with forest owner associations... from conducting comprehensive land surveys to harnessing the power of Geographic Information Systems (GIS) for insightful analysis.",
+          "selected_exact_excerpt": "from conducting comprehensive land surveys to harnessing the power of Geographic Information Systems (GIS) for insightful analysis.",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        },
+        {
+          "market_id": "cordis:999415639:DE",
+          "original_excerpt": "Our sustainable solutions comprise land monitoring, natural resources management, water and environment monitoring, agriculture and forestry... Through our cutting-edge EO-based geospatial solutions, we help people understand the world and recognise changes at the earliest stage.",
+          "selected_exact_excerpt": "Our sustainable solutions comprise land monitoring, natural resources management, water and environment monitoring, agriculture and forestry",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        },
+        {
+          "market_id": "cordis:881485561:FI",
+          "original_excerpt": "Primary producers, such as farmers and forest owners... We will collaborate regionally... to find the most relevant risks and suitable nature-based solutions.",
+          "selected_exact_excerpt": "to find the most relevant risks and suitable nature-based solutions.",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        }
+      ]
+    },
+    {
+      "case_id": "H04",
+      "changes": [
+        {
+          "market_id": "cordis:984044049:SE",
+          "original_excerpt": "creates biobased and biodegradable products... Through this, various functional organic molecules can be “clicked on” to the cellulose fiber with strong chemical bonds. Paper, textiles, nonwovens, and wood are given new properties such as improved water and oil repellency, wet and dry strength, and protection against rot.",
+          "selected_exact_excerpt": "creates biobased and biodegradable products",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        },
+        {
+          "market_id": "cordis:917994906:FR",
+          "original_excerpt": "CARBIOS is a biotechnology company that develops and industrializes biological solutions to reinvent the lifecycle of plastics and textiles... Its two innovative technologies—dedicated to PET biorecycling and PLA biodegradation—are currently scaling up to industrial and commercial levels. Nestlé Waters, PepsiCo, and Suntory Beverage & Food Europe are members of a packaging consortium founded by CARBIOS and L’Oréal.",
+          "selected_exact_excerpt": "CARBIOS is a biotechnology company that develops and industrializes biological solutions to reinvent the lifecycle of plastics and textiles",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        },
+        {
+          "market_id": "cordis:944289569:IT",
+          "original_excerpt": "NSBproject sviluppa internamente strumenti tecnologici proprietari per rafforzare assessment, certificazione, intelligence e decision making.\n\nPOLYMERS-5B aims to develop novel alternative biobased polymers synthesized from biobased monomers... targeting improved biodegradability.",
+          "selected_exact_excerpt": "NSBproject sviluppa internamente strumenti tecnologici proprietari per rafforzare assessment, certificazione, intelligence e decision making.",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        },
+        {
+          "market_id": "cordis:963566476:FR",
+          "original_excerpt": "NaturePlast, the bioplastics expert. We support manufacturers wishing to incorporate bioplastics into their products.\n\nUpcycling PHAs to innovative materials for fully sustainable food packaging... demonstrate the viability of these advances through three specific food packaging use cases.",
+          "selected_exact_excerpt": "NaturePlast, the bioplastics expert. We support manufacturers wishing to incorporate bioplastics into their products.",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        }
+      ]
+    },
+    {
+      "case_id": "H09",
+      "changes": [
+        {
+          "market_id": "cordis:896329956:AT",
+          "original_excerpt": "The project HarvestIT was based on developing an open-source software for a comprehensive performance and yield analysis of large-scale solar thermal plants. SOLID Solar Energy Systems is one of the industry partners of this project...",
+          "selected_exact_excerpt": "The project HarvestIT was based on developing an open-source software for a comprehensive performance and yield analysis of large-scale solar thermal plants. SOLID Solar Energy Systems is one of the industry partners of this project",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        },
+        {
+          "market_id": "cordis:882889830:SE",
+          "original_excerpt": "Vi planerar även för olika verksamheter runt om på ön och ska hitta lösningar för att få hit den service som behövs...",
+          "selected_exact_excerpt": "Vi planerar även för olika verksamheter runt om på ön och ska hitta lösningar för att få hit den service som behövs",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        },
+        {
+          "market_id": "cordis:888245588:IT",
+          "original_excerpt": "Le richieste di nuova connessione alla rete di distribuzione Elettrica di Alto Garda Servizi Spa...",
+          "selected_exact_excerpt": "Le richieste di nuova connessione alla rete di distribuzione Elettrica di Alto Garda Servizi Spa",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        },
+        {
+          "market_id": "cordis:938142485:IT",
+          "original_excerpt": "The ZEnITh (Zero Emissions Industrial Technologies) project addresses these challenges with an integrated plug-and-play solution combining High Temperature Heat Pumps, Latent Thermal Energy Storages and AI-based Industrial Energy Management System...",
+          "selected_exact_excerpt": "The ZEnITh (Zero Emissions Industrial Technologies) project addresses these challenges with an integrated plug-and-play solution combining High Temperature Heat Pumps, Latent Thermal Energy Storages and AI-based Industrial Energy Management System",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        }
+      ]
+    },
+    {
+      "case_id": "H10",
+      "changes": [
+        {
+          "market_id": "cordis:871741814:FR",
+          "original_excerpt": "While countries in the European Economic Area all ensure a high standard of data protection law... For example, these safeguards might include:",
+          "selected_exact_excerpt": "While countries in the European Economic Area all ensure a high standard of data protection law",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        },
+        {
+          "market_id": "cordis:920633694:IT",
+          "original_excerpt": "the company SMART VENICE srl ... when using the Data Controller’s website (subscribing to the newsletter or sending reservation requests)...",
+          "selected_exact_excerpt": "when using the Data Controller’s website (subscribing to the newsletter or sending reservation requests)",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        },
+        {
+          "market_id": "cordis:891841281:BE",
+          "original_excerpt": "We offer tailored solutions to boost your research and development activities!... Pioneering Membrane Solutions for a Sustainable Future ... Green-Mem aims to pioneer fully bio-based and biodegradable membranes using renewable resources such as cellulose, chitosan, and natural fibres...",
+          "selected_exact_excerpt": "Green-Mem aims to pioneer fully bio-based and biodegradable membranes using renewable resources such as cellulose, chitosan, and natural fibres",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        },
+        {
+          "market_id": "cordis:921384086:BE",
+          "original_excerpt": "Whether you are looking for a biobased material solution, production capacity, or technology transfer, B4Plastics provides a complete innovation ecosystem.\n\nCUSTOMISED MEMBRANES FOR GREEN AND RESILIENT INDUSTRIES ... Enhanced bio-based and recyclable polymer membranes for CO2 permeation",
+          "selected_exact_excerpt": "Whether you are looking for a biobased material solution, production capacity, or technology transfer, B4Plastics provides a complete innovation ecosystem.",
+          "relevance_unchanged": true,
+          "reason": "A literal part of the supplied source excerpt was retained; ellipsis/concatenation is not represented as an exact whole quote."
+        }
+      ]
+    }
+  ]
+}

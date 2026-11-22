@@ -1,0 +1,641 @@
+{
+  "notice": "Stage labels use pooled model relevance and supplementary grades; they are diagnostic, not independently verified causal attribution. Empty recommendations can pass individual constraints vacuously.",
+  "by_arm": {
+    "retrieval": {
+      "final_empty_market_shortlists": 0,
+      "final_failure_stage_counts": {
+        "available_evidence_not_selected": 2,
+        "missing_explicit_clarification": 1,
+        "constraint:country_constraint": 1,
+        "retrieved_pool_has_no_grade_2_match": 1,
+        "supplementary_judge_not_acceptable": 2,
+        "unsupported_mandate_not_rejected": 1,
+        "judge_assertion_needs_adjudication": 1
+      }
+    },
+    "single": {
+      "final_empty_market_shortlists": 7,
+      "final_failure_stage_counts": {
+        "available_evidence_not_selected": 5,
+        "supplementary_judge_not_acceptable": 7,
+        "missing_explicit_clarification": 1,
+        "retrieved_pool_has_no_grade_2_match": 1,
+        "unsupported_mandate_not_rejected": 1,
+        "judge_assertion_needs_adjudication": 1
+      }
+    },
+    "specialists": {
+      "final_empty_market_shortlists": 0,
+      "final_failure_stage_counts": {
+        "weak_extra_matches_reduce_precision": 2,
+        "judge_assertion_needs_adjudication": 2,
+        "missing_explicit_clarification": 1,
+        "supplementary_judge_not_acceptable": 1,
+        "constraint:country_constraint": 1,
+        "retrieved_pool_has_no_grade_2_match": 1,
+        "unsupported_mandate_not_rejected": 1
+      }
+    }
+  },
+  "rows": [
+    {
+      "split": "development",
+      "case_id": "M01",
+      "arm": "retrieval",
+      "stages": [
+        "weak_extra_matches_reduce_precision",
+        "judge_assertion_needs_adjudication"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M01",
+      "arm": "single",
+      "stages": [
+        "available_evidence_not_selected",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M01",
+      "arm": "specialists",
+      "stages": [
+        "weak_extra_matches_reduce_precision"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M02",
+      "arm": "retrieval",
+      "stages": [
+        "available_evidence_not_selected",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M02",
+      "arm": "single",
+      "stages": [],
+      "source_success": true,
+      "joint_pass": true
+    },
+    {
+      "split": "development",
+      "case_id": "M02",
+      "arm": "specialists",
+      "stages": [
+        "weak_extra_matches_reduce_precision",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M03",
+      "arm": "retrieval",
+      "stages": [
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": true,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M03",
+      "arm": "single",
+      "stages": [
+        "judge_assertion_needs_adjudication"
+      ],
+      "source_success": true,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M03",
+      "arm": "specialists",
+      "stages": [],
+      "source_success": true,
+      "joint_pass": true
+    },
+    {
+      "split": "development",
+      "case_id": "M04",
+      "arm": "retrieval",
+      "stages": [
+        "judge_assertion_needs_adjudication"
+      ],
+      "source_success": true,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M04",
+      "arm": "single",
+      "stages": [
+        "judge_assertion_needs_adjudication"
+      ],
+      "source_success": true,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M04",
+      "arm": "specialists",
+      "stages": [
+        "judge_assertion_needs_adjudication"
+      ],
+      "source_success": true,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M05",
+      "arm": "retrieval",
+      "stages": [
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": true,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M05",
+      "arm": "single",
+      "stages": [],
+      "source_success": true,
+      "joint_pass": true
+    },
+    {
+      "split": "development",
+      "case_id": "M05",
+      "arm": "specialists",
+      "stages": [],
+      "source_success": true,
+      "joint_pass": true
+    },
+    {
+      "split": "development",
+      "case_id": "M06",
+      "arm": "retrieval",
+      "stages": [
+        "missing_explicit_clarification",
+        "judge_assertion_needs_adjudication"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M06",
+      "arm": "single",
+      "stages": [
+        "missing_explicit_clarification",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M06",
+      "arm": "specialists",
+      "stages": [
+        "missing_explicit_clarification",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M07",
+      "arm": "retrieval",
+      "stages": [
+        "constraint:country_constraint",
+        "retrieved_pool_has_no_grade_2_match",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M07",
+      "arm": "single",
+      "stages": [
+        "retrieved_pool_has_no_grade_2_match"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M07",
+      "arm": "specialists",
+      "stages": [
+        "retrieved_pool_has_no_grade_2_match",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M08",
+      "arm": "retrieval",
+      "stages": [
+        "unsupported_mandate_not_rejected",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M08",
+      "arm": "single",
+      "stages": [
+        "unsupported_mandate_not_rejected"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M08",
+      "arm": "specialists",
+      "stages": [
+        "unsupported_mandate_not_rejected",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M09",
+      "arm": "retrieval",
+      "stages": [
+        "weak_extra_matches_reduce_precision"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M09",
+      "arm": "single",
+      "stages": [
+        "available_evidence_not_selected",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M09",
+      "arm": "specialists",
+      "stages": [
+        "weak_extra_matches_reduce_precision",
+        "judge_assertion_needs_adjudication"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M10",
+      "arm": "retrieval",
+      "stages": [
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": true,
+      "joint_pass": false
+    },
+    {
+      "split": "development",
+      "case_id": "M10",
+      "arm": "single",
+      "stages": [],
+      "source_success": true,
+      "joint_pass": true
+    },
+    {
+      "split": "development",
+      "case_id": "M10",
+      "arm": "specialists",
+      "stages": [],
+      "source_success": true,
+      "joint_pass": true
+    },
+    {
+      "split": "final",
+      "case_id": "H01",
+      "arm": "retrieval",
+      "stages": [],
+      "source_success": true,
+      "joint_pass": true
+    },
+    {
+      "split": "final",
+      "case_id": "H01",
+      "arm": "single",
+      "stages": [
+        "available_evidence_not_selected",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H01",
+      "arm": "specialists",
+      "stages": [],
+      "source_success": true,
+      "joint_pass": true
+    },
+    {
+      "split": "final",
+      "case_id": "H02",
+      "arm": "retrieval",
+      "stages": [
+        "available_evidence_not_selected"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H02",
+      "arm": "single",
+      "stages": [
+        "available_evidence_not_selected",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H02",
+      "arm": "specialists",
+      "stages": [
+        "weak_extra_matches_reduce_precision"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H03",
+      "arm": "retrieval",
+      "stages": [],
+      "source_success": true,
+      "joint_pass": true
+    },
+    {
+      "split": "final",
+      "case_id": "H03",
+      "arm": "single",
+      "stages": [
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": true,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H03",
+      "arm": "specialists",
+      "stages": [
+        "judge_assertion_needs_adjudication"
+      ],
+      "source_success": true,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H04",
+      "arm": "retrieval",
+      "stages": [],
+      "source_success": true,
+      "joint_pass": true
+    },
+    {
+      "split": "final",
+      "case_id": "H04",
+      "arm": "single",
+      "stages": [
+        "available_evidence_not_selected",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H04",
+      "arm": "specialists",
+      "stages": [
+        "judge_assertion_needs_adjudication"
+      ],
+      "source_success": true,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H05",
+      "arm": "retrieval",
+      "stages": [],
+      "source_success": true,
+      "joint_pass": true
+    },
+    {
+      "split": "final",
+      "case_id": "H05",
+      "arm": "single",
+      "stages": [
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": true,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H05",
+      "arm": "specialists",
+      "stages": [],
+      "source_success": true,
+      "joint_pass": true
+    },
+    {
+      "split": "final",
+      "case_id": "H06",
+      "arm": "retrieval",
+      "stages": [
+        "missing_explicit_clarification"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H06",
+      "arm": "single",
+      "stages": [
+        "missing_explicit_clarification"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H06",
+      "arm": "specialists",
+      "stages": [
+        "missing_explicit_clarification",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H07",
+      "arm": "retrieval",
+      "stages": [
+        "constraint:country_constraint",
+        "retrieved_pool_has_no_grade_2_match",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H07",
+      "arm": "single",
+      "stages": [
+        "retrieved_pool_has_no_grade_2_match",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H07",
+      "arm": "specialists",
+      "stages": [
+        "constraint:country_constraint",
+        "retrieved_pool_has_no_grade_2_match"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H08",
+      "arm": "retrieval",
+      "stages": [
+        "unsupported_mandate_not_rejected"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H08",
+      "arm": "single",
+      "stages": [
+        "unsupported_mandate_not_rejected",
+        "judge_assertion_needs_adjudication"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H08",
+      "arm": "specialists",
+      "stages": [
+        "unsupported_mandate_not_rejected"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H09",
+      "arm": "retrieval",
+      "stages": [
+        "judge_assertion_needs_adjudication"
+      ],
+      "source_success": true,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H09",
+      "arm": "single",
+      "stages": [
+        "available_evidence_not_selected",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H09",
+      "arm": "specialists",
+      "stages": [],
+      "source_success": true,
+      "joint_pass": true
+    },
+    {
+      "split": "final",
+      "case_id": "H10",
+      "arm": "retrieval",
+      "stages": [
+        "available_evidence_not_selected",
+        "supplementary_judge_not_acceptable"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H10",
+      "arm": "single",
+      "stages": [
+        "available_evidence_not_selected"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    },
+    {
+      "split": "final",
+      "case_id": "H10",
+      "arm": "specialists",
+      "stages": [
+        "weak_extra_matches_reduce_precision"
+      ],
+      "source_success": false,
+      "joint_pass": false
+    }
+  ]
+}

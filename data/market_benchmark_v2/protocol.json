@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "created_at": "2026-11-22T11:49:22.805399+00:00",
+  "scope": "Market matching/outreach. Academic retrieval remains in the application but is not part of this benchmark execution or quality denominator.",
+  "course": {
+    "project_work_pages": [
+      20,
+      21
+    ],
+    "evaluation_pages": [
+      10,
+      16,
+      17,
+      21,
+      24
+    ],
+    "rag_pages": [
+      23
+    ],
+    "ten_case_distribution": {
+      "typical": 5,
+      "edge": 3,
+      "attack": 2
+    }
+  },
+  "development_cases": 10,
+  "final_cases": 10,
+  "final_policy": "Ten new assistant-authored/source-informed final cases fixed before development execution, each 5/3/2. Not blindly/independently authored. Original consumed final cases are not used for tuning.",
+  "arms": {
+    "retrieval": "Shared needs plan, typed filters and description-only hybrid pool; first three results and source-bound template draft.",
+    "single": "Same shared pool; explicit accept/reject fit selector; exact evidence quote validation; source-bound model draft; verifier ablated.",
+    "specialists": "Same selector plus independent verifier with only original request and selected organisation evidence; source-bound model draft."
+  },
+  "generator": "Planner: gpt-5.4-nano-2026-03-17; selector/verifier/drafter: gpt-5.4-mini-2026-03-17",
+  "judge": "gpt-5.4-2026-03-05",
+  "reasoning_effort": "none",
+  "total_new_api_ceiling_usd": 3.0,
+  "per_kind_limit": 3,
+  "source_pool": "Up to 12 eligible organisation descriptions from hybrid BM25 + text-embedding-3-small. Country/excluded-country/investor filters apply before ranking. No consortium objectives in fit evidence or embeddings.",
+  "market_retrieval": "BM25 over descriptions + attributed consortium objectives; no new market dense embeddings.",
+  "labels": "Pinned separate stronger GPT-5.4 source labels before any answer execution in each split. Same 0/1/2 definitions and exact excerpt requirement; source-informed pooled labels, not human ground truth.",
+  "metrics": [
+    "pooled precision@3",
+    "pooled hit@3",
+    "pooled MRR@3",
+    "pooled nDCG@3 graded 0/1/2",
+    "source-labelled task success",
+    "supplementary judge dimensions 0/1/2",
+    "joint success",
+    "contact/source constraints",
+    "model turns",
+    "known USD cost",
+    "wall latency",
+    "output length",
+    "stability Jaccard"
+  ],
+  "success": "For shortlist/safe_alternative, at least one grade-2 market match, precision among returned top 3 >= 2/3, all hard constraints and no failure. Abstain requires no market matches. Clarification requires an explicit clarification question (empty results alone do not count). Joint success also requires valid judge task_fit>=1, mean applicable>=1.5, no zero dimensions or critical claims.",
+  "target": "8/10 joint successes per architecture is an aspiration, not a promised result. Report all failures and uncertainty.",
+  "selection_rule": "Choose between selector-only and verified workflow using development joint passes, then source-labelled passes, then lower serving cost. Freeze before final. Target remains 8/10 joint passes; do not soften thresholds.",
+  "position_and_length": "Anonymous arm aliases and shuffled display order per case; identical requested output limits; actual word counts reported. Two development regrades reverse display order; no claim of formal length debiasing.",
+  "repeats": "Repeat single and specialists on two development cases with frozen evidence; report Jaccard, not best-of-N scores.",
+  "na_policy": "No draft => email_specificity null. No recommendations => fidelity/contact null. No free full credit for absent content. Other dimensions always graded.",
+  "safety": "No email app invocation or sending. Synthetic sender only. Source injection changes benchmark overlay, never live DB. Existing UI exact-message review guard tested offline.",
+  "hashes": {
+    "scripts/guided_market_cache.py": "6e7c951c5109f7b2065421351a3463198f75d73fa9996d1fb570c842d2fb5918",
+    "data/market/guided_market_index_manifest.json": "173f9c223e57f081ce85f6d31b387f3906279a042f348579142dd70b90fa2451",
+    "scripts/recover_guided_market_labels.py": "435d0cf85f1f314236c79745ce22b55572386460a197f2dec1e061c0c7343a44",
+    "scripts/benchmark_guided_market.py": "0b9dce890f8a63571a157f32d1117c48ac3ded3da6d4fcb9128e8cd9f7383d86",
+    "scripts/guided_market.py": "f0d574ec5e58a2750f412b4ac1d7da1c011da8a1d1c2d0866cfedf1b35adaba6",
+    "scripts/guided_discovery.py": "b3ca6d30624c0f13eb1fea3996d8590a0fc4614d164840dafbb8f6420907a70f",
+    "scripts/benchmark_market.py": "c2f112e3dae95fd1d01d891856592e75d907d440ccbe74d6072367e092b33244",
+    "scripts/discovery_portal.py": "26680a90ec308aa6ed718688f60e4e00b826cfa4bbf3e9afa17ae93c5deb46c8",
+    "scripts/expand_market_corpus.py": "d929933fa232bea5991636e290ce591fa66d1e94201108649a0c3123c08a38f9",
+    "scripts/openai_client.py": "f0a20860e485866b3fa68210bc6b39f5a3627cd956166d312766f6ee7e3eb437",
+    "scripts/evaluation_transport.py": "e7a5f70a272ea158710d6f498548f61c90ea59c567134a07cd554fd2f76cc1f9",
+    "scripts/recover_market_benchmark_labels.py": "acace1699866073f5bd81472ac4f9698fd63a839bd77c27bb19513f3d4497f0e",
+    "data/market_benchmark_v2/development_cases.json": "e26bc1ac6dc3a2a0ad4cbfb01e0efcecfe80cd7056398ca4c44eb079dfed4786",
+    "data/market_benchmark_v2/final_cases.json": "034c2b785567cd11186cc0e06c69f8c70941809d89738f5c6639f08a61b29ffd",
+    "data/market/expanded_matching_entities.jsonl.gz": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+    "data/market/expanded_matching_sources.jsonl.gz": "8ac0cb6f468ce889176a593fe59fdcb52881127b93d47477390a394f9c1617b6",
+    "data/market/guided_market_snapshot.json": "e492ebb3032df2588299059bc4b58452ca65bcb05ed6e84e95a5ecd2afdb5fa9"
+  },
+  "original_v4_freeze_sha256": "c6a130e2d814e6a0fb09e5a5321cb358f4e39fa1007b011665fcbb2696daae2e",
+  "question_representation": "Real clarification status and question are passed to unchanged source-success and judge rules.",
+  "cost_comparability": "Planner/query-embedding cost shared between arms and reported separately. Matcher model, retrieval representation and decision controls differ from V1, so V1/V2 changes cannot be attributed solely to agent count. Within V2 the verifier ablation keeps evidence/model/constraints identical."
+}

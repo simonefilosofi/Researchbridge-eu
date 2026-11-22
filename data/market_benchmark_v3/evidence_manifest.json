@@ -1,0 +1,6 @@
+{
+  "entries": 570,
+  "sha256": "7e04418bb9039b3a60be07969ac6c6e389cb74089de0856d5eee0ce36d658e55",
+  "contains_api_keys_or_headers": false,
+  "notice": "Public source and synthetic evaluation payloads; complete cumulative ledger; not user query history."
+}

@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-11-22T00:00:30.702142+00:00",
+  "records": 747,
+  "archive": "results.jsonl.gz",
+  "sha256": "ee177e9d8dfad2f4f50b4968a83df01335cc564576391e4d45597064bb76d5f8",
+  "case_pools": 20,
+  "answers": 60,
+  "grades": 20,
+  "includes_prior_grading_passes": true,
+  "contains_api_keys": false,
+  "raw_provider_requests_responses": "Included as JSON payloads and returned model bodies without authentication headers; all user tasks are synthetic and source contacts are public."
+}
