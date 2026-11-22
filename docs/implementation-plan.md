@@ -1,5 +1,13 @@
 # ResearchBridge EU implementation plan
 
+## Current status — 22 November 2026
+
+The market workflow implementation and confirmatory evaluation are complete: 1,351 usable organisation descriptions with public email routes, organisation-only BM25 + dense retrieval, hard filters, Mini needs planning, fit selection, independent verification, and project-summary writing isolated from company evidence. Source quotes/recipients are inserted by code and remain subject to human review.
+
+Development: 8/10 strict joint passes. Fresh U01–U10 final: 10/10. V2's selected final result of 7/10 and original V1 failures remain unchanged. The original 36 V4 code hashes remain unchanged. New evaluation work cost $2.76720642; additional live browser QA cost $0.00948083, for $2.77668725 total under the $3 ceiling, with no uncertain requests. Verification: 294 Python tests and 25 frontend checks. No commits or real outreach.
+
+See [V3 methods, costs, chronology and limitations](market-benchmark-v3-results.md). This score covers the market workflow only, uses source-informed cases and a supplementary model judge, and does not validate business demand. The remaining business step is external researcher/technology-transfer-office feedback; broader data, model training and additional sectors are optional later experiments. Historical milestones below describe earlier versions.
+
 ## Latest market corpus gate — 18 November 2026
 
 Description quality and identity review determine matching eligibility; email availability only determines contact readiness. Keep all 5,705 description candidates, including 1,086 without email. Preserve 398 email-only records in enrichment and exclude them from retrieval. The first selected corpus has 28 inspected descriptions; 12 inspected identities and 5,665 other description leads remain pending. Three contact states support reviewed email, an official page/form, or further contact research. Emails are metadata outside passage text, no recipient is approved automatically, and no new dense embeddings or production integration were added. See [selection policy, data files and verification](market-corpus-selection.md).
@@ -755,3 +763,20 @@ A separate database now retains 36 selected published email routes and 27 page r
 The agreed direction is to compare full-abstract embeddings against the existing 220-word/35-word-overlap windows on the same 2,095 projects and fresh cases, keeping the embedding model fixed. Sentence-level Small-2-Big is conditional; a query adapter comes after baseline representation selection. See [protocol direction, cost and time estimates](embedding-strategy-comparison.md). The combined expansion API ceiling remains $0.75, including $0.00435996 already spent on the reusable partial index. Proposed case splits must be frozen before rankings; original final cases cannot select settings. The partial index is not an activated expanded profile.
 
 The final expanded browser policy check exposed a remaining planner error: an unreturned industry source ID was blocked, leaving the run incomplete. Academic discovery, contact suggestions and an editable unapproved template worked. See [retained browser evidence](embedding-strategy-results.md). Expanded reliability and independent content grading remain open.
+
+
+### Whole-catalogue market discovery — 21 November 2026
+
+Activated a separate expanded market index for the HTML discovery portal: all 15,056 retained source records, with organisation descriptions and consortium project evidence kept distinct. Contacts remain sourced, unapproved routing suggestions. Project-only leads stay exploratory; unknown companies are not classified as investors. The original strict 28-description corpus and frozen V4 benchmark are preserved. See [implementation and reproduction](expanded-market-discovery.md). Next: evaluate this larger market variant on fresh source-labelled cases, then compare lexical and semantic retrieval if the results justify the additional embeddings. Broader discovery does not itself demonstrate matching quality or market validation.
+
+
+### Updated recommendation rule — 21 November 2026
+
+At the user’s request, suggested market profiles must have **both an organisation-level description and a sourced email route**. The eligible pool is **1,366 profiles: 28 reviewed descriptions and 1,338 automatically checked website descriptions**. All 15,056 records remain stored, but project-only leads and profiles without email are excluded before retrieval ranking and again before publication. The pool size is not a relevance score or independent verification of the email recipient; user review remains mandatory.
+
+
+### Expanded-market benchmark completed - 22 November 2026
+
+Completed ten development and ten fresh final cases (5 typical / 3 edge / 2 attacks in each), three same-evidence approaches, separate-model source labels and supplementary judging, stability/order diagnostics and source auditing. Preserved all 60 architecture outcomes and the development grading corrections. Total new provider estimate: $0.93945066 under $1.00, with no uncertain usage. The single investigator was selected on development before final; it achieved 2/10 source-labelled final task passes and 0/10 strict joint passes, compared with retrieval 5/10 and 4/10 and specialists 5/10 and 3/10 respectively. No final result was tuned or replaced. The 8/10 aspiration was not met. Original V4 hashes remain unchanged.
+
+The provisional business focus is forest-monitoring partner discovery for university innovation teams; H02 did not establish its generalisation, so external validation and deliberate sector curation remain necessary. See [full results](market-benchmark-results.md), [method/course-slide mapping](market-benchmark-method.md) and [business proposition](business-focus-and-pitch.md). Future changes need fresh final cases. Benchmark selection has not silently changed the live portal's default two-role configuration.

@@ -1,5 +1,11 @@
 # ResearchBridge EU
 
+## Current market workflow — 22 November 2026
+
+The verified market workflow reached **10/10 strict joint passes on a fresh, source-informed confirmatory set**, after 8/10 on development. The preceding selected V2 workflow scored 7/10 on its own final set and remains fully documented. These are different final sets, not a controlled causal comparison or an estimate of production accuracy. See [complete results and limits](docs/market-benchmark-v3-results.md) and [case-level results](reports/market_benchmark_v3_cases.csv).
+
+Market discovery now uses organisation-only hybrid retrieval over **1,351 descriptions with sourced email routes**, hard country/investor filters, explicit fit selection and independent verification. Mini plans the market need and writes a project-only summary; company evidence is inserted separately into editable drafts. The original academic core is preserved. The portable document-vector cache restores automatically on a fresh checkout without new document-embedding charges. Nothing is sent automatically.
+
 ## Research discovery workspace
 
 The new HTML interface supports abstracts/documents, academic and market source matches, detail popups, shortlists and editable email-app drafts. Start with `./run.sh` after stopping the previous server, then open `http://127.0.0.1:8765`. See [workflow, checks and known verification limits](docs/research-portal-interface.md). Nothing is sent automatically.
@@ -178,3 +184,16 @@ Latest market research: [full remaining-name search, data coverage and unresolve
 Market corpus selection: [description eligibility, independent contact readiness and retained enrichment data](docs/market-corpus-selection.md).
 
 Organisation branding: [logo research and coverage](docs/organisation-logo-research.md) records all 54 curated logos, four further inspected universities and the wider catalogue audit. Full-database coverage remains incomplete; candidates and website icons are distinguished from verified logos.
+
+
+Expanded market discovery now searches all 15,056 retained organisation source records, distinguishing reviewed descriptions, automatically checked website descriptions and project-only leads. These are not all verified partners. The original 28-profile selection and V4 benchmark remain intact. [Evidence levels, contacts, reproduction and limits](docs/expanded-market-discovery.md). Restore the portable index with `python3 scripts/expand_market_corpus.py restore`; the portal also restores it automatically on its first search if needed.
+
+
+### Updated recommendation rule — 21 November 2026
+
+At the user’s request, suggested market profiles must have **both an organisation-level description and a sourced email route**. The eligible pool is **1,366 profiles: 28 reviewed descriptions and 1,338 automatically checked website descriptions**. All 15,056 records remain stored, but project-only leads and profiles without email are excluded before retrieval ranking and again before publication. The pool size is not a relevance score or independent verification of the email recipient; user review remains mandatory.
+
+
+Expanded-market evaluation is complete: [results and reproducible methods](docs/market-benchmark-results.md), [case-level CSV](reports/market_benchmark_cases.csv), [focused business proposition](docs/business-focus-and-pitch.md), and [presentation PDF](output/pdf/researchbridge-eu-market-benchmark.pdf). The benchmark preserves failures; its predeclared 8/10 target was not achieved. Original V4 results remain separate. No real outreach was performed.
+
+For the course demo, see [the two-minute guide](docs/market-demo-guide.md). Benchmark selection did not silently change the live portal default. To regenerate the presentation PDF after recomputing the reports, use the optional reporting-only dependencies: `uv run --with reportlab==5.1.0 --with matplotlib==3.11.2 python scripts/create_market_benchmark_pdf.py`. The application and benchmark runner do not require those plotting/PDF packages.

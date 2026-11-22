@@ -1,5 +1,15 @@
 # Market entity matching implementation
 
+## Implemented revision — 22 November 2026
+
+The live workflow recommends from 1,351 company descriptions with sourced email routes (28 reviewed, 1,323 automatically checked), after excluding 15 boilerplate descriptions while retaining the original records. Organisation-only BM25 + embeddings, country/investor filters, explicit fit selection and independent verification are implemented. Mini plans the market need and summarises only the user's research; code inserts sourced organisation evidence, a conditional fit question and the public routing recipient. The human reviews the exact message before email-app handoff. The output is one best market introduction; broader catalogue records remain stored.
+
+The confirmatory benchmark reached 10/10 on fresh final cases after 8/10 development; prior selected V2 final remains 7/10. See [complete evidence and limitations](market-benchmark-v3-results.md). Earlier counts and planned phases below are historical. Business validation still requires stakeholder responses.
+
+## Current expansion — 21 November 2026
+
+The portal now uses a separate whole-catalogue BM25 index with explicit reviewed-description, automatically checked website-description and project-only evidence levels. All 15,056 retained market source records are searchable; they are not all verified partners or contact-ready profiles. The strict 28-profile corpus and frozen V4 benchmark remain unchanged. See [implementation, contact controls, reproduction and limits](expanded-market-discovery.md) and [current exact counts](../data/market/expanded_matching_snapshot.json). Earlier sections below record prior milestones.
+
 ## Latest market corpus gate — 18 November 2026
 
 Description quality and identity review determine matching eligibility; email availability only determines contact readiness. Keep all 5,705 description candidates, including 1,086 without email. Preserve 398 email-only records in enrichment and exclude them from retrieval. The first selected corpus has 28 inspected descriptions; 12 inspected identities and 5,665 other description leads remain pending. Three contact states support reviewed email, an official page/form, or further contact research. Emails are metadata outside passage text, no recipient is approved automatically, and no new dense embeddings or production integration were added. See [selection policy, data files and verification](market-corpus-selection.md).
@@ -108,3 +118,8 @@ Keep original V4 and every earlier comparison/adaptation result unchanged. These
 ## Immediate work order
 
 Collect and review the initial entity profiles and contact sources first; save a coverage/source report. Then implement indexing and matching, connect the agent/outreach workflow, and evaluate. The existing HTML interface is updated last, after backend examples work. No additional academic expansion, model fine-tuning or unrestricted live search is needed for this phase.
+
+
+### Updated recommendation rule — 21 November 2026
+
+At the user’s request, suggested market profiles must have **both an organisation-level description and a sourced email route**. The eligible pool is **1,366 profiles: 28 reviewed descriptions and 1,338 automatically checked website descriptions**. All 15,056 records remain stored, but project-only leads and profiles without email are excluded before retrieval ranking and again before publication. The pool size is not a relevance score or independent verification of the email recipient; user review remains mandatory.
