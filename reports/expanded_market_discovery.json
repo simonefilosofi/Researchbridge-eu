@@ -1,0 +1,301 @@
+{
+  "as_of": "2026-11-21",
+  "snapshot": {
+    "version": 2,
+    "built_at": "2026-11-21T22:44:50.636765+00:00",
+    "as_of": "2026-11-21",
+    "source_catalogue_snapshot": "2026-11-18",
+    "searchable_organisations": 15056,
+    "evidence_levels": {
+      "project_participation_only": 11646,
+      "automatically_source_checked_description": 3382,
+      "reviewed_description": 28
+    },
+    "contact_states": {
+      "official_page_or_form_available": 13690,
+      "published_general_email_requires_review": 1338,
+      "email_available_requires_review": 28
+    },
+    "project_passages": 29130,
+    "organisation_descriptions": 3410,
+    "sources": 10372,
+    "automatic_check_exclusions": {
+      "identity_not_supported": 10872,
+      "email_domain_mismatch": 1430,
+      "email_not_general_contact": 12845,
+      "email_unsuitable_context": 1126,
+      "email_not_in_archive": 1209,
+      "directory_or_invalid_url": 12,
+      "explicit_identity_hold": 12
+    },
+    "recipient_approvals_created": 0,
+    "emails_sent": 0,
+    "new_human_reviews_created": 0,
+    "new_embeddings": 0,
+    "policy": "All retained organisations are searchable. Reviewed descriptions, automatic website checks and project-only leads remain distinct. Neither participation nor an automatic name match proves capability, current interest or legal identity.",
+    "recommendable_organisations": 1366,
+    "recommendable_evidence_levels": {
+      "automatically_source_checked_description": 1338,
+      "reviewed_description": 28
+    },
+    "recommendation_policy": "Suggested market profiles require an organisation-level description AND a sourced email route. Project-only and email-missing records remain stored for enrichment."
+  },
+  "checks": {
+    "all_catalogue_source_ids_preserved": true,
+    "all_have_project_evidence": true,
+    "description_and_contact_sources_resolve": true,
+    "all_12_identity_holds_retained": true,
+    "zero_auto_approvals_or_send_ready": true,
+    "funding_requires_explicit_investor_type": true,
+    "negative_token_query_abstained": true,
+    "portable_restore_matches_index": true,
+    "frozen_v4_hashes_unchanged": 36
+  },
+  "restore_seconds": 2.991,
+  "entities_with_scheduled_project": 15056,
+  "entities_with_public_email": 1366,
+  "retrieval_smoke_tests": {
+    "industrial heat pump monitoring sensors": {
+      "seconds": 0.0583,
+      "matches": [
+        {
+          "id": "cordis:885794495:NO",
+          "name": "KYOTO GROUP AS",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:929216351:FR",
+          "name": "VINCI TECHNOLOGIES",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:985350154:IT",
+          "name": "TURBODEN SPA",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:871026148:BG",
+          "name": "VEOLIA ENERGY VARNA",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:998325941:IT",
+          "name": "Deep Blue S.r.l.",
+          "evidence_level": "reviewed_description"
+        },
+        {
+          "id": "cordis:999914316:DK",
+          "name": "DANFOSS A/S",
+          "evidence_level": "project_participation_only"
+        },
+        {
+          "id": "cordis:918590292:GR",
+          "name": "AETHON ENGINEERING SINGLE MEMBER PC",
+          "evidence_level": "project_participation_only"
+        },
+        {
+          "id": "cordis:885287379:NO",
+          "name": "ENERIN AS",
+          "evidence_level": "project_participation_only"
+        }
+      ]
+    },
+    "clinical validation patient datasets": {
+      "seconds": 0.0402,
+      "matches": [
+        {
+          "id": "cordis:998133396:GB",
+          "name": "PFIZER LIMITED",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:951460973:IE",
+          "name": "BOSTON SCIENTIFIC LIMITED",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:884276251:DE",
+          "name": "GE HEALTHCARE GMBH",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:949761436:AT",
+          "name": "G.TEC MEDICAL ENGINEERING GMBH",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:895151115:BE",
+          "name": "Hict",
+          "evidence_level": "project_participation_only"
+        },
+        {
+          "id": "cordis:892135579:BE",
+          "name": "AINIGMA TECHNOLOGIES",
+          "evidence_level": "project_participation_only"
+        },
+        {
+          "id": "cordis:926362126:CY",
+          "name": "UBITECH LIMITED",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:871847932:BG",
+          "name": "NOVA DIMENSION EOOD",
+          "evidence_level": "project_participation_only"
+        }
+      ]
+    },
+    "forestry lidar biomass inventory": {
+      "seconds": 0.0194,
+      "matches": [
+        {
+          "id": "cordis:999744081:NL",
+          "name": "Biomass Technology Group B.V.",
+          "evidence_level": "reviewed_description"
+        },
+        {
+          "id": "cordis:997541696:IE",
+          "name": "TREEMETRICS LIMITED",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:922739855:BE",
+          "name": "XENOMATIX",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:882820669:FR",
+          "name": "STEERLIGHT",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:888591975:DE",
+          "name": "carbonauten GmbH",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:953546667:IT",
+          "name": "IDEA SRL",
+          "evidence_level": "project_participation_only"
+        },
+        {
+          "id": "cordis:968491942:DE",
+          "name": "Agrokraft GmbH",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:999432226:DK",
+          "name": "TOPSOE AS",
+          "evidence_level": "automatically_source_checked_description"
+        }
+      ]
+    },
+    "polymer coatings manufacturing": {
+      "seconds": 0.0277,
+      "matches": [
+        {
+          "id": "cordis:998808807:FR",
+          "name": "SPECIFIC POLYMERS",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:998080143:IT",
+          "name": "COMAU SPA",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:903732026:DE",
+          "name": "DAIKIN CHEMICAL EUROPE GMBH",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:960472467:IT",
+          "name": "SOLBIAN ENERGIE ALTERNATIVE SRL",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:901741877:BE",
+          "name": "AVESTA HOLDING",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:906195632:FI",
+          "name": "PULSEDEON OY",
+          "evidence_level": "automatically_source_checked_description"
+        },
+        {
+          "id": "cordis:888345013:FR",
+          "name": "ARMOR BATTERY FILMS",
+          "evidence_level": "project_participation_only"
+        },
+        {
+          "id": "cordis:902083705:LU",
+          "name": "OCSIAL EUROPE SARL",
+          "evidence_level": "project_participation_only"
+        }
+      ]
+    },
+    "xylophonicunobtainium": {
+      "seconds": 0.0004,
+      "matches": []
+    }
+  },
+  "quality_claim": "Engineering smoke checks, not source-based relevance grades or outcome validation.",
+  "automated_tests": {
+    "python_tests": 273,
+    "frontend_contract_scenarios": 25
+  },
+  "emails_sent": 0,
+  "new_dense_embeddings": 0,
+  "live_smoke_test": {
+    "run_ids": [
+      "run-09464ef491bf4a8898ebf4a20d79aa68",
+      "run-ca5bf8ef2cf44520b381bacb2750d8c4"
+    ],
+    "physical_requests": 4,
+    "estimated_cost_usd": 0.00400772,
+    "statuses": [
+      {
+        "kind": "portal_email_draft",
+        "status": "drafted"
+      },
+      {
+        "kind": "portal_discovery",
+        "status": "completed"
+      }
+    ],
+    "model_names": [
+      "gpt-5.4-nano-2026-03-17",
+      "text-embedding-3-small"
+    ],
+    "limitations": "One existing development example, not independent grading or a new benchmark. Generation ran during the final contact archive-check rebuild; organisation descriptions and selected email source were unchanged.",
+    "recipient_review_checked_in_browser": true,
+    "email_app_opened": false,
+    "messages_sent": 0
+  },
+  "browser_checks": [
+    "Expanded local retrieval results and evidence labels",
+    "Project-only lead detail exposes consortium academic participants",
+    "Live academic and market source matching",
+    "Tailored email with sourced recipient and disabled send handoff before review",
+    "Final coverage modal displays exact evidence-level counts"
+  ],
+  "screenshots": [
+    "docs/expanded-market-coverage-preview.jpg",
+    "docs/expanded-market-email-preview.jpg"
+  ],
+  "recommendation_policy_update": {
+    "require_both_description_and_sourced_email": true,
+    "eligible_profiles": 1366,
+    "evidence_levels": {
+      "automatically_source_checked_description": 1338,
+      "reviewed_description": 28
+    },
+    "retained_catalogue_records": 15056,
+    "exclusion_applied_before_ranking_and_before_publication": true,
+    "prior_browser_and_live_smoke_checks": "Earlier checks exercised broad discovery; a separate browser check confirms the stricter pool below.",
+    "browser_verified": true,
+    "local_market_results_checked": 8,
+    "retrieval_smoke_queries_with_both_requirements": 3
+  }
+}

@@ -33,8 +33,7 @@ class PortalTests(unittest.TestCase):
             portal,academic,entity=self.fixture(folder);academic['passages'].append(dict(academic['passages'][0],project_id='P2'));entity['entity']['contacts']=[]
             with patch('scripts.discovery_portal.rag_pilot.retrieve',return_value=academic),patch('scripts.discovery_portal.select_market_corpus.search',return_value=[entity]):run=portal.discover({'abstract':'Research about industrial heat pump operation and temperature sensing.','mode':'local'})
             self.assertEqual(sum(m['kind']=='academic' for m in run['matches']),1)
-            draft=portal.draft({'discovery_id':run['id'],'match_id':'cordis:1:DE','sender':'Researcher','mode':'template'})
-            self.assertEqual(draft['status'],'contact_needed');self.assertNotIn('recipient',draft)
+            self.assertFalse(any(m['kind']=='market' for m in run['matches']))
     def test_model_cannot_publish_an_unretrieved_entity(self):
         with tempfile.TemporaryDirectory() as folder:
             portal,academic,entity=self.fixture(folder)

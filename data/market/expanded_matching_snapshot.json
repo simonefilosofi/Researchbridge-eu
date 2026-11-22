@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "built_at": "2026-11-21T22:44:50.636765+00:00",
+  "as_of": "2026-11-21",
+  "source_catalogue_snapshot": "2026-11-18",
+  "searchable_organisations": 15056,
+  "evidence_levels": {
+    "project_participation_only": 11646,
+    "automatically_source_checked_description": 3382,
+    "reviewed_description": 28
+  },
+  "contact_states": {
+    "official_page_or_form_available": 13690,
+    "published_general_email_requires_review": 1338,
+    "email_available_requires_review": 28
+  },
+  "project_passages": 29130,
+  "organisation_descriptions": 3410,
+  "sources": 10372,
+  "automatic_check_exclusions": {
+    "identity_not_supported": 10872,
+    "email_domain_mismatch": 1430,
+    "email_not_general_contact": 12845,
+    "email_unsuitable_context": 1126,
+    "email_not_in_archive": 1209,
+    "directory_or_invalid_url": 12,
+    "explicit_identity_hold": 12
+  },
+  "recipient_approvals_created": 0,
+  "emails_sent": 0,
+  "new_human_reviews_created": 0,
+  "new_embeddings": 0,
+  "policy": "All retained organisations are searchable. Reviewed descriptions, automatic website checks and project-only leads remain distinct. Neither participation nor an automatic name match proves capability, current interest or legal identity.",
+  "recommendable_organisations": 1366,
+  "recommendable_evidence_levels": {
+    "automatically_source_checked_description": 1338,
+    "reviewed_description": 28
+  },
+  "recommendation_policy": "Suggested market profiles require an organisation-level description AND a sourced email route. Project-only and email-missing records remain stored for enrichment."
+}
