@@ -1,0 +1,12 @@
+{
+  "built_at": "2026-11-22T11:03:09.538795+00:00",
+  "source_archive_sha256": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+  "searchable_organisations": 15056,
+  "recommendable_organisations": 1351,
+  "recommendable_evidence_levels": {
+    "automatically_source_checked_description": 1323,
+    "reviewed_description": 28
+  },
+  "description_quality_exclusions": 15,
+  "policy": "Organisation descriptions only; description and sourced email required; country/role filters before ranking. Original catalogue retained."
+}
