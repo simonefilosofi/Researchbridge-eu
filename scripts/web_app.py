@@ -14,13 +14,13 @@ try:
     from . import coordinator, verify_proposal, openai_client, outreach
     from .application_store import ApplicationStore, validate_message
     from .contacts import ContactBook
-    from . import academic_contacts, expanded_runtime, discovery_portal
+    from . import academic_contacts, expanded_runtime, discovery_portal, guided_discovery, guided_discovery
     from .evaluation_transport import PaidLedger
 except ImportError:
     import coordinator, verify_proposal, openai_client, outreach
     from application_store import ApplicationStore, validate_message
     from contacts import ContactBook
-    import academic_contacts, expanded_runtime, discovery_portal
+    import academic_contacts, expanded_runtime, discovery_portal, guided_discovery
     from evaluation_transport import PaidLedger
 ROOT=Path(__file__).resolve().parent.parent
 DEMO_CASES={'D01':'Interpretable paediatric imaging','D05':'Label-efficient forest inventory','D06':'Heat-pump sensing: research and industry','D10':'A topic outside the pilot'}
@@ -40,7 +40,7 @@ class WebApplication:
         self.executor=ThreadPoolExecutor(max_workers=1)
         self.lock=threading.RLock();self.jobs={};self.keys={}
         self.ledger=PaidLedger(self.state/'provider_ledger',limit,openai_client.request)
-        self.portal=discovery_portal.DiscoveryPortal(ROOT,self.state/'discovery')
+        self.portal=guided_discovery.GuidedDiscoveryPortal(ROOT,self.state/'discovery')
         self.store.recover();self.seed_contacts()
         academic_contacts.seed_contacts(self.store)
 
@@ -58,7 +58,7 @@ class WebApplication:
         return {'key_configured':env['key_configured'],'model':env['generation_model'],'ledger':self.ledger.summary(),
             'recorded_examples_available':source.exists(),'examples':[{'id':k,'title':v} for k,v in DEMO_CASES.items()],
             'data_notice':('Expanded profile: '+str(self.profile_info['projects'])+' curated projects; '+self.profile_info['representation']+' retrieval. Industry evidence covers five bounded themes; query adapter disabled.') if self.profile=='expanded' else 'Baseline V4: curated 250-project semantic pilot. Industry evidence covers heat pumps and forest inventory.',
-            'runtime_profile':self.profile_info,'portal_available':True,'market_profile_count':28,
+            'runtime_profile':self.profile_info,'portal_available':True,'market_profile_count':self.portal.market_status().get('recommendable_organisations',self.portal.market_status()['searchable_organisations']),'market_corpus':self.portal.market_status(),
             'simulation':True}
 
     def run(self,rid):
