@@ -14,13 +14,13 @@ try:
     from . import coordinator, verify_proposal, openai_client, outreach
     from .application_store import ApplicationStore, validate_message
     from .contacts import ContactBook
-    from . import academic_contacts, expanded_runtime, discovery_portal, guided_discovery, guided_discovery
+    from . import academic_contacts, expanded_runtime, discovery_portal, guided_discovery, prepare_release, revised_discovery, academic_matching
     from .evaluation_transport import PaidLedger
 except ImportError:
     import coordinator, verify_proposal, openai_client, outreach
     from application_store import ApplicationStore, validate_message
     from contacts import ContactBook
-    import academic_contacts, expanded_runtime, discovery_portal, guided_discovery
+    import academic_contacts, expanded_runtime, discovery_portal, guided_discovery, prepare_release, revised_discovery, academic_matching
     from evaluation_transport import PaidLedger
 ROOT=Path(__file__).resolve().parent.parent
 DEMO_CASES={'D01':'Interpretable paediatric imaging','D05':'Label-efficient forest inventory','D06':'Heat-pump sensing: research and industry','D10':'A topic outside the pilot'}
@@ -29,6 +29,7 @@ DEMO_CASES={'D01':'Interpretable paediatric imaging','D05':'Label-efficient fore
 class WebApplication:
     def __init__(self,database=None,state=None,limit=.50,profile="baseline"):
         self.profile=profile
+        if profile=="expanded":prepare_release.setup(ROOT)
         self.profile_info=expanded_runtime.check_ready() if profile=="expanded" else {"profile":"baseline"}
         if profile not in ("baseline","expanded"):raise ValueError("Choose baseline or expanded profile.")
         self.store=ApplicationStore(database or ROOT/'runtime/web_application.db')
@@ -40,7 +41,7 @@ class WebApplication:
         self.executor=ThreadPoolExecutor(max_workers=1)
         self.lock=threading.RLock();self.jobs={};self.keys={}
         self.ledger=PaidLedger(self.state/'provider_ledger',limit,openai_client.request)
-        self.portal=guided_discovery.GuidedDiscoveryPortal(ROOT,self.state/'discovery')
+        self.portal=revised_discovery.RevisedDiscoveryPortal(ROOT,self.state/'discovery')
         self.store.recover();self.seed_contacts()
         academic_contacts.seed_contacts(self.store)
 
@@ -58,7 +59,7 @@ class WebApplication:
         return {'key_configured':env['key_configured'],'model':env['generation_model'],'ledger':self.ledger.summary(),
             'recorded_examples_available':source.exists(),'examples':[{'id':k,'title':v} for k,v in DEMO_CASES.items()],
             'data_notice':('Expanded profile: '+str(self.profile_info['projects'])+' curated projects; '+self.profile_info['representation']+' retrieval. Industry evidence covers five bounded themes; query adapter disabled.') if self.profile=='expanded' else 'Baseline V4: curated 250-project semantic pilot. Industry evidence covers heat pumps and forest inventory.',
-            'runtime_profile':self.profile_info,'portal_available':True,'market_profile_count':self.portal.market_status().get('recommendable_organisations',self.portal.market_status()['searchable_organisations']),'market_corpus':self.portal.market_status(),
+            'models':{'academic':(json.loads((ROOT/'data/workflow_repair/selected_configuration.json').read_text())['academic_model'] if (ROOT/'data/workflow_repair/selected_configuration.json').exists() else academic_matching.MODEL),'market_planner':guided_discovery.market.PLANNER,'market_assessor':guided_discovery.market.MATCHER,'market_writer':guided_discovery.market.MATCHER,'embeddings':env['embedding_model']},'runtime_profile':self.profile_info,'portal_available':True,'market_profile_count':self.portal.market_status().get('recommendable_organisations',self.portal.market_status()['searchable_organisations']),'market_corpus':self.portal.market_status(),
             'simulation':True}
 
     def run(self,rid):

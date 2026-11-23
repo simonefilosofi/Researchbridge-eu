@@ -138,3 +138,5 @@ select { font-size:15px; padding:12px 38px 12px 12px; min-height:46px; appearanc
 @media(max-width:550px){.intake h2 br{display:block}.site-footer #about-footer{font-size:14px}}
 
 .card-evidence{font-size:.875rem;line-height:1.5;color:var(--green,#194d3c);padding:.5rem .7rem;background:#eef2e8;border-radius:.35rem;margin:0 0 1rem;}
+
+.contact-policy-choice{display:flex;align-items:flex-start;gap:10px;margin:15px 0;color:var(--forest,#173e35);font-size:.85rem;line-height:1.5}.contact-policy-choice input{width:auto;margin:4px 0 0;accent-color:#173e35;flex-shrink:0}

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-11-18",
-  "scope": "Reviewed official contact routes for 24 universities: all ten ENGAGE.EU institutions plus selected active-pilot universities. Not universal coverage of the academic catalogue.",
+  "checked_at": "2026-11-22",
+  "scope": "Original reviewed routes plus nine official institutional routing additions; specialist topic guards retained. Not universal project-team or email-deliverability coverage.",
   "sources": [
     {
       "id": "academic_mannheim_mannheim",
@@ -986,6 +986,313 @@
         "cleantech"
       ],
       "coverage_note": "Official cleantech/sustainability collaboration route; confirm topic and responsible business developer."
+    },
+    {
+      "id": "academic_readiness_ghent",
+      "entity_id": "university:ghent",
+      "entity_kind": "university",
+      "label": "Ghent University - Ghent TechTransfer",
+      "country": "BE",
+      "url": "https://www.ugent.be/postdoc/en/new/pitches",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "intermediary",
+      "archive_file": "readiness_ghent.html",
+      "retrieved_at": "2026-11-22T20:14:04.930586+00:00",
+      "retrieval_method": "reviewed_official_web_extraction_excerpt",
+      "snapshot_kind": "curated attributed official-page excerpt; not full HTML response",
+      "annotations": {
+        "techtransfer@ugent.be": {
+          "person_or_team": "Ghent TechTransfer",
+          "role": "University technology-transfer routing",
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 25,
+          "required_text": [
+            "Ghent TechTransfer",
+            "techtransfer@ugent.be"
+          ],
+          "reason": "Official published institutional routing contact; no verified project-investigator link. Ask for referral and review scope."
+        }
+      },
+      "coverage_note": "University technology-transfer routing; contact is not a verified project investigator and current routing suitability needs confirmation."
+    },
+    {
+      "id": "academic_readiness_eth",
+      "entity_id": "eth-zurich",
+      "entity_kind": "university",
+      "label": "ETH Zurich - Partnerships for Innovation",
+      "country": "CH",
+      "url": "https://partnerships.ethz.ch/about-us.html",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "intermediary",
+      "archive_file": "readiness_eth.html",
+      "retrieved_at": "2026-11-22T20:14:04.930586+00:00",
+      "retrieval_method": "reviewed_official_web_extraction_excerpt",
+      "snapshot_kind": "curated attributed official-page excerpt; not full HTML response",
+      "annotations": {
+        "industryrelations@ethz.ch": {
+          "person_or_team": "Partnerships for Innovation",
+          "role": "University research-partnership routing",
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 25,
+          "required_text": [
+            "Partnerships for Innovation",
+            "industryrelations@ethz.ch"
+          ],
+          "reason": "Official published institutional routing contact; no verified project-investigator link. Ask for referral and review scope."
+        }
+      },
+      "coverage_note": "University research-partnership routing; contact is not a verified project investigator and current routing suitability needs confirmation."
+    },
+    {
+      "id": "academic_readiness_aarhus",
+      "entity_id": "university:aarhus",
+      "entity_kind": "university",
+      "label": "Aarhus University - Technology Transfer Office",
+      "country": "DK",
+      "url": "https://medarbejdere.au.dk/en/administration/overview-of-au-administration/au-research-support/technology-transfer-office",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "intermediary",
+      "archive_file": "readiness_aarhus.html",
+      "retrieved_at": "2026-11-22T20:14:04.930586+00:00",
+      "retrieval_method": "reviewed_official_web_extraction_excerpt",
+      "snapshot_kind": "curated attributed official-page excerpt; not full HTML response",
+      "annotations": {
+        "tto@au.dk": {
+          "person_or_team": "Technology Transfer Office",
+          "role": "Research agreements and technology-transfer routing",
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 25,
+          "required_text": [
+            "Technology Transfer Office",
+            "tto@au.dk"
+          ],
+          "reason": "Official published institutional routing contact; no verified project-investigator link. Ask for referral and review scope."
+        }
+      },
+      "coverage_note": "Research agreements and technology-transfer routing; contact is not a verified project investigator and current routing suitability needs confirmation."
+    },
+    {
+      "id": "academic_readiness_bologna",
+      "entity_id": "university:bologna",
+      "entity_kind": "university",
+      "label": "University of Bologna - Knowledge Transfer Office",
+      "country": "IT",
+      "url": "https://disi.unibo.it/it/con-societa-e-impresa/enti-e-imprese/brevetti",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "intermediary",
+      "archive_file": "readiness_bologna.html",
+      "retrieved_at": "2026-11-22T20:14:04.930586+00:00",
+      "retrieval_method": "reviewed_official_web_extraction_excerpt",
+      "snapshot_kind": "curated attributed official-page excerpt; not full HTML response",
+      "annotations": {
+        "kto@unibo.it": {
+          "person_or_team": "Knowledge Transfer Office",
+          "role": "Knowledge-transfer and intellectual-property routing",
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 25,
+          "required_text": [
+            "Knowledge Transfer Office",
+            "kto@unibo.it"
+          ],
+          "reason": "Official published institutional routing contact; no verified project-investigator link. Ask for referral and review scope."
+        }
+      },
+      "coverage_note": "Knowledge-transfer and intellectual-property routing; contact is not a verified project investigator and current routing suitability needs confirmation."
+    },
+    {
+      "id": "academic_readiness_hmu",
+      "entity_id": "university:hmu",
+      "entity_kind": "university",
+      "label": "Hellenic Mediterranean University - Technology Transfer and Innovation Unit",
+      "country": "GR",
+      "url": "https://elke.hmu.gr/Epikoinwnia.aspx",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "intermediary",
+      "archive_file": "readiness_hmu.html",
+      "retrieved_at": "2026-11-22T20:14:04.930586+00:00",
+      "retrieval_method": "reviewed_official_web_extraction_excerpt",
+      "snapshot_kind": "curated attributed official-page excerpt; not full HTML response",
+      "annotations": {
+        "tto@hmu.gr": {
+          "person_or_team": "Technology Transfer and Innovation Unit",
+          "role": "University technology-transfer routing",
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 25,
+          "required_text": [
+            "Technology Transfer and Innovation Unit",
+            "tto@hmu.gr"
+          ],
+          "reason": "Official published institutional routing contact; no verified project-investigator link. Ask for referral and review scope."
+        }
+      },
+      "coverage_note": "University technology-transfer routing; contact is not a verified project investigator and current routing suitability needs confirmation."
+    },
+    {
+      "id": "academic_readiness_bialystok",
+      "entity_id": "university:bialystok",
+      "entity_kind": "university",
+      "label": "Bialystok University of Technology - Head of the Research Department",
+      "country": "PL",
+      "url": "https://pb.edu.pl/en/cooperation/contact/",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "intermediary",
+      "archive_file": "readiness_bialystok.html",
+      "retrieved_at": "2026-11-22T20:14:04.930586+00:00",
+      "retrieval_method": "reviewed_official_web_extraction_excerpt",
+      "snapshot_kind": "curated attributed official-page excerpt; not full HTML response",
+      "annotations": {
+        "a.makarec@pb.edu.pl": {
+          "person_or_team": "Head of the Research Department",
+          "role": "Scientific-cooperation research department",
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 25,
+          "required_text": [
+            "Head of the Research Department",
+            "a.makarec@pb.edu.pl"
+          ],
+          "reason": "Official published institutional routing contact; no verified project-investigator link. Ask for referral and review scope."
+        }
+      },
+      "coverage_note": "Scientific-cooperation research department; contact is not a verified project investigator and current routing suitability needs confirmation."
+    },
+    {
+      "id": "academic_readiness_newcastle",
+      "entity_id": "university:newcastle",
+      "entity_kind": "university",
+      "label": "Newcastle University - Business Development",
+      "country": "GB",
+      "url": "https://www.ncl.ac.uk/medical-sciences/business/commercialisation/",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "intermediary",
+      "archive_file": "readiness_newcastle.html",
+      "retrieved_at": "2026-11-22T20:14:04.930586+00:00",
+      "retrieval_method": "reviewed_official_web_extraction_excerpt",
+      "snapshot_kind": "curated attributed official-page excerpt; not full HTML response",
+      "annotations": {
+        "business@newcastle.ac.uk": {
+          "person_or_team": "Business Development",
+          "role": "Biomedical commercialisation routing",
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 25,
+          "required_text": [
+            "Business Development",
+            "business@newcastle.ac.uk"
+          ],
+          "reason": "Official published institutional routing contact; no verified project-investigator link. Ask for referral and review scope."
+        }
+      },
+      "coverage_note": "Biomedical commercialisation routing; contact is not a verified project investigator and current routing suitability needs confirmation.",
+      "topic_terms": [
+        "bio",
+        "medical",
+        "molecular",
+        "diagnos",
+        "dna",
+        "rna",
+        "health",
+        "clinical"
+      ]
+    },
+    {
+      "id": "academic_readiness_kings",
+      "entity_id": "university:kings",
+      "entity_kind": "university",
+      "label": "King's College London - King's Innovation Catalyst",
+      "country": "GB",
+      "url": "https://www.kcl.ac.uk/research/kings-innovation-catalyst/how-to-work-with-us/industry-partnerships",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "intermediary",
+      "archive_file": "readiness_kings.html",
+      "retrieved_at": "2026-11-22T20:14:04.930586+00:00",
+      "retrieval_method": "reviewed_official_web_extraction_excerpt",
+      "snapshot_kind": "curated attributed official-page excerpt; not full HTML response",
+      "annotations": {
+        "innovation@kcl.ac.uk": {
+          "person_or_team": "King's Innovation Catalyst",
+          "role": "Research partnerships and innovation routing",
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 25,
+          "required_text": [
+            "King's Innovation Catalyst",
+            "innovation@kcl.ac.uk"
+          ],
+          "reason": "Official published institutional routing contact; no verified project-investigator link. Ask for referral and review scope."
+        }
+      },
+      "coverage_note": "Research partnerships and innovation routing; contact is not a verified project investigator and current routing suitability needs confirmation."
+    },
+    {
+      "id": "academic_readiness_tum",
+      "entity_id": "university:tum",
+      "entity_kind": "university",
+      "label": "Technical University of Munich - TUM ForTe",
+      "country": "DE",
+      "url": "https://www.tum.de/en/innovation/industry-collaborations",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "intermediary",
+      "archive_file": "readiness_tum.html",
+      "retrieved_at": "2026-11-22T20:14:04.930586+00:00",
+      "retrieval_method": "reviewed_official_web_extraction_excerpt",
+      "snapshot_kind": "curated attributed official-page excerpt; not full HTML response",
+      "annotations": {
+        "research-cooperations@tum.de": {
+          "person_or_team": "TUM ForTe",
+          "role": "Research and commercial-cooperation routing",
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 25,
+          "required_text": [
+            "TUM ForTe",
+            "research-cooperations@tum.de"
+          ],
+          "reason": "Official published institutional routing contact; no verified project-investigator link. Ask for referral and review scope."
+        }
+      },
+      "coverage_note": "Research and commercial-cooperation routing; contact is not a verified project investigator and current routing suitability needs confirmation."
     }
   ]
 }

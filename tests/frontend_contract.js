@@ -41,5 +41,10 @@ assert(html.includes('FOR RESEARCHERS AND UNIVERSITY INNOVATION TEAMS'));assert(
  await assert.rejects(run("api('/api/discovery',{})"),/page is newer/);assert.equal(calls,0);assert.equal(nodes.get('abstract').value,'Research text must survive a stale-service warning.');
  run('state.config={portal_available:true,key_configured:true};controls()');assert(!nodes.get('discover-button').disabled);assert(!nodes.get('research-file').disabled);
  await assert.rejects(run("api('/api/discovery',{})"),/Ctrl\+C/);assert.equal(calls,1);
- console.log('Frontend contract: 25 email, image and stale-service checks passed. No email app opened.');
+ // Exercise the real discovery request with each contact-policy choice.
+ const submitted=[];env.setTimeout=callback=>{callback();return 0;};env.fetch=async(path,options)=>{if(path==='/api/discovery'){submitted.push(JSON.parse(options.body));return {ok:true,json:async()=>({job_id:'policy-test'})};}return {ok:true,json:async()=>({status:'done',result:{id:'policy-run',mode:'local',status:'clarification',question:'Which research topic?',notice:'Please specify the topic.',matches:[]}})};};
+ nodes.get('abstract').value='We investigate thermal measurements and need research collaborators.';
+ nodes.get('contact-ready').checked=false;await run("discover('local')");assert.equal(submitted[0].contact_policy,'research_leads');
+ nodes.get('contact-ready').checked=true;await run("discover('local')");assert.equal(submitted[1].contact_policy,'outreach_ready');
+ console.log('Frontend contract: 27 email, image, stale-service and contact-policy checks passed. No email app opened.');
 })().catch(e=>{console.error(e);process.exitCode=1;});

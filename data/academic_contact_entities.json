@@ -290,6 +290,70 @@
       "organisation_ids": [
         "999994535"
       ]
+    },
+    {
+      "entity_id": "university:aarhus",
+      "name": "Aarhus University",
+      "country": "DK",
+      "source_names": [
+        "AARHUS UNIVERSITET"
+      ],
+      "organisation_ids": []
+    },
+    {
+      "entity_id": "university:bologna",
+      "name": "University of Bologna",
+      "country": "IT",
+      "source_names": [
+        "ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA"
+      ],
+      "organisation_ids": []
+    },
+    {
+      "entity_id": "university:hmu",
+      "name": "Hellenic Mediterranean University",
+      "country": "GR",
+      "source_names": [
+        "ELLINIKO MESOGEIAKO PANEPISTIMIO"
+      ],
+      "organisation_ids": []
+    },
+    {
+      "entity_id": "university:bialystok",
+      "name": "Bialystok University of Technology",
+      "country": "PL",
+      "source_names": [
+        "POLITECHNIKA BIALOSTOCKA"
+      ],
+      "organisation_ids": []
+    },
+    {
+      "entity_id": "university:newcastle",
+      "name": "Newcastle University",
+      "country": "GB",
+      "source_names": [
+        "UNIVERSITY OF NEWCASTLE UPON TYNE"
+      ],
+      "organisation_ids": []
+    },
+    {
+      "entity_id": "university:kings",
+      "name": "King's College London",
+      "country": "GB",
+      "source_names": [
+        "KING'S COLLEGE LONDON"
+      ],
+      "organisation_ids": []
+    },
+    {
+      "entity_id": "university:tum",
+      "name": "Technical University of Munich",
+      "country": "DE",
+      "source_names": [
+        "TECHNISCHE UNIVERSITAET MUENCHEN"
+      ],
+      "organisation_ids": []
     }
-  ]
+  ],
+  "contact_update_at": "2026-11-22T20:14:04.930586+00:00"
 }

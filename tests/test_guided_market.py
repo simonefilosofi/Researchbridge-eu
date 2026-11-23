@@ -66,6 +66,25 @@ class GuidedMarketTests(unittest.TestCase):
             self.assertIn(rows[0]['description'],draft['body']);self.assertEqual(draft['recipient'],'info@acme.eu')
             self.assertIn('What information would your team need',draft['body'])
 
+    def test_academic_findings_are_not_reported_as_overall_market_failure(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root,rows=self.root(folder);p=GuidedDiscoveryPortal(root,root/'state')
+            prepared={'abstract':'Industrial simulation collaboration.','mode':'local','purpose':'collaboration','intent':self.intent(),'candidates':[]}
+            with patch.object(p,'academic_cards',return_value=[{'id':'academic:1','kind':'academic'}]):
+                run=p.finish(prepared,[],{},include_academic=True)
+            self.assertEqual(run['status'],'findings');self.assertEqual(run['component_status']['market'],'no_supported_market_match')
+            self.assertEqual(run['component_status']['academic'],'findings');self.assertIn('No supported market introduction',run['notice'])
+
+    def test_missing_academic_email_cannot_leave_an_invented_contact_next_step(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root,rows=self.root(folder);p=GuidedDiscoveryPortal(root,root/'state')
+            passage={'project_id':'1','title':'Heat-pump instrumentation','text':'Research on heat-pump temperature measurement.','start_date':'2020-01-01','end_date':'2030-01-01','source_url':'https://cordis.europa.eu/project/id/1','source_updated_at':'2026-11-01','participants':[{'name':'Example University','country':'DE','role':'coordinator'}]}
+            def assessor(cards,*args,**kwargs):
+                cards[0]['next_step']='Reach out to the project contact';return cards
+            with patch('scripts.guided_discovery.rag_pilot.retrieve',return_value={'passages':[passage]}),patch.object(p,'_academic_contacts',return_value=([],{})),patch.object(p,'assess_pool',side_effect=assessor):
+                cards=p.academic_cards({'intent':self.intent(),'abstract':'Heat-pump research collaboration.','mode':'live','purpose':'collaboration'})
+            self.assertFalse(cards[0]['email']);self.assertTrue(cards[0]['next_step'].startswith('No published email'))
+
     def test_case_repair_returns_literal_source_but_never_rewrites_claim(self):
         self.assertEqual(m.exact_quote('ACME provides engineering.', 'Acme provides engineering.'), 'Acme provides engineering.')
         self.assertEqual(m.exact_quote('Acme owns a pilot facility.', 'Acme provides engineering.'), '')
