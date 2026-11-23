@@ -49,6 +49,7 @@ class LedgerTests(unittest.TestCase):
         with self.assertRaises(ValueError):ledger.request('responses',dict(self.payload,model='unpriced-model'))
 
 
+@unittest.skipUnless(all((runner.ROOT/p).is_file() for p in ('runtime/researchbridge.db','runtime/rag_pilot.db','runtime/rag_embeddings.db','runtime/evaluation_v1/contacts.db')), 'Historical frozen-run integration requires the optional original V1 runtime archive; current release tests do not use it.')
 class RunnerTests(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup);self.root=Path(self.tmp.name)

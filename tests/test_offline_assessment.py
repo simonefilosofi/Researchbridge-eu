@@ -51,6 +51,7 @@ class OfflineAssessmentTests(unittest.TestCase):
         path=self.root/'grades.json';path.write_text(json.dumps(data))
         with self.assertRaises(ValueError):grade_historical(records,path)
 
+    @unittest.skipUnless((ROOT/'runtime/coordinator_api_replay').is_dir() and (ROOT/'runtime/rag_pilot.db').is_file(), 'Exact historical transport replay requires its optional archived responses and original pilot.')
     def test_historical_prompt_drift_stops_without_live_fallback(self):
         with patch.dict(os.environ,{'OPENAI_API_KEY':''}),no_network():
             replay=replay_coordinator()

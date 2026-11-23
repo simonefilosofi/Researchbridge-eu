@@ -1,0 +1,20 @@
+{
+  "projects": 2095,
+  "document_vectors": 2095,
+  "industry_notes": 25,
+  "corpus_fingerprint": "03c999913c1b204d3866ef8b6b336e83e1cae8bd6716dce19d2738f726e1f855",
+  "archive_sha256": "2528331bf4790a2b8c77544d1edd1c830734b38e6a6d0044d6ab3e49bca1702d",
+  "files": {
+    "full_abstract.db": "9b1eb648fa253e75d77c554216b6082dca7845699957048dd314db3db0481156",
+    "rag_embeddings.db": "b773a9867c0e33fc80bc04ac81f92f402b0bb7e3d0b5e6a112ab3750a50b19fd",
+    "industry_embeddings.json": "9fee5456a99c9512974a2b07be62555d9b977d314a1e5bb467fe3047b9c886a0"
+  },
+  "embedding_model": "text-embedding-3-small",
+  "dimensions": 1536,
+  "strategy_selection_sha256": "27debd54a55f3566166e7a1bb66006942625a7ae1a2336ad3dd768c2c2bb1746",
+  "industry_evidence_sha256": "9afea6fd5380f2bb0cce58d759f03c5b847d3522549237a2c060079b9ff85ca8",
+  "contains_user_queries": false,
+  "contains_application_state": false,
+  "contains_credentials": false,
+  "policy": "Selected public document corpus and existing document vectors only. Original vector JSON preserved; no API calls or renewed indexing."
+}
