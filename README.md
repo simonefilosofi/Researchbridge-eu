@@ -1,5 +1,17 @@
 # ResearchBridge EU
 
+## Current evaluated repair — 22 November 2026
+
+The academic/drafting repair meets the declared acceptance gate: **8/10 strict full-workflow passes on a fresh final set**, all five typical cases passed, and all hard source/recipient/country/injection/approval checks passed in 10/10. Two academic relevance errors remain; this is not zero-error or production validation. The earlier 3/10 full-workflow result and market-only results remain preserved. Different final sets are not a paired causal comparison.
+
+The current app separates scientific and market search intents, uses development-selected semantic academic retrieval, source-bound Mini selection and verification, exact project quotations and participation roles, and code-inserted recipient facts in both email paths. It returns one best academic and one best market introduction by default. See [repair results, comparisons, remaining failures and costs](docs/workflow-repair-results.md) and [reproducible setup](docs/reproducible-setup.md). No corpus or document-vector rebuild was needed.
+
+## Current complete-workflow release — 22 November 2026
+
+Setup is now reproducible from an isolated checkout: public academic and market indexes restore without credentials or new document-embedding calls, and local HTTP discovery/upload/drafting work. See [setup and verification](docs/reproducible-setup.md).
+
+The fresh **complete-workflow** evaluation finished **10/10 technical executions, but 3/10 strict joint quality passes**. Academic expected behaviour met 4/10; market source/control behaviour met 10/10. These include clarification/abstention cases and are not uniform recommendation-accuracy denominators. The current quality gap is chiefly academic retrieval/selection and grounded output. The earlier market-only 10/10 is preserved under its narrower scope. See [complete results, failures and limits](docs/complete-workflow-evaluation.md). No final failure was replaced or used for tuning.
+
 ## Current market workflow — 22 November 2026
 
 The verified market workflow reached **10/10 strict joint passes on a fresh, source-informed confirmatory set**, after 8/10 on development. The preceding selected V2 workflow scored 7/10 on its own final set and remains fully documented. These are different final sets, not a controlled causal comparison or an estimate of production accuracy. See [complete results and limits](docs/market-benchmark-v3-results.md) and [case-level results](reports/market_benchmark_v3_cases.csv).
@@ -197,3 +209,15 @@ At the user’s request, suggested market profiles must have **both an organisat
 Expanded-market evaluation is complete: [results and reproducible methods](docs/market-benchmark-results.md), [case-level CSV](reports/market_benchmark_cases.csv), [focused business proposition](docs/business-focus-and-pitch.md), and [presentation PDF](output/pdf/researchbridge-eu-market-benchmark.pdf). The benchmark preserves failures; its predeclared 8/10 target was not achieved. Original V4 results remain separate. No real outreach was performed.
 
 For the course demo, see [the two-minute guide](docs/market-demo-guide.md). Benchmark selection did not silently change the live portal default. To regenerate the presentation PDF after recomputing the reports, use the optional reporting-only dependencies: `uv run --with reportlab==5.1.0 --with matplotlib==3.11.2 python scripts/create_market_benchmark_pdf.py`. The application and benchmark runner do not require those plotting/PDF packages.
+
+### Realistic synthetic workflow study
+
+The new [methods, results and limitations](docs/realistic-evaluation.md) use 10 fictional PhD-style requests, a paired keyword baseline, dual model review, three repeated scenarios and one PDF input. Source checks passed 8/10 versus 2/10; strict dual review passed 1/10 versus 0/10, with substantial judge disagreement. A separate six-control diagnostic exposed Mini false rejections. Required company drafts were available in 8/8 cases, academic drafts in only 1/8. These are synthetic tests, not real customer or expert validation. Raw results and reviewer errors are preserved; no product tuning or real outreach occurred.
+
+### Outreach-readiness release
+
+The [latest repair and benchmark](docs/outreach-readiness-results.md) adds nine published academic routing contacts and fixes consortium-member contact selection. Fresh synthetic workflow evaluation: **7/10 strict passes versus 2/10 for a keyword baseline**, with **4/8 fully outreach-ready requests versus 1/8**. A separate academic model comparison reached 8/10 component source-behaviour passes; it does not replace the fresh workflow result. Original failures and earlier studies remain preserved. No emails were sent.
+
+### Optional published-email filter
+
+The MVP now offers an optional academic published-email checkbox. In the [controlled paired test](docs/contact-policy-results.md), broader search produced 6/8 fully outreach-ready outcomes versus 5/8 with the filter. It therefore stays opt-in. All ten requests and the original eight-case readiness denominator were retained; the earlier 7/10 and 4/8 results remain unchanged. Filtering candidates does not delete database records.
