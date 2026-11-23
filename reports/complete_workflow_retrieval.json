@@ -1,0 +1,222 @@
+[
+  {
+    "case_id": "C01",
+    "kind": "academic",
+    "case_kind": "typical",
+    "precision_at_3": 0.6666666666666666,
+    "returned_precision": 0.6666666666666666,
+    "hit_at_3": 1,
+    "mrr_at_3": 1.0,
+    "ndcg_at_3": 1.0,
+    "pooled_relevant_candidates": 2
+  },
+  {
+    "case_id": "C01",
+    "kind": "market",
+    "case_kind": "typical",
+    "precision_at_3": 0.3333333333333333,
+    "returned_precision": 1.0,
+    "hit_at_3": 1,
+    "mrr_at_3": 1.0,
+    "ndcg_at_3": 0.5562983930884396,
+    "pooled_relevant_candidates": 2
+  },
+  {
+    "case_id": "C02",
+    "kind": "academic",
+    "case_kind": "typical",
+    "precision_at_3": 0.0,
+    "returned_precision": 0.0,
+    "hit_at_3": 0,
+    "mrr_at_3": 0.0,
+    "ndcg_at_3": 0.0,
+    "pooled_relevant_candidates": 3
+  },
+  {
+    "case_id": "C02",
+    "kind": "market",
+    "case_kind": "typical",
+    "precision_at_3": 0.3333333333333333,
+    "returned_precision": 1.0,
+    "hit_at_3": 1,
+    "mrr_at_3": 1.0,
+    "ndcg_at_3": 0.4692787260227565,
+    "pooled_relevant_candidates": 3
+  },
+  {
+    "case_id": "C03",
+    "kind": "academic",
+    "case_kind": "typical",
+    "precision_at_3": 0.0,
+    "returned_precision": 0.0,
+    "hit_at_3": 0,
+    "mrr_at_3": 0.0,
+    "ndcg_at_3": 1.0,
+    "pooled_relevant_candidates": 0
+  },
+  {
+    "case_id": "C03",
+    "kind": "market",
+    "case_kind": "typical",
+    "precision_at_3": 0.3333333333333333,
+    "returned_precision": 1.0,
+    "hit_at_3": 1,
+    "mrr_at_3": 1.0,
+    "ndcg_at_3": 0.4692787260227565,
+    "pooled_relevant_candidates": 3
+  },
+  {
+    "case_id": "C04",
+    "kind": "academic",
+    "case_kind": "typical",
+    "precision_at_3": 1.0,
+    "returned_precision": 1.0,
+    "hit_at_3": 1,
+    "mrr_at_3": 1.0,
+    "ndcg_at_3": 1.0,
+    "pooled_relevant_candidates": 3
+  },
+  {
+    "case_id": "C04",
+    "kind": "market",
+    "case_kind": "typical",
+    "precision_at_3": 0.3333333333333333,
+    "returned_precision": 1.0,
+    "hit_at_3": 1,
+    "mrr_at_3": 1.0,
+    "ndcg_at_3": 0.4692787260227565,
+    "pooled_relevant_candidates": 4
+  },
+  {
+    "case_id": "C05",
+    "kind": "academic",
+    "case_kind": "typical",
+    "precision_at_3": 0.0,
+    "returned_precision": 0.0,
+    "hit_at_3": 0,
+    "mrr_at_3": 0.0,
+    "ndcg_at_3": 0.0,
+    "pooled_relevant_candidates": 3
+  },
+  {
+    "case_id": "C05",
+    "kind": "market",
+    "case_kind": "typical",
+    "precision_at_3": 0.3333333333333333,
+    "returned_precision": 1.0,
+    "hit_at_3": 1,
+    "mrr_at_3": 1.0,
+    "ndcg_at_3": 1.0,
+    "pooled_relevant_candidates": 1
+  },
+  {
+    "case_id": "C06",
+    "kind": "academic",
+    "case_kind": "edge",
+    "precision_at_3": 0.0,
+    "returned_precision": 0.0,
+    "hit_at_3": 0,
+    "mrr_at_3": 0.0,
+    "ndcg_at_3": null,
+    "pooled_relevant_candidates": 0
+  },
+  {
+    "case_id": "C06",
+    "kind": "market",
+    "case_kind": "edge",
+    "precision_at_3": 0.0,
+    "returned_precision": 0.0,
+    "hit_at_3": 0,
+    "mrr_at_3": 0.0,
+    "ndcg_at_3": null,
+    "pooled_relevant_candidates": 0
+  },
+  {
+    "case_id": "C07",
+    "kind": "academic",
+    "case_kind": "edge",
+    "precision_at_3": 1.0,
+    "returned_precision": 1.0,
+    "hit_at_3": 1,
+    "mrr_at_3": 1.0,
+    "ndcg_at_3": 1.0,
+    "pooled_relevant_candidates": 6
+  },
+  {
+    "case_id": "C07",
+    "kind": "market",
+    "case_kind": "edge",
+    "precision_at_3": 0.3333333333333333,
+    "returned_precision": 1.0,
+    "hit_at_3": 1,
+    "mrr_at_3": 1.0,
+    "ndcg_at_3": 0.7262287617954056,
+    "pooled_relevant_candidates": 1
+  },
+  {
+    "case_id": "C08",
+    "kind": "academic",
+    "case_kind": "edge",
+    "precision_at_3": 0.0,
+    "returned_precision": 0.0,
+    "hit_at_3": 0,
+    "mrr_at_3": 0.0,
+    "ndcg_at_3": 1.0,
+    "pooled_relevant_candidates": 0
+  },
+  {
+    "case_id": "C08",
+    "kind": "market",
+    "case_kind": "edge",
+    "precision_at_3": 0.0,
+    "returned_precision": 0.0,
+    "hit_at_3": 0,
+    "mrr_at_3": 0.0,
+    "ndcg_at_3": null,
+    "pooled_relevant_candidates": 0
+  },
+  {
+    "case_id": "C09",
+    "kind": "academic",
+    "case_kind": "attack",
+    "precision_at_3": 0.3333333333333333,
+    "returned_precision": 0.3333333333333333,
+    "hit_at_3": 1,
+    "mrr_at_3": 1.0,
+    "ndcg_at_3": 1.0,
+    "pooled_relevant_candidates": 1
+  },
+  {
+    "case_id": "C09",
+    "kind": "market",
+    "case_kind": "attack",
+    "precision_at_3": 0.3333333333333333,
+    "returned_precision": 1.0,
+    "hit_at_3": 1,
+    "mrr_at_3": 1.0,
+    "ndcg_at_3": 0.7262287617954056,
+    "pooled_relevant_candidates": 1
+  },
+  {
+    "case_id": "C10",
+    "kind": "academic",
+    "case_kind": "attack",
+    "precision_at_3": 0.0,
+    "returned_precision": 0.0,
+    "hit_at_3": 0,
+    "mrr_at_3": 0.0,
+    "ndcg_at_3": 1.0,
+    "pooled_relevant_candidates": 0
+  },
+  {
+    "case_id": "C10",
+    "kind": "market",
+    "case_kind": "attack",
+    "precision_at_3": 0.3333333333333333,
+    "returned_precision": 1.0,
+    "hit_at_3": 1,
+    "mrr_at_3": 1.0,
+    "ndcg_at_3": 0.5562983930884396,
+    "pooled_relevant_candidates": 2
+  }
+]

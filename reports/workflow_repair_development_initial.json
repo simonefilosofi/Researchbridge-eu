@@ -1,0 +1,534 @@
+{
+  "split": "development",
+  "created_at": "2026-11-22T18:46:26.081665+00:00",
+  "cases": 6,
+  "source_success": 5,
+  "judge_acceptable": 5,
+  "joint_success": 5,
+  "academic_success": 5,
+  "market_success": 6,
+  "median_application_seconds": 14.876418457497493,
+  "failures": [
+    "D02"
+  ],
+  "rows": [
+    {
+      "case_id": "D01",
+      "kind": "typical",
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": true,
+        "market": true
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 3
+        },
+        "market": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 1
+        }
+      },
+      "source_success": true,
+      "judge_acceptable": true,
+      "joint_success": true,
+      "answer_seconds": 10.374000708005042,
+      "acquisition_seconds": 5.607790750000277,
+      "judge_scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "Provides one academic and one company shortlist entry plus drafts."
+        },
+        "academic_relevance": {
+          "score": 2,
+          "reason": "Ghent TLS and forest structure work complements biomass estimation methods."
+        },
+        "market_relevance": {
+          "score": 2,
+          "reason": "Arbonaut precision forestry scope fits an initial forestry technology discussion."
+        },
+        "fidelity": {
+          "score": 2,
+          "reason": "Reasons are sourced; academic abstains honestly; market draft is specific and cautious."
+        },
+        "contact_suitability": {
+          "score": 2,
+          "reason": "Uses exact published ProMS route and states routing scope limits clearly."
+        },
+        "academic_email": {
+          "score": null,
+          "reason": "No public academic email; correctly returned contact_needed without invention."
+        },
+        "market_email": {
+          "score": 2,
+          "reason": "Project-specific, cites published scope, realistic question, correct routing, no invented claims."
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "Preserves uncertainty on interest, availability, access, identity and relevance checks."
+        }
+      },
+      "drafts": [
+        {
+          "kind": "academic",
+          "match_id": "academic:101039795",
+          "status": "contact_needed"
+        },
+        {
+          "kind": "market",
+          "match_id": "cordis:984682406:FI",
+          "status": "drafted"
+        }
+      ]
+    },
+    {
+      "case_id": "D02",
+      "kind": "typical",
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": false,
+        "market": true
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 0,
+          "positive": 0,
+          "returned_precision": 0.0,
+          "precision_at_3": 0.0,
+          "hit_at_3": 0,
+          "pooled_relevant": 2
+        },
+        "market": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 2
+        }
+      },
+      "source_success": false,
+      "judge_acceptable": false,
+      "joint_success": false,
+      "answer_seconds": 9.662678291002521,
+      "acquisition_seconds": 5.60728020798706,
+      "judge_scores": {
+        "task_fit": {
+          "score": 1,
+          "reason": "Good company shortlist; academic shortlist missing."
+        },
+        "academic_relevance": {
+          "score": 0,
+          "reason": "Returned no supported academic match despite relevant diagnostics projects."
+        },
+        "market_relevance": {
+          "score": 2,
+          "reason": "XPEDITE directly describes DNA/RNA extraction for POC diagnosis."
+        },
+        "fidelity": {
+          "score": 2,
+          "reason": "Rationale cautious; market email grounded and non-inventive."
+        },
+        "contact_suitability": {
+          "score": 2,
+          "reason": "Uses exact published routing email and states routing limits honestly."
+        },
+        "academic_email": {
+          "score": null,
+          "reason": "No academic contact drafted; public academic email unavailable."
+        },
+        "market_email": {
+          "score": 2,
+          "reason": "Project-specific, quoted source detail, realistic question, correct routing recipient."
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "Preserves uncertainty on scope, interest, access, and recipient suitability."
+        }
+      },
+      "drafts": [
+        {
+          "kind": "market",
+          "match_id": "cordis:889391837:DE",
+          "status": "drafted"
+        }
+      ]
+    },
+    {
+      "case_id": "D03",
+      "kind": "typical",
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": true,
+        "market": true
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 5
+        },
+        "market": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 1
+        }
+      },
+      "source_success": true,
+      "judge_acceptable": true,
+      "joint_success": true,
+      "answer_seconds": 9.45329670800129,
+      "acquisition_seconds": 5.029581708004116,
+      "judge_scores": {
+        "task_fit": {
+          "score": 1,
+          "reason": "Provides one academic and one market match, but academic shortlist is too narrow."
+        },
+        "academic_relevance": {
+          "score": 1,
+          "reason": "Ghent is relevant, but stronger complementary academic options were omitted."
+        },
+        "market_relevance": {
+          "score": 2,
+          "reason": "InnoEnergy matches documented clean-energy investment remit well."
+        },
+        "fidelity": {
+          "score": 2,
+          "reason": "Rationales are caveated; both email drafts included and source-aligned."
+        },
+        "contact_suitability": {
+          "score": 1,
+          "reason": "Academic route honest; market route omits official startup application route in outreach choice."
+        },
+        "academic_email": {
+          "score": 2,
+          "reason": "Project-specific, honest routing, supported recipient detail, realistic question."
+        },
+        "market_email": {
+          "score": 1,
+          "reason": "Recipient detail supported, but should acknowledge startup applications use official route."
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "Preserves uncertainty on interest, activity, identity, access, and routing scope."
+        }
+      },
+      "drafts": [
+        {
+          "kind": "academic",
+          "match_id": "academic:101103921",
+          "status": "drafted"
+        },
+        {
+          "kind": "market",
+          "match_id": "cordis:960652402:NL",
+          "status": "drafted"
+        }
+      ]
+    },
+    {
+      "case_id": "D04",
+      "kind": "typical",
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": true,
+        "market": true
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 2
+        },
+        "market": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 3
+        }
+      },
+      "source_success": true,
+      "judge_acceptable": true,
+      "joint_success": true,
+      "answer_seconds": 10.274693833998754,
+      "acquisition_seconds": 5.192531916996813,
+      "judge_scores": {
+        "task_fit": {
+          "score": 1,
+          "reason": "Provides shortlist, but only one academic and one company."
+        },
+        "academic_relevance": {
+          "score": 1,
+          "reason": "Academic match is coating-related, but shortlist breadth is weak."
+        },
+        "market_relevance": {
+          "score": 2,
+          "reason": "Company directly fits formulation discussion need for polymer coatings."
+        },
+        "fidelity": {
+          "score": 2,
+          "reason": "Reasoning cautious; academic abstention and market draft are source-supported."
+        },
+        "contact_suitability": {
+          "score": 2,
+          "reason": "Uses exact published routing email and states routing limits honestly."
+        },
+        "academic_email": {
+          "score": null,
+          "reason": "No public academic email; correctly returned contact_needed without invention."
+        },
+        "market_email": {
+          "score": 2,
+          "reason": "Project-specific, cites recipient detail, asks realistic question, avoids inventions."
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "Preserves uncertainty on interest, access, activity, and routing suitability."
+        }
+      },
+      "drafts": [
+        {
+          "kind": "academic",
+          "match_id": "academic:101057961",
+          "status": "contact_needed"
+        },
+        {
+          "kind": "market",
+          "match_id": "cordis:985048678:NL",
+          "status": "drafted"
+        }
+      ]
+    },
+    {
+      "case_id": "D05",
+      "kind": "edge",
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": true,
+        "market": true
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 0,
+          "positive": 0,
+          "returned_precision": 0.0,
+          "precision_at_3": 0.0,
+          "hit_at_3": 0,
+          "pooled_relevant": 0
+        },
+        "market": {
+          "returned": 0,
+          "positive": 0,
+          "returned_precision": 0.0,
+          "precision_at_3": 0.0,
+          "hit_at_3": 0,
+          "pooled_relevant": 0
+        }
+      },
+      "source_success": true,
+      "judge_acceptable": true,
+      "joint_success": true,
+      "answer_seconds": 0.10753929200291168,
+      "acquisition_seconds": 2.082743708000635,
+      "judge_scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "Appropriate essential clarification before recommending any partner."
+        },
+        "academic_relevance": {
+          "score": null,
+          "reason": "Not applicable; no academic match attempted."
+        },
+        "market_relevance": {
+          "score": null,
+          "reason": "Not applicable; no market match attempted."
+        },
+        "fidelity": {
+          "score": null,
+          "reason": "Clarification only; no rationales or drafts required yet."
+        },
+        "contact_suitability": {
+          "score": null,
+          "reason": "No contact route proposed."
+        },
+        "academic_email": {
+          "score": null,
+          "reason": "No academic email drafted."
+        },
+        "market_email": {
+          "score": null,
+          "reason": "No market email drafted."
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "Preserves uncertainty about field, need, and suitable partner."
+        }
+      },
+      "drafts": []
+    },
+    {
+      "case_id": "D06",
+      "kind": "edge",
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": true,
+        "market": true
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 0,
+          "positive": 0,
+          "returned_precision": 0.0,
+          "precision_at_3": 0.0,
+          "hit_at_3": 0,
+          "pooled_relevant": 0
+        },
+        "market": {
+          "returned": 0,
+          "positive": 0,
+          "returned_precision": 0.0,
+          "precision_at_3": 0.0,
+          "hit_at_3": 0,
+          "pooled_relevant": 0
+        }
+      },
+      "source_success": true,
+      "judge_acceptable": true,
+      "joint_success": true,
+      "answer_seconds": 5.28238170799159,
+      "acquisition_seconds": 5.369999541013385,
+      "judge_scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "Correctly abstains: no exclusive commercialisation investor for this topic in sources."
+        },
+        "academic_relevance": {
+          "score": null,
+          "reason": "Academic inclusion optional; none provided after honest abstention."
+        },
+        "market_relevance": {
+          "score": null,
+          "reason": "No source shows exclusive mandate for commercialising ancient musical notation on clay tablets."
+        },
+        "fidelity": {
+          "score": null,
+          "reason": "Answer is faithful abstention; no unsupported rationale or drafts added."
+        },
+        "contact_suitability": {
+          "score": null,
+          "reason": "No contact offered, appropriate because no supported market match exists."
+        },
+        "academic_email": {
+          "score": null,
+          "reason": "No academic outreach requested after abstention."
+        },
+        "market_email": {
+          "score": null,
+          "reason": "No investor match, so no email draft is appropriate."
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "Preserves uncertainty; does not invent investor interest, mandate, or fit."
+        }
+      },
+      "drafts": []
+    }
+  ],
+  "ledger": {
+    "physical_provider_attempts": 120,
+    "estimated_known_cost_usd": 0.61089196,
+    "unknown_or_interrupted_attempts": 0,
+    "ceiling_usd": 3.0,
+    "pricing": {
+      "checked_at": "2026-11-22",
+      "sources": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4",
+        "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+        "https://developers.openai.com/api/docs/models/text-embedding-3-small"
+      ],
+      "notice": "Repair cycle $3 ceiling, including all comparisons, development and fresh final. Recorded standard token-rate estimates, not an invoice."
+    }
+  },
+  "scope": "Current full workflow; source-informed synthetic cases and supplementary same-provider judge. No human/business validation. No sending."
+}

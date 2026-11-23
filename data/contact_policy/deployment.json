@@ -1,0 +1,10 @@
+{
+  "created_at": "2026-11-23T09:34:49.765318+00:00",
+  "default": "research_leads",
+  "outreach_ready_available_as_opt_in": true,
+  "default_gate_met": false,
+  "reason": "Filtered primary readiness and strict passes were lower; forest repeats also lost useful outcomes.",
+  "experiment_code_sha256": "2cbbb3609b17e4b47e70967be6cfdfa198470e3f65e70e35f4deebe061184ea7",
+  "deployed_code_sha256": "8a25078a7839d5a15ec8809796b481512e8e362f9f5494fb9a6fb24c5660be91",
+  "only_post_experiment_code_change": "DEFAULT_CONTACT_POLICY='outreach_ready' -> 'research_leads'; explicit paired-arm policies unchanged."
+}

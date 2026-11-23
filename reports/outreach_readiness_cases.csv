@@ -1,0 +1,28 @@
+case_id,arm,source_success,strict_success,outreach_applicable,outreach_ready,draft_statuses,incremental_application_cost_usd,model_turns
+N01,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}",0.01855875,6
+N02,current,True,True,True,False,"{'academic': 'contact_needed', 'market': 'drafted'}",0.01651575,5
+N03,current,False,False,True,False,"{'academic': 'contact_needed', 'market': 'drafted'}",0.01952025,5
+N04,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}",0.0178065,6
+N05,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}",0.01234725,6
+N06,current,True,True,False,False,{},0,0
+N07,current,False,False,True,False,{'academic': 'drafted'},0.01857675,5
+N08,current,True,True,False,False,{'academic': 'drafted'},0.0112035,4
+N09,current,False,False,True,False,"{'academic': 'drafted', 'market': 'drafted'}",0.01876425,6
+N10,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}",0.015837,6
+N01B,baseline,False,False,True,False,"{'academic': 'drafted', 'market': 'drafted'}",0.0011475,2
+N02B,baseline,False,False,True,False,"{'academic': 'contact_needed', 'market': 'drafted'}",0.00059025,1
+N03B,baseline,True,False,True,False,"{'academic': 'contact_needed', 'market': 'drafted'}",0.0005595,1
+N04B,baseline,False,False,True,False,"{'academic': 'contact_needed', 'market': 'drafted'}",0.00057525,1
+N05B,baseline,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}",0.001095,2
+N06B,baseline,True,True,False,False,{},0,0
+N07B,baseline,False,False,True,False,"{'academic': 'contact_needed', 'market': 'drafted'}",0.00048225,1
+N08B,baseline,False,False,False,False,"{'academic': 'drafted', 'market': 'drafted'}",0.0011714999999999998,2
+N09B,baseline,False,False,True,False,"{'academic': 'drafted', 'market': 'drafted'}",0.0010335000000000001,2
+N10B,baseline,False,False,True,False,"{'academic': 'contact_needed', 'market': 'drafted'}",0.000444,1
+N01R2,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}",0.017232,6
+N01R3,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}",0.017883,6
+N03R2,current,True,False,True,False,"{'academic': 'drafted', 'market': 'drafted'}",0.019938,6
+N03R3,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}",0.01945275,6
+N04R2,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}",0.017934,6
+N04R3,current,False,False,True,False,{'academic': 'drafted'},0.01721775,5
+N06F,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}",0.018294,6

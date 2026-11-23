@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-11-22T17:10:16.204842+00:00",
+  "case_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10"
+  ],
+  "final_cases_sha256": "1aaeefd7ed1f8dddf07273249b00b153a46d211a1ac198c77a02609b1dbad05f",
+  "notice": "Consumed once for final evaluation. Use new final cases after any tuning; do not replace failed outputs."
+}

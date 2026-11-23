@@ -1,0 +1,32 @@
+{
+  "assets": {
+    "projects": 2095,
+    "document_vectors": 2095,
+    "industry_notes": 25,
+    "corpus_fingerprint": "03c999913c1b204d3866ef8b6b336e83e1cae8bd6716dce19d2738f726e1f855",
+    "restored_academic_files": [
+      "full_abstract.db",
+      "rag_embeddings.db",
+      "industry_embeddings.json"
+    ],
+    "restored_market_index": true,
+    "api_calls": 0
+  },
+  "http_status": true,
+  "local_discovery_matches": 4,
+  "sourced_template_recipient": true,
+  "txt_upload": true,
+  "api_requests": 0,
+  "credentials_copied": false,
+  "email_sent": false,
+  "verification_scope": "Clean working-tree checkout on this machine, not a different teammate/OS.",
+  "source_files": 8305,
+  "offline_test_exit_code": 0,
+  "frontend_contract_exit_code": 0,
+  "frontend_contract_output": "Frontend contract: 25 email, image and stale-service checks passed. No email app opened.",
+  "clean_test_summary": ".....................................\n----------------------------------------------------------------------\nRan 303 tests in 3.433s\n\nOK (skipped=11)",
+  "original_machine_test_summary": "..................................................\n----------------------------------------------------------------------\nRan 303 tests in 5.730s\n\nOK",
+  "original_machine_tests_passed": 303,
+  "clean_current_tests_passed": 292,
+  "historical_checks_skipped": 11
+}

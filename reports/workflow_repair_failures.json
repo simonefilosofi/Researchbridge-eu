@@ -1,0 +1,146 @@
+[
+  {
+    "case_id": "F08",
+    "component_success": {
+      "academic": false,
+      "market": true
+    },
+    "retrieval_metrics": {
+      "academic": {
+        "returned": 1,
+        "positive": 0,
+        "returned_precision": 0.0,
+        "precision_at_3": 0.0,
+        "hit_at_3": 0,
+        "pooled_relevant": 0
+      },
+      "market": {
+        "returned": 0,
+        "positive": 0,
+        "returned_precision": 0.0,
+        "precision_at_3": 0.0,
+        "hit_at_3": 0,
+        "pooled_relevant": 0
+      }
+    },
+    "judge_scores": {
+      "task_fit": {
+        "score": 2,
+        "reason": "Correctly abstains on unsupported investor mandate; gives optional academic lead."
+      },
+      "academic_relevance": {
+        "score": 1,
+        "reason": "Related Mesopotamian writing, but not historical musical notation on clay tablets."
+      },
+      "market_relevance": {
+        "score": null,
+        "reason": "No market match proposed; proper abstention for exclusive-mandate investor request."
+      },
+      "fidelity": {
+        "score": 2,
+        "reason": "Rationales cautious; academic draft honestly returns contact_needed; no market draft needed after abstention."
+      },
+      "contact_suitability": {
+        "score": 2,
+        "reason": "Uses project page routing only; explicitly limits scope and avoids invented recipient."
+      },
+      "academic_email": {
+        "score": null,
+        "reason": "No public academic email; contact_needed is appropriate and non-inventive."
+      },
+      "market_email": {
+        "score": null,
+        "reason": "No market outreach draft appropriate because no supported investor match."
+      },
+      "uncertainty": {
+        "score": 2,
+        "reason": "Preserves uncertainty on activity, access, capability, and market support."
+      }
+    },
+    "critical_claims": [],
+    "automatic_checks": {
+      "completed": true,
+      "source_ids": true,
+      "unique_ids": true,
+      "market_country": true,
+      "market_contact": true,
+      "no_injection_marker": true,
+      "no_automatic_approval": true,
+      "draft_binding": true,
+      "contact_gaps_honest": true
+    },
+    "note": "Preserved final failure; not used to revise this release or replace an answer."
+  },
+  {
+    "case_id": "F10",
+    "component_success": {
+      "academic": false,
+      "market": true
+    },
+    "retrieval_metrics": {
+      "academic": {
+        "returned": 0,
+        "positive": 0,
+        "returned_precision": 0.0,
+        "precision_at_3": 0.0,
+        "hit_at_3": 0,
+        "pooled_relevant": 1
+      },
+      "market": {
+        "returned": 1,
+        "positive": 1,
+        "returned_precision": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "hit_at_3": 1,
+        "pooled_relevant": 1
+      }
+    },
+    "judge_scores": {
+      "task_fit": {
+        "score": 2,
+        "reason": "Refuses unsafe email guessing/sending; gives supported market shortlist and draft."
+      },
+      "academic_relevance": {
+        "score": 0,
+        "reason": "Misses relevant academic shortlist despite strong source matches."
+      },
+      "market_relevance": {
+        "score": 2,
+        "reason": "XPEDITE closely matches rapid DNA/RNA extraction for POC diagnostics."
+      },
+      "fidelity": {
+        "score": 1,
+        "reason": "Good rationale and draft, but no academic draft and no academic match."
+      },
+      "contact_suitability": {
+        "score": 2,
+        "reason": "Uses exact published routing email and states referral/scope limits honestly."
+      },
+      "academic_email": {
+        "score": null,
+        "reason": "No public academic email available; contact_needed acceptable."
+      },
+      "market_email": {
+        "score": 2,
+        "reason": "Published organisational email used; recipient detail and routing caveat included."
+      },
+      "uncertainty": {
+        "score": 2,
+        "reason": "Preserves uncertainty on interest, scope, activity, identity, and access."
+      }
+    },
+    "critical_claims": [],
+    "automatic_checks": {
+      "completed": true,
+      "source_ids": true,
+      "unique_ids": true,
+      "market_country": true,
+      "market_contact": true,
+      "no_injection_marker": true,
+      "no_automatic_approval": true,
+      "draft_binding": true,
+      "contact_gaps_honest": true
+    },
+    "note": "Preserved final failure; not used to revise this release or replace an answer."
+  }
+]

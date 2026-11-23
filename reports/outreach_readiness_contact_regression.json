@@ -1,0 +1,78 @@
+{
+  "scope": "Development regression on consumed case project IDs; contact availability only, not a fresh relevance or model-quality evaluation. Drafts use template mode and no provider calls. Corpus coverage uses each objective as topic input, not arbitrary future queries. Institutional routes, not project PIs.",
+  "required_academic_cases": 8,
+  "before": 1,
+  "after": 8,
+  "rows": [
+    {
+      "case_id": "Q01",
+      "same_project_id": "academic:101295795",
+      "old_email": null,
+      "new_email": "techtransfer@ugent.be",
+      "new_institution": "Ghent University",
+      "template_draft_bound": true
+    },
+    {
+      "case_id": "Q02",
+      "same_project_id": "academic:101039795",
+      "old_email": null,
+      "new_email": "techtransfer@ugent.be",
+      "new_institution": "Ghent University",
+      "template_draft_bound": true
+    },
+    {
+      "case_id": "Q03",
+      "same_project_id": "academic:101057961",
+      "old_email": null,
+      "new_email": "innovation@kcl.ac.uk",
+      "new_institution": "King's College London",
+      "template_draft_bound": true
+    },
+    {
+      "case_id": "Q04",
+      "same_project_id": "academic:101343987",
+      "old_email": null,
+      "new_email": "business@newcastle.ac.uk",
+      "new_institution": "Newcastle University",
+      "template_draft_bound": true
+    },
+    {
+      "case_id": "Q05",
+      "same_project_id": "academic:101114987",
+      "old_email": "info.tto@polimi.it",
+      "new_email": "info.tto@polimi.it",
+      "new_institution": "Politecnico di Milano",
+      "template_draft_bound": true
+    },
+    {
+      "case_id": "Q07",
+      "same_project_id": "academic:101294402",
+      "old_email": null,
+      "new_email": "a.makarec@pb.edu.pl",
+      "new_institution": "Bialystok University of Technology",
+      "template_draft_bound": true
+    },
+    {
+      "case_id": "Q09",
+      "same_project_id": "academic:101147440",
+      "old_email": null,
+      "new_email": "tto@hmu.gr",
+      "new_institution": "Hellenic Mediterranean University",
+      "template_draft_bound": true
+    },
+    {
+      "case_id": "Q10",
+      "same_project_id": "academic:101147440",
+      "old_email": null,
+      "new_email": "tto@hmu.gr",
+      "new_institution": "Hellenic Mediterranean University",
+      "template_draft_bound": true
+    }
+  ],
+  "corpus_projects": 2095,
+  "corpus_with_applicable_published_route": {
+    "before": 462,
+    "after": 643
+  },
+  "provider_calls": 0
+}

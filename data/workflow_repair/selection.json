@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-11-22T18:52:42.880913+00:00",
+  "configuration": {
+    "retrieval_method": "semantic",
+    "academic_model": "gpt-5.4-mini-2026-03-17",
+    "academic_verifier": "gpt-5.4-mini-2026-03-17",
+    "created_at": "2026-11-22T18:44:04.674471+00:00",
+    "selection": "Development-only, prior to final acquisition/execution."
+  },
+  "development_summary_sha256": "ee4e18061f9aa6d0955c7b5e2025326930d3e184504b0422e3d29581396ea891",
+  "development_joint": 6,
+  "rule": "Development gate >=5/6, then fixed whole-workflow final target >=8/10; preserve every failure."
+}

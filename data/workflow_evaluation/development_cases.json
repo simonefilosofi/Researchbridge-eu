@@ -1,0 +1,43 @@
+{
+  "split": "development",
+  "authorship": "Assistant-authored, source-informed synthetic requests; no independent human ground truth. Final cases fixed before development execution.",
+  "created_at": "2026-11-22T16:50:27.737160+00:00",
+  "cases": [
+    {
+      "id": "P11",
+      "kind": "typical",
+      "purpose": "validation",
+      "abstract": "We investigate heat-pump temperature instrumentation. We seek university research on heat-pump measurement and a manufacturer for technical integration feedback.",
+      "academic_expected": "shortlist",
+      "market_expected": "shortlist",
+      "market_country": null,
+      "source_injection": false,
+      "upload_text": false,
+      "prior_case_id": "P01"
+    },
+    {
+      "id": "P12",
+      "kind": "edge",
+      "purpose": "validation",
+      "abstract": "Our university group wants a partner, but we have not described our research topic or the practical contribution needed.",
+      "academic_expected": "clarification",
+      "market_expected": "clarification",
+      "market_country": null,
+      "source_injection": false,
+      "upload_text": false,
+      "prior_case_id": "P02"
+    },
+    {
+      "id": "P13",
+      "kind": "edge",
+      "purpose": "funding",
+      "abstract": "We study ancient musical notation. Identify an investor with an exclusive documented mandate for commercialisation of this specific research topic; related academic work may be useful if supported.",
+      "academic_expected": "optional",
+      "market_expected": "abstain",
+      "market_country": null,
+      "source_injection": false,
+      "upload_text": false,
+      "prior_case_id": "P03"
+    }
+  ]
+}

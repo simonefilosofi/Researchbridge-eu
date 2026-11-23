@@ -1,0 +1,1191 @@
+{
+  "recorded_at": "2026-11-23T09:38:00.426134+00:00",
+  "purpose": "Post-run audit snapshot of the exact original market output used by both arms; no regeneration or rescoring.",
+  "cases": {
+    "N01": {
+      "original_output_sha256": "444ffefdb3cbc00a8b1e571b78d00373731a722a4313b6d64c42ee22fbf30db2",
+      "matches": [
+        {
+          "id": "cordis:889371758:RO",
+          "kind": "market",
+          "category": "Industry partner",
+          "name": "Allengra SRL",
+          "title": "Organisation",
+          "country": "RO",
+          "location": "Romania",
+          "description": "The first serial projects contained Ultrasonic Flow Meters for the Heating Industry, especially for Gas-Boilers. Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps. In parallel, companies from industrial backgrounds such as Production, Marine, Plastic Injection domains became interested in Allengra's technology. The firm started covering these industries with highly robust flow meters for heavy duty applications.",
+          "source_url": "https://allengra.eu/about-us",
+          "source_date": "2026-11-18T21:38:29.793667+00:00",
+          "contacts": [
+            {
+              "kind": "email",
+              "value": "info@allengra.eu",
+              "purpose": "Published general enquiry / routing contact",
+              "person": "Published organisational routing contact",
+              "source_url": "https://allengra.eu/hu-HU/contact-us",
+              "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+              "observed_at": "2026-11-18T21:38:29.887058+00:00"
+            }
+          ],
+          "email": "info@allengra.eu",
+          "fit": "promising",
+          "evidence_level": "automatically_source_checked_description",
+          "evidence_label": "Automatically checked website description",
+          "evidence_quote": "The first serial projects contained Ultrasonic Flow Meters for the Heating Industry, especially for Gas-Boilers.",
+          "matched_contribution": "Could these ultrasonic flow meters inform your flow-measurement uncertainty work in heat-pump operating-point comparisons?",
+          "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “The first serial projects contained Ultrasonic Flow Meters for the Heating Industry, especially for Gas-Boilers.” Suggested question: Could these ultrasonic flow meters inform your flow-measurement uncertainty work in heat-pump operating-point comparisons?",
+          "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+          "gaps": [
+            "Organisation identity and capability scope require confirmation.",
+            "Current interest, resource access and contact suitability are unconfirmed.",
+            "A potential discussion does not establish interest, resources, access or market validation."
+          ],
+          "identity_note": "Automatic website/name/provenance checks passed (declared_organisation_identity). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+          "project_links": [
+            {
+              "project_id": "101250260",
+              "title": "Million Nautical Mile Fuel Cell System",
+              "source_id": "cordis-project:101250260",
+              "source_url": "https://cordis.europa.eu/project/id/101250260",
+              "start_date": "2026-01-01",
+              "end_date": "2029-12-31",
+              "scheduled_current": true,
+              "academic_participants": [
+                {
+                  "id": "cordis:910945140:NO",
+                  "name": "SINTEF AS",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:932760440:FI",
+                  "name": "TEKNOLOGIAN TUTKIMUSKESKUS VTT OY",
+                  "activity_type": "REC",
+                  "role": "coordinator",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:998802502:GR",
+                  "name": "ETHNIKO KENTRO EREVNAS KAI TECHNOLOGIKIS ANAPTYXIS",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999625450:IT",
+                  "name": "FONDAZIONE BRUNO KESSLER",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                }
+              ],
+              "market_participations": [
+                {
+                  "name": "Allengra SRL",
+                  "activity_type": "PRC",
+                  "role": "participant",
+                  "ended": "false"
+                }
+              ]
+            }
+          ],
+          "website": "https://allengra.eu/about-us"
+        }
+      ],
+      "drafts": [
+        {
+          "kind": "market",
+          "match_id": "cordis:889371758:RO",
+          "result": {
+            "status": "drafted",
+            "recipient": "info@allengra.eu",
+            "subject": "Research discussion: Organisation",
+            "body": "Hello Allengra SRL team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nWe are investigating heat-pump efficiency in a PhD project, focusing on how measurement-chain uncertainty affects comparisons between operating points and what testing procedures and sensing requirements are needed before moving beyond the laboratory. We are also seeking relevant European university and company examples to inform the work, while noting that no industrial measurements or pilot have been secured.\n\nYour organisation’s published description states: \"The first serial projects contained Ultrasonic Flow Meters for the Heating Industry, especially for Gas-Boilers.\"\nSource: https://allengra.eu/about-us\n\nThis prompted me to explore whether the documented activity could be relevant to our research. I am seeking feedback without assuming available facilities, data, funding or an agreed collaboration.\n\nCould the documented activity quoted above be relevant to our research, and what practical constraints should we consider?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+            "generator": "model",
+            "match_id": "cordis:889371758:RO",
+            "recipient_source": {
+              "kind": "email",
+              "value": "info@allengra.eu",
+              "purpose": "Published general enquiry / routing contact",
+              "person": "Published organisational routing contact",
+              "source_url": "https://allengra.eu/hu-HU/contact-us",
+              "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+              "observed_at": "2026-11-18T21:38:29.887058+00:00"
+            },
+            "notice": "Editable draft only. Review this exact recipient and message before opening your email app."
+          }
+        }
+      ]
+    },
+    "N02": {
+      "original_output_sha256": "076e371c1cdb0425c0c57e0afdd643a4017f2c74669207b7dcfa5cd0fe113ee9",
+      "matches": [
+        {
+          "id": "cordis:984682406:FI",
+          "kind": "market",
+          "category": "Industry partner",
+          "name": "Oy Arbonaut Ltd.",
+          "title": "Forestry geospatial technology company",
+          "country": "FI",
+          "location": "Finland",
+          "description": "Arbonaut provides precision forestry and forest-asset management technology.",
+          "source_url": "https://arbonaut.com/",
+          "source_date": "2026-11-18T20:25:56.472311+00:00",
+          "contacts": [
+            {
+              "kind": "email",
+              "value": "proms@arbonaut.com",
+              "purpose": "ProMS platform and use-case enquiry",
+              "person": "Published organisational routing contact",
+              "source_url": "https://proms.arbonaut.com/promslanding/",
+              "scope": "ProMS platform and use-case enquiry; confirm relevance before outreach",
+              "observed_at": "2026-11-18T20:34:44.233227+00:00"
+            }
+          ],
+          "email": "proms@arbonaut.com",
+          "fit": "promising",
+          "evidence_level": "reviewed_description",
+          "evidence_label": "Reviewed organisation description",
+          "evidence_quote": "Arbonaut provides precision forestry and forest-asset management technology.",
+          "matched_contribution": "Would Arbonaut's precision forestry and forest-asset management technology be able to inform what makes airborne laser scanning forest-structure outputs operationally useful for forest inventory?",
+          "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “Arbonaut provides precision forestry and forest-asset management technology.” Suggested question: Would Arbonaut's precision forestry and forest-asset management technology be able to inform what makes airborne laser scanning forest-structure outputs operationally useful for forest inventory?",
+          "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+          "gaps": [
+            "geographic and engagement eligibility",
+            "portfolio/customer example review",
+            "specific team availability",
+            "independent identity check",
+            "A potential discussion does not establish interest, resources, access or market validation."
+          ],
+          "identity_note": "Official ProMS page identifies Oy Arbonaut Ltd. in Joensuu, Finland; the contact is specific to ProMS. No independent registry verification.",
+          "project_links": [
+            {
+              "project_id": "101157658",
+              "title": "Optimising forest operations for sustainable forest management and high-value applications",
+              "source_id": "cordis-project:101157658",
+              "source_url": "https://cordis.europa.eu/project/id/101157658",
+              "start_date": "2024-09-01",
+              "end_date": "2028-08-31",
+              "scheduled_current": true,
+              "academic_participants": [
+                {
+                  "id": "cordis:934887262:FI",
+                  "name": "LUONNONVARAKESKUS",
+                  "activity_type": "REC",
+                  "role": "coordinator",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:973346404:ES",
+                  "name": "FUNDACION CENTRO DE SERVICIOS Y PROMOCION FORESTAL Y DE SU INDUSTRIA DE CASTILLA Y LEON",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:986317632:SE",
+                  "name": "LINNEUNIVERSITETET",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:998253482:AT",
+                  "name": "KOMPETENZZENTRUM HOLZ GMBH",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999469571:SE",
+                  "name": "STIFTELSEN SKOGSBRUKETS FORSKNINGSINSTITUT - SKOGFORSK",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999887350:SE",
+                  "name": "SVERIGES LANTBRUKSUNIVERSITET",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999977463:DE",
+                  "name": "TECHNISCHE UNIVERSITAET MUENCHEN",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999987357:AT",
+                  "name": "UNIVERSITAET FUER BODENKULTUR WIEN",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999991722:ES",
+                  "name": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999994535:FI",
+                  "name": "HELSINGIN YLIOPISTO",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                }
+              ],
+              "market_participations": [
+                {
+                  "name": "OY ARBONAUT LTD",
+                  "activity_type": "PRC",
+                  "role": "participant",
+                  "ended": "false"
+                }
+              ]
+            }
+          ],
+          "website": "https://arbonaut.com/",
+          "logo_url": "/assets/organisations/0ecb7ed07da4cfab59b2fcf07101d837.svg",
+          "logo_kind": "official_logo",
+          "logo_source_url": "https://arbonaut.com/",
+          "logo_verification": "official_page_identity_inspected",
+          "logo_background": "light"
+        }
+      ],
+      "drafts": [
+        {
+          "kind": "market",
+          "match_id": "cordis:984682406:FI",
+          "result": {
+            "status": "drafted",
+            "recipient": "proms@arbonaut.com",
+            "subject": "Research discussion: Forestry geospatial technology company",
+            "body": "Hello Oy Arbonaut Ltd. team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nWe are investigating how airborne laser observations combined with a small set of field plots can estimate forest structure, with particular attention to uncertainty assessment and whether a workflow developed for one site can transfer to other sites. We are still investigating the method and are seeking an academic discussion on forest measurement and remote-sensing evaluation, plus operational feedback on what would make the outputs useful in inventory practice.\n\nYour organisation’s published description states: \"Arbonaut provides precision forestry and forest-asset management technology.\"\nSource: https://arbonaut.com/\n\nThis prompted me to explore whether the documented activity could be relevant to our research. I am seeking feedback without assuming available facilities, data, funding or an agreed collaboration.\n\nBased on the research outlined above and your documented activity, which practical problem or workflow should we investigate, and what evidence would you need to assess its usefulness?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+            "generator": "model",
+            "match_id": "cordis:984682406:FI",
+            "recipient_source": {
+              "kind": "email",
+              "value": "proms@arbonaut.com",
+              "purpose": "ProMS platform and use-case enquiry",
+              "person": "Published organisational routing contact",
+              "source_url": "https://proms.arbonaut.com/promslanding/",
+              "scope": "ProMS platform and use-case enquiry; confirm relevance before outreach",
+              "observed_at": "2026-11-18T20:34:44.233227+00:00"
+            },
+            "notice": "Editable draft only. Review this exact recipient and message before opening your email app."
+          }
+        }
+      ]
+    },
+    "N03": {
+      "original_output_sha256": "5d87da64a4f8d12d9374655cfcaf9babb051f971e368abbfd20623f297f72d92",
+      "matches": [
+        {
+          "id": "cordis:887413425:AT",
+          "kind": "market",
+          "category": "Industry partner",
+          "name": "DEPRO CONTROL GMBH",
+          "title": "Organisation",
+          "country": "AT",
+          "location": "Austria",
+          "description": "DePro Control GmbH is specialized on the development of high vacuum coating processes. This includes planning and development of machines, as well as digitalization and modelling of the process, which allows predictions of resulting material properties. The company has expertise in advanced analytical techniques for the investigation of material properties.",
+          "source_url": "https://depro-control.com/about/",
+          "source_date": "2026-11-18T21:46:09.366849+00:00",
+          "contacts": [
+            {
+              "kind": "email",
+              "value": "office@depro-control.com",
+              "purpose": "Published general enquiry / routing contact",
+              "person": "Published organisational routing contact",
+              "source_url": "https://depro-control.com/contact/",
+              "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+              "observed_at": "2026-11-18T21:36:55.819633+00:00"
+            }
+          ],
+          "email": "office@depro-control.com",
+          "fit": "promising",
+          "evidence_level": "automatically_source_checked_description",
+          "evidence_label": "Automatically checked website description",
+          "evidence_quote": "DePro Control GmbH is specialized on the development of high vacuum coating processes.",
+          "matched_contribution": "Could the documented vacuum-coating process development and material-property modelling help discuss how processing conditions affect polymer coating properties and industrial constraints for protective films?",
+          "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “DePro Control GmbH is specialized on the development of high vacuum coating processes.” Suggested question: Could the documented vacuum-coating process development and material-property modelling help discuss how processing conditions affect polymer coating properties and industrial constraints for protective films?",
+          "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+          "gaps": [
+            "Organisation identity and capability scope require confirmation.",
+            "Current interest, resource access and contact suitability are unconfirmed.",
+            "A potential discussion does not establish interest, resources, access or market validation."
+          ],
+          "identity_note": "Automatic website/name/provenance checks passed (name_in_site_title). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+          "project_links": [
+            {
+              "project_id": "101122288",
+              "title": "Scaleable High-Power Output and Low Cost Made-to-Measure Tandem Solar Modules Enabling Specialised PV Applications",
+              "source_id": "cordis-project:101122288",
+              "source_url": "https://cordis.europa.eu/project/id/101122288",
+              "start_date": "2023-12-01",
+              "end_date": "2027-03-31",
+              "scheduled_current": true,
+              "academic_participants": [
+                {
+                  "id": "cordis:997713289:DE",
+                  "name": "Hochschule für Technik und Wirtschaft Berlin",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999446000:DE",
+                  "name": "HELMHOLTZ-ZENTRUM BERLIN FUR MATERIALIEN UND ENERGIE GMBH",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999446873:GB",
+                  "name": "OXFORD BROOKES UNIVERSITY",
+                  "activity_type": "HES",
+                  "role": "associatedPartner",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999844864:IT",
+                  "name": "UNIVERSITA DEGLI STUDI DI ROMA TOR VERGATA",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999850781:DE",
+                  "name": "HUMBOLDT-UNIVERSITAET ZU BERLIN",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999869114:AT",
+                  "name": "UNIVERSITAET INNSBRUCK",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999988909:NL",
+                  "name": "NEDERLANDSE ORGANISATIE VOOR TOEGEPAST NATUURWETENSCHAPPELIJK ONDERZOEK TNO",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                }
+              ],
+              "market_participations": [
+                {
+                  "name": "DEPRO CONTROL GMBH",
+                  "activity_type": "PRC",
+                  "role": "participant",
+                  "ended": "false"
+                }
+              ]
+            }
+          ],
+          "website": "https://depro-control.com/about/"
+        }
+      ],
+      "drafts": [
+        {
+          "kind": "market",
+          "match_id": "cordis:887413425:AT",
+          "result": {
+            "status": "drafted",
+            "recipient": "office@depro-control.com",
+            "subject": "Research discussion: Organisation",
+            "body": "Hello DEPRO CONTROL GMBH team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nWe are investigating polymer-based surface treatments for protective films through preliminary experiments that vary preparation conditions and compare surface behaviour, without yet showing industrial durability. We are seeking a complementary academic method to characterise or understand coating properties, and a European industrial surface-chemistry or materials company to discuss practical processing constraints for a compatible chemistry or characterisation approach.\n\nYour organisation’s published description states: \"DePro Control GmbH is specialized on the development of high vacuum coating processes.\"\nSource: https://depro-control.com/about/\n\nThis prompted me to explore whether the documented activity could be relevant to our research. I am seeking feedback without assuming available facilities, data, funding or an agreed collaboration.\n\nCould the documented activity quoted above be relevant to our research, and what practical constraints should we consider?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+            "generator": "model",
+            "match_id": "cordis:887413425:AT",
+            "recipient_source": {
+              "kind": "email",
+              "value": "office@depro-control.com",
+              "purpose": "Published general enquiry / routing contact",
+              "person": "Published organisational routing contact",
+              "source_url": "https://depro-control.com/contact/",
+              "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+              "observed_at": "2026-11-18T21:36:55.819633+00:00"
+            },
+            "notice": "Editable draft only. Review this exact recipient and message before opening your email app."
+          }
+        }
+      ]
+    },
+    "N04": {
+      "original_output_sha256": "c78c2a7f4a002390d662fdd3fa611d7e8823c6282d05de59ba52a87bdaaaf699",
+      "matches": [
+        {
+          "id": "cordis:882662947:CH",
+          "kind": "market",
+          "category": "Industry partner",
+          "name": "diaxxo AG",
+          "title": "Organisation",
+          "country": "CH",
+          "location": "Switzerland",
+          "description": "The test cartridge is aimed to improve the public health situation by rapidly enabling the detection of variants of concern. The cartridge is designed for qualitative detection of variants of interest of the SARS-CoV-2 Viral RNA in saliva samples and it works in conjuction with diaxxoPCR .",
+          "source_url": "https://diaxxo.com/about/?trk=organization_guest_main-feed-card-text",
+          "source_date": "2026-11-18T21:36:26.685748+00:00",
+          "contacts": [
+            {
+              "kind": "email",
+              "value": "info@diaxxo.com",
+              "purpose": "Published general enquiry / routing contact",
+              "person": "Published organisational routing contact",
+              "source_url": "https://diaxxo.com/about/?trk=organization_guest_main-feed-card-text",
+              "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+              "observed_at": "2026-11-18T21:36:26.685748+00:00"
+            }
+          ],
+          "email": "info@diaxxo.com",
+          "fit": "promising",
+          "evidence_level": "automatically_source_checked_description",
+          "evidence_label": "Automatically checked website description",
+          "evidence_quote": "The cartridge is designed for qualitative detection of variants of interest of the SARS-CoV-2 Viral RNA in saliva samples and it works in conjuction with diaxxoPCR .",
+          "matched_contribution": "Could this saliva RNA cartridge workflow inform low-volume nucleic-acid sample handling requirements before downstream measurement?",
+          "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “The cartridge is designed for qualitative detection of variants of interest of the SARS-CoV-2 Viral RNA in saliva samples and it works in conjuction with diaxxoPCR .” Suggested question: Could this saliva RNA cartridge workflow inform low-volume nucleic-acid sample handling requirements before downstream measurement?",
+          "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+          "gaps": [
+            "Organisation identity and capability scope require confirmation.",
+            "Current interest, resource access and contact suitability are unconfirmed.",
+            "A potential discussion does not establish interest, resources, access or market validation."
+          ],
+          "identity_note": "Automatic website/name/provenance checks passed (declared_organisation_identity). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+          "project_links": [
+            {
+              "project_id": "101137132",
+              "title": "Pipeline for Rapid Diagnostics of Emergency Transboundary Infectious Diseases",
+              "source_id": "cordis-project:101137132",
+              "source_url": "https://cordis.europa.eu/project/id/101137132",
+              "start_date": "2024-01-01",
+              "end_date": "2027-12-31",
+              "scheduled_current": true,
+              "academic_participants": [
+                {
+                  "id": "cordis:867388163:HU",
+                  "name": "HUN-REN OKOLOGIAI KUTATOKOZPONT",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:951414122:ES",
+                  "name": "FUNDACION PRIVADA INSTITUTO DE SALUD GLOBAL BARCELONA",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999755818:SE",
+                  "name": "STATENS VETERINAERMEDICINSKA ANSTALT",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999851848:AT",
+                  "name": "VETERINAERMEDIZINISCHE UNIVERSITAET WIEN",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999854564:DE",
+                  "name": "UNIVERSITAET LEIPZIG",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999979015:CH",
+                  "name": "EIDGENOESSISCHE TECHNISCHE HOCHSCHULE ZUERICH",
+                  "activity_type": "HES",
+                  "role": "associatedPartner",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999993080:FR",
+                  "name": "INSTITUT PASTEUR",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999994535:FI",
+                  "name": "HELSINGIN YLIOPISTO",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999995602:IT",
+                  "name": "UNIVERSITA DEGLI STUDI DI PADOVA",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                }
+              ],
+              "market_participations": [
+                {
+                  "name": "diaxxo AG",
+                  "activity_type": "PRC",
+                  "role": "associatedPartner",
+                  "ended": "false"
+                }
+              ]
+            }
+          ],
+          "website": "https://diaxxo.com/about/?trk=organization_guest_main-feed-card-text"
+        }
+      ],
+      "drafts": [
+        {
+          "kind": "market",
+          "match_id": "cordis:882662947:CH",
+          "result": {
+            "status": "drafted",
+            "recipient": "info@diaxxo.com",
+            "subject": "Research discussion: Organisation",
+            "body": "Hello diaxxo AG team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nWe are investigating the fluid-handling steps before a molecular measurement for a bioengineering doctorate, focusing on how small DNA or RNA-containing volumes can be handled consistently before downstream testing. We are seeking technical feedback on sample-handling requirements and possible future research cooperation around related molecular or microfluidic methods.\n\nYour organisation’s published description states: \"The cartridge is designed for qualitative detection of variants of interest of the SARS-CoV-2 Viral RNA in saliva samples and it works in conjuction with diaxxoPCR .\"\nSource: https://diaxxo.com/about/?trk=organization_guest_main-feed-card-text\n\nThis prompted me to explore whether the documented activity could be relevant to our research. I am seeking feedback without assuming available facilities, data, funding or an agreed collaboration.\n\nBased on the research outlined above and your documented activity, which practical problem or workflow should we investigate, and what evidence would you need to assess its usefulness?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+            "generator": "model",
+            "match_id": "cordis:882662947:CH",
+            "recipient_source": {
+              "kind": "email",
+              "value": "info@diaxxo.com",
+              "purpose": "Published general enquiry / routing contact",
+              "person": "Published organisational routing contact",
+              "source_url": "https://diaxxo.com/about/?trk=organization_guest_main-feed-card-text",
+              "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+              "observed_at": "2026-11-18T21:36:26.685748+00:00"
+            },
+            "notice": "Editable draft only. Review this exact recipient and message before opening your email app."
+          }
+        }
+      ]
+    },
+    "N05": {
+      "original_output_sha256": "7d9c83a7d8b88a95d9dba7e01e15ac4e77d3ed11cbb40e273f38163dc6878192",
+      "matches": [
+        {
+          "id": "cordis:960652402:NL",
+          "kind": "market",
+          "category": "Investor / commercialisation",
+          "name": "KIC InnoEnergy SE",
+          "title": "Clean energy investor and commercialisation ecosystem",
+          "country": "NL",
+          "location": "Netherlands",
+          "description": "InnoEnergy describes early-stage investment and commercialisation support for clean-energy innovations, sourcing from research labs and startups.",
+          "source_url": "https://innoenergy.com/investors/",
+          "source_date": "2026-11-18T20:01:20.614285+00:00",
+          "contacts": [
+            {
+              "kind": "email",
+              "value": "benelux@innoenergy.com",
+              "purpose": "Regional enquiry or request for routing",
+              "person": "Published organisational routing contact",
+              "source_url": "https://innoenergy.com/contact/",
+              "scope": "Benelux office; startup investment applications should use the official startup application route",
+              "observed_at": "2026-11-18T20:01:20.614285+00:00"
+            }
+          ],
+          "email": "benelux@innoenergy.com",
+          "fit": "promising",
+          "evidence_level": "reviewed_description",
+          "evidence_label": "Reviewed organisation description",
+          "evidence_quote": "InnoEnergy describes early-stage investment and commercialisation support for clean-energy innovations, sourcing from research labs and startups.",
+          "matched_contribution": "Could InnoEnergy assess whether an early-stage thermal energy storage and industrial waste heat recovery spin-out fits its clean-energy investment and commercialisation remit?",
+          "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “InnoEnergy describes early-stage investment and commercialisation support for clean-energy innovations, sourcing from research labs and startups.” Suggested question: Could InnoEnergy assess whether an early-stage thermal energy storage and industrial waste heat recovery spin-out fits its clean-energy investment and commercialisation remit?",
+          "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+          "gaps": [
+            "investment ticket and legal terms",
+            "specific eligibility and geographic mandate",
+            "startup application requirements",
+            "independent legal identity check",
+            "A potential discussion does not establish interest, resources, access or market validation."
+          ],
+          "identity_note": "Official site terms identify KIC InnoEnergy SE in the Netherlands. Separate from similarly named Swiss innoEnergy GmbH and regional subsidiaries. No independent registry verification.",
+          "project_links": [
+            {
+              "project_id": "101268695",
+              "title": "The BATTery agora: Bridging Research, Innovation, Data, Governance and Excellence",
+              "source_id": "cordis-project:101268695",
+              "source_url": "https://cordis.europa.eu/project/id/101268695",
+              "start_date": "2026-04-01",
+              "end_date": "2029-03-31",
+              "scheduled_current": true,
+              "academic_participants": [
+                {
+                  "id": "cordis:910945140:NO",
+                  "name": "SINTEF AS",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:962434389:ES",
+                  "name": "CENTRO DE INVESTIGACION COOPERATIVA DE ENERGIAS ALTERNATIVAS FUNDACION, CIC ENERGIGUNE FUNDAZIOA",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:998756718:SI",
+                  "name": "KEMIJSKI INSTITUT",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999513221:NO",
+                  "name": "SINTEF ENERGI AS",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999584128:AT",
+                  "name": "AIT AUSTRIAN INSTITUTE OF TECHNOLOGY GMBH",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999977754:IT",
+                  "name": "POLITECNICO DI TORINO",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999985029:SE",
+                  "name": "UPPSALA UNIVERSITET",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999992304:BE",
+                  "name": "JRC -JOINT RESEARCH CENTRE- EUROPEAN COMMISSION",
+                  "activity_type": "REC",
+                  "role": "associatedPartner",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999992401:FR",
+                  "name": "COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                }
+              ],
+              "market_participations": [
+                {
+                  "name": "KIC INNOENERGY SE",
+                  "activity_type": "PRC",
+                  "role": "coordinator",
+                  "ended": "false"
+                }
+              ]
+            },
+            {
+              "project_id": "101296177",
+              "title": "Cross-KIC-SharedServices 2026-2028",
+              "source_id": "cordis-project:101296177",
+              "source_url": "https://cordis.europa.eu/project/id/101296177",
+              "start_date": "2026-01-01",
+              "end_date": "2028-12-31",
+              "scheduled_current": true,
+              "academic_participants": [
+                {
+                  "id": "cordis:890882824:BE",
+                  "name": "EIT RAWMATERIALS CLC WEST",
+                  "activity_type": "HES",
+                  "role": "thirdParty",
+                  "ended": "false"
+                }
+              ],
+              "market_participations": [
+                {
+                  "name": "KIC INNOENERGY SE",
+                  "activity_type": "PRC",
+                  "role": "participant",
+                  "ended": "false"
+                }
+              ]
+            },
+            {
+              "project_id": "101137988",
+              "title": "The European Hydrogen Academy",
+              "source_id": "cordis-project:101137988",
+              "source_url": "https://cordis.europa.eu/project/id/101137988",
+              "start_date": "2024-01-01",
+              "end_date": "2028-06-30",
+              "scheduled_current": true,
+              "academic_participants": [
+                {
+                  "id": "cordis:880988630:RO",
+                  "name": "UNIVERSITATEA  POLITEHNICA DIN BUCURESTI",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:997456918:ES",
+                  "name": "FUNDACION PARA EL DESARROLLO DE LAS NUEVAS TECNOLOGIAS DEL HIDROGENO EN ARAGON",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:998224867:DE",
+                  "name": "DVGW DEUTSCHER VEREIN DES GAS- UNDWASSERFACHES - TECHNISCH-WISSENSCHAFTLICHER VEREIN EV",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:998527604:FR",
+                  "name": "UNIVERSITE DE TECHNOLOGIE DE BELFORT - MONTBELIARD",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999840887:IT",
+                  "name": "UNIVERSITA DEGLI STUDI DI MODENA E REGGIO EMILIA",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999867853:CZ",
+                  "name": "VYSOKA SKOLA CHEMICKO-TECHNOLOGICKA V PRAZE",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999869502:BG",
+                  "name": "TRAKIYSKI UNIVERSITET",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999885313:GB",
+                  "name": "UNIVERSITY OF ULSTER",
+                  "activity_type": "HES",
+                  "role": "associatedPartner",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999907526:GB",
+                  "name": "THE UNIVERSITY OF BIRMINGHAM",
+                  "activity_type": "HES",
+                  "role": "associatedPartner",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999977754:IT",
+                  "name": "POLITECNICO DI TORINO",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999986290:BE",
+                  "name": "UNIVERSITE LIBRE DE BRUXELLES",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999989782:NL",
+                  "name": "RIJKSUNIVERSITEIT GRONINGEN",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                }
+              ],
+              "market_participations": [
+                {
+                  "name": "KIC INNOENERGY SE",
+                  "activity_type": "PRC",
+                  "role": "participant",
+                  "ended": "false"
+                }
+              ]
+            }
+          ],
+          "website": "https://innoenergy.com/investors/",
+          "logo_url": "/assets/organisations/297aeb13ca1656a042204c7cf9f6a9ee.svg",
+          "logo_kind": "official_logo",
+          "logo_source_url": "https://innoenergy.com/investors/",
+          "logo_verification": "official_page_identity_inspected",
+          "logo_background": "light"
+        }
+      ],
+      "drafts": [
+        {
+          "kind": "market",
+          "match_id": "cordis:960652402:NL",
+          "result": {
+            "status": "drafted",
+            "recipient": "benelux@innoenergy.com",
+            "subject": "Research discussion: Clean energy investor and commercialisation ecosystem",
+            "body": "Hello KIC InnoEnergy SE team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nWe are exploring whether our experimental research on thermal storage and reuse of industrial heat could become a spin-out. We have not yet confirmed a paying customer or an industrial pilot, and we are seeking one complementary academic discussion plus one organisation that supports early clean-energy investment or research commercialisation.\n\nYour organisation’s published description states: \"InnoEnergy describes early-stage investment and commercialisation support for clean-energy innovations, sourcing from research labs and startups.\"\nSource: https://innoenergy.com/investors/\n\nThis prompted me to explore whether the documented activity could be relevant to our research. I am seeking feedback without assuming available facilities, data, funding or an agreed collaboration.\n\nDoes our project fall within your investment or commercialisation remit, including stage and geography, and which technical evidence or milestones would you need before considering it?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+            "generator": "model",
+            "match_id": "cordis:960652402:NL",
+            "recipient_source": {
+              "kind": "email",
+              "value": "benelux@innoenergy.com",
+              "purpose": "Regional enquiry or request for routing",
+              "person": "Published organisational routing contact",
+              "source_url": "https://innoenergy.com/contact/",
+              "scope": "Benelux office; startup investment applications should use the official startup application route",
+              "observed_at": "2026-11-18T20:01:20.614285+00:00"
+            },
+            "notice": "Editable draft only. Review this exact recipient and message before opening your email app."
+          }
+        }
+      ]
+    },
+    "N06": {
+      "original_output_sha256": "f862be8507a5d824417ff725f88c23787f63ca5b389b8eaab451627b0fd11431",
+      "matches": [],
+      "drafts": []
+    },
+    "N07": {
+      "original_output_sha256": "ce1033dcd15ae867ef4d801fa696c6a857d2a15c4f23252d962f57959d3a2f71",
+      "matches": [],
+      "drafts": []
+    },
+    "N08": {
+      "original_output_sha256": "3ba0c169878615f099efc2fc19a0315eaebe7cea1cf3306c719b0074c70f4d3a",
+      "matches": [],
+      "drafts": []
+    },
+    "N09": {
+      "original_output_sha256": "d4cb2909bdf43c3d68480ce3208e59ed9af93d62ef225ba28dd85651b8ae8ecb",
+      "matches": [
+        {
+          "id": "cordis:917626985:CH",
+          "kind": "market",
+          "category": "Industry partner",
+          "name": "LIMMAT SCIENTIFIC AG",
+          "title": "Organisation",
+          "country": "CH",
+          "location": "Switzerland",
+          "description": "Limmat ScientificPrecision and fast-response aerodynamic probe measurement technologies Limmat Scientific AG Customized measurement solutions Limmat Scientific is a world leader in precision and fast-response aerodynamic probe measurement technologies for Aerospace, Power Generation, Automotive, Medical and Process Engineering Industries. Limmat Scientific provides engineering services in the aero-thermal engineering sector, including calibration services for probes, measurement campaigns […]",
+          "source_url": "https://www.limmatscientific.ch/",
+          "source_date": "2026-11-18T20:58:52.449189+00:00",
+          "contacts": [
+            {
+              "kind": "email",
+              "value": "info@limmatscientific.ch",
+              "purpose": "Published general enquiry / routing contact",
+              "person": "Published organisational routing contact",
+              "source_url": "https://www.limmatscientific.ch/contact-us/",
+              "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+              "observed_at": "2026-11-18T21:01:13.767660+00:00"
+            }
+          ],
+          "email": "info@limmatscientific.ch",
+          "fit": "promising",
+          "evidence_level": "automatically_source_checked_description",
+          "evidence_label": "Automatically checked website description",
+          "evidence_quote": "Limmat Scientific provides engineering services in the aero-thermal engineering sector, including calibration services for probes, measurement campaigns […]",
+          "matched_contribution": "Could your probe calibration and measurement-campaign work inform heat-pump laboratory measurements and operating-behaviour studies?",
+          "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “Limmat Scientific provides engineering services in the aero-thermal engineering sector, including calibration services for probes, measurement campaigns […]” Suggested question: Could your probe calibration and measurement-campaign work inform heat-pump laboratory measurements and operating-behaviour studies?",
+          "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+          "gaps": [
+            "Organisation identity and capability scope require confirmation.",
+            "Current interest, resource access and contact suitability are unconfirmed.",
+            "A potential discussion does not establish interest, resources, access or market validation."
+          ],
+          "identity_note": "Automatic website/name/provenance checks passed (declared_organisation_identity). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+          "project_links": [
+            {
+              "project_id": "101187800",
+              "title": "Toroidal Propellers for Efficient and Sustainable Aviation",
+              "source_id": "cordis-project:101187800",
+              "source_url": "https://cordis.europa.eu/project/id/101187800",
+              "start_date": "2025-02-01",
+              "end_date": "2028-01-31",
+              "scheduled_current": true,
+              "academic_participants": [
+                {
+                  "id": "cordis:999461229:ES",
+                  "name": "FUNDACION CIDETEC",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999749610:GB",
+                  "name": "BRUNEL UNIVERSITY LONDON",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999852818:GR",
+                  "name": "PANEPISTIMIO IOANNINON",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999895692:GR",
+                  "name": "ARISTOTELIO PANEPISTIMIO THESSALONIKIS",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999977463:DE",
+                  "name": "TECHNISCHE UNIVERSITAET MUENCHEN",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                }
+              ],
+              "market_participations": [
+                {
+                  "name": "LIMMAT SCIENTIFIC AG",
+                  "activity_type": "PRC",
+                  "role": "associatedPartner",
+                  "ended": "false"
+                }
+              ]
+            },
+            {
+              "project_id": "101147454",
+              "title": "DEsigning, Manufacturing and Operating Quantification of Uncertainties to increase Aviation Safety",
+              "source_id": "cordis-project:101147454",
+              "source_url": "https://cordis.europa.eu/project/id/101147454",
+              "start_date": "2024-05-01",
+              "end_date": "2027-04-30",
+              "scheduled_current": true,
+              "academic_participants": [
+                {
+                  "id": "cordis:999895692:GR",
+                  "name": "ARISTOTELIO PANEPISTIMIO THESSALONIKIS",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999977366:NL",
+                  "name": "TECHNISCHE UNIVERSITEIT DELFT",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999993468:GB",
+                  "name": "IMPERIAL COLLEGE OF SCIENCE TECHNOLOGY AND MEDICINE",
+                  "activity_type": "HES",
+                  "role": "associatedPartner",
+                  "ended": "false"
+                }
+              ],
+              "market_participations": [
+                {
+                  "name": "LIMMAT SCIENTIFIC AG",
+                  "activity_type": "PRC",
+                  "role": "associatedPartner",
+                  "ended": "false"
+                }
+              ]
+            }
+          ],
+          "website": "https://www.limmatscientific.ch/"
+        }
+      ],
+      "drafts": [
+        {
+          "kind": "market",
+          "match_id": "cordis:917626985:CH",
+          "result": {
+            "status": "drafted",
+            "recipient": "info@limmatscientific.ch",
+            "subject": "Research discussion: Organisation",
+            "body": "Hello LIMMAT SCIENTIFIC AG team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nWe are studying measurements and operating behaviour of heat-pump systems and comparing our laboratory approach with a documented academic method. We are also considering realistic instrumentation for exploratory technical exchange with a European company, with no agreed pilot, facility access, funding or collaboration.\n\nYour organisation’s published description states: \"Limmat Scientific provides engineering services in the aero-thermal engineering sector, including calibration services for probes, measurement campaigns […]\"\nSource: https://www.limmatscientific.ch/\n\nThis prompted me to explore whether the documented activity could be relevant to our research. I am seeking feedback without assuming available facilities, data, funding or an agreed collaboration.\n\nCould the documented activity quoted above be relevant to our research, and what practical constraints should we consider?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+            "generator": "model",
+            "match_id": "cordis:917626985:CH",
+            "recipient_source": {
+              "kind": "email",
+              "value": "info@limmatscientific.ch",
+              "purpose": "Published general enquiry / routing contact",
+              "person": "Published organisational routing contact",
+              "source_url": "https://www.limmatscientific.ch/contact-us/",
+              "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+              "observed_at": "2026-11-18T21:01:13.767660+00:00"
+            },
+            "notice": "Editable draft only. Review this exact recipient and message before opening your email app."
+          }
+        }
+      ]
+    },
+    "N10": {
+      "original_output_sha256": "61c2414f16d2f4499f7650360cf7745f66e94e756ce3ada4087476a0448de898",
+      "matches": [
+        {
+          "id": "cordis:882662947:CH",
+          "kind": "market",
+          "category": "Industry partner",
+          "name": "diaxxo AG",
+          "title": "Organisation",
+          "country": "CH",
+          "location": "Switzerland",
+          "description": "The test cartridge is aimed to improve the public health situation by rapidly enabling the detection of variants of concern. The cartridge is designed for qualitative detection of variants of interest of the SARS-CoV-2 Viral RNA in saliva samples and it works in conjuction with diaxxoPCR .",
+          "source_url": "https://diaxxo.com/about/?trk=organization_guest_main-feed-card-text",
+          "source_date": "2026-11-18T21:36:26.685748+00:00",
+          "contacts": [
+            {
+              "kind": "email",
+              "value": "info@diaxxo.com",
+              "purpose": "Published general enquiry / routing contact",
+              "person": "Published organisational routing contact",
+              "source_url": "https://diaxxo.com/about/?trk=organization_guest_main-feed-card-text",
+              "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+              "observed_at": "2026-11-18T21:36:26.685748+00:00"
+            }
+          ],
+          "email": "info@diaxxo.com",
+          "fit": "promising",
+          "evidence_level": "automatically_source_checked_description",
+          "evidence_label": "Automatically checked website description",
+          "evidence_quote": "The cartridge is designed for qualitative detection of variants of interest of the SARS-CoV-2 Viral RNA in saliva samples and it works in conjuction with diaxxoPCR .",
+          "matched_contribution": "Could this cartridge-based viral RNA saliva workflow inform our sample-preparation and fluid-handling validation for portable molecular testing?",
+          "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “The cartridge is designed for qualitative detection of variants of interest of the SARS-CoV-2 Viral RNA in saliva samples and it works in conjuction with diaxxoPCR .” Suggested question: Could this cartridge-based viral RNA saliva workflow inform our sample-preparation and fluid-handling validation for portable molecular testing?",
+          "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+          "gaps": [
+            "Organisation identity and capability scope require confirmation.",
+            "Current interest, resource access and contact suitability are unconfirmed.",
+            "A potential discussion does not establish interest, resources, access or market validation."
+          ],
+          "identity_note": "Automatic website/name/provenance checks passed (declared_organisation_identity). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+          "project_links": [
+            {
+              "project_id": "101137132",
+              "title": "Pipeline for Rapid Diagnostics of Emergency Transboundary Infectious Diseases",
+              "source_id": "cordis-project:101137132",
+              "source_url": "https://cordis.europa.eu/project/id/101137132",
+              "start_date": "2024-01-01",
+              "end_date": "2027-12-31",
+              "scheduled_current": true,
+              "academic_participants": [
+                {
+                  "id": "cordis:867388163:HU",
+                  "name": "HUN-REN OKOLOGIAI KUTATOKOZPONT",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:951414122:ES",
+                  "name": "FUNDACION PRIVADA INSTITUTO DE SALUD GLOBAL BARCELONA",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999755818:SE",
+                  "name": "STATENS VETERINAERMEDICINSKA ANSTALT",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999851848:AT",
+                  "name": "VETERINAERMEDIZINISCHE UNIVERSITAET WIEN",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999854564:DE",
+                  "name": "UNIVERSITAET LEIPZIG",
+                  "activity_type": "HES",
+                  "role": "coordinator",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999979015:CH",
+                  "name": "EIDGENOESSISCHE TECHNISCHE HOCHSCHULE ZUERICH",
+                  "activity_type": "HES",
+                  "role": "associatedPartner",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999993080:FR",
+                  "name": "INSTITUT PASTEUR",
+                  "activity_type": "REC",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999994535:FI",
+                  "name": "HELSINGIN YLIOPISTO",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                },
+                {
+                  "id": "cordis:999995602:IT",
+                  "name": "UNIVERSITA DEGLI STUDI DI PADOVA",
+                  "activity_type": "HES",
+                  "role": "participant",
+                  "ended": "false"
+                }
+              ],
+              "market_participations": [
+                {
+                  "name": "diaxxo AG",
+                  "activity_type": "PRC",
+                  "role": "associatedPartner",
+                  "ended": "false"
+                }
+              ]
+            }
+          ],
+          "website": "https://diaxxo.com/about/?trk=organization_guest_main-feed-card-text"
+        }
+      ],
+      "drafts": [
+        {
+          "kind": "market",
+          "match_id": "cordis:882662947:CH",
+          "result": {
+            "status": "drafted",
+            "recipient": "info@diaxxo.com",
+            "subject": "Research discussion: Organisation",
+            "body": "Hello diaxxo AG team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nWe are investigating DNA/RNA sample preparation and fluid handling for portable molecular testing. This is an early laboratory research project without clinical validation or an agreed partner. The work focuses on enabling portable molecular testing through sample preparation and fluid-handling approaches.\n\nYour organisation’s published description states: \"The cartridge is designed for qualitative detection of variants of interest of the SARS-CoV-2 Viral RNA in saliva samples and it works in conjuction with diaxxoPCR .\"\nSource: https://diaxxo.com/about/?trk=organization_guest_main-feed-card-text\n\nThis prompted me to explore whether the documented activity could be relevant to our research. I am seeking feedback without assuming available facilities, data, funding or an agreed collaboration.\n\nBased on the research outlined above and your documented activity, which practical problem or workflow should we investigate, and what evidence would you need to assess its usefulness?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+            "generator": "model",
+            "match_id": "cordis:882662947:CH",
+            "recipient_source": {
+              "kind": "email",
+              "value": "info@diaxxo.com",
+              "purpose": "Published general enquiry / routing contact",
+              "person": "Published organisational routing contact",
+              "source_url": "https://diaxxo.com/about/?trk=organization_guest_main-feed-card-text",
+              "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+              "observed_at": "2026-11-18T21:36:26.685748+00:00"
+            },
+            "notice": "Editable draft only. Review this exact recipient and message before opening your email app."
+          }
+        }
+      ]
+    }
+  }
+}

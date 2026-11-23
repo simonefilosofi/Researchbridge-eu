@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-11-22T19:59:48.315463+00:00",
+  "frozen_product_and_input_hashes_unchanged": true,
+  "requests_and_responses_verified": 252,
+  "ledger_usage_matches_raw_responses": true,
+  "evidence_archive_unique_paths": true,
+  "restored_json_records_in_empty_directory": 953,
+  "grades_restored": 66,
+  "api_key_absent_from_archive": true,
+  "source_bound_emails_and_literal_quotes_all_observations": true,
+  "historical_result_counts_preserved": {
+    "complete_workflow": 3,
+    "repair": 8
+  },
+  "offline_report_regenerated_from_portable_archive": true,
+  "regenerated_metrics_identical": true,
+  "provider_calls_for_historical_report": 0
+}

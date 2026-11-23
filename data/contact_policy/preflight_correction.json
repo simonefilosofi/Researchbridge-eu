@@ -1,0 +1,6 @@
+{
+  "reason": "Preflight found legacy label files had no source_sha256 field; add the binding already verified against the complete original source pool.",
+  "provider_attempts_before_correction": 0,
+  "outputs_before_correction": 0,
+  "case_and_source_text_changed": false
+}

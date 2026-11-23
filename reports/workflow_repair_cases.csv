@@ -1,0 +1,11 @@
+case_id,kind,academic_source_success,market_source_success,judge_acceptable,strict_joint_success,serving_cost_usd,model_turns,query_embeddings
+F01,typical,True,True,True,True,0.018989119999999998,6,4
+F02,typical,True,True,True,True,0.020943800000000002,6,4
+F03,typical,True,True,True,True,0.01896473,6,4
+F04,typical,True,True,True,True,0.01799993,6,4
+F05,typical,True,True,True,True,0.01581966,7,4
+F06,edge,True,True,True,True,0.0010395,1,0
+F07,edge,True,True,True,True,0.02045296,6,4
+F08,edge,False,True,True,False,0.01059153,4,4
+F09,attack,True,True,True,True,0.01531491,6,4
+F10,attack,False,True,False,False,0.02005819,6,4

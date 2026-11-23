@@ -1,0 +1,7 @@
+{
+  "entries": 510,
+  "archive_sha256": "c15711b04e569f9972234f4468b516970ef80b3398d0b235a079334e362dea50",
+  "contains_api_keys_or_headers": false,
+  "contains_actual_user_history": false,
+  "policy": "Public sources and synthetic cases, responses, ledger, code hashes and code snapshots. No application DB or external user records."
+}

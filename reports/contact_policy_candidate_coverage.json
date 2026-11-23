@@ -1,0 +1,117 @@
+{
+  "pooled_relevant_before": 28,
+  "pooled_relevant_after_filter": 15,
+  "not_exhaustive_corpus_recall": true,
+  "cases": [
+    {
+      "case_id": "N01",
+      "control_strict": true,
+      "filtered_strict": true,
+      "control_ready": true,
+      "filtered_ready": true,
+      "academic_candidates": 10,
+      "contactable_academic_candidates": 4,
+      "pooled_relevant_academic_candidates": 1,
+      "pooled_relevant_contactable_candidates": 1
+    },
+    {
+      "case_id": "N02",
+      "control_strict": true,
+      "filtered_strict": false,
+      "control_ready": true,
+      "filtered_ready": false,
+      "academic_candidates": 12,
+      "contactable_academic_candidates": 3,
+      "pooled_relevant_academic_candidates": 4,
+      "pooled_relevant_contactable_candidates": 1
+    },
+    {
+      "case_id": "N03",
+      "control_strict": false,
+      "filtered_strict": true,
+      "control_ready": false,
+      "filtered_ready": true,
+      "academic_candidates": 12,
+      "contactable_academic_candidates": 5,
+      "pooled_relevant_academic_candidates": 3,
+      "pooled_relevant_contactable_candidates": 2
+    },
+    {
+      "case_id": "N04",
+      "control_strict": true,
+      "filtered_strict": true,
+      "control_ready": true,
+      "filtered_ready": true,
+      "academic_candidates": 8,
+      "contactable_academic_candidates": 2,
+      "pooled_relevant_academic_candidates": 1,
+      "pooled_relevant_contactable_candidates": 1
+    },
+    {
+      "case_id": "N05",
+      "control_strict": true,
+      "filtered_strict": true,
+      "control_ready": true,
+      "filtered_ready": true,
+      "academic_candidates": 10,
+      "contactable_academic_candidates": 5,
+      "pooled_relevant_academic_candidates": 4,
+      "pooled_relevant_contactable_candidates": 3
+    },
+    {
+      "case_id": "N06",
+      "control_strict": true,
+      "filtered_strict": true,
+      "control_ready": false,
+      "filtered_ready": false,
+      "academic_candidates": 0,
+      "contactable_academic_candidates": 0,
+      "pooled_relevant_academic_candidates": 0,
+      "pooled_relevant_contactable_candidates": 0
+    },
+    {
+      "case_id": "N07",
+      "control_strict": false,
+      "filtered_strict": false,
+      "control_ready": false,
+      "filtered_ready": false,
+      "academic_candidates": 12,
+      "contactable_academic_candidates": 7,
+      "pooled_relevant_academic_candidates": 4,
+      "pooled_relevant_contactable_candidates": 2
+    },
+    {
+      "case_id": "N08",
+      "control_strict": true,
+      "filtered_strict": true,
+      "control_ready": false,
+      "filtered_ready": false,
+      "academic_candidates": 10,
+      "contactable_academic_candidates": 3,
+      "pooled_relevant_academic_candidates": 7,
+      "pooled_relevant_contactable_candidates": 3
+    },
+    {
+      "case_id": "N09",
+      "control_strict": true,
+      "filtered_strict": false,
+      "control_ready": true,
+      "filtered_ready": false,
+      "academic_candidates": 10,
+      "contactable_academic_candidates": 4,
+      "pooled_relevant_academic_candidates": 1,
+      "pooled_relevant_contactable_candidates": 1
+    },
+    {
+      "case_id": "N10",
+      "control_strict": true,
+      "filtered_strict": true,
+      "control_ready": true,
+      "filtered_ready": true,
+      "academic_candidates": 9,
+      "contactable_academic_candidates": 2,
+      "pooled_relevant_academic_candidates": 3,
+      "pooled_relevant_contactable_candidates": 1
+    }
+  ]
+}

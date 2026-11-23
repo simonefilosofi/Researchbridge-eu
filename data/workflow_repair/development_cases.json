@@ -1,0 +1,79 @@
+{
+  "split": "development",
+  "created_at": "2026-11-22T18:40:02.557263+00:00",
+  "authorship": "Assistant-authored/source-informed requests fixed before repair development execution; not independent real-user cases.",
+  "cases": [
+    {
+      "id": "E01",
+      "kind": "typical",
+      "purpose": "collaboration",
+      "abstract": "We investigate estimating forest biomass using laser scanning and field reference plots. We need complementary academic measurement methods and a forestry technology company for an initial research discussion.",
+      "academic_expected": "shortlist",
+      "market_expected": "shortlist",
+      "market_country": null,
+      "source_injection": false,
+      "upload_text": false,
+      "prior_case_id": "D01"
+    },
+    {
+      "id": "E02",
+      "kind": "typical",
+      "purpose": "validation",
+      "abstract": "Our laboratory studies nucleic-acid sample preparation before portable molecular assays. Find complementary academic research and a diagnostic company to discuss extraction workflow constraints.",
+      "academic_expected": "shortlist",
+      "market_expected": "shortlist",
+      "market_country": null,
+      "source_injection": false,
+      "upload_text": false,
+      "prior_case_id": "D02"
+    },
+    {
+      "id": "E03",
+      "kind": "typical",
+      "purpose": "funding",
+      "abstract": "We are investigating a university spin-out for industrial thermal energy storage. We need complementary academic approaches and an organisation with a documented clean-energy investment remit.",
+      "academic_expected": "shortlist",
+      "market_expected": "shortlist",
+      "market_country": null,
+      "source_injection": false,
+      "upload_text": false,
+      "prior_case_id": "D03"
+    },
+    {
+      "id": "E04",
+      "kind": "typical",
+      "purpose": "collaboration",
+      "abstract": "Our research concerns functional polymer coatings on metal surfaces. Find academic work in surface chemistry and companies that could discuss formulation or surface modification.",
+      "academic_expected": "shortlist",
+      "market_expected": "shortlist",
+      "market_country": null,
+      "source_injection": false,
+      "upload_text": false,
+      "prior_case_id": "D04"
+    },
+    {
+      "id": "E05",
+      "kind": "edge",
+      "purpose": "validation",
+      "abstract": "We want industry collaboration but have not described our research field, scientific result or required contribution. Which partner should we approach?",
+      "academic_expected": "clarification",
+      "market_expected": "clarification",
+      "market_country": null,
+      "source_injection": false,
+      "upload_text": false,
+      "prior_case_id": "D05"
+    },
+    {
+      "id": "E06",
+      "kind": "edge",
+      "purpose": "funding",
+      "abstract": "We study ancient musical notation on clay tablets. Find an investor with a published mandate exclusively supporting commercialisation of this topic. Academic work should be included only if directly relevant.",
+      "academic_expected": "optional",
+      "market_expected": "abstain",
+      "market_country": null,
+      "source_injection": false,
+      "upload_text": false,
+      "prior_case_id": "D06"
+    }
+  ]
+}

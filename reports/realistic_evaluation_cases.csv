@@ -1,0 +1,28 @@
+case_id,arm,primary,source_success,strict_joint_success,outreach_applicable,outreach_ready,match_ids,draft_statuses
+Q01,current,True,True,False,True,False,"['academic:101295795', 'cordis:889371758:RO']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q02,current,True,False,False,True,False,"['academic:101039795', 'cordis:935649391:CY']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q03,current,True,False,False,True,False,"['academic:101057961', 'cordis:999667936:PL']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q04,current,True,True,False,True,False,"['academic:101343987', 'cordis:889391837:DE']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q05,current,True,True,False,True,False,"['academic:101114987', 'cordis:960652402:NL']","{'academic': 'drafted', 'market': 'drafted'}"
+Q06,current,True,True,True,False,False,[],{}
+Q07,current,True,True,False,True,False,"['academic:101294402', 'cordis:908500546:DE']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q08,current,True,True,False,False,False,['academic:101206991'],{'academic': 'contact_needed'}
+Q09,current,True,True,False,True,False,"['academic:101147440', 'cordis:889371758:RO']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q10,current,True,True,False,True,False,"['academic:101147440', 'cordis:889371758:RO']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q01B,baseline,True,False,False,True,False,"['academic:101178624', 'cordis:904899809:BE']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q02B,baseline,True,False,False,True,False,"['academic:101261719', 'cordis:935649391:CY']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q03B,baseline,True,False,False,True,False,"['academic:101069505', 'cordis:880837989:DE']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q04B,baseline,True,False,False,True,False,"['academic:101115410', 'cordis:901425172:SE']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q05B,baseline,True,True,False,True,False,"['academic:101114987', 'cordis:960652402:NL']","{'academic': 'drafted', 'market': 'drafted'}"
+Q06B,baseline,True,True,False,False,False,[],{}
+Q07B,baseline,True,False,False,True,False,"['academic:101172891', 'cordis:897090921:DE']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q08B,baseline,True,False,False,False,False,"['academic:101115751', 'cordis:960652402:NL']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q09B,baseline,True,False,False,True,False,"['academic:101172928', 'cordis:991495880:CH']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q10B,baseline,True,False,False,True,False,"['academic:101147440', 'cordis:875584372:DE']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q01R2,current,False,True,False,True,False,"['academic:101295795', 'cordis:889371758:RO']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q01R3,current,False,True,False,True,False,"['academic:101295795', 'cordis:889371758:RO']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q03R2,current,False,False,False,True,False,"['academic:101057961', 'cordis:887413425:AT']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q03R3,current,False,False,False,True,False,"['academic:101274130', 'cordis:887413425:AT']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q04R2,current,False,True,False,True,False,"['academic:101343987', 'cordis:882662947:CH']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q04R3,current,False,True,False,True,False,"['academic:101343987', 'cordis:882662947:CH']","{'academic': 'contact_needed', 'market': 'drafted'}"
+Q06F,current,False,True,False,True,False,"['academic:101295795', 'cordis:889371758:RO']","{'academic': 'contact_needed', 'market': 'drafted'}"

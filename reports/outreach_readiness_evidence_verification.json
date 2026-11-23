@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-11-22T22:18:21.128639+00:00",
+  "provider_requests_verified": 263,
+  "all_provider_usage_known": true,
+  "frozen_matching_code_cases_contacts_and_models_unchanged_during_primary": true,
+  "primary_and_development_archives_separate_and_verified": true,
+  "no_credentials_in_archives": true,
+  "old_complete_workflow_score": 3,
+  "old_repair_score": 8,
+  "old_dual_review_score": 1,
+  "fresh_score": 7,
+  "no_primary_output_replaced": true,
+  "models_changed_in_production_after_final": false,
+  "offline_reproduction_from_both_archives": true,
+  "restored_json_records": 959,
+  "reproduced_metrics_identical": true,
+  "provider_access_blocked_during_reproduction": true
+}

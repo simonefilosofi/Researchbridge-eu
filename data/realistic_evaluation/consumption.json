@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-11-22T19:59:13.436719+00:00",
+  "primary_cases_consumed": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10"
+  ],
+  "no_primary_answer_replaced": true,
+  "later_tuning_requires_new_cases": true,
+  "source_behaviour_passes": 8,
+  "strict_dual_passes": 1,
+  "judge_disagreement_unresolved": true
+}

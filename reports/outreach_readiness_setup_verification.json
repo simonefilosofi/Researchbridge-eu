@@ -1,0 +1,32 @@
+{
+  "assets": {
+    "projects": 2095,
+    "document_vectors": 2095,
+    "industry_notes": 25,
+    "corpus_fingerprint": "03c999913c1b204d3866ef8b6b336e83e1cae8bd6716dce19d2738f726e1f855",
+    "restored_academic_files": [
+      "full_abstract.db",
+      "rag_embeddings.db",
+      "industry_embeddings.json"
+    ],
+    "restored_market_index": true,
+    "api_calls": 0
+  },
+  "http_status": true,
+  "local_discovery_matches": 4,
+  "sourced_template_recipient": true,
+  "txt_upload": true,
+  "api_requests": 0,
+  "credentials_copied": false,
+  "email_sent": false,
+  "verification_scope": "Clean working-tree checkout on this machine, not a different teammate/OS.",
+  "source_files": 8355,
+  "python_tests": {
+    "exit_code": 0,
+    "summary": "opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/decoder.py:345: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x104f24400>\n  obj, end = self.raw_decode(s, idx=_w(s, 0).end())\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/decoder.py:345: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x104f244f0>\n  obj, end = self.raw_decode(s, idx=_w(s, 0).end())\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n........................................................................................................................................\n----------------------------------------------------------------------\nRan 313 tests in 3.301s\n\nOK (skipped=11)\n"
+  },
+  "frontend_tests": {
+    "exit_code": 0,
+    "summary": "Frontend contract: 25 email, image and stale-service checks passed. No email app opened.\n"
+  }
+}

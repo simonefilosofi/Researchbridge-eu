@@ -1,0 +1,8 @@
+{
+  "entries": 146,
+  "archive_sha256": "d24bd41c1db2c336c0fd0d458f8dd2c3c04f2c2194f2ed469ba5ebfdf9b20772",
+  "primary_evidence_sha256": "276a06bb7cbd392bc55e03fc5fa5ce4fa297221b0090842b222a363eef4d7627",
+  "primary_provider_attempts": 227,
+  "later_provider_attempts": 36,
+  "contains_auth_headers_or_api_keys": false
+}

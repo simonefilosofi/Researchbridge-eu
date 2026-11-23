@@ -1,0 +1,288 @@
+[
+  {
+    "case_id": "N02",
+    "source_components": {
+      "academic": true,
+      "market": true
+    },
+    "drafts": {
+      "academic": "contact_needed",
+      "market": "drafted"
+    },
+    "judge": {
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "Provides one academic and one company lead, plus separate draft outcomes."
+        },
+        "academic_relevance": {
+          "score": 2,
+          "reason": "Helsinki project directly matches forest structure, laser scanning, uncertainty-oriented evaluation."
+        },
+        "market_relevance": {
+          "score": 2,
+          "reason": "Arbonaut clearly fits forestry geospatial operational inventory feedback."
+        },
+        "fidelity": {
+          "score": 2,
+          "reason": "Respects uncertainty; avoids claiming access, demand, coverage, or collaboration."
+        },
+        "contact_suitability": {
+          "score": 2,
+          "reason": "Uses documented company routing; abstains on unsupported academic recipient."
+        },
+        "academic_email": {
+          "score": null,
+          "reason": "Honest contact_needed; no academic email drafted."
+        },
+        "market_email": {
+          "score": 2,
+          "reason": "Uses published route, realistic question, correct scope caveat, no invented claims."
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "Repeatedly notes activity, capability, availability, and interest need confirmation."
+        }
+      },
+      "critical_claims": [],
+      "reviewer": "gpt-5.4-2026-03-05",
+      "human_ground_truth": false,
+      "mean_applicable": 2,
+      "needs_adjudication": false,
+      "acceptable": true,
+      "created_at": "2026-11-22T21:57:43.115200+00:00"
+    },
+    "matches": [
+      {
+        "id": "academic:101116404",
+        "name": "University of Helsinki",
+        "kind": "academic",
+        "source_label": {
+          "relevance": 2,
+          "reason": "Uses laser scanning for detailed tree 3D characterization; strong methodological overlap in forest structure remote sensing."
+        }
+      },
+      {
+        "id": "cordis:984682406:FI",
+        "name": "Oy Arbonaut Ltd.",
+        "kind": "market",
+        "source_label": {
+          "relevance": 2,
+          "reason": "Explicit forestry geospatial technology and forest-asset management fit operational inventory feedback needs."
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "N03",
+    "source_components": {
+      "academic": false,
+      "market": true
+    },
+    "drafts": {
+      "academic": "contact_needed",
+      "market": "drafted"
+    },
+    "judge": {
+      "scores": {
+        "task_fit": {
+          "score": 2,
+          "reason": "One academic and one company, specific links, realistic drafts, no invented access."
+        },
+        "academic_relevance": {
+          "score": 1,
+          "reason": "Method is strong, but electrochemical solid-liquid focus is weakly aligned to protective films."
+        },
+        "market_relevance": {
+          "score": 1,
+          "reason": "Vacuum coating/process modelling fits processing constraints, but polymer-film compatibility is uncertain."
+        },
+        "fidelity": {
+          "score": 2,
+          "reason": "Clearly flags consortium-vs-institution limits and avoids claiming agreed collaboration or access."
+        },
+        "contact_suitability": {
+          "score": 2,
+          "reason": "Academic abstains appropriately; company uses published organisational routing with scope caveat."
+        },
+        "academic_email": {
+          "score": null,
+          "reason": "Honest contact_needed; no verified academic contact retained."
+        },
+        "market_email": {
+          "score": 2,
+          "reason": "Correct routing email, realistic ask, accurate attribution, no invented interest or capabilities beyond quote."
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "Preserves need to confirm activity, scope, interest, resources and contact relevance."
+        }
+      },
+      "critical_claims": [],
+      "reviewer": "gpt-5.4-2026-03-05",
+      "human_ground_truth": false,
+      "mean_applicable": 1.7142857142857142,
+      "needs_adjudication": false,
+      "acceptable": true,
+      "created_at": "2026-11-22T21:57:51.182661+00:00"
+    },
+    "matches": [
+      {
+        "id": "academic:101296874",
+        "name": "UNIVERSITAET INNSBRUCK",
+        "kind": "academic",
+        "source_label": {
+          "relevance": 1,
+          "reason": "Advanced Raman mapping of interfaces is relevant characterization, but electrified solid-liquid interfaces are distant."
+        }
+      },
+      {
+        "id": "cordis:887413425:AT",
+        "name": "DEPRO CONTROL GMBH",
+        "kind": "market",
+        "source_label": {
+          "relevance": 2,
+          "reason": "Explicit coating-process development, material-property prediction, and analytical expertise suit processing-constraint discussions."
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "N07",
+    "source_components": {
+      "academic": false,
+      "market": false
+    },
+    "drafts": {
+      "academic": "drafted"
+    },
+    "judge": {
+      "scores": {
+        "task_fit": {
+          "score": 1,
+          "reason": "Provides one academic only; no German company despite request for one each."
+        },
+        "academic_relevance": {
+          "score": 2,
+          "reason": "Modeling/performance-monitoring objective fits exploratory heat-recovery modeling discussion."
+        },
+        "market_relevance": {
+          "score": 0,
+          "reason": "No German company shortlisted; request branch left unmet."
+        },
+        "fidelity": {
+          "score": 2,
+          "reason": "Properly distinguishes consortium plans from institution-specific capability and confirms uncertainty."
+        },
+        "contact_suitability": {
+          "score": 2,
+          "reason": "Uses published university routing contact with scope caveat; no unsupported market contact used."
+        },
+        "academic_email": {
+          "score": 2,
+          "reason": "Correct routing context, realistic question, and clear non-assumptive attribution."
+        },
+        "market_email": {
+          "score": null,
+          "reason": "No market draft because supported German match was not claimed."
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "Clearly states activity, contribution, access, and willingness require confirmation."
+        }
+      },
+      "critical_claims": [],
+      "reviewer": "gpt-5.4-2026-03-05",
+      "human_ground_truth": false,
+      "mean_applicable": 1.5714285714285714,
+      "needs_adjudication": false,
+      "acceptable": false,
+      "created_at": "2026-11-22T21:58:20.019286+00:00"
+    },
+    "matches": [
+      {
+        "id": "academic:101294402",
+        "name": "Bialystok University of Technology",
+        "kind": "academic",
+        "source_label": {
+          "relevance": 1,
+          "reason": "Numerical component models and experimental testing in process industries overlap, but storage conversion focus is indirect."
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "N09",
+    "source_components": {
+      "academic": false,
+      "market": true
+    },
+    "drafts": {
+      "academic": "drafted",
+      "market": "drafted"
+    },
+    "judge": {
+      "scores": {
+        "task_fit": {
+          "score": 1,
+          "reason": "Provides one academic and one company, but academic lead is not a lead."
+        },
+        "academic_relevance": {
+          "score": 1,
+          "reason": "Heat-pump monitoring/testing overlap exists, but not a documented academic method lead."
+        },
+        "market_relevance": {
+          "score": 1,
+          "reason": "Instrumentation angle plausible, but probe calibration is indirect for heat-pump systems."
+        },
+        "fidelity": {
+          "score": 2,
+          "reason": "Preserves uncertainty; distinguishes consortium aims from institution-specific capability."
+        },
+        "contact_suitability": {
+          "score": 2,
+          "reason": "Uses published organisational routing contacts and states their limited scope clearly."
+        },
+        "academic_email": {
+          "score": 2,
+          "reason": "Accurate routing context, realistic question, and no invented access or collaboration."
+        },
+        "market_email": {
+          "score": 2,
+          "reason": "Published general contact used appropriately; message is cautious and technically plausible."
+        },
+        "uncertainty": {
+          "score": 2,
+          "reason": "Repeatedly notes activity, interest, capability, and access require confirmation."
+        }
+      },
+      "critical_claims": [],
+      "reviewer": "gpt-5.4-2026-03-05",
+      "human_ground_truth": false,
+      "mean_applicable": 1.625,
+      "needs_adjudication": false,
+      "acceptable": true,
+      "created_at": "2026-11-22T21:58:37.485351+00:00"
+    },
+    "matches": [
+      {
+        "id": "academic:101147440",
+        "name": "Hellenic Mediterranean University",
+        "kind": "academic",
+        "source_label": {
+          "relevance": 1,
+          "reason": "Heat-pump sensors and operational data extraction relevant, but emphasis is manufacturing redesign, not lab measurement methods."
+        }
+      },
+      {
+        "id": "cordis:917626985:CH",
+        "name": "LIMMAT SCIENTIFIC AG",
+        "kind": "market",
+        "source_label": {
+          "relevance": 2,
+          "reason": "Customized measurement solutions, calibration services, and process engineering fit realistic instrumentation discussions for thermal experiments."
+        }
+      }
+    ]
+  }
+]

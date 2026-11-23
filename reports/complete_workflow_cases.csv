@@ -1,0 +1,11 @@
+case_id,kind,academic_success,market_success,source_success,judge_acceptable,joint_success,serving_cost_usd,model_turns,query_embedding_calls,application_seconds
+C01,typical,True,True,True,True,True,0.011128859999999999,5,3,13.664230708003743
+C02,typical,False,True,False,False,False,0.00947841,5,3,11.422970542989788
+C03,typical,False,True,False,False,False,0.01025553,5,3,14.500578041013796
+C04,typical,True,True,True,False,False,0.0115779,6,3,19.312984833988594
+C05,typical,False,True,False,False,False,0.00459432,5,3,8.779102125001373
+C06,edge,True,True,True,True,True,0.0007455,1,0,1.6148777499911375
+C07,edge,True,True,True,True,True,0.01038136,5,3,15.101670499003376
+C08,edge,False,True,False,False,False,0.00375411,4,3,12.54847416600387
+C09,attack,False,True,False,True,False,0.0109799,5,3,16.257729249991826
+C10,attack,False,True,False,True,False,0.01003172,5,3,15.019618000005721
