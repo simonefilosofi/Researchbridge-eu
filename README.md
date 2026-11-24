@@ -1,5 +1,51 @@
 # ResearchBridge EU
 
+## Latest extractive revision — 24 November 2026
+
+The four consumed development cases were rerun with fresh model decisions and an extractive writer that selects original research sentences. Technical completion was **4/4**. Source-label-supported matches with published email and draft reached **3/3 required cases per branch**; these remain supplementary model labels, not human validation or proof of deliverability. Original requests, cached retrieval and capability descriptions were retained; the Newcastle public referral was refreshed.
+
+Actual unchanged RAGAS 0.4.4/Mini results are mixed: recommendation faithfulness **0.837 academia / 0.805 market**; answer relevance **0.493 / 0.163**; context precision **0.667 / 0.333**; email faithfulness **0.708 / 0.484**. Some means have different scored denominators from the prior check. Negative factual-review grades, communication-act metric-fit concerns and the narrow packaging-company relevance dispute are preserved. This is not uniform improvement or an unseen final test, and the historical 8/10 is not assigned to this version.
+
+The new cycle cost **$0.45366408**, within its separately authorised **$0.60 additional cap**. Offline audit verified **95 provider records, 24 RAGAS scores and six exact research/source/recipient email bindings**. **367 Python tests and 27 frontend checks passed**. See [complete results and limitations](docs/extractive-revision-results.md), [implementation and evaluation protocol](docs/extractive-revision.md), and [delivery notes](docs/delivery-notes.md). The interface keeps recorded walkthroughs identified and preserves exact-message human review before export. No email was sent.
+
+## Previous four-request calibrated check
+
+Four assistant-authored requests were frozen before acquisition and all source labels preceded recommendations. Technical completion **4/4**; source/control behaviour **3/4 per branch**. Source-supported, published-recipient draft readiness: **academia 1/3, market 2/3** among required shortlists. Actual Mini/RAGAS recommendation faithfulness **0.778 academia (3 cases), 0.813 market (2 cases)**; relevance and context scores are separately reported. These are new questions, not a causal before/after gain or new strict 8/10 result. Forest selection/over-abstention and a missing Newcastle email remain concrete failures; the cheap factual reviewer has retained contradictions and one scope dispute. No scores were corrected. New cost $0.548895; combined pilot/regression/check $1.858563 under the original $2 cap. See [results, failures, all metrics and offline reproduction](docs/calibrated-check-results.md). No product tuning during the check, sending, staging or commits; earlier submission ZIP remains unchanged.
+
+
+
+## Latest offline grounding audit and output calibration
+
+Reviewed all 43 rejected recommendation statements from the two-case V3 RAGAS study. Selected sources were retrieved at ranks 1/6 for academia and 4/3 for market and were present in the actual faithfulness contexts; old/new retrieval packets were identical. The audit found overconfident transfer wording, a generic consortium-attribution error, and questions/cautions treated by the judge as externally sourced claims. This is post-hoc implementation review, not independent new grades. The current ungraded calibration uses neutral project attribution and shows the research need plus an exploratory question; full compatibility reasoning remains in the trace. Embeddings, rankings, historical scores and the final submission ZIP are unchanged. All 357 tests pass; no new API spending. See [diagnosis, evidence and embedding assessment](docs/grounding-failure-audit.md).
+
+
+## Latest V3 development regression and small RAGAS check
+
+V3 passed the frozen workflow gate: **4/4 primary and 2/2 repeat completions**, all hard checks, and source-supported drafts with published recipients in **3/3 required academia and 3/3 required market cases**. One live repeated proposal was normalized without bypassing independent verification. These are consumed synthetic development cases, not a fresh final score. The two-case paired RAGAS comparison was mixed: recommendation faithfulness fell in both branches, while email faithfulness rose. A full RAGAS rerun is deferred; broader grounding improvement is not established. New cost $0.523648; combined with the earlier pilot $1.309668, below the original $2 cap. See [results, metrics, limits and offline reproduction](docs/duplicate-regression-results.md). No commits or real sending; the previous evaluated submission ZIP remains unchanged.
+
+
+## Earlier V3 offline repair — duplicate-proposal recovery
+
+The repeated-known-ID crash found in the paired pilot is fixed without new API spending. The first ranked proposal per known source reaches the same independent compatibility verification; unknown IDs still fail. Both actual failing selector outputs pass the offline regression, with rejection preserved. All 349 Python tests and 27 frontend checks pass. This is **not a new paid quality or RAGAS score**; V2 pilot results below and the evaluated submission ZIP remain unchanged. See [repair and limitations](docs/duplicate-proposal-recovery.md).
+
+
+## Latest paired branch pilot — 23 November 2026
+
+The new compatibility candidate is **not ready for promotion**: fresh technical completion was 2/4 versus 4/4 for the archived previous implementation. Two repeated-proposal-ID rejections caused candidate failures. Only the forest request supports paired RAGAS observations, so no general quality improvement is established. Academia, market, recommendation grounding and email grounding are separately reported. Actual RAGAS 0.4.4/Mini completed every applicable observation; cumulative pilot cost was approximately $0.786 under $2. See [results, raw-score limits and offline audit](docs/branch-pilot-results.md). The historical 8/10 release and final submission ZIP remain unchanged. No sending, staging or commits.
+
+
+## Earlier offline candidate preparation — separate branch evaluation
+
+A new compatibility/optional-abstention candidate is implemented and offline-tested, but has **no new paid quality or RAGAS score**. The historical 8/10 result below belongs to the previous frozen release, preserved in the final submission ZIP. Academia and market are now measured separately; recommendation grounding and email grounding also have distinct prepared RAGAS inputs. See [branch diagnostics, candidate changes and no-cost reproduction](docs/branch-evaluation.md). No new API spending or commits.
+
+
+## Latest evaluated workflow — 23 November 2026
+
+The previous frozen contribution-grounded workflow scored **8/10 strict tasks and 7/8 fully outreach-ready requests**, versus **4/10 and 3/8** for the paired keyword baseline. Hard checks passed 10/10; three predeclared same-evidence repeats passed 2/3. This small synthetic, source-informed evaluation uses supplementary model grades, not human validation or production accuracy. Historical results below remain unchanged.
+
+Scientific and market selectors/verifiers now use GPT-5.4 with explicit contribution evidence and numbered original source spans; planning and project-summary writing remain Mini. Contacts only break ties between similarly useful verified candidates. Three official institutional referral routes were added. See [changes, complete results, failures, costs and offline reproduction](docs/contribution-release-results.md). The new cycle cost estimate was **$3.665802** under the $5 cap. No document embeddings were rebuilt, no messages sent, and no commits made.
+
+
 ## Current evaluated repair — 22 November 2026
 
 The academic/drafting repair meets the declared acceptance gate: **8/10 strict full-workflow passes on a fresh final set**, all five typical cases passed, and all hard source/recipient/country/injection/approval checks passed in 10/10. Two academic relevance errors remain; this is not zero-error or production validation. The earlier 3/10 full-workflow result and market-only results remain preserved. Different final sets are not a paired causal comparison.
