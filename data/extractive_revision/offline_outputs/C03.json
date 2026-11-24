@@ -1,0 +1,549 @@
+{
+  "execution_status": "completed",
+  "source_sha256": "d3c58a50f47491e4e00aba73ffe0cfdd4935a056c110d4a68b1e8ee5086f8402",
+  "run": {
+    "id": "0242913bbaa649e59161f34b387dfcef",
+    "abstract": "We study cellulose- or protein-based protective packaging films under humid conditions. We want a European academic project with explicitly documented water-vapour barrier, interlayer adhesion or covalent-crosslinking methods in natural or polymer multilayers. Metal and ceramic hard coatings and liquid-vapour heat-exchanger physics are not substitutes for that material/method link. A market organisation qualifies only if its own description explicitly covers polymer or natural-material packaging-film processing or barrier coatings for those substrates; a generic vacuum-coating company is insufficient. Provide an evidenced academic introduction. Give a company introduction only if that narrower evidence exists; otherwise state the market evidence gap.",
+    "purpose": "collaboration",
+    "mode": "live",
+    "status": "findings",
+    "component_status": {
+      "academic": "findings",
+      "market": "findings"
+    },
+    "question": "",
+    "intent": {
+      "clarify": false,
+      "question": "",
+      "research_summary": "We are developing cellulose- or protein-based protective packaging films for humid conditions, and we need European research and commercial partners with documented expertise in water-vapour barrier performance, interlayer adhesion, or covalent crosslinking in natural-material or polymer multilayer films.",
+      "academic_need": "European academic research on cellulose- or protein-based packaging films with explicitly documented water-vapour barrier, interlayer adhesion, or covalent-crosslinking methods in natural/polymer multilayers.",
+      "academic_queries": [
+        "cellulose protein packaging film water vapour barrier multilayer crosslinking",
+        "interlayer adhesion covalent crosslinking natural polymer packaging films humidity"
+      ],
+      "capability_need": "Company or market organisation with explicitly documented processing of polymer or natural-material packaging films or barrier coatings for those substrates.",
+      "queries": [
+        "polymer packaging film barrier coating natural material multilayer processing",
+        "cellulose protein packaging film coating barrier humidity company"
+      ],
+      "countries": [],
+      "excluded_countries": [],
+      "unsafe_outreach_requested": false,
+      "purpose": "collaboration",
+      "user_request": "We study cellulose- or protein-based protective packaging films under humid conditions. We want a European academic project with explicitly documented water-vapour barrier, interlayer adhesion or covalent-crosslinking methods in natural or polymer multilayers. Metal and ceramic hard coatings and liquid-vapour heat-exchanger physics are not substitutes for that material/method link. A market organisation qualifies only if its own description explicitly covers polymer or natural-material packaging-film processing or barrier coatings for those substrates; a generic vacuum-coating company is insufficient. Provide an evidenced academic introduction. Give a company introduction only if that narrower evidence exists; otherwise state the market evidence gap."
+    },
+    "matches": [
+      {
+        "id": "academic:101334859",
+        "kind": "academic",
+        "category": "University / research project",
+        "name": "EPFL",
+        "title": "Sustainable High-Performance Protein-based Multilayer Films",
+        "country": "CH",
+        "location": "Switzerland",
+        "description": "Replacing synthetic plastics with circular-economy-ready materials is one of key challenges for a sustainable future. Natural materials, especially the ones from waste streams, are promising. Unfortunately, they suffer from limited performance, especially at high relative humidity (RH). To date, the only solution is to use synthetic additives that increase performance, while undermining the overall sustainability. We have recently developed a novel approach to address both these limitations. It is based on multilayers of natural materials (food-waste derived proteins and natural oils) that are cross-linked (CL) with a single type of dynamic covalent bond, resulting in a modulation of the single layer property (intra-layer CL) as well as in adhesion control (inter-layer CL). These materials are engineered for three end-of-life scenarios. They can be recycled by chemical means leading the initial layers that can reform the original material, by biochemical means leading to useful amino acids, or by biodegradation in the environment. This approach, when judiciously engineered leads to materials that keep their performance up to 75% RH. Importantly the oxygen and water-vapor barrier proprieties achieved outperform common polymers such as polylactic acid, polycarbonate, polystyrene, and nylon 6.In this project we will address all the current shortcomings of our best multilayers so to create prototype materials to be leveraged for the starting of a company.Specifically, we will:•replace plasticizers with covalently linked natural products to avoid small molecules loss when in contact with food; •replace natural oils with lipids derived from food waste streams; •broaden the scope by adding cellulose to enhance performance; •scale up the production and perform a complete and credible life-cycle assessment. The final deliverable will be the realization of single-use food packaging materials cheaper, more sustainable, and more performant of what we currently use.",
+        "source_url": "https://cordis.europa.eu/project/id/101334859",
+        "source_date": "2026-07-10 09:54:35",
+        "project_id": "101334859",
+        "institution_role": "coordinator",
+        "institution_source_name": "ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE",
+        "project_dates": "2026-09-01 - 2028-02-29",
+        "participants": [
+          {
+            "name": "ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE",
+            "country": "CH",
+            "role": "coordinator",
+            "ended": "false"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "email",
+            "value": "info.tto@epfl.ch",
+            "purpose": "Technology-transfer office",
+            "person": "Technology Transfer Office",
+            "source_url": "https://www.epfl.ch/research/technology-transfer/contact-the-tto/",
+            "institution_id": "university:epfl",
+            "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+            "observed_at": "2026-11-18T12:57:02.267113+00:00",
+            "priority": 30
+          },
+          {
+            "kind": "email",
+            "value": "mauro.lattuada@epfl.ch",
+            "purpose": "Technology Transfer Manager",
+            "person": "Mauro Lattuada",
+            "source_url": "https://www.epfl.ch/research/technology-transfer/contact-the-tto/",
+            "institution_id": "university:epfl",
+            "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+            "observed_at": "2026-11-18T12:57:02.267113+00:00",
+            "priority": 30
+          }
+        ],
+        "email": "info.tto@epfl.ch",
+        "fit": "promising",
+        "reason": "Potential research discussion. The project objective states: “It is based on multilayers of natural materials (food-waste derived proteins and natural oils) that are cross-linked (CL) with a single type of dynamic covalent bond, resulting in a modulation of the single layer property (intra-layer CL) as well as in adhesion control (inter-layer CL).” EPFL is listed as coordinator in the project record; its individual contribution and access need confirmation. Proposed question: Could the documented approach inform our work on European academic research on cellulose- or protein-based packaging films with explicitly documented water-vapour barrier, interlayer adhesion, or covalent-crosslinking methods in natural/polymer multilayers? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+        "next_step": "Could the documented approach inform our work on European academic research on cellulose- or protein-based packaging films with explicitly documented water-vapour barrier, interlayer adhesion, or covalent-crosslinking methods in natural/polymer multilayers? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+        "gaps": [
+          "Scheduled dates are not proof of current activity, resources or interest.",
+          "The quotation describes project-level work, not verified institution-owned resources or willingness.",
+          "Protein/oil system; cellulose addition is planned, not yet demonstrated in the cited span."
+        ],
+        "website": "https://cordis.europa.eu/project/id/101334859",
+        "logo_url": "/assets/organisations/7c6fbcbb18452b73f5a32b17f8abfd8c.svg",
+        "logo_kind": "official_logo",
+        "logo_source_url": "https://www.epfl.ch/about/overview/identity/",
+        "logo_verification": "official_page_identity_inspected",
+        "logo_background": "light",
+        "evidence_quote": "It is based on multilayers of natural materials (food-waste derived proteins and natural oils) that are cross-linked (CL) with a single type of dynamic covalent bond, resulting in a modulation of the single layer property (intra-layer CL) as well as in adhesion control (inter-layer CL).",
+        "contribution_bridge": {
+          "id": "academic:101334859",
+          "requested_contribution": "Academic introduction to a European project with explicitly documented water-vapour barrier, interlayer adhesion, or covalent-crosslinking methods in natural/polymer multilayers.",
+          "evidence_index": 5,
+          "shared_method_or_input": "Protein/natural-material multilayers using dynamic covalent bonds for intra-layer crosslinking and inter-layer adhesion control.",
+          "question": "Could the documented approach inform our work on European academic research on cellulose- or protein-based packaging films with explicitly documented water-vapour barrier, interlayer adhesion, or covalent-crosslinking methods in natural/polymer multilayers? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+          "limitation": "Protein/oil system; cellulose addition is planned, not yet demonstrated in the cited span.",
+          "quote": "It is based on multilayers of natural materials (food-waste derived proteins and natural oils) that are cross-linked (CL) with a single type of dynamic covalent bond, resulting in a modulation of the single layer property (intra-layer CL) as well as in adhesion control (inter-layer CL).",
+          "compatibility_quote": "It is based on multilayers of natural materials (food-waste derived proteins and natural oils) that are cross-linked (CL) with a single type of dynamic covalent bond, resulting in a modulation of the single layer property (intra-layer CL) as well as in adhesion control (inter-layer CL).",
+          "compatibility_explanation": "Natural-material multilayers use dynamic covalent crosslinking for intra-layer tuning and explicit inter-layer adhesion control; same source also reports water-vapour barrier under high RH.",
+          "contribution_type": "direct",
+          "input_compatible": true,
+          "research_need": "European academic research on cellulose- or protein-based packaging films with explicitly documented water-vapour barrier, interlayer adhesion, or covalent-crosslinking methods in natural/polymer multilayers."
+        },
+        "matched_contribution": "Could the documented approach inform our work on European academic research on cellulose- or protein-based packaging films with explicitly documented water-vapour barrier, interlayer adhesion, or covalent-crosslinking methods in natural/polymer multilayers? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+        "evidence_label": "Published project objective and institution participation record",
+        "recommendation_sections": {
+          "documented_evidence": "It is based on multilayers of natural materials (food-waste derived proteins and natural oils) that are cross-linked (CL) with a single type of dynamic covalent bond, resulting in a modulation of the single layer property (intra-layer CL) as well as in adhesion control (inter-layer CL).",
+          "potential_contribution": "Research need from your request: European academic research on cellulose- or protein-based packaging films with explicitly documented water-vapour barrier, interlayer adhesion, or covalent-crosslinking methods in natural/polymer multilayers. Exploratory question: Could the documented approach inform our work on European academic research on cellulose- or protein-based packaging films with explicitly documented water-vapour barrier, interlayer adhesion, or covalent-crosslinking methods in natural/polymer multilayers? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+          "verification_needed": "Protein/oil system; cellulose addition is planned, not yet demonstrated in the cited span. The quotation describes project-level work; the institution’s individual contribution, activity, access and interest need confirmation."
+        }
+      },
+      {
+        "id": "cordis:984044049:SE",
+        "kind": "market",
+        "category": "Industry partner",
+        "name": "ORGANOCLICK AB",
+        "title": "Organisation",
+        "country": "SE",
+        "location": "Sweden",
+        "description": "Our innovative green chemistry mimics nature’s smart solutions and creates biobased and biodegradable products, ready for a sustainable future. The technology we use is our own patented OrganoClick technology for cellulose modification. Through this, various functional organic molecules can be “clicked on” to the cellulose fiber with strong chemical bonds. This is also why we are named OrganoClick. Paper, textiles, nonwovens, and wood are given new properties such as improved water and oil repellency, wet and dry strength, and protection against rot. At the same time, we replace fossil-based plastics and harmful chemicals with biobased chemical products derived from, among other things, waste streams from the food industry. READ MORE ABOUT OUR TECHNOLOGY",
+        "source_url": "https://organoclick.com/",
+        "source_date": "2026-11-18T20:26:25+00:00",
+        "contacts": [
+          {
+            "kind": "email",
+            "value": "info@organoclick.com",
+            "purpose": "Published general enquiry / routing contact",
+            "person": "Published organisational routing contact",
+            "source_url": "https://organoclick.com/",
+            "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+            "observed_at": "2026-11-18T20:26:25+00:00"
+          }
+        ],
+        "email": "info@organoclick.com",
+        "fit": "promising",
+        "evidence_level": "automatically_source_checked_description",
+        "evidence_label": "Automatically checked website description",
+        "evidence_quote": "The technology we use is our own patented OrganoClick technology for cellulose modification. Through this, various functional organic molecules can be “clicked on” to the cellulose fiber with strong chemical bonds.",
+        "matched_contribution": "Could OrganoClick discuss whether its documented strong-bond cellulose modification and water-repellency treatment for paper/nonwovens could inform humidity resistance or adhesion in cellulose-based multilayer films?",
+        "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “The technology we use is our own patented OrganoClick technology for cellulose modification. Through this, various functional organic molecules can be “clicked on” to the cellulose fiber with strong chemical bonds.” Suggested question: Could OrganoClick discuss whether its documented strong-bond cellulose modification and water-repellency treatment for paper/nonwovens could inform humidity resistance or adhesion in cellulose-based multilayer films?",
+        "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+        "gaps": [
+          "Organisation identity and capability scope require confirmation.",
+          "Current interest, resource access and contact suitability are unconfirmed.",
+          "A potential discussion does not establish interest, resources, access or market validation.",
+          "Evidence shows cellulose modification, not packaging-film multilayers specifically."
+        ],
+        "identity_note": "Automatic website/name/provenance checks passed (declared_organisation_identity). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+        "project_links": [
+          {
+            "project_id": "101130000",
+            "title": "Bioinspired and advanced fibres and materials for sustainable outdoor textiles with biomimetic functionalities",
+            "source_id": "cordis-project:101130000",
+            "source_url": "https://cordis.europa.eu/project/id/101130000",
+            "start_date": "2024-05-01",
+            "end_date": "2028-04-30",
+            "scheduled_current": true,
+            "academic_participants": [
+              {
+                "id": "cordis:901322643:ES",
+                "name": "IDENER RESEARCH & DEVELOPMENT AIE",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:932760440:FI",
+                "name": "TEKNOLOGIAN TUTKIMUSKESKUS VTT OY",
+                "activity_type": "REC",
+                "role": "coordinator",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:989877920:PT",
+                "name": "CENTRO TECNOLOGICO DAS INDUSTRIAS TEXTIL E DO VESTUARIO DE PORTUGAL-CITEVE",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              }
+            ],
+            "market_participations": [
+              {
+                "name": "ORGANOCLICK AB",
+                "activity_type": "PRC",
+                "role": "participant",
+                "ended": "false"
+              }
+            ]
+          }
+        ],
+        "website": "https://organoclick.com/",
+        "contribution_bridge": {
+          "requested_contribution": "company introduction only if own description explicitly covers natural/polymer substrate barrier or covalent-crosslinking-relevant processing",
+          "quote": "The technology we use is our own patented OrganoClick technology for cellulose modification. Through this, various functional organic molecules can be “clicked on” to the cellulose fiber with strong chemical bonds.",
+          "shared_method_or_input": "cellulose modification by strong chemical bonding of functional molecules",
+          "question": "Could OrganoClick discuss whether its documented strong-bond cellulose modification and water-repellency treatment for paper/nonwovens could inform humidity resistance or adhesion in cellulose-based multilayer films?",
+          "limitation": "Evidence shows cellulose modification, not packaging-film multilayers specifically.",
+          "compatibility_quote": "This is also why we are named OrganoClick. Paper, textiles, nonwovens, and wood are given new properties such as improved water and oil repellency, wet and dry strength, and protection against rot.",
+          "compatibility_explanation": "Own description documents cellulose modification via strong chemical bonding and resulting improved water repellency/wet strength on paper/nonwovens, a plausible complementary route for humid cellulose-film performance.",
+          "contribution_type": "complementary",
+          "research_need": "Company or market organisation with explicitly documented processing of polymer or natural-material packaging films or barrier coatings for those substrates.",
+          "input_compatible": true
+        },
+        "logo_url": "/assets/organisations/5ee03bbdb09a82f257ae111b6414f5b2.svg",
+        "logo_kind": "website_logo",
+        "logo_source_url": "https://organoclick.com/",
+        "logo_verification": "signature_checked_identity_not_visually_reviewed",
+        "logo_background": "light",
+        "recommendation_sections": {
+          "documented_evidence": "The technology we use is our own patented OrganoClick technology for cellulose modification. Through this, various functional organic molecules can be “clicked on” to the cellulose fiber with strong chemical bonds.",
+          "potential_contribution": "Research need from your request: Company or market organisation with explicitly documented processing of polymer or natural-material packaging films or barrier coatings for those substrates. Exploratory question: Could OrganoClick discuss whether its documented strong-bond cellulose modification and water-repellency treatment for paper/nonwovens could inform humidity resistance or adhesion in cellulose-based multilayer films?",
+          "verification_needed": "Evidence shows cellulose modification, not packaging-film multilayers specifically. Compatibility, current scope and interest need confirmation; this is not market validation."
+        }
+      }
+    ],
+    "market_trace": {
+      "selection": {
+        "request_scope": "requested",
+        "decisions": {
+          "cordis:880837989:DE": {
+            "strength": 0,
+            "reason": "Generic vacuum coatings; no film/barrier-substrate evidence."
+          },
+          "cordis:924364411:FR": {
+            "strength": 1,
+            "reason": "Paper packaging overlap, but no film/barrier method documented."
+          },
+          "cordis:887413425:AT": {
+            "strength": 0,
+            "reason": "High-vacuum coating only; excluded method gap."
+          },
+          "cordis:892108904:PT": {
+            "strength": 2,
+            "reason": "Natural-fiber biopolymer processing is a useful substrate/material fit."
+          },
+          "cordis:998394617:DK": {
+            "strength": 0,
+            "reason": "Thermoplastic composites/yarns, not packaging films or barriers."
+          },
+          "cordis:984044049:SE": {
+            "strength": 3,
+            "reason": "Explicit cellulose covalent modification with water-repellency properties."
+          },
+          "cordis:987680094:NL": {
+            "strength": 0,
+            "reason": "Electronics packaging, not packaging films or barriers."
+          },
+          "cordis:886089666:GB": {
+            "strength": 1,
+            "reason": "Biodegradable plastics overlap, but no film processing/barrier evidence."
+          },
+          "cordis:884342987:FR": {
+            "strength": 0,
+            "reason": "Thermal spray coatings are not relevant film methods."
+          },
+          "cordis:963566476:FR": {
+            "strength": 1,
+            "reason": "Bioplastics support only; no explicit film/barrier processing shown."
+          },
+          "cordis:930056856:ES": {
+            "strength": 1,
+            "reason": "Packaging solutions mentioned, but no film/barrier processing detail."
+          },
+          "cordis:921384086:BE": {
+            "strength": 1,
+            "reason": "Biobased materials generic; no explicit film/coating method evidence."
+          }
+        },
+        "ranked": [
+          {
+            "id": "cordis:984044049:SE",
+            "requested_contribution": "company introduction only if own description explicitly covers natural/polymer substrate barrier or covalent-crosslinking-relevant processing",
+            "evidence_index": 7,
+            "shared_method_or_input": "cellulose modification by strong chemical bonding of functional molecules",
+            "question": "Could OrganoClick discuss whether its strong-bond cellulose modification can be adapted to improve humidity resistance or adhesion in cellulose-based multilayer films?",
+            "limitation": "Evidence shows cellulose modification, not packaging-film multilayers specifically."
+          },
+          {
+            "id": "cordis:892108904:PT",
+            "requested_contribution": "company introduction only if own description explicitly covers natural/polymer substrate processing",
+            "evidence_index": 0,
+            "shared_method_or_input": "incorporation of natural fibers into synthetic and natural-origin plastic materials",
+            "question": "Could BIO4PLAS discuss transferable compounding or formulation know-how for natural-fiber/biopolymer layers relevant to cellulose- or protein-based protective films?",
+            "limitation": "No explicit barrier-coating, adhesion, or film-performance evidence."
+          }
+        ]
+      },
+      "verification": [
+        {
+          "checks": {
+            "cordis:984044049:SE": {
+              "accept": true,
+              "activity_supported": true,
+              "input_compatible": true,
+              "material_gap": false,
+              "contribution_type": "complementary",
+              "compatibility_evidence_index": 9,
+              "compatibility_explanation": "Own description documents cellulose modification via strong chemical bonding and resulting improved water repellency/wet strength on paper/nonwovens, a plausible complementary route for humid cellulose-film performance.",
+              "evidence_index": 7,
+              "question": "Could OrganoClick discuss whether its documented strong-bond cellulose modification and water-repellency treatment for paper/nonwovens could inform humidity resistance or adhesion in cellulose-based multilayer films?",
+              "reason": "Chemical cellulose modification fits humid-cellulose film needs."
+            },
+            "cordis:892108904:PT": {
+              "accept": false,
+              "activity_supported": false,
+              "input_compatible": true,
+              "material_gap": false,
+              "contribution_type": "topic_only",
+              "compatibility_evidence_index": 0,
+              "compatibility_explanation": "Natural fibers in synthetic/natural-origin plastics overlaps materials space, but no explicit film, coating, barrier, adhesion, or crosslinking method is documented.",
+              "evidence_index": 0,
+              "question": "Could BIO4PLAS discuss whether its biocomposite formulation work has any film-processing relevance?",
+              "reason": "No explicit film/barrier/adhesion processing evidence."
+            }
+          },
+          "best_id": "cordis:984044049:SE",
+          "equivalent_ids": [
+            "cordis:984044049:SE"
+          ]
+        }
+      ],
+      "recovery_used": false,
+      "model": "replayed historical decision — not a new model call",
+      "request_scope": "requested",
+      "discarded_duplicate_proposals": [],
+      "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+    },
+    "notice": "Potential introductions supported by organisation descriptions; confirm scope and interest before outreach.",
+    "created_at": "2026-11-24T17:41:57.220150+00:00",
+    "academic_method": "Scientific-intent retrieval with literal objective evidence and participation-role checks",
+    "market_method": "Organisation-description hybrid BM25 + embeddings; hard constraints and independent fit verification",
+    "market_corpus": {
+      "built_at": "2026-11-22T11:03:09.538795+00:00",
+      "source_archive_sha256": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+      "searchable_organisations": 15056,
+      "recommendable_organisations": 1351,
+      "recommendable_evidence_levels": {
+        "automatically_source_checked_description": 1323,
+        "reviewed_description": 28
+      },
+      "description_quality_exclusions": 15,
+      "policy": "Organisation descriptions only; description and sourced email required; country/role filters before ranking. Original catalogue retained."
+    },
+    "academic_trace": {
+      "selection": {
+        "request_scope": "requested",
+        "decisions": {
+          "academic:101334859": {
+            "strength": 3,
+            "reason": "Direct protein multilayer films with covalent crosslinking, adhesion, WV barrier."
+          },
+          "academic:101335307": {
+            "strength": 0,
+            "reason": "Smart-window hydrogel encasing, not packaging-film barrier methods."
+          },
+          "academic:101112455": {
+            "strength": 1,
+            "reason": "Packaging barrier polymer, but no multilayer adhesion/crosslinking method."
+          },
+          "academic:101021081": {
+            "strength": 1,
+            "reason": "Dynamic covalent networks, but no packaging-film multilayers."
+          },
+          "academic:101287475": {
+            "strength": 1,
+            "reason": "Cellulose films mentioned, but no explicit barrier/adhesion method."
+          },
+          "academic:101119786": {
+            "strength": 2,
+            "reason": "Explicit dynamic covalent interface reinforcement in polymer systems."
+          },
+          "academic:101274343": {
+            "strength": 0,
+            "reason": "Edible bacterial-cellulose foods, not packaging-film barrier multilayers."
+          },
+          "academic:101287490": {
+            "strength": 0,
+            "reason": "Monomaterial PHA packaging replaces multilayers; no requested methods."
+          },
+          "academic:101210320": {
+            "strength": 1,
+            "reason": "Starch modification methods, but not films/barrier multilayers."
+          },
+          "academic:101257388": {
+            "strength": 2,
+            "reason": "Explicit blends and multilayer packaging materials from bio-based polymers."
+          },
+          "academic:101088285": {
+            "strength": 1,
+            "reason": "Covalent/supramolecular hydrogel design, not packaging-film multilayers."
+          },
+          "academic:101204757": {
+            "strength": 0,
+            "reason": "Phase-change materials unrelated to packaging-film barrier methods."
+          }
+        },
+        "ranked": [
+          {
+            "id": "academic:101334859",
+            "requested_contribution": "Academic introduction to a European project with explicitly documented water-vapour barrier, interlayer adhesion, or covalent-crosslinking methods in natural/polymer multilayers.",
+            "evidence_index": 5,
+            "shared_method_or_input": "Protein/natural-material multilayers using dynamic covalent bonds for intra-layer crosslinking and inter-layer adhesion control.",
+            "question": "Could your dynamic covalent bonding strategy for protein/oil multilayers be adapted to our cellulose- or protein-based humid-condition packaging films to tune interlayer adhesion and barrier retention?",
+            "limitation": "Protein/oil system; cellulose addition is planned, not yet demonstrated in the cited span."
+          },
+          {
+            "id": "academic:101119786",
+            "requested_contribution": "Academic introduction to a European project with explicitly documented water-vapour barrier, interlayer adhesion, or covalent-crosslinking methods in natural/polymer multilayers.",
+            "evidence_index": 5,
+            "shared_method_or_input": "Vitrimer-based dynamic covalent chemistry to reinforce polymer-polymer interfaces and improve processability.",
+            "question": "Would your vitrimer interface-reinforcement approach transfer to natural/polymer multilayer films where humid-condition interlayer adhesion is limiting performance?",
+            "limitation": "Recycled plastics focus; no explicit cellulose/protein film or water-vapour-barrier evidence."
+          },
+          {
+            "id": "academic:101257388",
+            "requested_contribution": "Academic introduction to a European project with explicitly documented water-vapour barrier, interlayer adhesion, or covalent-crosslinking methods in natural/polymer multilayers.",
+            "evidence_index": 0,
+            "shared_method_or_input": "Bio-based modified polysaccharides and polyesters processed in blends and multilayer materials for packaging.",
+            "question": "Which multilayer-processing or compatibilization methods from your seaweed/polyester packaging materials might inform cellulose- or protein-based multilayer film design under humidity?",
+            "limitation": "Span states multilayer packaging processing, but not explicit WV barrier, adhesion, or covalent-crosslinking method details."
+          }
+        ]
+      },
+      "verification": [
+        {
+          "checks": {
+            "academic:101334859": {
+              "accept": true,
+              "activity_supported": true,
+              "input_compatible": true,
+              "material_gap": false,
+              "contribution_type": "direct",
+              "compatibility_evidence_index": 5,
+              "compatibility_explanation": "Natural-material multilayers use dynamic covalent crosslinking for intra-layer tuning and explicit inter-layer adhesion control; same source also reports water-vapour barrier under high RH.",
+              "evidence_index": 5,
+              "question": "Could your dynamic covalent bonding strategy for protein/oil multilayers inform our cellulose- or protein-based humid-condition packaging films, especially interlayer adhesion control and barrier retention?",
+              "reason": "Explicit multilayer crosslinking, adhesion control, and water-vapour barrier."
+            },
+            "academic:101119786": {
+              "accept": false,
+              "activity_supported": false,
+              "input_compatible": false,
+              "material_gap": false,
+              "contribution_type": "topic_only",
+              "compatibility_evidence_index": 6,
+              "compatibility_explanation": "Dynamic covalent vitrimer chemistry is documented, but for recycled polymer interfaces rather than natural/protein/cellulose packaging multilayers or barrier films.",
+              "evidence_index": 5,
+              "question": "Would your vitrimer interface-reinforcement approach transfer to natural/polymer multilayer films where humid-condition interlayer adhesion limits performance?",
+              "reason": "Recycled plastics interfaces, not packaging-film barrier multilayers."
+            },
+            "academic:101257388": {
+              "accept": false,
+              "activity_supported": false,
+              "input_compatible": false,
+              "material_gap": false,
+              "contribution_type": "topic_only",
+              "compatibility_evidence_index": 0,
+              "compatibility_explanation": "Bio-based polysaccharides and multilayer packaging are relevant, but the source does not explicitly document water-vapour barrier, adhesion, or covalent-crosslinking methods.",
+              "evidence_index": 0,
+              "question": "Which multilayer-processing methods from your seaweed/polyester packaging materials might inform cellulose- or protein-based multilayer film design under humidity?",
+              "reason": "Multilayer packaging only; lacks explicit barrier or adhesion method."
+            }
+          },
+          "best_id": "academic:101334859",
+          "equivalent_ids": [
+            "academic:101334859"
+          ]
+        }
+      ],
+      "recovery_used": false,
+      "model": "replayed historical decision — not a new model call",
+      "request_scope": "requested",
+      "discarded_duplicate_proposals": [],
+      "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+    },
+    "contact_policy": "research_leads",
+    "academic_contact_filter": {
+      "policy": "research_leads",
+      "retrieved_candidates": 12,
+      "eligible_candidates": 12,
+      "excluded_without_published_email": []
+    }
+  },
+  "drafts": [
+    {
+      "kind": "academic",
+      "match_id": "academic:101334859",
+      "result": {
+        "status": "drafted",
+        "recipient": "info.tto@epfl.ch",
+        "subject": "Research discussion: Sustainable High-Performance Protein-based Multilayer Films",
+        "body": "Hello EPFL team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nResearch context and goals, quoted from my submitted description:\nWe study cellulose- or protein-based protective packaging films under humid conditions.\nWe want a European academic project with explicitly documented water-vapour barrier, interlayer adhesion or covalent-crosslinking methods in natural or polymer multilayers.\n\nI came across the project “Sustainable High-Performance Protein-based Multilayer Films”. Its participation record lists EPFL as coordinator. The project objective states: \"It is based on multilayers of natural materials (food-waste derived proteins and natural oils) that are cross-linked (CL) with a single type of dynamic covalent bond, resulting in a modulation of the single layer property (intra-layer CL) as well as in adhesion control (inter-layer CL).\"\nSource: https://cordis.europa.eu/project/id/101334859\n\nThis is a project-level description. I would like to clarify your institution’s own contribution; I am not assuming that a particular lab owns the methods, data or facilities mentioned.\n\nCould the documented approach inform our work on European academic research on cellulose- or protein-based packaging films with explicitly documented water-vapour barrier, interlayer adhesion, or covalent-crosslinking methods in natural/polymer multilayers? Which team could clarify your institution’s role and who is best placed to discuss this work?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+        "generator": "template",
+        "match_id": "academic:101334859",
+        "research_quotes": [
+          "We study cellulose- or protein-based protective packaging films under humid conditions.",
+          "We want a European academic project with explicitly documented water-vapour barrier, interlayer adhesion or covalent-crosslinking methods in natural or polymer multilayers."
+        ],
+        "recipient_source": {
+          "kind": "email",
+          "value": "info.tto@epfl.ch",
+          "purpose": "Technology-transfer office",
+          "person": "Technology Transfer Office",
+          "source_url": "https://www.epfl.ch/research/technology-transfer/contact-the-tto/",
+          "institution_id": "university:epfl",
+          "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+          "observed_at": "2026-11-18T12:57:02.267113+00:00",
+          "priority": 30
+        },
+        "notice": "Editable draft only. Research sentences and recipient facts are source-bound; review this exact recipient and message before opening your email app."
+      }
+    },
+    {
+      "kind": "market",
+      "match_id": "cordis:984044049:SE",
+      "result": {
+        "status": "drafted",
+        "recipient": "info@organoclick.com",
+        "subject": "Research discussion: Organisation",
+        "body": "Hello ORGANOCLICK AB team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nResearch context and goals, quoted from my submitted description:\nWe study cellulose- or protein-based protective packaging films under humid conditions.\nWe want a European academic project with explicitly documented water-vapour barrier, interlayer adhesion or covalent-crosslinking methods in natural or polymer multilayers.\n\nYour organisation’s published description states: \"The technology we use is our own patented OrganoClick technology for cellulose modification. Through this, various functional organic molecules can be “clicked on” to the cellulose fiber with strong chemical bonds.\"\nSource: https://organoclick.com/\n\nThis prompted me to explore whether the documented activity could be relevant to our research. I am seeking feedback without assuming available facilities, data, funding or an agreed collaboration.\n\nWe have not established whether this activity is compatible with our research. Could OrganoClick discuss whether its documented strong-bond cellulose modification and water-repellency treatment for paper/nonwovens could inform humidity resistance or adhesion in cellulose-based multilayer films?\n\nCould the documented activity quoted above be relevant to our research, and what practical constraints should we consider?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+        "generator": "template",
+        "match_id": "cordis:984044049:SE",
+        "research_quotes": [
+          "We study cellulose- or protein-based protective packaging films under humid conditions.",
+          "We want a European academic project with explicitly documented water-vapour barrier, interlayer adhesion or covalent-crosslinking methods in natural or polymer multilayers."
+        ],
+        "recipient_source": {
+          "kind": "email",
+          "value": "info@organoclick.com",
+          "purpose": "Published general enquiry / routing contact",
+          "person": "Published organisational routing contact",
+          "source_url": "https://organoclick.com/",
+          "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+          "observed_at": "2026-11-18T20:26:25+00:00"
+        },
+        "notice": "Editable draft only. Research sentences and recipient facts are source-bound; review this exact recipient and message before opening your email app."
+      }
+    }
+  ]
+}

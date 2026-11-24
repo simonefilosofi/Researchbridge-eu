@@ -1,0 +1,34 @@
+{
+  "posthoc_rejected_statement_examples": [
+    {
+      "statement": "European academic leadership with documented thermal testing, measurement, or uncertainty-method Round Robin Tests may match thermal performance measurement workflows.",
+      "reason": "The context discusses testing methods and Round Robin Tests, but it does not directly state that such leadership matches the specific research workflow described.",
+      "verdict": 0
+    },
+    {
+      "statement": "European academic leadership with documented thermal testing, measurement, or uncertainty-method Round Robin Tests may inform analysis of discrepancies between temperature and flow measurements and engineering models.",
+      "reason": "The context does not directly connect the project or the listed institution to analyzing discrepancies between temperature and flow measurements and engineering models.",
+      "verdict": 0
+    },
+    {
+      "statement": "An exploratory question asks whether the consortium objective could inform the relevant part of the research need.",
+      "reason": "The user-provided research context says they want source-supported introductions and asks for collaborators, but it does not contain this exact exploratory question.",
+      "verdict": 0
+    }
+  ],
+  "archive_checksum_verified": true,
+  "frozen_code_verified": true,
+  "provider_payload_usage_records": 85,
+  "workflow_checks_recomputed": 6,
+  "source_and_contact_bindings": 10,
+  "retained_matches_have_accepting_compatibility_review": true,
+  "duplicate_proposals_normalized_in_live_runs": 1,
+  "email_reviews_checked": 6,
+  "email_observations_with_model_review": 5,
+  "ragas_values_recomputed": 16,
+  "gate_recomputed": true,
+  "new_cost_usd": 0.52364756,
+  "combined_cost_usd": 1.30966797,
+  "combined_cap_usd": 2,
+  "api_calls": 0
+}

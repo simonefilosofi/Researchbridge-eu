@@ -1,0 +1,405 @@
+{
+  "created_at": "2026-11-23T13:24:29.764350+00:00",
+  "protocol_sha256": "9a0dedc1b320c7fda119fc8c00a13a1e85214bf790e1b8c6fcc91674d37aa07b",
+  "models": {
+    "mini": "gpt-5.4-mini-2026-03-17",
+    "strong": "gpt-5.4-2026-03-05"
+  },
+  "ragas_version": "0.4.4",
+  "same_frozen_inputs": true,
+  "metrics": {
+    "readable_faithfulness": {
+      "mini_mean_all_scored": 0.7381893004115226,
+      "strong_mean_scored": null,
+      "paired_cases": 0,
+      "applicable_cases": 9,
+      "paired_mini_mean": null,
+      "paired_strong_mean": null,
+      "mean_paired_delta": null,
+      "higher": 0,
+      "lower": 0,
+      "equal": 0,
+      "errors": 9
+    },
+    "answer_relevancy": {
+      "mini_mean_all_scored": 0.3956379031038193,
+      "strong_mean_scored": null,
+      "paired_cases": 0,
+      "applicable_cases": 10,
+      "paired_mini_mean": null,
+      "paired_strong_mean": null,
+      "mean_paired_delta": null,
+      "higher": 0,
+      "lower": 0,
+      "equal": 0,
+      "errors": 10
+    },
+    "llm_context_precision_without_reference": {
+      "mini_mean_all_scored": 0.9444444444343952,
+      "strong_mean_scored": null,
+      "paired_cases": 0,
+      "applicable_cases": 9,
+      "paired_mini_mean": null,
+      "paired_strong_mean": null,
+      "mean_paired_delta": null,
+      "higher": 0,
+      "lower": 0,
+      "equal": 0,
+      "errors": 9
+    },
+    "faithfulness": {
+      "mini_mean_all_scored": 0.4134375147437199,
+      "strong_mean_scored": null,
+      "paired_cases": 0,
+      "applicable_cases": 9,
+      "paired_mini_mean": null,
+      "paired_strong_mean": null,
+      "mean_paired_delta": null,
+      "higher": 0,
+      "lower": 0,
+      "equal": 0,
+      "errors": 9
+    }
+  },
+  "rows": [
+    {
+      "case_id": "N01",
+      "readable_faithfulness": {
+        "mini": 0.7,
+        "strong": null,
+        "applicable": true,
+        "error": "RuntimeError: Incomplete RAGAS model response",
+        "delta": null
+      },
+      "answer_relevancy": {
+        "mini": 0.33884678355381287,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999954546,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "faithfulness": {
+        "mini": 0.28378378378378377,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      }
+    },
+    {
+      "case_id": "N02",
+      "readable_faithfulness": {
+        "mini": 0.6888888888888889,
+        "strong": null,
+        "applicable": true,
+        "error": "RuntimeError: Incomplete RAGAS model response",
+        "delta": null
+      },
+      "answer_relevancy": {
+        "mini": 0.2785634765498193,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999958334,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "faithfulness": {
+        "mini": 0.0,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      }
+    },
+    {
+      "case_id": "N03",
+      "readable_faithfulness": {
+        "mini": 0.75,
+        "strong": null,
+        "applicable": true,
+        "error": "RuntimeError: Incomplete RAGAS model response",
+        "delta": null
+      },
+      "answer_relevancy": {
+        "mini": 0.30142089118858634,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999958334,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "faithfulness": {
+        "mini": 0.7619047619047619,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      }
+    },
+    {
+      "case_id": "N04",
+      "readable_faithfulness": {
+        "mini": 0.56,
+        "strong": null,
+        "applicable": true,
+        "error": "RuntimeError: Incomplete RAGAS model response",
+        "delta": null
+      },
+      "answer_relevancy": {
+        "mini": 0.24004200265847264,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999950001,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "faithfulness": {
+        "mini": 0.25862068965517243,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      }
+    },
+    {
+      "case_id": "N05",
+      "readable_faithfulness": {
+        "mini": 0.88,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "answer_relevancy": {
+        "mini": 0.4715179549544169,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.999999999990909,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "faithfulness": {
+        "mini": 0.7647058823529411,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      }
+    },
+    {
+      "case_id": "N06",
+      "readable_faithfulness": {
+        "mini": null,
+        "strong": null,
+        "applicable": false,
+        "error": "Not executed",
+        "delta": null
+      },
+      "answer_relevancy": {
+        "mini": 0.6726931091149613,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "llm_context_precision_without_reference": {
+        "mini": null,
+        "strong": null,
+        "applicable": false,
+        "error": "Not executed",
+        "delta": null
+      },
+      "faithfulness": {
+        "mini": null,
+        "strong": null,
+        "applicable": false,
+        "error": "Not executed",
+        "delta": null
+      }
+    },
+    {
+      "case_id": "N07",
+      "readable_faithfulness": {
+        "mini": 0.7592592592592593,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "answer_relevancy": {
+        "mini": 0.3948501552165105,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999958334,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "faithfulness": {
+        "mini": 0.2909090909090909,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      }
+    },
+    {
+      "case_id": "N08",
+      "readable_faithfulness": {
+        "mini": 0.4722222222222222,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "answer_relevancy": {
+        "mini": 0.4117020759233458,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.49999999995,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "faithfulness": {
+        "mini": 0.9333333333333333,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      }
+    },
+    {
+      "case_id": "N09",
+      "readable_faithfulness": {
+        "mini": 1.0,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "answer_relevancy": {
+        "mini": 0.47627525442090946,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999954546,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "faithfulness": {
+        "mini": 0.23255813953488372,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      }
+    },
+    {
+      "case_id": "N10",
+      "readable_faithfulness": {
+        "mini": 0.8333333333333334,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "answer_relevancy": {
+        "mini": 0.3704673274573578,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999952381,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      },
+      "faithfulness": {
+        "mini": 0.1951219512195122,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      }
+    }
+  ],
+  "ledger": {
+    "physical_provider_attempts": 8,
+    "estimated_known_cost_usd": 0.49174249999999997,
+    "unknown_or_interrupted_attempts": 0,
+    "ceiling_usd": 3.0,
+    "pricing": {
+      "checked_at": "2026-11-23",
+      "sources": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4"
+      ],
+      "notice": "Standard USD token estimates, not invoice. Separate $3 stronger-RAGAS-judge ceiling; previous Mini cost unchanged."
+    }
+  },
+  "existing_custom_rubric": {
+    "mini_accepted": 1,
+    "mini_strict": 1,
+    "strong_accepted": 9,
+    "strong_strict": 7,
+    "new_custom_grading_calls": 0
+  },
+  "disposition": {
+    "stop_reason": "Repeated shared 4096-token faithfulness truncation; stopped only between completed provider requests.",
+    "physical_attempts": 8,
+    "known_cost_usd": 0.49174249999999997,
+    "uncertain_attempts": 0,
+    "no_more_paid_calls_in_this_configuration": true,
+    "followup": "A separately frozen larger-output variant may use only the remaining cumulative $3 budget."
+  },
+  "interpretation": "Evaluator sensitivity only. Different continuous metrics are not pass rates; an increase is not evidence the product improved. Prior scores unchanged."
+}

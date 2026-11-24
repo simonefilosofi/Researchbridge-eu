@@ -1,0 +1,34 @@
+{
+  "created_at": "2026-11-23T13:19:27.002636+00:00",
+  "model": "gpt-5.4-2026-03-05",
+  "comparison_model": "gpt-5.4-mini-2026-03-17",
+  "ragas_version": "0.4.4",
+  "api_ceiling_usd": 3.0,
+  "metric_order": [
+    "readable_faithfulness",
+    "answer_relevancy",
+    "llm_context_precision_without_reference",
+    "faithfulness"
+  ],
+  "scope": "Paired supplementary evaluator comparison, same ten consumed saved answers; no product changes or new final claim.",
+  "only_intended_change": "Judge snapshot. Same actual RAGAS 0.4.4 algorithms/prompts, Mini adapter, reasoning none, output limits, context order, samples, applicability and embedding encoder.",
+  "representations": "Raw-JSON faithfulness compared with raw-JSON Mini; readable-text faithfulness compared only with the existing identical readable-text Mini diagnostic. No mixed-format model comparison.",
+  "cost_priority": "Complete readable faithfulness first, then answer relevancy, context precision, raw faithfulness. Each in frozen N01..N10 order. If $3 reservations stop acquisition, retain missing coverage explicitly; never raise cap automatically.",
+  "grading": "Continuous metrics, no tuned threshold or task-accuracy conversion. Existing same-answer custom Strong grades reused rather than bought again. All first outcomes/errors retained; no provider/parser retries.",
+  "limits": "Small synthetic convenience sample, single grader draws, no human ground truth or statistical claim of superiority. Source labels and existing custom Strong grades are correlated with the stronger judge.",
+  "hashes": {
+    "scripts/compare_ragas_judges.py": "a881ce9a36c2731fb50e6a3cfc8b6bf4b0afb99dd3503ee5a4559e53d7a8b44c",
+    "scripts/evaluate_ragas_mini.py": "d29a08d6482a5b8bd91047c600dbcc7f926edad9daad8cfabeac4a832c84b700",
+    "scripts/evaluation_transport.py": "e7a5f70a272ea158710d6f498548f61c90ea59c567134a07cd554fd2f76cc1f9",
+    "scripts/openai_client.py": "f0a20860e485866b3fa68210bc6b39f5a3627cd956166d312766f6ee7e3eb437",
+    "data/ragas_mini/protocol.json": "0a8632c05c2cc0896501dad3fe885cf480319ab7ec608fe2f92dcc9c52c3ba7c",
+    "data/ragas_mini/samples.json": "c00e35a9b9782639ef63e24adfacb972dd103697fd5b1900a1985d95d2753176",
+    "data/ragas_mini/representation_samples.json": "f84548e5ec53851e5f8b56ee035bf6e9924aebe07738612905ac0241d2d0b098",
+    "data/ragas_mini/representation_protocol.json": "39c9bf9a05a087a30831cee984015a98036bcce0c63e168e795c3e5b410ce6a8",
+    "reports/ragas_mini_comparison.json": "29ebfa02b6f0202877f096d102e7c656642a7b8227078aa6beb44de0df65dee4",
+    "reports/ragas_representation_diagnostic.json": "0db75f7f80804b8f490c7072673ffd3a1415cec5f734b805ece97029da3ba640",
+    "reports/outreach_readiness_summary.json": "5b116953d747b48b85c5e42fee2d725347d87807ac78f3ccb274b22313969c3d",
+    "data/ragas_judge_comparison/samples.json": "c00e35a9b9782639ef63e24adfacb972dd103697fd5b1900a1985d95d2753176",
+    "data/ragas_judge_comparison/representation_samples.json": "f84548e5ec53851e5f8b56ee035bf6e9924aebe07738612905ac0241d2d0b098"
+  }
+}

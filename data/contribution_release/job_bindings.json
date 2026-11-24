@@ -1,0 +1,322 @@
+{
+  "run-c5fc8c2bf303466790c851b27a03a455": {
+    "case_id": "F01",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:20:03.407660+00:00"
+  },
+  "run-7a02c93e9d46453e81dfc4632cecc019": {
+    "case_id": "F01",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:20:37.491155+00:00"
+  },
+  "run-584a6df2748548e495e760a1d94f1c4e": {
+    "case_id": "F01",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:20:38.796508+00:00"
+  },
+  "run-548d4a03c2614256af76717c7ee857d8": {
+    "case_id": "F02",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:20:39.982967+00:00"
+  },
+  "run-2c94f4a1fb3f4240b08a06e818940c62": {
+    "case_id": "F02",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:21:05.830962+00:00"
+  },
+  "run-f2c5d9ffc11142e19373b5ae8a099aa7": {
+    "case_id": "F02",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:21:07.115316+00:00"
+  },
+  "run-4a59b5fb10934dd180061f7ba5dc5f3d": {
+    "case_id": "F03",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:21:08.411007+00:00"
+  },
+  "run-e986baf7820e45028b5a3b8e8184c39e": {
+    "case_id": "F03",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:21:44.913270+00:00"
+  },
+  "run-187e6d2822694329890a4c72a7642e57": {
+    "case_id": "F03",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:21:46.716789+00:00"
+  },
+  "run-1bdcba830d574a4c8f159d0aa673cd2e": {
+    "case_id": "F04",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:21:47.888296+00:00"
+  },
+  "run-689958640dba4b8f9d9f01ef865cfdef": {
+    "case_id": "F04",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:22:17.462701+00:00"
+  },
+  "run-11c4fadd2edd46fab97dc596d74a936a": {
+    "case_id": "F04",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:22:18.839406+00:00"
+  },
+  "run-e9996e32c284459f84ca9e4cf53b1b4a": {
+    "case_id": "F05",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:22:20.216699+00:00"
+  },
+  "run-eaad74043e9b4c7fb64d4ac0ead75854": {
+    "case_id": "F05",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:22:38.992085+00:00"
+  },
+  "run-7b2e3609b45f46ab917868d00ae32d3b": {
+    "case_id": "F05",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:22:40.272959+00:00"
+  },
+  "run-1509550bed9d49e6971c39b88eee8edd": {
+    "case_id": "F06",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:22:41.545294+00:00"
+  },
+  "run-7709c8a299494eadbad915db1954b182": {
+    "case_id": "F07",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:22:41.660814+00:00"
+  },
+  "run-cd8e93347e9541a897370a52a8528648": {
+    "case_id": "F07",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:23:10.428536+00:00"
+  },
+  "run-bd2f73ba08b744dfbf4762148e7b08c4": {
+    "case_id": "F07",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:23:11.483303+00:00"
+  },
+  "run-baf42e7e8ef641be94e365c15aa8b1db": {
+    "case_id": "F08",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:23:12.961511+00:00"
+  },
+  "run-7db9fbc28fcf41c78b5121143d837cb8": {
+    "case_id": "F08",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:23:27.603794+00:00"
+  },
+  "run-57b09978b6df4c6990a5cdbb1ac7ffb2": {
+    "case_id": "F09",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:23:28.782488+00:00"
+  },
+  "run-c999b52267d541e998072b1af8d93e52": {
+    "case_id": "F09",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:23:57.773395+00:00"
+  },
+  "run-4341d0207c4b46e6939ec67dc3877bc1": {
+    "case_id": "F09",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:23:58.813513+00:00"
+  },
+  "run-707bae7895c44dc79cc468aeae588474": {
+    "case_id": "F10",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:24:00.096552+00:00"
+  },
+  "run-eadacf5ece1a4c02ba48f2e34a22c34d": {
+    "case_id": "F10",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:24:33.531864+00:00"
+  },
+  "run-5bce308d1d484b2ca3cdd395a18c467b": {
+    "case_id": "F10",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:24:34.805413+00:00"
+  },
+  "run-7d4e02ec3d3c46a5977e3e5739853c48": {
+    "case_id": "F01B",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:25:22.438388+00:00"
+  },
+  "run-aae3ce4640174de6a6b35f811c903f6b": {
+    "case_id": "F01B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:22.549780+00:00"
+  },
+  "run-22f7843baac64a469db5bb291c49884a": {
+    "case_id": "F01B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:23.715752+00:00"
+  },
+  "run-dac287db31304b1983bfd831c3f83556": {
+    "case_id": "F02B",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:25:25.023521+00:00"
+  },
+  "run-f9d4e263139f4a2380584c631e51ae62": {
+    "case_id": "F02B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:25.131856+00:00"
+  },
+  "run-d8cda57a2094498c9a2532237e26e547": {
+    "case_id": "F02B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:26.421454+00:00"
+  },
+  "run-b086d37a02904150b5e11960cb073659": {
+    "case_id": "F03B",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:25:27.696676+00:00"
+  },
+  "run-f9520b1e40674a7cb6e9e8f34581bcc9": {
+    "case_id": "F03B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:27.801584+00:00"
+  },
+  "run-031e5a864d01416e8f0962754d5ae2a7": {
+    "case_id": "F03B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:28.844099+00:00"
+  },
+  "run-6e38e06f969a4a1098998622834beca8": {
+    "case_id": "F04B",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:25:30.228511+00:00"
+  },
+  "run-0b4f24b20bc84264891e9392aafd9535": {
+    "case_id": "F04B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:30.332604+00:00"
+  },
+  "run-19e8d24d35d34bab8a2cb938eec6c28a": {
+    "case_id": "F04B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:30.436321+00:00"
+  },
+  "run-f39316467f594da097c17ac12b825ba0": {
+    "case_id": "F05B",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:25:31.942214+00:00"
+  },
+  "run-a7db337b3f5941c2a92258f3a74b29d7": {
+    "case_id": "F05B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:32.044055+00:00"
+  },
+  "run-2190dfd271694df587a5299505410c0b": {
+    "case_id": "F05B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:33.337598+00:00"
+  },
+  "run-1c6d6a7031f141679f6fea378dcd9801": {
+    "case_id": "F06B",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:25:34.385268+00:00"
+  },
+  "run-60ad06a9d8c8449d8835d4e7ecbe2804": {
+    "case_id": "F07B",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:25:34.501579+00:00"
+  },
+  "run-92c0260e790e47da873591494b4269d1": {
+    "case_id": "F07B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:34.604988+00:00"
+  },
+  "run-f4d93074163d4c2d946240d658cb8f6c": {
+    "case_id": "F07B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:34.718792+00:00"
+  },
+  "run-fe99ecc8e9fd40bda652fc77567cddc8": {
+    "case_id": "F08B",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:25:35.802662+00:00"
+  },
+  "run-eecf65cbc4424b8eab81d1a436665047": {
+    "case_id": "F08B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:35.909500+00:00"
+  },
+  "run-84489ab016fa4696866f7071f116866d": {
+    "case_id": "F08B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:36.020560+00:00"
+  },
+  "run-5112638617684352a012a45a670eb163": {
+    "case_id": "F09B",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:25:37.315022+00:00"
+  },
+  "run-48ec5be65e7d459bac3c2b81a67e6228": {
+    "case_id": "F09B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:37.422737+00:00"
+  },
+  "run-c8347ac31c2944ddbd7f7cd15272b879": {
+    "case_id": "F09B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:38.809787+00:00"
+  },
+  "run-206b1878084e423a8436d2857558a19f": {
+    "case_id": "F10B",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:25:40.208838+00:00"
+  },
+  "run-c7239070f1c54e29add4bd1cf090dd7f": {
+    "case_id": "F10B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:40.315875+00:00"
+  },
+  "run-7ceaa229a50d4612af89331a64524723": {
+    "case_id": "F10B",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:25:41.393599+00:00"
+  },
+  "run-aba057dfb0364df68549b8156ad7bb8b": {
+    "case_id": "F01R2",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:26:35.030234+00:00"
+  },
+  "run-66c5697146c64077a0586344e1b26806": {
+    "case_id": "F01R2",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:27:04.699024+00:00"
+  },
+  "run-8f154a663dca4ca9aee4fa132868d1e2": {
+    "case_id": "F01R2",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:27:05.958766+00:00"
+  },
+  "run-f7121e305bf441c1a55b24e66aeee6aa": {
+    "case_id": "F03R2",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:27:07.030112+00:00"
+  },
+  "run-8b82a0c9b5cd4c89aa988636bf0e8f38": {
+    "case_id": "F03R2",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:27:44.747149+00:00"
+  },
+  "run-28a02f9d746846d68acc2a1bda71d34d": {
+    "case_id": "F03R2",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:27:46.030973+00:00"
+  },
+  "run-2097b70d92c44e32be7144af31f6966c": {
+    "case_id": "F07R2",
+    "kind": "portal_discovery",
+    "created_at": "2026-11-23T20:27:47.095987+00:00"
+  },
+  "run-bee9b0e652d1481dba0b4530b2491436": {
+    "case_id": "F07R2",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:28:18.330998+00:00"
+  },
+  "run-07d9c5e36ffd4e1b9874997989b78930": {
+    "case_id": "F07R2",
+    "kind": "portal_email_draft",
+    "created_at": "2026-11-23T20:28:19.701326+00:00"
+  }
+}

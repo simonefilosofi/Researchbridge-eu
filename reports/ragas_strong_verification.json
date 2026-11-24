@@ -1,0 +1,22 @@
+{
+  "frozen_input_hashes_verified": true,
+  "original_mini_and_workflow_results_preserved": true,
+  "provider_records_verified": 192,
+  "model_counts": {
+    "gpt-5.4-2026-03-05": 172,
+    "text-embedding-3-small": 20
+  },
+  "output_cap_counts": {
+    "8192": 18,
+    "768": 154
+  },
+  "metric_values_recomputed": 24,
+  "initial_equal_limit_failed_attempts": 8,
+  "initial_equal_limit_cost_usd": 0.49174249999999997,
+  "followup_known_cost_usd": 2.46074552,
+  "cumulative_known_cost_usd": 2.95248802,
+  "cumulative_ceiling_usd": 3.0,
+  "uncertain_attempts": 0,
+  "api_calls_during_audit": 0,
+  "credential_scan_passed": true
+}

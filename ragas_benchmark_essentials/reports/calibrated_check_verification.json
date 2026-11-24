@@ -1,0 +1,14 @@
+{
+  "archive_verified": true,
+  "frozen_code_and_requests_verified": true,
+  "all_source_labels_before_answers": true,
+  "provider_records_checked": 106,
+  "workflow_checks_recomputed": 4,
+  "ragas_values_recomputed": 19,
+  "source_recipient_bindings_checked": 5,
+  "email_reviews_checked": 4,
+  "new_cost_usd": 0.5488946799999997,
+  "combined_cost_usd": 1.8585626499999996,
+  "cap_usd": 2,
+  "api_calls": 0
+}

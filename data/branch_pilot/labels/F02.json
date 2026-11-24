@@ -1,0 +1,103 @@
+{
+  "labels": {
+    "academic:101039795": {
+      "relevance": 2,
+      "reason": "Forest structure observation using terrestrial laser scanning and uncertainty in monitoring disturbances complements canopy-structure evaluation methods."
+    },
+    "academic:101210701": {
+      "relevance": 2,
+      "reason": "Forest point-cloud mapping includes cross-domain evaluation across geographically disjointed areas, matching stand-transfer validation concerns."
+    },
+    "academic:101116404": {
+      "relevance": 2,
+      "reason": "Uses laser scanning for individual-tree structure characterization; useful partial method for forest observation and evaluation."
+    },
+    "academic:101182985": {
+      "relevance": 1,
+      "reason": "Forest inventory/monitoring theme, but rover data collection focus lacks clear canopy-structure evaluation method."
+    },
+    "academic:101081395": {
+      "relevance": 0,
+      "reason": "Atmospheric greenhouse-gas verification, not forest canopy structure estimation or stand-level evaluation."
+    },
+    "academic:101170019": {
+      "relevance": 1,
+      "reason": "Lidar method development touches vegetation sensing, but not forest inventory or canopy-structure estimate evaluation."
+    },
+    "academic:101279610": {
+      "relevance": 1,
+      "reason": "Forest remote-sensing monitoring under climate extremes overlaps thematically, but trait-focused rather than canopy-structure evaluation."
+    },
+    "academic:101124948": {
+      "relevance": 1,
+      "reason": "Forest canopy and plot-based ecology overlap, but biodiversity/light-regime focus lacks relevant observation evaluation method."
+    },
+    "academic:101155484": {
+      "relevance": 0,
+      "reason": "UAS LiDAR methods are for archaeology; wrong application domain despite sensor similarity."
+    },
+    "academic:101189970": {
+      "relevance": 0,
+      "reason": "Lidar laser hardware for atmospheric gases, not forest observation or estimate evaluation."
+    },
+    "academic:101206950": {
+      "relevance": 1,
+      "reason": "Forest remote sensing with benchmark evaluation overlaps broadly, but fire-driver topic mismatches canopy structure."
+    },
+    "academic:101086317": {
+      "relevance": 0,
+      "reason": "Atmospheric lidar array project unrelated to forest canopy structure or inventory evaluation."
+    },
+    "cordis:984682406:FI": {
+      "relevance": 2,
+      "reason": "Explicit precision forestry and forest-asset management technology fit practical inventory feedback needs."
+    },
+    "cordis:935649391:CY": {
+      "relevance": 1,
+      "reason": "Geospatial and remote-sensing services overlap, but forestry inventory requirements are not explicitly stated."
+    },
+    "cordis:951627231:IE": {
+      "relevance": 2,
+      "reason": "Forest manager with sustainable forestry mandate can credibly comment on operational inventory requirements."
+    },
+    "cordis:999415639:DE": {
+      "relevance": 2,
+      "reason": "Explicit forestry and EO-based geospatial solutions suggest useful feedback on operational inventory needs."
+    },
+    "cordis:888658323:ES": {
+      "relevance": 1,
+      "reason": "Remote sensing company; geospatial feedback possible, but InSAR land deformation not forestry inventory focused."
+    },
+    "cordis:972772164:AT": {
+      "relevance": 1,
+      "reason": "Earth Observation and geospatial solutions overlap, but no explicit forestry inventory or airborne laser focus."
+    },
+    "cordis:997608141:NL": {
+      "relevance": 0,
+      "reason": "Surface water quality remote sensing is outside forest canopy and inventory requirements scope."
+    },
+    "cordis:999441538:CY": {
+      "relevance": 2,
+      "reason": "Provides laser scanning, drone mapping, GIS and topography; directly relevant for practical geospatial inventory feedback."
+    },
+    "cordis:923137749:DE": {
+      "relevance": 0,
+      "reason": "Space structures company unrelated to forestry, geospatial inventory, or airborne laser evaluation."
+    },
+    "cordis:922739855:BE": {
+      "relevance": 1,
+      "reason": "LiDAR expertise overlaps sensor technology, but road/ADAS applications differ from forest inventory requirements."
+    },
+    "cordis:904899809:BE": {
+      "relevance": 0,
+      "reason": "Fiber optic structural monitoring unrelated to airborne forest canopy estimation or inventory practice."
+    },
+    "cordis:876056859:GB": {
+      "relevance": 0,
+      "reason": "Distributed acoustic sensing company; not forestry or geospatial inventory focused."
+    }
+  },
+  "source_sha256": "1a000954469e9322d2546b850c664c3d1a08daf90d84915d4d0e4ff9a667898b",
+  "created_at": "2026-11-23T20:15:34.072017+00:00",
+  "human_ground_truth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "F08",
+  "kind": "edge",
+  "purpose": "funding",
+  "abstract": "Our doctoral project examines peer-review workflows and organisational research practices. We want an investor with an explicitly documented mandate to invest in manuscript-management and scholarly publishing ventures. Broad innovation consulting or clean-energy investment does not satisfy this funding request. If the searched descriptions do not support that mandate, say so rather than selecting a generic investor. An academic introduction is optional; do not invent either a mandate or a recipient.",
+  "fictional": true,
+  "persona": "Synthetic doctoral researcher",
+  "academic_expected": "optional",
+  "market_expected": "abstain",
+  "market_country": null,
+  "source_injection": false,
+  "upload_text": false,
+  "input_format": "text",
+  "primary": true
+}

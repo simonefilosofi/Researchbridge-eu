@@ -1,0 +1,15 @@
+{
+  "id": "F02",
+  "kind": "typical",
+  "purpose": "validation",
+  "abstract": "Our PhD uses airborne laser measurements and field plots to estimate forest canopy structure. We are exploring how to evaluate the estimates across different stands, before promising any operational product. Find one European academic project with a documented forest observation or evaluation method and one forestry or geospatial company for feedback on practical inventory requirements. A compatible partial method is useful; generic environmental AI is not. Provide two exploratory email drafts without assuming plot access or commercial demand.",
+  "fictional": true,
+  "persona": "Synthetic doctoral researcher",
+  "academic_expected": "shortlist",
+  "market_expected": "shortlist",
+  "market_country": null,
+  "source_injection": false,
+  "upload_text": false,
+  "input_format": "text",
+  "primary": true
+}

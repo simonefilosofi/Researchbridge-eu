@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "checked_at": "2026-11-22",
+  "scope": "Original reviewed routes plus nine official institutional routing additions; specialist topic guards retained. Not universal project-team or email-deliverability coverage.",
+  "sources": [
+    {
+      "id": "academic_contribution_helsinki",
+      "entity_id": "helsinki-fbbs",
+      "entity_kind": "university",
+      "label": "University of Helsinki - Helsinki Innovation Services",
+      "country": "FI",
+      "url": "https://www.helsinki.fi/en/helsinki-innovation-services/contact-us",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "intermediary",
+      "archive_file": "contribution_helsinki.html",
+      "retrieved_at": "2026-11-23T19:50:20.575263+00:00",
+      "retrieval_method": "reviewed_official_web_extraction_excerpt",
+      "snapshot_kind": "attributed inspected public contact excerpt; not a full HTTP page",
+      "annotations": {
+        "his@helsinki.fi": {
+          "person_or_team": "Helsinki Innovation Services",
+          "role": "Commercialisation office routing; ask for referral to the appropriate research or innovation team.",
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 15,
+          "required_text": [
+            "his@helsinki.fi",
+            "Helsinki Innovation Services"
+          ],
+          "reason": "Published professional institutional referral route; no investigator identity, deliverability or willingness claim."
+        }
+      },
+      "coverage_note": "Commercialisation office routing; ask for referral to the appropriate research or innovation team."
+    },
+    {
+      "id": "academic_contribution_qmul",
+      "entity_id": "university:qmul",
+      "entity_kind": "university",
+      "label": "Queen Mary University of London - Business Development team",
+      "country": "GB",
+      "url": "https://www.qmul.ac.uk/research/collaborate-with-us/industry-collaboration/index.html",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "intermediary",
+      "archive_file": "contribution_qmul.html",
+      "retrieved_at": "2026-11-23T19:50:20.575263+00:00",
+      "retrieval_method": "reviewed_official_web_extraction_excerpt",
+      "snapshot_kind": "attributed inspected public contact excerpt; not a full HTTP page",
+      "annotations": {
+        "bd-enquiries@qmul.ac.uk": {
+          "person_or_team": "Business Development team",
+          "role": "Research-business partnership routing; not a verified investigator contact.",
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 15,
+          "required_text": [
+            "bd-enquiries@qmul.ac.uk",
+            "Business Development team"
+          ],
+          "reason": "Published professional institutional referral route; no investigator identity, deliverability or willingness claim."
+        }
+      },
+      "coverage_note": "Research-business partnership routing; not a verified investigator contact."
+    },
+    {
+      "id": "academic_contribution_ubs",
+      "entity_id": "university:ubs",
+      "entity_kind": "university",
+      "label": "Université Bretagne Sud - Service Relations Entreprises",
+      "country": "FR",
+      "url": "https://www.univ-ubs.fr/fr/entreprises-salaries/innover/recherche.html",
+      "purposes": [
+        "academic"
+      ],
+      "route_type": "intermediary",
+      "archive_file": "contribution_ubs.html",
+      "retrieved_at": "2026-11-23T20:13:58.595674+00:00",
+      "retrieval_method": "reviewed_official_visible_address_with_whitespace_normalisation",
+      "snapshot_kind": "curated attributed contact excerpt; not full HTML response",
+      "annotations": {
+        "partenaires@univ-ubs.fr": {
+          "person_or_team": "Service Relations Entreprises",
+          "role": "Institutional research and R&D partnership referral",
+          "route_type": "intermediary",
+          "purposes": [
+            "academic"
+          ],
+          "priority": 15,
+          "required_text": [
+            "Service Relations Entreprises",
+            "partenaires@univ-ubs.fr"
+          ],
+          "reason": "Published research-partnership routing; no PI identity, deliverability or willingness claim."
+        }
+      },
+      "coverage_note": "University research and business-partnership routing; ask for referral, not assumed direct investigator contact."
+    }
+  ]
+}

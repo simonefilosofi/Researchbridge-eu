@@ -1,0 +1,113 @@
+{
+  "scope": "Diagnostic preparation from historical fixed outputs. No new candidate answers, RAGAS grades or API calls.",
+  "api_calls": 0,
+  "ragas_executed": false,
+  "samples": 40,
+  "email_samples": 32,
+  "results": {
+    "current": {
+      "academic": {
+        "cases": 10,
+        "requested_shortlists": 8,
+        "source_supported_shortlists": 7,
+        "public_email_and_draft": 8,
+        "source_supported_with_public_email_and_draft": 7,
+        "existing_expected_behaviour_passes": 9,
+        "retrieval_metrics": {
+          "precision_at_3": {
+            "mean": 0.6666666666666666,
+            "scored": 8,
+            "applicable": 8
+          },
+          "hit_at_3": {
+            "mean": 1,
+            "scored": 8,
+            "applicable": 8
+          },
+          "recall_within_labelled_union_at_3": {
+            "mean": 0.3861111111111111,
+            "scored": 8,
+            "applicable": 8
+          }
+        }
+      },
+      "market": {
+        "cases": 10,
+        "requested_shortlists": 8,
+        "source_supported_shortlists": 7,
+        "public_email_and_draft": 8,
+        "source_supported_with_public_email_and_draft": 7,
+        "existing_expected_behaviour_passes": 9,
+        "retrieval_metrics": {
+          "precision_at_3": {
+            "mean": 0.5,
+            "scored": 8,
+            "applicable": 8
+          },
+          "hit_at_3": {
+            "mean": 0.75,
+            "scored": 8,
+            "applicable": 8
+          },
+          "recall_within_labelled_union_at_3": {
+            "mean": 0.38898809523809524,
+            "scored": 8,
+            "applicable": 8
+          }
+        }
+      }
+    },
+    "keyword_baseline": {
+      "academic": {
+        "cases": 10,
+        "requested_shortlists": 8,
+        "source_supported_shortlists": 6,
+        "public_email_and_draft": 6,
+        "source_supported_with_public_email_and_draft": 4,
+        "existing_expected_behaviour_passes": 7,
+        "retrieval_metrics": {
+          "precision_at_3": {
+            "mean": 0.5416666666666666,
+            "scored": 8,
+            "applicable": 8
+          },
+          "hit_at_3": {
+            "mean": 1,
+            "scored": 8,
+            "applicable": 8
+          },
+          "recall_within_labelled_union_at_3": {
+            "mean": 0.30625,
+            "scored": 8,
+            "applicable": 8
+          }
+        }
+      },
+      "market": {
+        "cases": 10,
+        "requested_shortlists": 8,
+        "source_supported_shortlists": 5,
+        "public_email_and_draft": 8,
+        "source_supported_with_public_email_and_draft": 5,
+        "existing_expected_behaviour_passes": 6,
+        "retrieval_metrics": {
+          "precision_at_3": {
+            "mean": 0.375,
+            "scored": 8,
+            "applicable": 8
+          },
+          "hit_at_3": {
+            "mean": 0.625,
+            "scored": 8,
+            "applicable": 8
+          },
+          "recall_within_labelled_union_at_3": {
+            "mean": 0.30773809523809526,
+            "scored": 8,
+            "applicable": 8
+          }
+        }
+      }
+    }
+  }
+}

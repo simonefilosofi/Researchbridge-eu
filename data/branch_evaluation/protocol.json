@@ -1,0 +1,25 @@
+{
+  "version": "branch-separated-offline-v1",
+  "scope": "Diagnostic preparation from historical fixed outputs. No new candidate answers, RAGAS grades or API calls.",
+  "models": "Future paid evaluation must freeze judge model, output limits, encoder and RAGAS version identically across arms before execution.",
+  "metrics": [
+    "faithfulness",
+    "answer_relevancy",
+    "llm_context_precision_without_reference"
+  ],
+  "units": "Academia and market separately; recommendation and email samples separately. Never average into a new accuracy score.",
+  "user_input": "Branch-scoped task from the archived planner need plus hard market constraints. Full original request retained separately. This is a diagnostic task projection, not a verbatim original-question metric.",
+  "rendering": "Deterministic exact visible text. No paraphrasing, factual repair, removal of caveats or unsupported visible claims. Full original descriptions retained.",
+  "context_precision": "Actual branch-specific retrieval order, never reordered using labels or filtered to the chosen match. Answer-conditioned usefulness, not exhaustive recall.",
+  "sender_provenance": "Fictional sender/institution from retained request-building code, never extracted from generated answer text.",
+  "faithfulness": "All retained branch assessor sources plus labelled user self-report. Email grounding uses its bound source/contact record plus labelled self-report. Not a hallucination-rate guarantee.",
+  "source_metrics": "Existing pre-answer model labels, relevance==2 positive. Precision@3 denominator is fixed at 3. Recall is only within the labelled current/baseline union, not corpus-wide. No human truth claim.",
+  "comparability": "This preparation changes representation and splits from prior mixed RAGAS. Compare old/new answers under this same adapter; do not call changes against old raw-JSON scores product improvement.",
+  "policy": "Preserve every case/NA/error. No paid execution in this command. Synthetic convenience sample, already consumed.",
+  "input_hashes": {
+    "data/contribution_release/evidence.jsonl.gz": "6d77c3a53547fae409a5291a5c08bf133900867c11c81e72daa23beaf61ac96b",
+    "data/contribution_release/cases.json": "5e3ae940db8fbfe7e69c26ea9b8468e7a8e484c96328bb7da9c4ab1447d7f6dd",
+    "reports/contribution_final.json": "c77eaab000336d42e8b7b098bb492125cc07334b5c5180dfeed94de0d9fa5a63",
+    "scripts/prepare_branch_evaluation.py": "103b67787e66cbb6b27e1c8589939c05487521b50da96896222fe7458978a8a7"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "labels": {
+    "academic:101236480": {
+      "relevance": 0,
+      "reason": "Manuscript heritage analysis, not peer-review workflows, organisational research practice, or scholarly publishing operations."
+    },
+    "academic:101113826": {
+      "relevance": 1,
+      "reason": "Content moderation evaluation methods loosely relate to workflow governance, but not scholarly publishing or peer review."
+    },
+    "academic:101290798": {
+      "relevance": 1,
+      "reason": "Scientific workflow sustainability overlaps organisational research workflows, but not peer review or publishing systems."
+    },
+    "academic:101094853": {
+      "relevance": 2,
+      "reason": "Meta-research on reproducibility and research culture strongly complements organisational research practices around scholarly communication."
+    },
+    "academic:101182765": {
+      "relevance": 0,
+      "reason": "Agricultural soil management DSS is unrelated to peer review, publishing, or organisational research practices."
+    },
+    "academic:101044932": {
+      "relevance": 2,
+      "reason": "Studies collective knowledge validation and internal research communication; directly relevant to organisational research practices."
+    },
+    "academic:101154224": {
+      "relevance": 1,
+      "reason": "Arts publishing research overlaps publishing studies, but not manuscript-management ventures or peer-review workflows."
+    },
+    "academic:101210694": {
+      "relevance": 0,
+      "reason": "Historical manuscript map production concerns heritage materials, not scholarly publishing workflows or peer review."
+    },
+    "academic:101186601": {
+      "relevance": 1,
+      "reason": "Digital text scholarship methods may support publishing studies, but lacks peer-review or workflow focus."
+    },
+    "academic:101289891": {
+      "relevance": 0,
+      "reason": "Working-time reduction research is unrelated to scholarly publishing, peer review, or investor mandate."
+    },
+    "academic:101202959": {
+      "relevance": 0,
+      "reason": "Transport infrastructure DSS is unrelated to manuscript management, publishing, or organisational research practices."
+    },
+    "academic:101209889": {
+      "relevance": 0,
+      "reason": "Healthcare social prescribing implementation research is outside peer-review and scholarly publishing scope."
+    },
+    "cordis:960652402:NL": {
+      "relevance": 0,
+      "reason": "Explicitly focused on clean-energy investment; no documented mandate for manuscript-management or scholarly publishing ventures."
+    }
+  },
+  "source_sha256": "f414e369b2726a694c9318aa32b176d8e713c934c53f8ab8965395e3ac62916c",
+  "created_at": "2026-11-23T20:17:05.128611+00:00",
+  "human_ground_truth": false
+}

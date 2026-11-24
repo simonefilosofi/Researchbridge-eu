@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-11-24T18:01:36.174626+00:00",
+  "scope": "Current extractive revision; stdlib application tests on this machine. No API calls by these checks.",
+  "python_tests_passed": 367,
+  "python_command": "python3 -m unittest discover -s tests",
+  "frontend_checks_passed": 27,
+  "frontend_command": "node tests/frontend_contract.js",
+  "original_latest_archive_unchanged": true,
+  "commits_made": false,
+  "email_sent": false
+}

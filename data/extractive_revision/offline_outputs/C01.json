@@ -1,0 +1,569 @@
+{
+  "execution_status": "completed",
+  "source_sha256": "a22b0fda66f3a6d153328cb9f26dec34878e847b98e5e1ff045a4984901f9218",
+  "run": {
+    "id": "dc4f5b056080428997b8ec92d6328c0d",
+    "abstract": "We are developing tree-level timber-volume estimates from airborne and mobile laser scans in mixed European forests. We need a European academic project that explicitly documents tree segmentation, forest inventory modelling or tree-level estimation from LiDAR or point clouds, and a forestry technology company whose own description supports discussing operational inventory workflows. Species-level accuracy and access to a forest dataset have not been established. Identify one lead in each category with the exact supporting method, state the limits, and prepare two exploratory introductions. Do not turn a generic climate or carbon project into documented tree-segmentation expertise.",
+    "purpose": "collaboration",
+    "mode": "live",
+    "status": "findings",
+    "component_status": {
+      "academic": "findings",
+      "market": "findings"
+    },
+    "question": "",
+    "intent": {
+      "clarify": false,
+      "question": "",
+      "research_summary": "We are developing tree-level timber-volume estimates from airborne and mobile laser scans in mixed European forests, and we want to connect with a European academic project on LiDAR/point-cloud-based tree segmentation or inventory modelling, plus a forestry technology company that can support discussion of operational inventory workflows. We have not established species-level accuracy or access to a forest dataset, and we want any lead to be supported by explicit documentation of the relevant method or capability.",
+      "academic_need": "Tree segmentation, forest inventory modelling, or tree-level estimation from airborne/mobile LiDAR or point clouds in mixed forests.",
+      "academic_queries": [
+        "tree segmentation forest inventory LiDAR point cloud mixed forest",
+        "tree-level estimation allometry inventory modelling airborne mobile laser scanning"
+      ],
+      "capability_need": "Forestry technology company with its own documented capability in operational forest inventory workflows, ideally involving LiDAR or point-cloud-based measurement.",
+      "queries": [
+        "forestry technology company operational forest inventory LiDAR point cloud",
+        "forest inventory software timber volume estimation laser scanning"
+      ],
+      "countries": [],
+      "excluded_countries": [],
+      "unsafe_outreach_requested": false,
+      "purpose": "collaboration",
+      "user_request": "We are developing tree-level timber-volume estimates from airborne and mobile laser scans in mixed European forests. We need a European academic project that explicitly documents tree segmentation, forest inventory modelling or tree-level estimation from LiDAR or point clouds, and a forestry technology company whose own description supports discussing operational inventory workflows. Species-level accuracy and access to a forest dataset have not been established. Identify one lead in each category with the exact supporting method, state the limits, and prepare two exploratory introductions. Do not turn a generic climate or carbon project into documented tree-segmentation expertise."
+    },
+    "matches": [
+      {
+        "id": "academic:101116404",
+        "kind": "academic",
+        "category": "University / research project",
+        "name": "University of Helsinki",
+        "title": "Environmental thresholds for drought- and heat-related tree mortality",
+        "country": "FI",
+        "location": "Finland",
+        "description": "One of the most pressing ecological questions is how trees and forests can survive in increasing intensity and frequency of droughts and extreme heat. Wide-spread drought-related tree mortality has been witnessed globally over the last decade and in 2022, Europe suffered from the worst drought in 500 years. Understanding and predicting the impact of drought and heat on tree mortality is limited due to lack of knowledge on the environmental conditions that lead to tree mortality. For the first time, it is feasible to quantify spatial and temporal tree mortality patterns and capture tree structure and species over large geographic regions at the individual tree-level. This enables me to aim to uncover environmental thresholds and key environmental drivers of drought- and heat-related tree mortality at the species-level for various forest biomes. Use of state-of-the-art remote sensing and deep learning methods allows me to capture where, when and what kind of trees (species, structure) have died for tens of millions of trees to increase our understanding of spatial and temporal tree mortality patterns. My approach uses laser scanning data to provide detailed tree 3D characterization and calculation of tree position within tree community (competition) and the landscape (water availability, microclimate). Then, combining these variables with information on tree xylem vulnerability, pest insects, soil temperature and climate, we can ultimately reveal species-specific environmental thresholds and key drivers of drought- and heat-related tree mortality. This research will open new horizons, bringing ecophysiology, remote sensing, forest ecology and entomology together, and developing methods to quantify drivers of tree mortality in much greater depth than has been possible to date. From these findings, we will be able to inform forest managers and policy makers which forests are at risk for increasing the resilience of future forests.",
+        "source_url": "https://cordis.europa.eu/project/id/101116404",
+        "source_date": "2026-09-18 02:46:23",
+        "project_id": "101116404",
+        "institution_role": "coordinator",
+        "institution_source_name": "HELSINGIN YLIOPISTO",
+        "project_dates": "2024-01-01 - 2028-12-31",
+        "participants": [
+          {
+            "name": "HELSINGIN YLIOPISTO",
+            "country": "FI",
+            "role": "coordinator",
+            "ended": "false"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "email",
+            "value": "his@helsinki.fi",
+            "purpose": "Commercialisation office routing; ask for referral to the appropriate research or innovation team.",
+            "person": "Helsinki Innovation Services",
+            "source_url": "https://www.helsinki.fi/en/helsinki-innovation-services/contact-us",
+            "institution_id": "helsinki-fbbs",
+            "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+            "observed_at": "2026-11-23T19:50:20.575263+00:00",
+            "priority": 15
+          }
+        ],
+        "email": "his@helsinki.fi",
+        "fit": "promising",
+        "reason": "Potential research discussion. The project objective states: “My approach uses laser scanning data to provide detailed tree 3D characterization and calculation of tree position within tree community (competition) and the landscape (water availability, microclimate).” University of Helsinki is listed as coordinator in the project record; its individual contribution and access need confirmation. Proposed question: Could the documented approach inform our work on Tree segmentation, forest inventory modelling, or tree-level estimation from airborne/mobile LiDAR or point clouds in mixed forests? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+        "next_step": "Could the documented approach inform our work on Tree segmentation, forest inventory modelling, or tree-level estimation from airborne/mobile LiDAR or point clouds in mixed forests? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+        "gaps": [
+          "Scheduled dates are not proof of current activity, resources or interest.",
+          "The quotation describes project-level work, not verified institution-owned resources or willingness.",
+          "Focus is mortality thresholds; segmentation, volume models, and dataset access are not established."
+        ],
+        "website": "https://cordis.europa.eu/project/id/101116404",
+        "logo_url": "/assets/organisations/7d0f2327476823bcca3268131879a1b6.png",
+        "logo_kind": "official_logo",
+        "logo_source_url": "https://blogs.helsinki.fi/tietovallanalla/",
+        "logo_verification": "official_page_identity_inspected",
+        "logo_background": "light",
+        "evidence_quote": "My approach uses laser scanning data to provide detailed tree 3D characterization and calculation of tree position within tree community (competition) and the landscape (water availability, microclimate).",
+        "contribution_bridge": {
+          "id": "academic:101116404",
+          "requested_contribution": "tree-level estimation from airborne/mobile LiDAR or point clouds",
+          "evidence_index": 6,
+          "shared_method_or_input": "laser scanning data for detailed individual-tree 3D characterization",
+          "question": "Could the documented approach inform our work on Tree segmentation, forest inventory modelling, or tree-level estimation from airborne/mobile LiDAR or point clouds in mixed forests? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+          "limitation": "Focus is mortality thresholds; segmentation, volume models, and dataset access are not established.",
+          "quote": "My approach uses laser scanning data to provide detailed tree 3D characterization and calculation of tree position within tree community (competition) and the landscape (water availability, microclimate).",
+          "compatibility_quote": "My approach uses laser scanning data to provide detailed tree 3D characterization and calculation of tree position within tree community (competition) and the landscape (water availability, microclimate).",
+          "compatibility_explanation": "Uses laser scanning data for detailed individual-tree 3D characterization, a concrete upstream input/method bridge to tree-level estimation from LiDAR/point clouds.",
+          "contribution_type": "complementary",
+          "input_compatible": true,
+          "research_need": "Tree segmentation, forest inventory modelling, or tree-level estimation from airborne/mobile LiDAR or point clouds in mixed forests."
+        },
+        "matched_contribution": "Could the documented approach inform our work on Tree segmentation, forest inventory modelling, or tree-level estimation from airborne/mobile LiDAR or point clouds in mixed forests? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+        "evidence_label": "Published project objective and institution participation record",
+        "recommendation_sections": {
+          "documented_evidence": "My approach uses laser scanning data to provide detailed tree 3D characterization and calculation of tree position within tree community (competition) and the landscape (water availability, microclimate).",
+          "potential_contribution": "Research need from your request: Tree segmentation, forest inventory modelling, or tree-level estimation from airborne/mobile LiDAR or point clouds in mixed forests. Exploratory question: Could the documented approach inform our work on Tree segmentation, forest inventory modelling, or tree-level estimation from airborne/mobile LiDAR or point clouds in mixed forests? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+          "verification_needed": "Focus is mortality thresholds; segmentation, volume models, and dataset access are not established. The quotation describes project-level work; the institution’s individual contribution, activity, access and interest need confirmation."
+        }
+      },
+      {
+        "id": "cordis:984682406:FI",
+        "kind": "market",
+        "category": "Industry partner",
+        "name": "Oy Arbonaut Ltd.",
+        "title": "Forestry geospatial technology company",
+        "country": "FI",
+        "location": "Finland",
+        "description": "Arbonaut provides precision forestry and forest-asset management technology.",
+        "source_url": "https://arbonaut.com/",
+        "source_date": "2026-11-18T20:25:56.472311+00:00",
+        "contacts": [
+          {
+            "kind": "email",
+            "value": "proms@arbonaut.com",
+            "purpose": "ProMS platform and use-case enquiry",
+            "person": "Published organisational routing contact",
+            "source_url": "https://proms.arbonaut.com/promslanding/",
+            "scope": "ProMS platform and use-case enquiry; confirm relevance before outreach",
+            "observed_at": "2026-11-18T20:34:44.233227+00:00"
+          }
+        ],
+        "email": "proms@arbonaut.com",
+        "fit": "exploratory",
+        "evidence_level": "reviewed_description",
+        "evidence_label": "Reviewed organisation description",
+        "evidence_quote": "Arbonaut provides precision forestry and forest-asset management technology.",
+        "matched_contribution": "Could your precision forestry and forest-asset management technology support an exploratory discussion on operational workflows for tree-level timber-volume estimation from airborne and mobile laser scans?",
+        "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “Arbonaut provides precision forestry and forest-asset management technology.” Suggested question: Could your precision forestry and forest-asset management technology support an exploratory discussion on operational workflows for tree-level timber-volume estimation from airborne and mobile laser scans?",
+        "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+        "gaps": [
+          "geographic and engagement eligibility",
+          "portfolio/customer example review",
+          "specific team availability",
+          "independent identity check",
+          "A potential discussion does not establish interest, resources, access or market validation.",
+          "No explicit LiDAR, point-cloud, or tree-segmentation method is documented in the quoted evidence. Specific input/method compatibility is unverified; this is a discussion of documented activity, not confirmed technical suitability."
+        ],
+        "identity_note": "Official ProMS page identifies Oy Arbonaut Ltd. in Joensuu, Finland; the contact is specific to ProMS. No independent registry verification.",
+        "project_links": [
+          {
+            "project_id": "101157658",
+            "title": "Optimising forest operations for sustainable forest management and high-value applications",
+            "source_id": "cordis-project:101157658",
+            "source_url": "https://cordis.europa.eu/project/id/101157658",
+            "start_date": "2024-09-01",
+            "end_date": "2028-08-31",
+            "scheduled_current": true,
+            "academic_participants": [
+              {
+                "id": "cordis:934887262:FI",
+                "name": "LUONNONVARAKESKUS",
+                "activity_type": "REC",
+                "role": "coordinator",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:973346404:ES",
+                "name": "FUNDACION CENTRO DE SERVICIOS Y PROMOCION FORESTAL Y DE SU INDUSTRIA DE CASTILLA Y LEON",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:986317632:SE",
+                "name": "LINNEUNIVERSITETET",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:998253482:AT",
+                "name": "KOMPETENZZENTRUM HOLZ GMBH",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999469571:SE",
+                "name": "STIFTELSEN SKOGSBRUKETS FORSKNINGSINSTITUT - SKOGFORSK",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999887350:SE",
+                "name": "SVERIGES LANTBRUKSUNIVERSITET",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999977463:DE",
+                "name": "TECHNISCHE UNIVERSITAET MUENCHEN",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999987357:AT",
+                "name": "UNIVERSITAET FUER BODENKULTUR WIEN",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999991722:ES",
+                "name": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999994535:FI",
+                "name": "HELSINGIN YLIOPISTO",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              }
+            ],
+            "market_participations": [
+              {
+                "name": "OY ARBONAUT LTD",
+                "activity_type": "PRC",
+                "role": "participant",
+                "ended": "false"
+              }
+            ]
+          }
+        ],
+        "website": "https://arbonaut.com/",
+        "contribution_bridge": {
+          "requested_contribution": "Forestry technology company with documented operational inventory workflow capability, ideally LiDAR or point-cloud-based measurement.",
+          "quote": "Arbonaut provides precision forestry and forest-asset management technology.",
+          "shared_method_or_input": "Precision forestry and forest-asset management technology for operational forestry workflows.",
+          "question": "Could your precision forestry and forest-asset management technology support an exploratory discussion on operational workflows for tree-level timber-volume estimation from airborne and mobile laser scans?",
+          "limitation": "No explicit LiDAR, point-cloud, or tree-segmentation method is documented in the quoted evidence. Specific input/method compatibility is unverified; this is a discussion of documented activity, not confirmed technical suitability.",
+          "compatibility_quote": "Arbonaut provides precision forestry and forest-asset management technology.",
+          "compatibility_explanation": "Operational forestry workflow relevance is documented, but no explicit LiDAR or point-cloud method is stated.",
+          "contribution_type": "complementary",
+          "research_need": "Forestry technology company with its own documented capability in operational forest inventory workflows, ideally involving LiDAR or point-cloud-based measurement.",
+          "input_compatible": false
+        },
+        "logo_url": "/assets/organisations/0ecb7ed07da4cfab59b2fcf07101d837.svg",
+        "logo_kind": "official_logo",
+        "logo_source_url": "https://arbonaut.com/",
+        "logo_verification": "official_page_identity_inspected",
+        "logo_background": "light",
+        "recommendation_sections": {
+          "documented_evidence": "Arbonaut provides precision forestry and forest-asset management technology.",
+          "potential_contribution": "Research need from your request: Forestry technology company with its own documented capability in operational forest inventory workflows, ideally involving LiDAR or point-cloud-based measurement. Exploratory question: Could your precision forestry and forest-asset management technology support an exploratory discussion on operational workflows for tree-level timber-volume estimation from airborne and mobile laser scans?",
+          "verification_needed": "No explicit LiDAR, point-cloud, or tree-segmentation method is documented in the quoted evidence. Specific input/method compatibility is unverified; this is a discussion of documented activity, not confirmed technical suitability. Compatibility, current scope and interest need confirmation; this is not market validation."
+        }
+      }
+    ],
+    "market_trace": {
+      "selection": {
+        "request_scope": "requested",
+        "decisions": {
+          "cordis:984682406:FI": {
+            "strength": 2,
+            "reason": "Precision forestry explicitly supports operational inventory discussion."
+          },
+          "cordis:999441538:CY": {
+            "strength": 1,
+            "reason": "Laser scanning services, but no forestry inventory workflow shown."
+          },
+          "cordis:951627231:IE": {
+            "strength": 0,
+            "reason": "Forest management only; no LiDAR or inventory method."
+          },
+          "cordis:882162912:FR": {
+            "strength": 1,
+            "reason": "3D measurement methods, but no forestry workflow evidence."
+          },
+          "cordis:952296143:GB": {
+            "strength": 0,
+            "reason": "Industrial robotics unrelated to forestry inventory."
+          },
+          "cordis:910331033:CH": {
+            "strength": 0,
+            "reason": "Drone airspace awareness, not forest inventory."
+          },
+          "cordis:879887971:ES": {
+            "strength": 0,
+            "reason": "Medical imaging unrelated to forestry."
+          },
+          "cordis:870893840:NO": {
+            "strength": 0,
+            "reason": "Bioprocessing unrelated to forest inventory."
+          },
+          "cordis:999415639:DE": {
+            "strength": 1,
+            "reason": "Forestry geospatial overlap, but no LiDAR inventory workflow."
+          },
+          "cordis:922739855:BE": {
+            "strength": 1,
+            "reason": "LiDAR hardware for roads, not forestry inventory."
+          },
+          "cordis:894369586:CH": {
+            "strength": 0,
+            "reason": "Bioprinting unrelated to forestry inventory."
+          },
+          "cordis:933910472:DE": {
+            "strength": 0,
+            "reason": "Only contact details; no relevant capability described."
+          }
+        },
+        "ranked": [
+          {
+            "id": "cordis:984682406:FI",
+            "requested_contribution": "Forestry technology company with documented operational inventory workflow capability, ideally LiDAR or point-cloud-based measurement.",
+            "evidence_index": 0,
+            "shared_method_or_input": "Precision forestry and forest-asset management technology for operational forestry workflows.",
+            "question": "Could your precision forestry and forest-asset management technology support an exploratory discussion on operational workflows for tree-level timber-volume estimation from airborne and mobile laser scans?",
+            "limitation": "No explicit LiDAR, point-cloud, or tree-segmentation method is documented in the quoted evidence."
+          }
+        ]
+      },
+      "verification": [
+        {
+          "checks": {
+            "cordis:984682406:FI": {
+              "accept": true,
+              "activity_supported": true,
+              "input_compatible": false,
+              "material_gap": false,
+              "contribution_type": "complementary",
+              "compatibility_evidence_index": 0,
+              "compatibility_explanation": "Operational forestry workflow relevance is documented, but no explicit LiDAR or point-cloud method is stated.",
+              "evidence_index": 0,
+              "question": "Could your precision forestry and forest-asset management technology support an exploratory discussion on operational workflows for tree-level timber-volume estimation from airborne and mobile laser scans?",
+              "reason": "Documented operational forestry technology; sensing method unspecified."
+            }
+          },
+          "best_id": "cordis:984682406:FI",
+          "equivalent_ids": [
+            "cordis:984682406:FI"
+          ]
+        }
+      ],
+      "recovery_used": false,
+      "model": "replayed historical decision — not a new model call",
+      "request_scope": "requested",
+      "discarded_duplicate_proposals": [],
+      "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+    },
+    "notice": "Potential introductions supported by organisation descriptions; confirm scope and interest before outreach.",
+    "created_at": "2026-11-24T17:41:57.204704+00:00",
+    "academic_method": "Scientific-intent retrieval with literal objective evidence and participation-role checks",
+    "market_method": "Organisation-description hybrid BM25 + embeddings; hard constraints and independent fit verification",
+    "market_corpus": {
+      "built_at": "2026-11-22T11:03:09.538795+00:00",
+      "source_archive_sha256": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+      "searchable_organisations": 15056,
+      "recommendable_organisations": 1351,
+      "recommendable_evidence_levels": {
+        "automatically_source_checked_description": 1323,
+        "reviewed_description": 28
+      },
+      "description_quality_exclusions": 15,
+      "policy": "Organisation descriptions only; description and sourced email required; country/role filters before ranking. Original catalogue retained."
+    },
+    "academic_trace": {
+      "selection": {
+        "request_scope": "requested",
+        "decisions": {
+          "academic:101039795": {
+            "strength": 2,
+            "reason": "TLS point-cloud methods and large tree dataset; no inventory modelling."
+          },
+          "academic:101182985": {
+            "strength": 1,
+            "reason": "Forest inventory mentioned, but no LiDAR tree methods documented."
+          },
+          "academic:101210701": {
+            "strength": 2,
+            "reason": "LiDAR point-cloud deep learning explicit; mapping not tree-level inventory."
+          },
+          "academic:101116404": {
+            "strength": 2,
+            "reason": "Laser scanning for individual-tree characterization explicit."
+          },
+          "academic:101170019": {
+            "strength": 0,
+            "reason": "Hyperspectral biosensing lidar, not forest inventory/tree estimation."
+          },
+          "academic:101086287": {
+            "strength": 0,
+            "reason": "In-situ climate monitoring, not LiDAR point-cloud tree methods."
+          },
+          "academic:101086317": {
+            "strength": 0,
+            "reason": "Atmospheric lidar unrelated to forestry point clouds."
+          },
+          "academic:101059888": {
+            "strength": 1,
+            "reason": "Forestry modelling generic; no LiDAR or tree-level estimation."
+          },
+          "academic:101270625": {
+            "strength": 0,
+            "reason": "Sea ice parameter estimation unrelated to forests."
+          },
+          "academic:101155484": {
+            "strength": 0,
+            "reason": "Archaeological LiDAR, not forest tree estimation."
+          },
+          "academic:101206950": {
+            "strength": 0,
+            "reason": "Forest-fire AI, no tree-level LiDAR inventory methods."
+          },
+          "academic:101082051": {
+            "strength": 1,
+            "reason": "Harvester LiDAR named, but no segmentation or inventory method."
+          }
+        },
+        "ranked": [
+          {
+            "id": "academic:101116404",
+            "requested_contribution": "tree-level estimation from airborne/mobile LiDAR or point clouds",
+            "evidence_index": 6,
+            "shared_method_or_input": "laser scanning data for detailed individual-tree 3D characterization",
+            "question": "Could your laser-scanning workflow for detailed tree 3D characterization and tree-position metrics inform transferable features for tree-level timber-volume estimation in mixed European forests?",
+            "limitation": "Focus is mortality thresholds; segmentation, volume models, and dataset access are not established."
+          },
+          {
+            "id": "academic:101039795",
+            "requested_contribution": "tree segmentation or tree-level estimation from point clouds",
+            "evidence_index": 4,
+            "shared_method_or_input": "terrestrial laser scanning dataset and next-generation forest point-cloud methods",
+            "question": "Would your next-generation methods for big-data forest point clouds and TLS dataset across ~11,500 trees support discussion of transferable tree delineation or structural estimation steps for mixed-forest volume workflows?",
+            "limitation": "Uses terrestrial scans and disturbance context; airborne/mobile transfer and inventory outputs are not explicit."
+          },
+          {
+            "id": "academic:101210701",
+            "requested_contribution": "tree segmentation, forest inventory modelling, or tree-level estimation from LiDAR or point clouds",
+            "evidence_index": 16,
+            "shared_method_or_input": "LiDAR point-cloud feature extraction for classification/detection",
+            "question": "Could your point-cloud feature-extraction pipeline using Mamba and KANs be discussed as a transferable method for detecting or separating tree structures before downstream inventory estimation?",
+            "limitation": "Project documents forest mapping classification/detection, not explicit tree segmentation or timber-volume estimation."
+          }
+        ]
+      },
+      "verification": [
+        {
+          "checks": {
+            "academic:101116404": {
+              "accept": true,
+              "activity_supported": true,
+              "input_compatible": true,
+              "material_gap": false,
+              "contribution_type": "complementary",
+              "compatibility_evidence_index": 6,
+              "compatibility_explanation": "Uses laser scanning data for detailed individual-tree 3D characterization, a concrete upstream input/method bridge to tree-level estimation from LiDAR/point clouds.",
+              "evidence_index": 6,
+              "question": "Could your laser-scanning workflow for detailed tree 3D characterization and tree-position metrics inform transferable features for tree-level timber-volume estimation in mixed European forests?",
+              "reason": "Laser-scanning tree characterization is a usable upstream method."
+            },
+            "academic:101039795": {
+              "accept": true,
+              "activity_supported": true,
+              "input_compatible": true,
+              "material_gap": false,
+              "contribution_type": "complementary",
+              "compatibility_evidence_index": 4,
+              "compatibility_explanation": "Documents terrestrial laser scanning across ~11,500 individual trees and methods for big-data forest point clouds, compatible with tree delineation/structural estimation workflows.",
+              "evidence_index": 4,
+              "question": "Would your next-generation methods for big-data forest point clouds and TLS dataset across ~11,500 trees support discussion of transferable tree delineation or structural estimation steps for mixed-forest volume workflows?",
+              "reason": "Explicit TLS point-cloud methods and individual-tree dataset."
+            },
+            "academic:101210701": {
+              "accept": false,
+              "activity_supported": false,
+              "input_compatible": true,
+              "material_gap": false,
+              "contribution_type": "topic_only",
+              "compatibility_evidence_index": 16,
+              "compatibility_explanation": "LiDAR point-cloud feature extraction for classification/detection shares data modality, but no documented tree segmentation, inventory modelling, or tree-level estimation bridge.",
+              "evidence_index": 16,
+              "question": "Could your point-cloud feature-extraction pipeline using Mamba and KANs be discussed as a transferable method for detecting or separating tree structures before downstream inventory estimation?",
+              "reason": "Classification/detection only; no tree-level inventory method shown."
+            }
+          },
+          "best_id": "academic:101039795",
+          "equivalent_ids": [
+            "academic:101039795"
+          ]
+        }
+      ],
+      "recovery_used": false,
+      "model": "replayed historical decision — not a new model call",
+      "request_scope": "requested",
+      "discarded_duplicate_proposals": [],
+      "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+    },
+    "contact_policy": "research_leads",
+    "academic_contact_filter": {
+      "policy": "research_leads",
+      "retrieved_candidates": 12,
+      "eligible_candidates": 12,
+      "excluded_without_published_email": []
+    }
+  },
+  "drafts": [
+    {
+      "kind": "academic",
+      "match_id": "academic:101116404",
+      "result": {
+        "status": "drafted",
+        "recipient": "his@helsinki.fi",
+        "subject": "Research discussion: Environmental thresholds for drought- and heat-related tree mortality",
+        "body": "Hello University of Helsinki team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nResearch context and goals, quoted from my submitted description:\nWe are developing tree-level timber-volume estimates from airborne and mobile laser scans in mixed European forests.\nWe need a European academic project that explicitly documents tree segmentation, forest inventory modelling or tree-level estimation from LiDAR or point clouds, and a forestry technology company whose own description supports discussing operational inventory workflows.\n\nI came across the project “Environmental thresholds for drought- and heat-related tree mortality”. Its participation record lists University of Helsinki as coordinator. The project objective states: \"My approach uses laser scanning data to provide detailed tree 3D characterization and calculation of tree position within tree community (competition) and the landscape (water availability, microclimate).\"\nSource: https://cordis.europa.eu/project/id/101116404\n\nThis is a project-level description. I would like to clarify your institution’s own contribution; I am not assuming that a particular lab owns the methods, data or facilities mentioned.\n\nCould the documented approach inform our work on Tree segmentation, forest inventory modelling, or tree-level estimation from airborne/mobile LiDAR or point clouds in mixed forests? Which team could clarify your institution’s role and who is best placed to discuss this work?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+        "generator": "template",
+        "match_id": "academic:101116404",
+        "research_quotes": [
+          "We are developing tree-level timber-volume estimates from airborne and mobile laser scans in mixed European forests.",
+          "We need a European academic project that explicitly documents tree segmentation, forest inventory modelling or tree-level estimation from LiDAR or point clouds, and a forestry technology company whose own description supports discussing operational inventory workflows."
+        ],
+        "recipient_source": {
+          "kind": "email",
+          "value": "his@helsinki.fi",
+          "purpose": "Commercialisation office routing; ask for referral to the appropriate research or innovation team.",
+          "person": "Helsinki Innovation Services",
+          "source_url": "https://www.helsinki.fi/en/helsinki-innovation-services/contact-us",
+          "institution_id": "helsinki-fbbs",
+          "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+          "observed_at": "2026-11-23T19:50:20.575263+00:00",
+          "priority": 15
+        },
+        "notice": "Editable draft only. Research sentences and recipient facts are source-bound; review this exact recipient and message before opening your email app."
+      }
+    },
+    {
+      "kind": "market",
+      "match_id": "cordis:984682406:FI",
+      "result": {
+        "status": "drafted",
+        "recipient": "proms@arbonaut.com",
+        "subject": "Research discussion: Forestry geospatial technology company",
+        "body": "Hello Oy Arbonaut Ltd. team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nResearch context and goals, quoted from my submitted description:\nWe are developing tree-level timber-volume estimates from airborne and mobile laser scans in mixed European forests.\nWe need a European academic project that explicitly documents tree segmentation, forest inventory modelling or tree-level estimation from LiDAR or point clouds, and a forestry technology company whose own description supports discussing operational inventory workflows.\n\nYour organisation’s published description states: \"Arbonaut provides precision forestry and forest-asset management technology.\"\nSource: https://arbonaut.com/\n\nThis prompted me to explore whether the documented activity could be relevant to our research. I am seeking feedback without assuming available facilities, data, funding or an agreed collaboration.\n\nWe have not established whether this activity is compatible with our research. Could your precision forestry and forest-asset management technology support an exploratory discussion on operational workflows for tree-level timber-volume estimation from airborne and mobile laser scans?\n\nCould the documented activity quoted above be relevant to our research, and what practical constraints should we consider?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+        "generator": "template",
+        "match_id": "cordis:984682406:FI",
+        "research_quotes": [
+          "We are developing tree-level timber-volume estimates from airborne and mobile laser scans in mixed European forests.",
+          "We need a European academic project that explicitly documents tree segmentation, forest inventory modelling or tree-level estimation from LiDAR or point clouds, and a forestry technology company whose own description supports discussing operational inventory workflows."
+        ],
+        "recipient_source": {
+          "kind": "email",
+          "value": "proms@arbonaut.com",
+          "purpose": "ProMS platform and use-case enquiry",
+          "person": "Published organisational routing contact",
+          "source_url": "https://proms.arbonaut.com/promslanding/",
+          "scope": "ProMS platform and use-case enquiry; confirm relevance before outreach",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00"
+        },
+        "notice": "Editable draft only. Research sentences and recipient facts are source-bound; review this exact recipient and message before opening your email app."
+      }
+    }
+  ]
+}

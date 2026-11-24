@@ -1,0 +1,12 @@
+{
+  "all_frozen_inputs_unchanged": true,
+  "same_mini_baseline_values": true,
+  "archive_checksum_verified": true,
+  "provider_records_verified": 8,
+  "response_model_counts": {
+    "gpt-5.4-2026-03-05": 8
+  },
+  "metric_values_recomputed": 0,
+  "known_cost_usd": 0.49174249999999997,
+  "api_calls_during_audit": 0
+}

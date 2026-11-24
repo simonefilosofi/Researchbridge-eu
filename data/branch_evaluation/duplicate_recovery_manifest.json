@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-11-23T21:43:03.717397+00:00",
+  "version": "contribution-compatibility-v3-deduplicated-candidate",
+  "scope": "Post-pilot structural repair. No new model answers or quality scores.",
+  "verification": {
+    "python_tests_passed": 349,
+    "frontend_checks_passed": 27,
+    "recorded_duplicate_selector_responses_replayed": 2,
+    "replay_verification": "Offline reject-all verifier; proves execution reaches review, not scientific fit or full-workflow success.",
+    "api_calls": 0,
+    "api_cost_usd": 0
+  },
+  "rules": [
+    "Reject duplicate input source records before model calls.",
+    "Reject unknown proposed source IDs.",
+    "Keep first ranked proposal per known source; record discarded duplicate positions.",
+    "Retain original selector output and require the same independent compatibility/source checks."
+  ],
+  "hashes": {
+    "scripts/contribution_matching.py": "8af1e9df08e022a70430d5de9c36a1883068ec4c5b38a5b16cd52a6e826d7ff4",
+    "tests/test_contribution_matching.py": "9f00ad6fc4cfcefb44f595751127348ad95b6a754a1fa95033244ae6d9c91614",
+    "data/matching_policy.json": "079d2e116a817bfd70e818a23e112a971178dd95f756b051e6ba6abf91319615"
+  },
+  "historical_evidence": {
+    "protocol": "data/branch_pilot/protocol.json",
+    "archive_sha256": "8e8f50406ca9cf4204037c71b102a5095751ca94096f9c40fcb519a28b024dfb",
+    "score_notice": "Previous 4/4 and v2 candidate 2/4 pilot results are unchanged. V3 has no new paid workflow or RAGAS score."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "scope": "Same case/branch descriptive comparison; not isolated writer ablation. Selection/wording/contact coverage can also change. Original and candidate scores unchanged.",
+  "rows": [
+    {
+      "case_id": "C01",
+      "branch": "academic",
+      "previous": 0.6296296296296297,
+      "candidate": 0.75,
+      "previous_error": null,
+      "candidate_error": null
+    },
+    {
+      "case_id": "C01",
+      "branch": "market",
+      "previous": null,
+      "candidate": 0.3157894736842105,
+      "previous_error": null,
+      "candidate_error": null
+    },
+    {
+      "case_id": "C02",
+      "branch": "academic",
+      "previous": null,
+      "candidate": 0.7058823529411765,
+      "previous_error": null,
+      "candidate_error": null
+    },
+    {
+      "case_id": "C02",
+      "branch": "market",
+      "previous": 0.7272727272727273,
+      "candidate": 0.7894736842105263,
+      "previous_error": null,
+      "candidate_error": null
+    },
+    {
+      "case_id": "C03",
+      "branch": "academic",
+      "previous": 0.76,
+      "candidate": 0.6666666666666666,
+      "previous_error": null,
+      "candidate_error": null
+    },
+    {
+      "case_id": "C03",
+      "branch": "market",
+      "previous": 0.65,
+      "candidate": 0.34782608695652173,
+      "previous_error": null,
+      "candidate_error": null
+    }
+  ]
+}

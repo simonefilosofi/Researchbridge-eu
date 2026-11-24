@@ -1,0 +1,103 @@
+{
+  "labels": {
+    "academic:101274130": {
+      "relevance": 2,
+      "reason": "Protective coating durability, surface characterisation and erosion testing concretely complement wettability-focused polymer layer studies."
+    },
+    "academic:101057961": {
+      "relevance": 2,
+      "reason": "Nanocoating formulation plus surface patterning and coating characterisation/testing methods fit surface-behaviour studies; durability focus is bioburden, not generic wear."
+    },
+    "academic:101222288": {
+      "relevance": 1,
+      "reason": "Strong wettability/interface analysis via Raman and droplet experiments, but phase-change interfaces differ from polymer protective coatings."
+    },
+    "academic:101039198": {
+      "relevance": 1,
+      "reason": "Adhesion and viscoelastic surface behaviour overlap, but dynamic vibration-tuned bioinspired adhesion is a significant application gap."
+    },
+    "academic:101071255": {
+      "relevance": 0,
+      "reason": "Mesh-deformation simulation of interfaces lacks concrete coating, surface-chemistry, or characterisation method transfer here."
+    },
+    "academic:101334859": {
+      "relevance": 2,
+      "reason": "Multilayer polymer films, crosslinking and barrier/water-vapor behaviour offer concrete comparison methods for polymer protective layers."
+    },
+    "academic:101281846": {
+      "relevance": 1,
+      "reason": "Polymer processing overlap exists, but focuses on thermally conductive bulk nanocomposites, not surface coatings/characterisation."
+    },
+    "academic:101119786": {
+      "relevance": 1,
+      "reason": "Polymer interface reinforcement and processing are relevant broadly, but durability/wettability surface-characterisation link is indirect."
+    },
+    "academic:101296874": {
+      "relevance": 1,
+      "reason": "Advanced nanoscale Raman mapping of solid-liquid interfaces could inform surface chemistry, but electrochemical context is specialized."
+    },
+    "academic:101018634": {
+      "relevance": 0,
+      "reason": "Metal additive manufacturing and SEM process control are outside polymer coating surface-behaviour scope."
+    },
+    "academic:101152258": {
+      "relevance": 1,
+      "reason": "Adsorption spectroscopy and surface-interaction mechanisms overlap conceptually, but sludge PFAS context is far from coatings."
+    },
+    "academic:101097351": {
+      "relevance": 1,
+      "reason": "Polymer fatigue/crack indication in smart coatings overlaps durability interests, but work is mainly computational mechanochromic design."
+    },
+    "cordis:887413425:AT": {
+      "relevance": 2,
+      "reason": "High-vacuum coating process developer with material-property analytics suits processing-constraint discussions on protective layers."
+    },
+    "cordis:884342987:FR": {
+      "relevance": 2,
+      "reason": "Thermal spray coating specialist is directly relevant for discussing industrial coating-process constraints and application considerations."
+    },
+    "cordis:880837989:DE": {
+      "relevance": 2,
+      "reason": "Develops vacuum coating processes, protective coatings, and coating systems; strong fit for processing-constraint discussion."
+    },
+    "cordis:890863230:DE": {
+      "relevance": 2,
+      "reason": "Surface performance testing under erosion/environmental conditions directly informs durability and characterization constraints discussions."
+    },
+    "cordis:999667936:PL": {
+      "relevance": 2,
+      "reason": "Surface-modification chemicals directly fit coating/wettability discussions; useful for processing constraints, not durability testing evidence."
+    },
+    "cordis:953784414:DK": {
+      "relevance": 2,
+      "reason": "Industrial PVD coating consultancy fits surface-engineering processing constraints, though metal/vacuum coatings may differ from polymer layers."
+    },
+    "cordis:968054472:DE": {
+      "relevance": 1,
+      "reason": "Strong surface-analysis instrumentation overlap, but mainly equipment/UHV thin films rather than materials-processing company constraints."
+    },
+    "cordis:968450232:IE": {
+      "relevance": 1,
+      "reason": "Polymer scale-up overlap, but description lacks clear surface-engineering or coating-process specificity."
+    },
+    "cordis:909924506:SE": {
+      "relevance": 1,
+      "reason": "Works on conductive polymers and materials collaboration, but not specifically protective coatings or surface characterization."
+    },
+    "cordis:872964887:DE": {
+      "relevance": 0,
+      "reason": "Composite-part manufacturing without adhesive/epoxy is not clearly about surface coatings or characterization."
+    },
+    "cordis:910645604:FI": {
+      "relevance": 0,
+      "reason": "Composite manufacturing automation/software focus, not surface chemistry, coatings, or relevant characterization."
+    },
+    "cordis:953847464:ES": {
+      "relevance": 1,
+      "reason": "Industrial materials processing expertise could inform processing constraints, but microwave processing link to polymer protective layers is indirect."
+    }
+  },
+  "source_sha256": "cf3c8403bb9a232f3adbb55eebe664e58f79d90ed24795a193643da3163cbc5a",
+  "created_at": "2026-11-23T20:16:00.316457+00:00",
+  "human_ground_truth": false
+}

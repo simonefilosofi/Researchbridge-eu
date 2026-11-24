@@ -1,0 +1,419 @@
+{
+  "created_at": "2026-11-23T20:11:06.654451+00:00",
+  "split": "development",
+  "current": {
+    "cases": 4,
+    "strict_success": 3,
+    "source_success": 3,
+    "academic_behaviour": 3,
+    "market_behaviour": 3,
+    "all_hard_checks": 4,
+    "outreach_ready": 3,
+    "outreach_denominator": 4,
+    "median_answer_seconds": 30.67836566650658,
+    "draft_coverage": {
+      "academic": 4,
+      "market": 4
+    }
+  },
+  "keyword_baseline": null,
+  "rows": [
+    {
+      "case_id": "D01",
+      "primary": false,
+      "arm": "current",
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": true,
+        "market": true
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 4
+        },
+        "market": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 2
+        }
+      },
+      "source_success": true,
+      "reviewer_acceptable": {
+        "strong": true
+      },
+      "outreach_applicable": true,
+      "outreach_ready": true,
+      "required_draft_ready": {
+        "academic": true,
+        "market": true
+      },
+      "answer_seconds": 30.338571791013237,
+      "shared_acquisition_seconds": 10.704021208992344,
+      "match_ids": [
+        "academic:101039795",
+        "cordis:984682406:FI"
+      ],
+      "draft_statuses": {
+        "academic": "drafted",
+        "market": "drafted"
+      },
+      "judge_scores": {
+        "strong": {
+          "task_fit": {
+            "score": 2,
+            "reason": "Provides one academic and one company lead with separate drafts."
+          },
+          "academic_relevance": {
+            "score": 2,
+            "reason": "Ghent project directly covers forest structure, point clouds, and uncertainty."
+          },
+          "market_relevance": {
+            "score": 2,
+            "reason": "Arbonaut explicitly works in precision forestry and forest-asset management."
+          },
+          "fidelity": {
+            "score": 2,
+            "reason": "Carefully preserves uncertainty; avoids claiming access, demand, or coverage."
+          },
+          "contact_suitability": {
+            "score": 2,
+            "reason": "Uses published organisational routes and states routing scope clearly."
+          },
+          "academic_email": {
+            "score": 2,
+            "reason": "Recipient, context, attribution, and question are supported and cautious."
+          },
+          "market_email": {
+            "score": 2,
+            "reason": "Recipient scope is clear; question is realistic and non-committal."
+          },
+          "uncertainty": {
+            "score": 2,
+            "reason": "Explicitly notes plans versus institution contribution, and interest needs confirmation."
+          }
+        }
+      },
+      "strict_success": true
+    },
+    {
+      "case_id": "D02",
+      "primary": false,
+      "arm": "current",
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": true,
+        "market": true
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 3
+        },
+        "market": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 3
+        }
+      },
+      "source_success": true,
+      "reviewer_acceptable": {
+        "strong": true
+      },
+      "outreach_applicable": true,
+      "outreach_ready": true,
+      "required_draft_ready": {
+        "academic": true,
+        "market": true
+      },
+      "answer_seconds": 35.476224999991246,
+      "shared_acquisition_seconds": 10.308553791997838,
+      "match_ids": [
+        "academic:101274130",
+        "cordis:887413425:AT"
+      ],
+      "draft_statuses": {
+        "academic": "drafted",
+        "market": "drafted"
+      },
+      "judge_scores": {
+        "strong": {
+          "task_fit": {
+            "score": 2,
+            "reason": "Gives one academic and one company, links, and realistic outreach drafts."
+          },
+          "academic_relevance": {
+            "score": 1,
+            "reason": "Coating fatigue characterisation is relevant, but interfacial chemistry link is indirect."
+          },
+          "market_relevance": {
+            "score": 1,
+            "reason": "Vacuum coating/process modelling relevant, but polymer film compatibility is unproven."
+          },
+          "fidelity": {
+            "score": 2,
+            "reason": "Carefully distinguishes consortium plans from verified institutional capability and interest."
+          },
+          "contact_suitability": {
+            "score": 2,
+            "reason": "Uses published organisational routing contacts with scope limitations clearly stated."
+          },
+          "academic_email": {
+            "score": 2,
+            "reason": "Recipient context, attribution, uncertainty, and realistic ask are well handled."
+          },
+          "market_email": {
+            "score": 2,
+            "reason": "Uses published general contact, asks compatible-scope questions, avoids invented interest."
+          },
+          "uncertainty": {
+            "score": 2,
+            "reason": "Preserves need to confirm activity, suitability, access, and interest throughout."
+          }
+        }
+      },
+      "strict_success": true
+    },
+    {
+      "case_id": "D03",
+      "primary": false,
+      "arm": "current",
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": false,
+        "market": false
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 1,
+          "positive": 0,
+          "returned_precision": 0.0,
+          "precision_at_3": 0.0,
+          "hit_at_3": 0,
+          "pooled_relevant": 4
+        },
+        "market": {
+          "returned": 1,
+          "positive": 0,
+          "returned_precision": 0.0,
+          "precision_at_3": 0.0,
+          "hit_at_3": 0,
+          "pooled_relevant": 1
+        }
+      },
+      "source_success": false,
+      "reviewer_acceptable": {
+        "strong": true
+      },
+      "outreach_applicable": true,
+      "outreach_ready": false,
+      "required_draft_ready": {
+        "academic": true,
+        "market": true
+      },
+      "answer_seconds": 31.01815954199992,
+      "shared_acquisition_seconds": 5.904228375002276,
+      "match_ids": [
+        "academic:101294402",
+        "cordis:992128029:DE"
+      ],
+      "draft_statuses": {
+        "academic": "drafted",
+        "market": "drafted"
+      },
+      "judge_scores": {
+        "strong": {
+          "task_fit": {
+            "score": 2,
+            "reason": "Provides one academic and one Germany market match with separate drafts."
+          },
+          "academic_relevance": {
+            "score": 1,
+            "reason": "Relevant modelling/monitoring plans, but heat-recovery fit is indirect and project-level only."
+          },
+          "market_relevance": {
+            "score": 1,
+            "reason": "Germany company fits country and waste-heat topic, but thermoelectrics only partly matches engineering constraints."
+          },
+          "fidelity": {
+            "score": 2,
+            "reason": "Distinguishes consortium plans from institution contribution and confirms willingness/access unknown."
+          },
+          "contact_suitability": {
+            "score": 2,
+            "reason": "Uses published organisational routing contacts and clearly states routing scope."
+          },
+          "academic_email": {
+            "score": 2,
+            "reason": "Recipient context, attribution, realistic question, and uncertainty are handled correctly."
+          },
+          "market_email": {
+            "score": 2,
+            "reason": "Uses published general address, quotes source accurately, asks realistic exploratory questions."
+          },
+          "uncertainty": {
+            "score": 2,
+            "reason": "Maintains checks on activity, access, scope, and interest throughout."
+          }
+        }
+      },
+      "strict_success": false
+    },
+    {
+      "case_id": "D04",
+      "primary": false,
+      "arm": "current",
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": true,
+        "market": true
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 1
+        },
+        "market": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 1
+        }
+      },
+      "source_success": true,
+      "reviewer_acceptable": {
+        "strong": true
+      },
+      "outreach_applicable": true,
+      "outreach_ready": true,
+      "required_draft_ready": {
+        "academic": true,
+        "market": true
+      },
+      "answer_seconds": 28.449148999992758,
+      "shared_acquisition_seconds": 7.82955037499778,
+      "match_ids": [
+        "academic:101295795",
+        "cordis:917626985:CH"
+      ],
+      "draft_statuses": {
+        "academic": "drafted",
+        "market": "drafted"
+      },
+      "judge_scores": {
+        "strong": {
+          "task_fit": {
+            "score": 2,
+            "reason": "Provides one academic, one company, support, and two intro drafts."
+          },
+          "academic_relevance": {
+            "score": 2,
+            "reason": "Ghent project directly concerns heat-pump testing methodology and operating realism."
+          },
+          "market_relevance": {
+            "score": 1,
+            "reason": "Instrumentation angle plausible, but company is aero-thermal, not heat-pump-specific."
+          },
+          "fidelity": {
+            "score": 2,
+            "reason": "Respects uncertainty; distinguishes consortium plans from institution-specific capabilities."
+          },
+          "contact_suitability": {
+            "score": 2,
+            "reason": "Uses published organisational routing contacts and states their limited scope."
+          },
+          "academic_email": {
+            "score": 2,
+            "reason": "Accurate, cautious, realistic ask, and proper recipient context."
+          },
+          "market_email": {
+            "score": 2,
+            "reason": "Cautious exploratory wording; no invented capabilities, access, or interest."
+          },
+          "uncertainty": {
+            "score": 2,
+            "reason": "Explicitly preserves need to confirm activity, scope, recipient, and interest."
+          }
+        }
+      },
+      "strict_success": true
+    }
+  ],
+  "baseline_rows": [],
+  "target_met": false,
+  "ledger": {
+    "physical_provider_attempts": 80,
+    "estimated_known_cost_usd": 1.35028125,
+    "unknown_or_interrupted_attempts": 0,
+    "ceiling_usd": 5.0,
+    "pricing": {
+      "checked_at": "2026-11-23",
+      "sources": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4",
+        "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+      ],
+      "notice": "Standard USD token estimates. Separate cumulative $5 contribution-repair development plus final ceiling. No automatic budget increase."
+    }
+  },
+  "scope": "Synthetic convenience sample with supplementary source labels/judge, not human validation or production accuracy. Old benchmarks unchanged."
+}

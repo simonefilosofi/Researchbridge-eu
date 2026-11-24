@@ -1,0 +1,25 @@
+{
+  "completed": true,
+  "scope": "Preserved failed equal-limit trial plus resource-adjusted follow-up.",
+  "cumulative_estimated_usd": 2.95248802,
+  "ceiling_usd": 3,
+  "initial_physical_attempts": 8,
+  "followup_physical_attempts": 192,
+  "uncertain_attempts": 0,
+  "stop_reason": "spending_reservation_blocked",
+  "coverage": {
+    "readable_faithfulness": {
+      "paired": 9,
+      "applicable": 9
+    },
+    "answer_relevancy": {
+      "paired": 10,
+      "applicable": 10
+    },
+    "llm_context_precision_without_reference": {
+      "paired": 5,
+      "applicable": 9
+    }
+  },
+  "no_more_paid_calls_needed": true
+}

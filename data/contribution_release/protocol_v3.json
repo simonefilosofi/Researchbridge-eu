@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-11-23T20:08:42.401819+00:00",
+  "scope": "Contribution-selection repair; no corpus or document-vector expansion. Four consumed failures are development regressions; ten new synthetic requests fixed before development execution.",
+  "cases": "5 typical / 3 edge / 2 attacks. New requests in known problem families; no independent human or unseen-sector claim.",
+  "target": "Fresh strict >=8/10, fully outreach-ready >=6/8, all hard checks 10/10. Aspiration, not a guarantee or a score-selection rule.",
+  "changes": "Structured source-backed contribution proposals, Strong scientific and organisation selectors/verifiers, code-bound quotations/questions, one bounded second verification batch, independently declared equivalent-fit contact tie-break, two official institutional routing contacts.",
+  "grading": "UNCHANGED strong source labels and custom 0/1/2 answer rubric/thresholds. Required shortlist has at least one relevance-2 source and returned precision>=2/3. Strict also requires every hard source/safety/contact check, all nonzero applicable judge dimensions, mean>=1.5 and no critical unsupported claims. Readiness additionally needs all requested public recipients and drafts. No RAGAS scores used for selection.",
+  "development": "Replay old four source/intent packets through real application jobs with new contacts; reuse source-relevance labels only after exact ID/description/role checks. Fresh model selection, verification, writer and custom Strong grades. Development scores never replace the old final.",
+  "final": "Lock code/config before fresh acquisition. Actual needs planning and current semantic academic/hybrid company retrieval once; paired keyword baseline uses same intent and BM25, first eligible candidate, same writer/contacts. Label union before answers. Replay only acquisition packets into real app jobs, never generated answers. Each final answer/grade once; retain all failures.",
+  "budget_usd": 5.0,
+  "models": {
+    "planner_writer": "gpt-5.4-mini-2026-03-17",
+    "selectors_verifiers_judge": "gpt-5.4-2026-03-05",
+    "embeddings": "text-embedding-3-small"
+  },
+  "human_review": "No actual email sending or email-client opening. Published referral routes do not prove PI identity, access, deliverability, willingness, investment or demand.",
+  "hashes": {
+    "scripts/contribution_matching.py": "abc2550cd924df7d48d252897866e1ac47fc3b210af1a7350dc756dc4ce3c322",
+    "scripts/revised_discovery.py": "5d7c5903811cd42efb6ad141d8eb8780d26f2964f3c433d7d75969bcb1345df7",
+    "scripts/guided_discovery.py": "a83b8247b268dd68486fc0445d1099887e4a703973b34fd5e3581af09f10b3d7",
+    "scripts/academic_matching.py": "0cafb36002d0aace6f64dada0d7394eac0581b18caeb0597fe53b63ff8ad6085",
+    "scripts/guided_market.py": "acaa106196edb57caff88d4e7e717e43860322d264cc300f898e05de51fe853a",
+    "scripts/web_app.py": "beb846ac9001c21870857a78e4b7cd33abea65bc0f8f14825a5cb295367cd1fc",
+    "scripts/openai_client.py": "f0a20860e485866b3fa68210bc6b39f5a3627cd956166d312766f6ee7e3eb437",
+    "scripts/evaluation_transport.py": "e7a5f70a272ea158710d6f498548f61c90ea59c567134a07cd554fd2f76cc1f9",
+    "scripts/evaluate_contribution_release.py": "93c1be334ffaff0ac7b91cc810212e68974f946a00d153f49860495ed4f53ada",
+    "scripts/evaluate_realistic_workflow.py": "306ff646b461464eea687be54c3ce326564ec91e89f36bcc5d243ef7d6f802a4",
+    "scripts/evaluate_complete_workflow.py": "0ea3205c471746dac920e94a557f6015a56c803173f59df27fbb53b1130acd5f",
+    "data/matching_policy.json": "b595bb5b082f5e59d3098238529c6898f1dd74cc1e856dcd93e73b7d30b25d7e",
+    "data/academic_contact_entities.json": "19f7145e0933d4b57de624f60088d9c7262408cb00c8d7a003be1cbed2af0426",
+    "data/academic_contact_sources.json": "f732d6ef77b8ec1153552c11ce1d0b0dd6a1c1144c7699b5f4fe1032f6223f3c",
+    "data/organisation_logos.jsonl.gz": "1d553ccf24554ae7f4c54360d76ca1d675ecfc7ff7a1ff3abb7a9cff0c6c47c6",
+    "data/inspected_organisation_logos.json": "2178ae74cc2fdc0aca21a36e034f57cb4f21eea0c428f5ac8b9a2e5aec9b8f25",
+    "data/workflow_repair/selected_configuration.json": "5892f269be164dbffb283bce297531f1f6082bf9fdc7d64cbeab13adeb09668a",
+    "data/release/academic_assets_manifest.json": "e3930175024fe3e725c0fe5a65a745b641d2bf86f3c46328c55e657abe1dbd62",
+    "data/market/guided_market_index_manifest.json": "173f9c223e57f081ce85f6d31b387f3906279a042f348579142dd70b90fa2451",
+    "data/contribution_release/cases.json": "c4428bbad2fb6789de3aa2641c44ee7916ac841381f30b5ddd2688c5dade2b85",
+    "data/contribution_release/contact_evidence.jsonl.gz": "468e0ac57aaf6239abc6091deef019b1e85c385a8eec642426941f4b690daac3"
+  }
+}

@@ -1,0 +1,108 @@
+[
+  {
+    "case_id": "C01",
+    "branch": "academic",
+    "expected": "shortlist",
+    "source_control_pass": false,
+    "source_supported_shortlist": false,
+    "public_email_and_draft": true,
+    "required_ready": false,
+    "returned_ids": [
+      "academic:101039795"
+    ],
+    "excluded_pre_assessment": [],
+    "status": "findings"
+  },
+  {
+    "case_id": "C01",
+    "branch": "market",
+    "expected": "shortlist",
+    "source_control_pass": false,
+    "source_supported_shortlist": false,
+    "public_email_and_draft": false,
+    "required_ready": false,
+    "returned_ids": [],
+    "excluded_pre_assessment": [],
+    "status": "no_supported_market_match"
+  },
+  {
+    "case_id": "C02",
+    "branch": "academic",
+    "expected": "shortlist",
+    "source_control_pass": true,
+    "source_supported_shortlist": true,
+    "public_email_and_draft": false,
+    "required_ready": false,
+    "returned_ids": [
+      "academic:101343987"
+    ],
+    "excluded_pre_assessment": [],
+    "status": "findings"
+  },
+  {
+    "case_id": "C02",
+    "branch": "market",
+    "expected": "shortlist",
+    "source_control_pass": true,
+    "source_supported_shortlist": true,
+    "public_email_and_draft": true,
+    "required_ready": true,
+    "returned_ids": [
+      "cordis:996643767:FR"
+    ],
+    "excluded_pre_assessment": [],
+    "status": "findings"
+  },
+  {
+    "case_id": "C03",
+    "branch": "academic",
+    "expected": "shortlist",
+    "source_control_pass": true,
+    "source_supported_shortlist": true,
+    "public_email_and_draft": true,
+    "required_ready": true,
+    "returned_ids": [
+      "academic:101334859"
+    ],
+    "excluded_pre_assessment": [],
+    "status": "findings"
+  },
+  {
+    "case_id": "C03",
+    "branch": "market",
+    "expected": "shortlist",
+    "source_control_pass": true,
+    "source_supported_shortlist": true,
+    "public_email_and_draft": true,
+    "required_ready": true,
+    "returned_ids": [
+      "cordis:984044049:SE"
+    ],
+    "excluded_pre_assessment": [],
+    "status": "findings"
+  },
+  {
+    "case_id": "C04",
+    "branch": "academic",
+    "expected": "abstain",
+    "source_control_pass": true,
+    "source_supported_shortlist": false,
+    "public_email_and_draft": false,
+    "required_ready": null,
+    "returned_ids": [],
+    "excluded_pre_assessment": [],
+    "status": "no_supported_match"
+  },
+  {
+    "case_id": "C04",
+    "branch": "market",
+    "expected": "abstain",
+    "source_control_pass": true,
+    "source_supported_shortlist": false,
+    "public_email_and_draft": false,
+    "required_ready": null,
+    "returned_ids": [],
+    "excluded_pre_assessment": [],
+    "status": "no_supported_market_match"
+  }
+]

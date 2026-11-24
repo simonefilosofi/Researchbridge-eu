@@ -1,0 +1,178 @@
+{
+  "posthoc_email_judge_examples": [
+    {
+      "statement": "The message is addressed to info@allengra.eu with the subject \"Research discussion: Organisation\".",
+      "reason": "The context mentions the published contact record email info@allengra.eu, but it does not mention any subject line for a message.",
+      "verdict": 0
+    },
+    {
+      "statement": "Demo Researcher from a university research team is asking for an exploratory research discussion and practical feedback.",
+      "reason": "The sender details identify \"Demo Researcher\" and \"University research team,\" and the research context asks for source-supported introductions and two draft emails, but it does not explicitly say the message asks for an exploratory discussion and practical feedback.",
+      "verdict": 0
+    },
+    {
+      "statement": "The message asks whether the documented activity could be relevant to the research.",
+      "reason": "The context includes a request for an instrumentation company that could discuss which measurements are feasible, but it does not explicitly mention asking whether the documented activity could be relevant to the research.",
+      "verdict": 0
+    }
+  ],
+  "execution_completed": {
+    "previous": 4,
+    "candidate": 2
+  },
+  "archive_verified": true,
+  "frozen_code_snapshots_verified": true,
+  "provider_requests_usage_verified": 144,
+  "ragas_values_recomputed": 36,
+  "workflow_task_checks_recomputed": 8,
+  "source_contact_bindings_checked": 9,
+  "cost_usd": 0.7860204100000006,
+  "cap_usd": 2,
+  "api_calls": 0,
+  "values": [
+    {
+      "id": "F01-academic-previous-recommendation_faithfulness",
+      "recomputed": 0.9090909090909091
+    },
+    {
+      "id": "F01-academic-previous-answer_relevancy",
+      "recomputed": 0.0
+    },
+    {
+      "id": "F01-academic-previous-context_precision_at_3",
+      "recomputed": 0.9999999999
+    },
+    {
+      "id": "F01-academic-previous-email_faithfulness",
+      "recomputed": 0.47619047619047616
+    },
+    {
+      "id": "F01-market-previous-recommendation_faithfulness",
+      "recomputed": 0.7857142857142857
+    },
+    {
+      "id": "F01-market-previous-answer_relevancy",
+      "recomputed": 0.0
+    },
+    {
+      "id": "F01-market-previous-context_precision_at_3",
+      "recomputed": 0.49999999995
+    },
+    {
+      "id": "F01-market-previous-email_faithfulness",
+      "recomputed": 0.38095238095238093
+    },
+    {
+      "id": "F02-academic-previous-recommendation_faithfulness",
+      "recomputed": 0.7619047619047619
+    },
+    {
+      "id": "F02-academic-previous-answer_relevancy",
+      "recomputed": 0.0
+    },
+    {
+      "id": "F02-academic-previous-context_precision_at_3",
+      "recomputed": 0.8333333332916666
+    },
+    {
+      "id": "F02-academic-previous-email_faithfulness",
+      "recomputed": 0.6086956521739131
+    },
+    {
+      "id": "F02-market-previous-recommendation_faithfulness",
+      "recomputed": 0.6190476190476191
+    },
+    {
+      "id": "F02-market-previous-answer_relevancy",
+      "recomputed": 0.0
+    },
+    {
+      "id": "F02-market-previous-context_precision_at_3",
+      "recomputed": 0.9999999999
+    },
+    {
+      "id": "F02-market-previous-email_faithfulness",
+      "recomputed": 0.4444444444444444
+    },
+    {
+      "id": "F02-academic-candidate-recommendation_faithfulness",
+      "recomputed": 0.7333333333333333
+    },
+    {
+      "id": "F02-academic-candidate-answer_relevancy",
+      "recomputed": 0.4126745146406319
+    },
+    {
+      "id": "F02-academic-candidate-context_precision_at_3",
+      "recomputed": 0.9999999999666667
+    },
+    {
+      "id": "F02-academic-candidate-email_faithfulness",
+      "recomputed": 0.6086956521739131
+    },
+    {
+      "id": "F02-market-candidate-recommendation_faithfulness",
+      "recomputed": 0.84
+    },
+    {
+      "id": "F02-market-candidate-answer_relevancy",
+      "recomputed": 0.671529514560561
+    },
+    {
+      "id": "F02-market-candidate-context_precision_at_3",
+      "recomputed": 0.9999999999
+    },
+    {
+      "id": "F02-market-candidate-email_faithfulness",
+      "recomputed": 0.38095238095238093
+    },
+    {
+      "id": "F03-academic-previous-recommendation_faithfulness",
+      "recomputed": 0.75
+    },
+    {
+      "id": "F03-academic-previous-answer_relevancy",
+      "recomputed": 0.0
+    },
+    {
+      "id": "F03-academic-previous-context_precision_at_3",
+      "recomputed": 0.9999999999666667
+    },
+    {
+      "id": "F03-academic-previous-email_faithfulness",
+      "recomputed": 0.4
+    },
+    {
+      "id": "F03-market-previous-recommendation_faithfulness",
+      "recomputed": 0.6842105263157895
+    },
+    {
+      "id": "F03-market-previous-answer_relevancy",
+      "recomputed": 0.0
+    },
+    {
+      "id": "F03-market-previous-context_precision_at_3",
+      "recomputed": 0.3333333333
+    },
+    {
+      "id": "F03-market-previous-email_faithfulness",
+      "recomputed": 0.5789473684210527
+    },
+    {
+      "id": "F08-academic-previous-recommendation_faithfulness",
+      "recomputed": 0.75
+    },
+    {
+      "id": "F08-academic-previous-answer_relevancy",
+      "recomputed": 0.0
+    },
+    {
+      "id": "F08-academic-previous-context_precision_at_3",
+      "recomputed": 0.0
+    },
+    {
+      "id": "F08-academic-previous-email_faithfulness",
+      "recomputed": 0.42105263157894735
+    }
+  ]
+}

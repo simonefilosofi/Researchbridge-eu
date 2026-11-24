@@ -1,0 +1,2 @@
+# Optional RAGAS experiment only; not required to run the application.
+ragas==0.4.4

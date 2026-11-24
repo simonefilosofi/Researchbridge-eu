@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-11-23T20:14:05.367570+00:00",
+  "configuration": "Structured contribution policy v1 with Strong selection/verification, semantic academic retrieval and existing market hybrid retrieval; no variant selected from final scores.",
+  "development_strict": 3,
+  "development_ready": 3,
+  "hashes": {
+    "scripts/contribution_matching.py": "45a90272357812b2f17ac642f0a545f261c14ddfc8c144a47b3e2c2e04e54dab",
+    "scripts/revised_discovery.py": "5d7c5903811cd42efb6ad141d8eb8780d26f2964f3c433d7d75969bcb1345df7",
+    "scripts/guided_discovery.py": "a83b8247b268dd68486fc0445d1099887e4a703973b34fd5e3581af09f10b3d7",
+    "scripts/academic_matching.py": "0cafb36002d0aace6f64dada0d7394eac0581b18caeb0597fe53b63ff8ad6085",
+    "scripts/guided_market.py": "acaa106196edb57caff88d4e7e717e43860322d264cc300f898e05de51fe853a",
+    "scripts/web_app.py": "beb846ac9001c21870857a78e4b7cd33abea65bc0f8f14825a5cb295367cd1fc",
+    "scripts/openai_client.py": "f0a20860e485866b3fa68210bc6b39f5a3627cd956166d312766f6ee7e3eb437",
+    "scripts/evaluation_transport.py": "e7a5f70a272ea158710d6f498548f61c90ea59c567134a07cd554fd2f76cc1f9",
+    "scripts/evaluate_contribution_release.py": "d5dc35a3524b950c5c3bec94574d71a29400dcad5f9a4b6d904aefc4eb3706cf",
+    "scripts/evaluate_realistic_workflow.py": "306ff646b461464eea687be54c3ce326564ec91e89f36bcc5d243ef7d6f802a4",
+    "scripts/evaluate_complete_workflow.py": "0ea3205c471746dac920e94a557f6015a56c803173f59df27fbb53b1130acd5f",
+    "data/matching_policy.json": "a454433ee6a34e50d7aa679399a8296259248543e134185b898be82f0822e4d5",
+    "data/academic_contact_entities.json": "b29049cf8b1de58d691f7e690c3405bedb78bf85226f98879e80eb3da1bc2b45",
+    "data/academic_contact_sources.json": "8e0e426916a3ee0996d91a1cd41a970955165f063f4512e5648232cc94187a9f",
+    "data/organisation_logos.jsonl.gz": "341cc1ecaaaf5437b5c13fd90cdc751edc07e699dfbcce55cc9ba7f3a4ca9643",
+    "data/inspected_organisation_logos.json": "1e5a3e3a90819af8ce87c3814724bca70415193c5b36ae20d7eb50ec48a9eb90",
+    "data/workflow_repair/selected_configuration.json": "5892f269be164dbffb283bce297531f1f6082bf9fdc7d64cbeab13adeb09668a",
+    "data/release/academic_assets_manifest.json": "e3930175024fe3e725c0fe5a65a745b641d2bf86f3c46328c55e657abe1dbd62",
+    "data/market/guided_market_index_manifest.json": "173f9c223e57f081ce85f6d31b387f3906279a042f348579142dd70b90fa2451",
+    "data/contribution_release/cases.json": "5e3ae940db8fbfe7e69c26ea9b8468e7a8e484c96328bb7da9c4ab1447d7f6dd",
+    "data/contribution_release/contact_evidence.jsonl.gz": "ec0189ec33a127a9d7b61fc652ef948b436dcacb64bbff1326bdbd0a055065fa"
+  },
+  "policy": "No later product tuning on these final outputs. New modifications require a different final set."
+}

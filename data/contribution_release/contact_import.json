@@ -1,0 +1,231 @@
+{
+  "checked_at": "2026-11-23T20:18:06.397000+00:00",
+  "entities": 3,
+  "email_routes": 3,
+  "page_routes": 3,
+  "results": [
+    {
+      "entity_id": "helsinki-fbbs",
+      "status": "checked",
+      "checks": [
+        {
+          "source_id": "academic_contribution_helsinki",
+          "status": "checked",
+          "origin": "replay",
+          "routes": 2,
+          "email_routes": 1
+        }
+      ],
+      "suggestions": [
+        {
+          "address_or_url": "his@helsinki.fi",
+          "contact_type": "email",
+          "country": "FI",
+          "entity_id": "helsinki-fbbs",
+          "entity_kind": "university",
+          "id": "contact-c1fe86fabbc974b41fb5573a",
+          "label_origin": "curated_and_text_checked",
+          "person_or_team": "Helsinki Innovation Services",
+          "priority": 15,
+          "purposes": [
+            "academic"
+          ],
+          "reason": "Published professional institutional referral route; no investigator identity, deliverability or willingness claim.",
+          "retrieved_at": "2026-11-23T20:18:06.392967+00:00",
+          "role": "Commercialisation office routing; ask for referral to the appropriate research or innovation team.",
+          "route_type": "intermediary",
+          "source_excerpt": "tion Services, please reach out to us at [other published address]. [other published address] [other published address] his@helsinki.fi his@helsinki.fi",
+          "source_hash": "68b81836f2527737bddec6b300abb100c5210015612a6930d609ebd0166b2ed6",
+          "source_id": "academic_contribution_helsinki",
+          "source_url": "https://www.helsinki.fi/en/helsinki-innovation-services/contact-us",
+          "last_checked_at": "2026-11-23T20:18:06.392967+00:00",
+          "last_success_at": "2026-11-23T20:18:06.392967+00:00",
+          "check_status": "observed",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified",
+          "recipient_confirmation_required": true
+        },
+        {
+          "address_or_url": "https://www.helsinki.fi/en/helsinki-innovation-services/contact-us",
+          "contact_type": "contact_page",
+          "country": "FI",
+          "entity_id": "helsinki-fbbs",
+          "entity_kind": "university",
+          "id": "contact-6e24068d58b7cc75c049eff2",
+          "label_origin": "curated_source_registry",
+          "person_or_team": "University of Helsinki - Helsinki Innovation Services",
+          "priority": 100,
+          "purposes": [
+            "academic"
+          ],
+          "reason": "Open the official contact page; no automatic form submission or email inference.",
+          "retrieved_at": "2026-11-23T20:18:06.392967+00:00",
+          "role": null,
+          "route_type": "intermediary",
+          "source_excerpt": "Helsinki Innovation Services For general enquiries to the Helsinki Innovation Services, please reach out to us at [other published address]. [other published address] [other published address] his@helsinki.fi his@helsink",
+          "source_hash": "68b81836f2527737bddec6b300abb100c5210015612a6930d609ebd0166b2ed6",
+          "source_id": "academic_contribution_helsinki",
+          "source_url": "https://www.helsinki.fi/en/helsinki-innovation-services/contact-us",
+          "last_checked_at": "2026-11-23T20:18:06.392967+00:00",
+          "last_success_at": "2026-11-23T20:18:06.392967+00:00",
+          "check_status": "observed",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified",
+          "recipient_confirmation_required": true
+        }
+      ],
+      "notice": "Bounded registered official-page extraction, not a general web search. No contact implies no address was established."
+    },
+    {
+      "entity_id": "university:qmul",
+      "status": "checked",
+      "checks": [
+        {
+          "source_id": "academic_contribution_qmul",
+          "status": "checked",
+          "origin": "replay",
+          "routes": 2,
+          "email_routes": 1
+        }
+      ],
+      "suggestions": [
+        {
+          "address_or_url": "bd-enquiries@qmul.ac.uk",
+          "contact_type": "email",
+          "country": "GB",
+          "entity_id": "university:qmul",
+          "entity_kind": "university",
+          "id": "contact-2c6afbdbfb785516d2d99e85",
+          "label_origin": "curated_and_text_checked",
+          "person_or_team": "Business Development team",
+          "priority": 15,
+          "purposes": [
+            "academic"
+          ],
+          "reason": "Published professional institutional referral route; no investigator identity, deliverability or willingness claim.",
+          "retrieved_at": "2026-11-23T20:18:06.394596+00:00",
+          "role": "Research-business partnership routing; not a verified investigator contact.",
+          "route_type": "intermediary",
+          "source_excerpt": "iness Development team Contact our team ([other published address]) [other published address] [other published address] bd-enquiries@qmul.ac.uk bd-enquiries@qmul.ac.uk",
+          "source_hash": "aa91228dff3dc770f349a8585a0daaa8bfbf27039185f1f49d5607e506d52689",
+          "source_id": "academic_contribution_qmul",
+          "source_url": "https://www.qmul.ac.uk/research/collaborate-with-us/industry-collaboration/index.html",
+          "last_checked_at": "2026-11-23T20:18:06.394596+00:00",
+          "last_success_at": "2026-11-23T20:18:06.394596+00:00",
+          "check_status": "observed",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified",
+          "recipient_confirmation_required": true
+        },
+        {
+          "address_or_url": "https://www.qmul.ac.uk/research/collaborate-with-us/industry-collaboration/index.html",
+          "contact_type": "contact_page",
+          "country": "GB",
+          "entity_id": "university:qmul",
+          "entity_kind": "university",
+          "id": "contact-a3eb8008082e76ee66fbfdea",
+          "label_origin": "curated_source_registry",
+          "person_or_team": "Queen Mary University of London - Business Development team",
+          "priority": 100,
+          "purposes": [
+            "academic"
+          ],
+          "reason": "Open the official contact page; no automatic form submission or email inference.",
+          "retrieved_at": "2026-11-23T20:18:06.394596+00:00",
+          "role": null,
+          "route_type": "intermediary",
+          "source_excerpt": "Business Development team Contact our team ([other published address]) [other published address] [other published address] bd-enquiries@qmul.ac.uk bd-enquiries@qmul.ac.uk",
+          "source_hash": "aa91228dff3dc770f349a8585a0daaa8bfbf27039185f1f49d5607e506d52689",
+          "source_id": "academic_contribution_qmul",
+          "source_url": "https://www.qmul.ac.uk/research/collaborate-with-us/industry-collaboration/index.html",
+          "last_checked_at": "2026-11-23T20:18:06.394596+00:00",
+          "last_success_at": "2026-11-23T20:18:06.394596+00:00",
+          "check_status": "observed",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified",
+          "recipient_confirmation_required": true
+        }
+      ],
+      "notice": "Bounded registered official-page extraction, not a general web search. No contact implies no address was established."
+    },
+    {
+      "entity_id": "university:ubs",
+      "status": "checked",
+      "checks": [
+        {
+          "source_id": "academic_contribution_ubs",
+          "status": "checked",
+          "origin": "replay",
+          "routes": 2,
+          "email_routes": 1
+        }
+      ],
+      "suggestions": [
+        {
+          "address_or_url": "partenaires@univ-ubs.fr",
+          "contact_type": "email",
+          "country": "FR",
+          "entity_id": "university:ubs",
+          "entity_kind": "university",
+          "id": "contact-59766f908b9939387defecad",
+          "label_origin": "curated_and_text_checked",
+          "person_or_team": "Service Relations Entreprises",
+          "priority": 15,
+          "purposes": [
+            "academic"
+          ],
+          "reason": "Published research-partnership routing; no PI identity, deliverability or willingness claim.",
+          "retrieved_at": "2026-11-23T20:18:06.395649+00:00",
+          "role": "Institutional research and R&D partnership referral",
+          "route_type": "intermediary",
+          "source_excerpt": "Service Relations Entreprises Contact : partenaires @ univ-ubs.fr [other published address] [other published address] partenaires@univ-ubs.fr partenaires@univ-ubs.fr",
+          "source_hash": "1d53583abd516c51521409800229e6ffca8e56a5d0c67e35f1ca32f977e93a08",
+          "source_id": "academic_contribution_ubs",
+          "source_url": "https://www.univ-ubs.fr/fr/entreprises-salaries/innover/recherche.html",
+          "last_checked_at": "2026-11-23T20:18:06.395649+00:00",
+          "last_success_at": "2026-11-23T20:18:06.395649+00:00",
+          "check_status": "observed",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified",
+          "recipient_confirmation_required": true
+        },
+        {
+          "address_or_url": "https://www.univ-ubs.fr/fr/entreprises-salaries/innover/recherche.html",
+          "contact_type": "contact_page",
+          "country": "FR",
+          "entity_id": "university:ubs",
+          "entity_kind": "university",
+          "id": "contact-3cd863a1d7b5fcb07cf10efc",
+          "label_origin": "curated_source_registry",
+          "person_or_team": "Universit\u00e9 Bretagne Sud - Service Relations Entreprises",
+          "priority": 100,
+          "purposes": [
+            "academic"
+          ],
+          "reason": "Open the official contact page; no automatic form submission or email inference.",
+          "retrieved_at": "2026-11-23T20:18:06.395649+00:00",
+          "role": null,
+          "route_type": "intermediary",
+          "source_excerpt": "Service Relations Entreprises Contact : partenaires @ univ-ubs.fr [other published address] [other published address] partenaires@univ-ubs.fr partenaires@univ-ubs.fr",
+          "source_hash": "1d53583abd516c51521409800229e6ffca8e56a5d0c67e35f1ca32f977e93a08",
+          "source_id": "academic_contribution_ubs",
+          "source_url": "https://www.univ-ubs.fr/fr/entreprises-salaries/innover/recherche.html",
+          "last_checked_at": "2026-11-23T20:18:06.395649+00:00",
+          "last_success_at": "2026-11-23T20:18:06.395649+00:00",
+          "check_status": "observed",
+          "retrieval_origin": "replay",
+          "needs_recheck": true,
+          "deliverability": "unverified",
+          "recipient_confirmation_required": true
+        }
+      ],
+      "notice": "Bounded registered official-page extraction, not a general web search. No contact implies no address was established."
+    }
+  ],
+  "notice": "Publicly published contacts and routing offices only; no deliverability, interest or project-team association is verified. No messages sent."
+}

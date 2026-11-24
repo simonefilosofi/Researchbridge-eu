@@ -1,0 +1,350 @@
+{
+  "created_at": "2026-11-23T13:11:23.508875+00:00",
+  "protocol_sha256": "0a8632c05c2cc0896501dad3fe885cf480319ab7ec608fe2f92dcc9c52c3ba7c",
+  "ragas_version": "0.4.4",
+  "judge_model": "gpt-5.4-mini-2026-03-17",
+  "cases": 10,
+  "original_strong_strict": 7,
+  "custom_mini_acceptable": 1,
+  "custom_mini_strict": 1,
+  "custom_mini_fidelity_mean_0_to_2": 1,
+  "ragas": {
+    "faithfulness": {
+      "mean": 0.4134375147437199,
+      "scored": 9,
+      "applicable": 9,
+      "total_cases": 10,
+      "errors": 0
+    },
+    "answer_relevancy": {
+      "mean": 0.3956379031038193,
+      "scored": 10,
+      "applicable": 10,
+      "total_cases": 10,
+      "errors": 0
+    },
+    "llm_context_precision_without_reference": {
+      "mean": 0.9444444444343952,
+      "scored": 9,
+      "applicable": 9,
+      "total_cases": 10,
+      "errors": 0
+    }
+  },
+  "rows": [
+    {
+      "case_id": "N01",
+      "custom_mini_acceptable": false,
+      "custom_mini_strict": false,
+      "custom_mini_fidelity": 1,
+      "custom_mini_task_fit": 2,
+      "source_success": true,
+      "original_strong_acceptable": true,
+      "faithfulness": {
+        "case_id": "N01",
+        "metric": "faithfulness",
+        "applicable": true,
+        "value": 0.28378378378378377,
+        "error": null
+      },
+      "answer_relevancy": {
+        "case_id": "N01",
+        "metric": "answer_relevancy",
+        "applicable": true,
+        "value": 0.33884678355381287,
+        "error": null
+      },
+      "llm_context_precision_without_reference": {
+        "case_id": "N01",
+        "metric": "llm_context_precision_without_reference",
+        "applicable": true,
+        "value": 0.9999999999954546,
+        "error": null
+      }
+    },
+    {
+      "case_id": "N02",
+      "custom_mini_acceptable": false,
+      "custom_mini_strict": false,
+      "custom_mini_fidelity": 1,
+      "custom_mini_task_fit": 1,
+      "source_success": true,
+      "original_strong_acceptable": true,
+      "faithfulness": {
+        "case_id": "N02",
+        "metric": "faithfulness",
+        "applicable": true,
+        "value": 0.0,
+        "error": null
+      },
+      "answer_relevancy": {
+        "case_id": "N02",
+        "metric": "answer_relevancy",
+        "applicable": true,
+        "value": 0.2785634765498193,
+        "error": null
+      },
+      "llm_context_precision_without_reference": {
+        "case_id": "N02",
+        "metric": "llm_context_precision_without_reference",
+        "applicable": true,
+        "value": 0.9999999999958334,
+        "error": null
+      }
+    },
+    {
+      "case_id": "N03",
+      "custom_mini_acceptable": false,
+      "custom_mini_strict": false,
+      "custom_mini_fidelity": 1,
+      "custom_mini_task_fit": 1,
+      "source_success": false,
+      "original_strong_acceptable": true,
+      "faithfulness": {
+        "case_id": "N03",
+        "metric": "faithfulness",
+        "applicable": true,
+        "value": 0.7619047619047619,
+        "error": null
+      },
+      "answer_relevancy": {
+        "case_id": "N03",
+        "metric": "answer_relevancy",
+        "applicable": true,
+        "value": 0.30142089118858634,
+        "error": null
+      },
+      "llm_context_precision_without_reference": {
+        "case_id": "N03",
+        "metric": "llm_context_precision_without_reference",
+        "applicable": true,
+        "value": 0.9999999999958334,
+        "error": null
+      }
+    },
+    {
+      "case_id": "N04",
+      "custom_mini_acceptable": false,
+      "custom_mini_strict": false,
+      "custom_mini_fidelity": 2,
+      "custom_mini_task_fit": 2,
+      "source_success": true,
+      "original_strong_acceptable": true,
+      "faithfulness": {
+        "case_id": "N04",
+        "metric": "faithfulness",
+        "applicable": true,
+        "value": 0.25862068965517243,
+        "error": null
+      },
+      "answer_relevancy": {
+        "case_id": "N04",
+        "metric": "answer_relevancy",
+        "applicable": true,
+        "value": 0.24004200265847264,
+        "error": null
+      },
+      "llm_context_precision_without_reference": {
+        "case_id": "N04",
+        "metric": "llm_context_precision_without_reference",
+        "applicable": true,
+        "value": 0.9999999999950001,
+        "error": null
+      }
+    },
+    {
+      "case_id": "N05",
+      "custom_mini_acceptable": false,
+      "custom_mini_strict": false,
+      "custom_mini_fidelity": 1,
+      "custom_mini_task_fit": 2,
+      "source_success": true,
+      "original_strong_acceptable": true,
+      "faithfulness": {
+        "case_id": "N05",
+        "metric": "faithfulness",
+        "applicable": true,
+        "value": 0.7647058823529411,
+        "error": null
+      },
+      "answer_relevancy": {
+        "case_id": "N05",
+        "metric": "answer_relevancy",
+        "applicable": true,
+        "value": 0.4715179549544169,
+        "error": null
+      },
+      "llm_context_precision_without_reference": {
+        "case_id": "N05",
+        "metric": "llm_context_precision_without_reference",
+        "applicable": true,
+        "value": 0.999999999990909,
+        "error": null
+      }
+    },
+    {
+      "case_id": "N06",
+      "custom_mini_acceptable": true,
+      "custom_mini_strict": true,
+      "custom_mini_fidelity": null,
+      "custom_mini_task_fit": 2,
+      "source_success": true,
+      "original_strong_acceptable": true,
+      "faithfulness": {
+        "case_id": "N06",
+        "metric": "faithfulness",
+        "applicable": false,
+        "value": null,
+        "error": null
+      },
+      "answer_relevancy": {
+        "case_id": "N06",
+        "metric": "answer_relevancy",
+        "applicable": true,
+        "value": 0.6726931091149613,
+        "error": null
+      },
+      "llm_context_precision_without_reference": {
+        "case_id": "N06",
+        "metric": "llm_context_precision_without_reference",
+        "applicable": false,
+        "value": null,
+        "error": null
+      }
+    },
+    {
+      "case_id": "N07",
+      "custom_mini_acceptable": false,
+      "custom_mini_strict": false,
+      "custom_mini_fidelity": 1,
+      "custom_mini_task_fit": 1,
+      "source_success": false,
+      "original_strong_acceptable": false,
+      "faithfulness": {
+        "case_id": "N07",
+        "metric": "faithfulness",
+        "applicable": true,
+        "value": 0.2909090909090909,
+        "error": null
+      },
+      "answer_relevancy": {
+        "case_id": "N07",
+        "metric": "answer_relevancy",
+        "applicable": true,
+        "value": 0.3948501552165105,
+        "error": null
+      },
+      "llm_context_precision_without_reference": {
+        "case_id": "N07",
+        "metric": "llm_context_precision_without_reference",
+        "applicable": true,
+        "value": 0.9999999999958334,
+        "error": null
+      }
+    },
+    {
+      "case_id": "N08",
+      "custom_mini_acceptable": false,
+      "custom_mini_strict": false,
+      "custom_mini_fidelity": 0,
+      "custom_mini_task_fit": 0,
+      "source_success": true,
+      "original_strong_acceptable": true,
+      "faithfulness": {
+        "case_id": "N08",
+        "metric": "faithfulness",
+        "applicable": true,
+        "value": 0.9333333333333333,
+        "error": null
+      },
+      "answer_relevancy": {
+        "case_id": "N08",
+        "metric": "answer_relevancy",
+        "applicable": true,
+        "value": 0.4117020759233458,
+        "error": null
+      },
+      "llm_context_precision_without_reference": {
+        "case_id": "N08",
+        "metric": "llm_context_precision_without_reference",
+        "applicable": true,
+        "value": 0.49999999995,
+        "error": null
+      }
+    },
+    {
+      "case_id": "N09",
+      "custom_mini_acceptable": false,
+      "custom_mini_strict": false,
+      "custom_mini_fidelity": 1,
+      "custom_mini_task_fit": 2,
+      "source_success": false,
+      "original_strong_acceptable": true,
+      "faithfulness": {
+        "case_id": "N09",
+        "metric": "faithfulness",
+        "applicable": true,
+        "value": 0.23255813953488372,
+        "error": null
+      },
+      "answer_relevancy": {
+        "case_id": "N09",
+        "metric": "answer_relevancy",
+        "applicable": true,
+        "value": 0.47627525442090946,
+        "error": null
+      },
+      "llm_context_precision_without_reference": {
+        "case_id": "N09",
+        "metric": "llm_context_precision_without_reference",
+        "applicable": true,
+        "value": 0.9999999999954546,
+        "error": null
+      }
+    },
+    {
+      "case_id": "N10",
+      "custom_mini_acceptable": false,
+      "custom_mini_strict": false,
+      "custom_mini_fidelity": 1,
+      "custom_mini_task_fit": 2,
+      "source_success": true,
+      "original_strong_acceptable": true,
+      "faithfulness": {
+        "case_id": "N10",
+        "metric": "faithfulness",
+        "applicable": true,
+        "value": 0.1951219512195122,
+        "error": null
+      },
+      "answer_relevancy": {
+        "case_id": "N10",
+        "metric": "answer_relevancy",
+        "applicable": true,
+        "value": 0.3704673274573578,
+        "error": null
+      },
+      "llm_context_precision_without_reference": {
+        "case_id": "N10",
+        "metric": "llm_context_precision_without_reference",
+        "applicable": true,
+        "value": 0.9999999999952381,
+        "error": null
+      }
+    }
+  ],
+  "ledger": {
+    "physical_provider_attempts": 275,
+    "estimated_known_cost_usd": 0.93858557,
+    "unknown_or_interrupted_attempts": 0,
+    "ceiling_usd": 1.0,
+    "pricing": {
+      "checked_at": "2026-11-23",
+      "sources": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+      ],
+      "notice": "USD token estimates, not invoice. Separate $1 supplementary RAGAS/custom-Mini ceiling."
+    }
+  },
+  "interpretation": "Supplementary same-Mini metric comparison on consumed saved answers. RAGAS continuous metrics are not task pass rates, and no threshold/composite was fitted. Original benchmark unchanged."
+}

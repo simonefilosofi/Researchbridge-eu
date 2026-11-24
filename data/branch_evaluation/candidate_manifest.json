@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-11-23T21:18:30.542715+00:00",
+  "version": "contribution-compatibility-v2-candidate",
+  "status": "Offline-tested candidate. Not evaluated by paid RAGAS or fresh quality grades.",
+  "api_spending_this_step_usd": 0,
+  "historical_reference": "data/contribution_release/protocol.json",
+  "historical_score_notice": "8/10 strict and 7/8 readiness belong to the previous archived release only.",
+  "hashes": {
+    "scripts/contribution_matching.py": "0042354dd1d202e7c5e316bbe3271233ec08d4e06ccda4055143204caa9c300b",
+    "scripts/revised_discovery.py": "35d33420f7612e8cf557a96ffa4a2fff29629e9d2481baecdd5a5d1b191206ec",
+    "scripts/guided_discovery.py": "2171c27ac4d56a5cf010a4e0d4d937d46178843e82165578664c163afbffaa5b",
+    "web/app.js": "10e34dbe317f4953744c807739d243a8605c7f13c04b56e64096699ba6eb7338",
+    "data/matching_policy.json": "79b0bbfbdbb4629081c938afbef1dd4714c4e7c94f72fb643b288e690398456b",
+    "scripts/prepare_branch_evaluation.py": "103b67787e66cbb6b27e1c8589939c05487521b50da96896222fe7458978a8a7",
+    "tests/test_branch_evaluation.py": "a95901016e8491019baac7b386249512a3b86482a9df40c9f47fa0c167e9670f",
+    "tests/test_contribution_matching.py": "9952eeaf13d3f1c45d19f2289395ba477592f17463ad786262301ae7fc1824b4"
+  },
+  "input_hashes": {
+    "data/branch_evaluation/samples.json": "89645469191e5286ae52e849c4e6cafbf86251b4f72d7f4061083e40fa15864d",
+    "data/branch_evaluation/ragas_inputs.json": "f92a1b3c854c5e380545f5843220d2d04c0024a54a08ca381af696e3ebc7dd96",
+    "data/branch_evaluation/protocol.json": "c96a14e0f9bac36608a6f5c71b8be981c83ad0139d0f4e81214628d0c413b906"
+  }
+}

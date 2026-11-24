@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-23T13:25:44.373172+00:00",
+  "ragas_version": "0.4.4",
+  "model": "gpt-5.4-2026-03-05",
+  "cumulative_ceiling_usd": 3.0,
+  "previous_equal_limit_cost_usd": 0.49174249999999997,
+  "remaining_ceiling_usd": 2.5082575,
+  "faithfulness_max_output_tokens": 8192,
+  "other_metrics_max_output_tokens": 768,
+  "metric_order": [
+    "readable_faithfulness",
+    "answer_relevancy",
+    "llm_context_precision_without_reference"
+  ],
+  "technical_trigger": "Four consecutive 4096-token NLI truncations; stopped at eight completed known-usage calls without interrupting any provider request. No scored faithfulness outcome was obtained in that arm.",
+  "change": "Faithfulness output allowance raised from 4096 to 8192 for Strong. All original failed calls and the initial frozen protocol are preserved. This is a practical model-plus-output-budget comparison, not a pure judge-only ablation for faithfulness.",
+  "unchanged": "Same actual RAGAS 0.4.4 metric prompts/algorithms, input text, canonical sources, Mini baseline, encoder, reasoning none, no provider/parser retries. Answer relevance/context precision retain exactly the Mini output limits.",
+  "scope": "All ten consumed requests retained, nine eligible for recommendation faithfulness/context precision. Readable representation only for faithfulness; other two metrics use identical raw input as Mini. No raw-JSON faithfulness retry.",
+  "budget_policy": "No automatic cap increase. Spend only the remaining balance of the original separate $3 stronger-judge ceiling, including every failed initial attempt. Preserve errors and incomplete coverage.",
+  "hashes": {
+    "scripts/evaluate_ragas_strong_completion.py": "c3d1e8434750d5f7fef734fd6a67515b4727dea63400f5dfbffbb37d8bdff6d6",
+    "scripts/evaluate_ragas_mini.py": "d29a08d6482a5b8bd91047c600dbcc7f926edad9daad8cfabeac4a832c84b700",
+    "scripts/evaluation_transport.py": "e7a5f70a272ea158710d6f498548f61c90ea59c567134a07cd554fd2f76cc1f9",
+    "scripts/openai_client.py": "f0a20860e485866b3fa68210bc6b39f5a3627cd956166d312766f6ee7e3eb437",
+    "reports/ragas_judge_comparison.json": "f1640482306780ba19e615d918abed4cfed4658f4a82a9b14999da3a51fce6e4",
+    "data/ragas_judge_comparison/protocol.json": "9a0dedc1b320c7fda119fc8c00a13a1e85214bf790e1b8c6fcc91674d37aa07b",
+    "data/ragas_judge_comparison/evidence.jsonl.gz": "e3877a345d6efa1091584e3233ce7348a7fed6e5d3a4659be64550941c0efb32",
+    "reports/ragas_mini_comparison.json": "29ebfa02b6f0202877f096d102e7c656642a7b8227078aa6beb44de0df65dee4",
+    "reports/ragas_representation_diagnostic.json": "0db75f7f80804b8f490c7072673ffd3a1415cec5f734b805ece97029da3ba640",
+    "reports/outreach_readiness_summary.json": "5b116953d747b48b85c5e42fee2d725347d87807ac78f3ccb274b22313969c3d",
+    "data/ragas_mini/samples.json": "c00e35a9b9782639ef63e24adfacb972dd103697fd5b1900a1985d95d2753176",
+    "data/ragas_strong_comparison/samples.json": "c00e35a9b9782639ef63e24adfacb972dd103697fd5b1900a1985d95d2753176",
+    "data/ragas_mini/representation_samples.json": "f84548e5ec53851e5f8b56ee035bf6e9924aebe07738612905ac0241d2d0b098",
+    "data/ragas_strong_comparison/representation_samples.json": "f84548e5ec53851e5f8b56ee035bf6e9924aebe07738612905ac0241d2d0b098"
+  }
+}

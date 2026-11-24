@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-11-23T13:02:55.662436+00:00",
+  "reason": "Observed raw-JSON statement extraction includes execution/status metadata and answer-reports statements. This is an adapter diagnostic, not a prompt-quality repair.",
+  "selection": "All ten original requests retained; nine recommendation cases applicable. No case selection by score.",
+  "rendering": "Concatenate unchanged names, titles, locations, reasons, literal quotes, next steps, gaps, email/source links and draft recipient/subject/body. Exclude technical JSON keys, run IDs, traces, internal provider metadata and service-policy boilerplate. No new paraphrases or factual corrections.",
+  "metric": "Actual unchanged RAGAS Faithfulness; same Mini, context, user research self-report and output cap.",
+  "policy": "Additional representation-sensitivity diagnostic; never overwrite raw-JSON metrics. Uses the SAME durable ledger and cumulative $1 cap. A budget stop leaves explicit missing coverage.",
+  "hashes": {
+    "script": "70284343afcad7b345a469035e5ed73d1e8a335f43b224b6e4e32dffad518b52",
+    "samples": "f84548e5ec53851e5f8b56ee035bf6e9924aebe07738612905ac0241d2d0b098"
+  }
+}

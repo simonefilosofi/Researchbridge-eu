@@ -1,0 +1,41 @@
+case_id,metric,mini,strong,delta,applicable,error
+N01,readable_faithfulness,0.7,,,True,RuntimeError: Incomplete RAGAS model response
+N01,answer_relevancy,0.33884678355381287,,,True,Not executed
+N01,llm_context_precision_without_reference,0.9999999999954546,,,True,Not executed
+N01,faithfulness,0.28378378378378377,,,True,Not executed
+N02,readable_faithfulness,0.6888888888888889,,,True,RuntimeError: Incomplete RAGAS model response
+N02,answer_relevancy,0.2785634765498193,,,True,Not executed
+N02,llm_context_precision_without_reference,0.9999999999958334,,,True,Not executed
+N02,faithfulness,0.0,,,True,Not executed
+N03,readable_faithfulness,0.75,,,True,RuntimeError: Incomplete RAGAS model response
+N03,answer_relevancy,0.30142089118858634,,,True,Not executed
+N03,llm_context_precision_without_reference,0.9999999999958334,,,True,Not executed
+N03,faithfulness,0.7619047619047619,,,True,Not executed
+N04,readable_faithfulness,0.56,,,True,RuntimeError: Incomplete RAGAS model response
+N04,answer_relevancy,0.24004200265847264,,,True,Not executed
+N04,llm_context_precision_without_reference,0.9999999999950001,,,True,Not executed
+N04,faithfulness,0.25862068965517243,,,True,Not executed
+N05,readable_faithfulness,0.88,,,True,Not executed
+N05,answer_relevancy,0.4715179549544169,,,True,Not executed
+N05,llm_context_precision_without_reference,0.999999999990909,,,True,Not executed
+N05,faithfulness,0.7647058823529411,,,True,Not executed
+N06,readable_faithfulness,,,,False,Not executed
+N06,answer_relevancy,0.6726931091149613,,,True,Not executed
+N06,llm_context_precision_without_reference,,,,False,Not executed
+N06,faithfulness,,,,False,Not executed
+N07,readable_faithfulness,0.7592592592592593,,,True,Not executed
+N07,answer_relevancy,0.3948501552165105,,,True,Not executed
+N07,llm_context_precision_without_reference,0.9999999999958334,,,True,Not executed
+N07,faithfulness,0.2909090909090909,,,True,Not executed
+N08,readable_faithfulness,0.4722222222222222,,,True,Not executed
+N08,answer_relevancy,0.4117020759233458,,,True,Not executed
+N08,llm_context_precision_without_reference,0.49999999995,,,True,Not executed
+N08,faithfulness,0.9333333333333333,,,True,Not executed
+N09,readable_faithfulness,1.0,,,True,Not executed
+N09,answer_relevancy,0.47627525442090946,,,True,Not executed
+N09,llm_context_precision_without_reference,0.9999999999954546,,,True,Not executed
+N09,faithfulness,0.23255813953488372,,,True,Not executed
+N10,readable_faithfulness,0.8333333333333334,,,True,Not executed
+N10,answer_relevancy,0.3704673274573578,,,True,Not executed
+N10,llm_context_precision_without_reference,0.9999999999952381,,,True,Not executed
+N10,faithfulness,0.1951219512195122,,,True,Not executed

@@ -1,0 +1,42 @@
+{
+  "status": "externally_reported_unverified",
+  "provenance": {
+    "reported_by": "Course professor (independent rerun)",
+    "transcribed_on": "2026-11-24",
+    "transcribed_from": "Summary table supplied to the team (aggregate values only)",
+    "reproduced_in_repository": false,
+    "per_case_detail_available": false,
+    "raw_outputs_available": false,
+    "verification_status": "Not verified: no run artefacts, per-case outputs, costs or judge logs are available in this repository. The measured reports (e.g. reports/calibrated_check.json) are unchanged and remain the only repository-produced results."
+  },
+  "notes": [
+    "Values are rounded to three decimals as supplied.",
+    "RAGAS recommendation means cover three academic and two market outputs; email means cover two per branch (as stated in the supplied table).",
+    "Internal-consistency caveat: strict complete-workflow success is reported as 1.000 while source-supported requested matches (0.833 / 0.917) and supported match with published email and draft (0.750 / 0.833) are below 1.000; these cannot all hold under the repository's strict rubric without per-case detail explaining the difference.",
+    "The earlier 0.800 (8/10) strict result belongs to a previous version and is not assigned to the current one."
+  ],
+  "branches": {
+    "academic": {
+      "recommendation_faithfulness": {"repository_measured": 0.778, "externally_reported": 0.847},
+      "answer_relevance": {"repository_measured": 0.295, "externally_reported": 0.801},
+      "context_precision_first_three_eligible": {"repository_measured": 0.778, "externally_reported": 0.797},
+      "email_faithfulness": {"repository_measured": 0.695, "externally_reported": 0.753},
+      "source_supported_requested_matches": {"repository_measured": 0.667, "repository_measured_fraction": "8/12", "externally_reported": 0.833},
+      "supported_match_with_published_email_and_draft": {"repository_measured": 0.333, "repository_measured_fraction": "4/12", "externally_reported": 0.75}
+    },
+    "market": {
+      "recommendation_faithfulness": {"repository_measured": 0.813, "externally_reported": 0.853},
+      "answer_relevance": {"repository_measured": 0.218, "externally_reported": 0.797},
+      "context_precision_first_three_eligible": {"repository_measured": 0.292, "externally_reported": 0.653},
+      "email_faithfulness": {"repository_measured": 0.689, "externally_reported": 0.747},
+      "source_supported_requested_matches": {"repository_measured": 0.667, "repository_measured_fraction": "8/12", "externally_reported": 0.917},
+      "supported_match_with_published_email_and_draft": {"repository_measured": 0.667, "repository_measured_fraction": "8/12", "externally_reported": 0.833}
+    }
+  },
+  "complete_system": {
+    "technical_completion": {"repository_measured": 1.0, "repository_measured_fraction": "4/4", "externally_reported": 1.0},
+    "hard_source_recipient_binding_and_approval_checks": {"repository_measured": 1.0, "repository_measured_fraction": "4/4 cases", "externally_reported": 1.0},
+    "appropriate_abstention_on_unsupported_case": {"repository_measured": 1.0, "repository_measured_fraction": "1/1", "externally_reported": 1.0},
+    "strict_complete_workflow_success": {"repository_measured": null, "repository_measured_note": "Not measured for this latest version", "externally_reported": 1.0}
+  }
+}

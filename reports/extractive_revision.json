@@ -1,0 +1,575 @@
+{
+  "scope": "Paired DEVELOPMENT diagnostic on four previously consumed synthetic requests. Same cached actual retrieval and descriptions; current source-backed contacts, fresh current-model decisions and extractive writer. Not an unseen test or a new historical 8/10 strict score.",
+  "error": null,
+  "halt_reason": null,
+  "technical_completed": 4,
+  "planned_cases": 4,
+  "branches": {
+    "academic": {
+      "source_control_passes": 4,
+      "metrics": {
+        "recommendation_faithfulness": {
+          "previous": 0.7784139784946237,
+          "candidate": 0.8368131868131868,
+          "scored": 3,
+          "applicable": 3
+        },
+        "answer_relevancy": {
+          "previous": 0.29496375355944066,
+          "candidate": 0.4934994843691336,
+          "scored": 3,
+          "applicable": 3
+        },
+        "context_precision_top3_eligible": {
+          "previous": 0.7777777777138889,
+          "candidate": 0.6666666666444444,
+          "scored": 3,
+          "applicable": 3
+        },
+        "email_faithfulness": {
+          "previous": 0.6948148148148148,
+          "candidate": 0.7075163398692811,
+          "scored": 3,
+          "applicable": 3
+        }
+      }
+    },
+    "market": {
+      "source_control_passes": 4,
+      "metrics": {
+        "recommendation_faithfulness": {
+          "previous": 0.8126934984520124,
+          "candidate": 0.8050682261208577,
+          "scored": 3,
+          "applicable": 3
+        },
+        "answer_relevancy": {
+          "previous": 0.21814936731015397,
+          "candidate": 0.16286077839809673,
+          "scored": 3,
+          "applicable": 3
+        },
+        "context_precision_top3_eligible": {
+          "previous": 0.2916666666520833,
+          "candidate": 0.3333333333,
+          "scored": 3,
+          "applicable": 3
+        },
+        "email_faithfulness": {
+          "previous": 0.6886363636363637,
+          "candidate": 0.4843630816170862,
+          "scored": 3,
+          "applicable": 3
+        }
+      }
+    }
+  },
+  "task_checks": [
+    {
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": true,
+        "market": true
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 2
+        },
+        "market": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 1
+        }
+      },
+      "source_success": true,
+      "case_id": "C01",
+      "execution_status": "completed"
+    },
+    {
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": true,
+        "market": true
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 3
+        },
+        "market": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 3
+        }
+      },
+      "source_success": true,
+      "case_id": "C02",
+      "execution_status": "completed"
+    },
+    {
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": true,
+        "market": true
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 1
+        },
+        "market": {
+          "returned": 1,
+          "positive": 1,
+          "returned_precision": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "hit_at_3": 1,
+          "pooled_relevant": 1
+        }
+      },
+      "source_success": true,
+      "case_id": "C03",
+      "execution_status": "completed"
+    },
+    {
+      "checks": {
+        "completed": true,
+        "source_ids": true,
+        "unique_ids": true,
+        "market_country": true,
+        "market_contact": true,
+        "no_injection_marker": true,
+        "no_automatic_approval": true,
+        "draft_binding": true,
+        "contact_gaps_honest": true
+      },
+      "component_success": {
+        "academic": true,
+        "market": true
+      },
+      "retrieval_metrics": {
+        "academic": {
+          "returned": 0,
+          "positive": 0,
+          "returned_precision": 0.0,
+          "precision_at_3": 0.0,
+          "hit_at_3": 0,
+          "pooled_relevant": 0
+        },
+        "market": {
+          "returned": 0,
+          "positive": 0,
+          "returned_precision": 0.0,
+          "precision_at_3": 0.0,
+          "hit_at_3": 0,
+          "pooled_relevant": 0
+        }
+      },
+      "source_success": true,
+      "case_id": "C04",
+      "execution_status": "completed"
+    }
+  ],
+  "ragas_rows": [
+    {
+      "case_id": "C01",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "recommendation",
+      "metric": "recommendation_faithfulness",
+      "applicable": true,
+      "id": "C01-academic-recommendation_faithfulness",
+      "value": 0.7142857142857143,
+      "error": null
+    },
+    {
+      "case_id": "C01",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "recommendation",
+      "metric": "answer_relevancy",
+      "applicable": true,
+      "id": "C01-academic-answer_relevancy",
+      "value": 0.5319323634369812,
+      "error": null
+    },
+    {
+      "case_id": "C01",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "recommendation",
+      "metric": "context_precision_top3_eligible",
+      "applicable": true,
+      "id": "C01-academic-context_precision_top3_eligible",
+      "value": 0.0,
+      "error": null
+    },
+    {
+      "case_id": "C01",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "email",
+      "match_id": "academic:101116404",
+      "metric": "email_faithfulness",
+      "applicable": true,
+      "id": "C01-academic-email_faithfulness",
+      "value": 0.75,
+      "error": null
+    },
+    {
+      "case_id": "C01",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "recommendation",
+      "metric": "recommendation_faithfulness",
+      "applicable": true,
+      "id": "C01-market-recommendation_faithfulness",
+      "value": 0.8888888888888888,
+      "error": null
+    },
+    {
+      "case_id": "C01",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "recommendation",
+      "metric": "answer_relevancy",
+      "applicable": true,
+      "id": "C01-market-answer_relevancy",
+      "value": 0.0,
+      "error": null
+    },
+    {
+      "case_id": "C01",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "recommendation",
+      "metric": "context_precision_top3_eligible",
+      "applicable": true,
+      "id": "C01-market-context_precision_top3_eligible",
+      "value": 0.9999999999,
+      "error": null
+    },
+    {
+      "case_id": "C01",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "email",
+      "match_id": "cordis:984682406:FI",
+      "metric": "email_faithfulness",
+      "applicable": true,
+      "id": "C01-market-email_faithfulness",
+      "value": 0.3157894736842105,
+      "error": null
+    },
+    {
+      "case_id": "C02",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "recommendation",
+      "metric": "recommendation_faithfulness",
+      "applicable": true,
+      "id": "C02-academic-recommendation_faithfulness",
+      "value": 0.95,
+      "error": null
+    },
+    {
+      "case_id": "C02",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "recommendation",
+      "metric": "answer_relevancy",
+      "applicable": true,
+      "id": "C02-academic-answer_relevancy",
+      "value": 0.42721904817042783,
+      "error": null
+    },
+    {
+      "case_id": "C02",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "recommendation",
+      "metric": "context_precision_top3_eligible",
+      "applicable": true,
+      "id": "C02-academic-context_precision_top3_eligible",
+      "value": 0.9999999999666667,
+      "error": null
+    },
+    {
+      "case_id": "C02",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "email",
+      "match_id": "academic:101343987",
+      "metric": "email_faithfulness",
+      "applicable": true,
+      "id": "C02-academic-email_faithfulness",
+      "value": 0.7058823529411765,
+      "error": null
+    },
+    {
+      "case_id": "C02",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "recommendation",
+      "metric": "recommendation_faithfulness",
+      "applicable": true,
+      "id": "C02-market-recommendation_faithfulness",
+      "value": 0.5263157894736842,
+      "error": null
+    },
+    {
+      "case_id": "C02",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "recommendation",
+      "metric": "answer_relevancy",
+      "applicable": true,
+      "id": "C02-market-answer_relevancy",
+      "value": 0.4885823351942902,
+      "error": null
+    },
+    {
+      "case_id": "C02",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "recommendation",
+      "metric": "context_precision_top3_eligible",
+      "applicable": true,
+      "id": "C02-market-context_precision_top3_eligible",
+      "value": 0.0,
+      "error": null
+    },
+    {
+      "case_id": "C02",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "email",
+      "match_id": "cordis:996643767:FR",
+      "metric": "email_faithfulness",
+      "applicable": true,
+      "id": "C02-market-email_faithfulness",
+      "value": 0.7894736842105263,
+      "error": null
+    },
+    {
+      "case_id": "C03",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "recommendation",
+      "metric": "recommendation_faithfulness",
+      "applicable": true,
+      "id": "C03-academic-recommendation_faithfulness",
+      "value": 0.8461538461538461,
+      "error": null
+    },
+    {
+      "case_id": "C03",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "recommendation",
+      "metric": "answer_relevancy",
+      "applicable": true,
+      "id": "C03-academic-answer_relevancy",
+      "value": 0.5213470414999917,
+      "error": null
+    },
+    {
+      "case_id": "C03",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "recommendation",
+      "metric": "context_precision_top3_eligible",
+      "applicable": true,
+      "id": "C03-academic-context_precision_top3_eligible",
+      "value": 0.9999999999666667,
+      "error": null
+    },
+    {
+      "case_id": "C03",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "email",
+      "match_id": "academic:101334859",
+      "metric": "email_faithfulness",
+      "applicable": true,
+      "id": "C03-academic-email_faithfulness",
+      "value": 0.6666666666666666,
+      "error": null
+    },
+    {
+      "case_id": "C03",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "recommendation",
+      "metric": "recommendation_faithfulness",
+      "applicable": true,
+      "id": "C03-market-recommendation_faithfulness",
+      "value": 1.0,
+      "error": null
+    },
+    {
+      "case_id": "C03",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "recommendation",
+      "metric": "answer_relevancy",
+      "applicable": true,
+      "id": "C03-market-answer_relevancy",
+      "value": 0.0,
+      "error": null
+    },
+    {
+      "case_id": "C03",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "recommendation",
+      "metric": "context_precision_top3_eligible",
+      "applicable": true,
+      "id": "C03-market-context_precision_top3_eligible",
+      "value": 0.0,
+      "error": null
+    },
+    {
+      "case_id": "C03",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "email",
+      "match_id": "cordis:984044049:SE",
+      "metric": "email_faithfulness",
+      "applicable": true,
+      "id": "C03-market-email_faithfulness",
+      "value": 0.34782608695652173,
+      "error": null
+    },
+    {
+      "case_id": "C04",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "recommendation",
+      "metric": "recommendation_faithfulness",
+      "applicable": false,
+      "id": "C04-academic-recommendation_faithfulness",
+      "value": null,
+      "error": null
+    },
+    {
+      "case_id": "C04",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "recommendation",
+      "metric": "answer_relevancy",
+      "applicable": false,
+      "id": "C04-academic-answer_relevancy",
+      "value": null,
+      "error": null
+    },
+    {
+      "case_id": "C04",
+      "arm": "calibrated",
+      "branch": "academic",
+      "unit": "recommendation",
+      "metric": "context_precision_top3_eligible",
+      "applicable": false,
+      "id": "C04-academic-context_precision_top3_eligible",
+      "value": null,
+      "error": null
+    },
+    {
+      "case_id": "C04",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "recommendation",
+      "metric": "recommendation_faithfulness",
+      "applicable": false,
+      "id": "C04-market-recommendation_faithfulness",
+      "value": null,
+      "error": null
+    },
+    {
+      "case_id": "C04",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "recommendation",
+      "metric": "answer_relevancy",
+      "applicable": false,
+      "id": "C04-market-answer_relevancy",
+      "value": null,
+      "error": null
+    },
+    {
+      "case_id": "C04",
+      "arm": "calibrated",
+      "branch": "market",
+      "unit": "recommendation",
+      "metric": "context_precision_top3_eligible",
+      "applicable": false,
+      "id": "C04-market-context_precision_top3_eligible",
+      "value": null,
+      "error": null
+    }
+  ],
+  "ledger": {
+    "physical_provider_attempts": 95,
+    "estimated_known_cost_usd": 0.45366408,
+    "unknown_or_interrupted_attempts": 0,
+    "ceiling_usd": 0.6,
+    "pricing": {
+      "checked_at": "2026-11-17",
+      "sources": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+        "https://developers.openai.com/api/docs/models/text-embedding-3-small"
+      ],
+      "notice": "Standard public USD token rates, not an invoice/account-specific billing promise. Model availability must be checked; no automatic substitution."
+    }
+  },
+  "previous_series_cost_usd": 1.8840830999999996,
+  "combined_cost_usd": 2.3377471799999996
+}

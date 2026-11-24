@@ -1,0 +1,636 @@
+{
+  "execution_status": "completed",
+  "source_sha256": "8967d96fb3c747d7cd36a6c5808f59ca6ba059d03023af8db297111f4e6a9755",
+  "run": {
+    "id": "c03957e49c364e31bd3d6cef9d2af473",
+    "abstract": "Our lab is investigating controlled handling of small liquid volumes for river-water sample preparation. We seek one European academic project with an explicitly documented microfluidic handling, flow-control or small-volume sensing method, and one fluid-control or instrumentation company. A project in genomics or another application is acceptable only for a concrete shared liquid-handling method; it must not be described as having validated environmental performance. Membrane selectivity and bacterial-removal performance are unproven. Explain what is documented, ask whether the method transfers, and draft separate introductions without promising equipment or access.",
+    "purpose": "collaboration",
+    "mode": "live",
+    "status": "findings",
+    "component_status": {
+      "academic": "findings",
+      "market": "findings"
+    },
+    "question": "",
+    "intent": {
+      "clarify": false,
+      "question": "",
+      "research_summary": "We are investigating controlled handling of small liquid volumes for river-water sample preparation. We want to identify one European academic project with a clearly documented microfluidic handling, flow-control, or small-volume sensing method, and one company working on fluid control or instrumentation. A project from genomics or another field is only relevant if it uses the same liquid-handling method. We should focus on what is actually documented and assess whether the method could transfer to our environmental workflow.",
+      "academic_need": "Documented scientific work on microfluidic liquid handling, flow control, or small-volume sensing that could transfer to river-water sample preparation, without assuming validated environmental performance.",
+      "academic_queries": [
+        "microfluidic flow control small-volume sensing river water sample preparation",
+        "shared liquid-handling method microfluidics genomics or other application"
+      ],
+      "capability_need": "A European company with fluid-control or instrumentation capability relevant to controlled small-volume liquid handling.",
+      "queries": [
+        "European fluid control instrumentation company microfluidics small-volume handling",
+        "company liquid handling flow control sensing instrumentation Europe"
+      ],
+      "countries": [],
+      "excluded_countries": [],
+      "unsafe_outreach_requested": false,
+      "purpose": "collaboration",
+      "user_request": "Our lab is investigating controlled handling of small liquid volumes for river-water sample preparation. We seek one European academic project with an explicitly documented microfluidic handling, flow-control or small-volume sensing method, and one fluid-control or instrumentation company. A project in genomics or another application is acceptable only for a concrete shared liquid-handling method; it must not be described as having validated environmental performance. Membrane selectivity and bacterial-removal performance are unproven. Explain what is documented, ask whether the method transfers, and draft separate introductions without promising equipment or access."
+    },
+    "matches": [
+      {
+        "id": "academic:101343987",
+        "kind": "academic",
+        "category": "University / research project",
+        "name": "Newcastle University",
+        "title": "A Deeper Dive into Advancing Genomic Sensor Devices for Environmental monitoring",
+        "country": "GB",
+        "location": "United Kingdom",
+        "description": "Most diagnostic systems on the market are designed for use in well-funded laboratories with dedicated personnel that operate in regulated environments. A major challenge for biological safety engineering is to develop diagnostic tests that meet the needs of all the world's people. In advancing the state-of-the-art in molecular diagnostics, DNA DIVE aims to adopt bottom-up principles to develop novel, cost-effective, reliable, robust platform technologies that can be adapted for many different target diseases, genes, and pathogens that commonly affect food and water security DNA DIVE will transform scientific concepts into innovative and high value sensing platforms for food and water security applications. The project will exploit our research expertise in novel DNA synthesis strategies, nanoparticle integration with DNA nanostructures, interfacial fluidic engineering and optical systems to take a deep dive into the development of high value electrochemical and optical DNA diagnostic systems. We will exploit the use of DNA in two manners. First as the genetic target of sensing platforms that provide detailed information of the specific pathogen that may contaminate our food and water supply chains. Second, we will utilise DNA as a versatile nanoscale material that can be manipulated (e.g. DNA origami) and functionalised to provide advanced sensing structures and interconnects; DNA-hybrids. The key research objectives are: To develop and expand the range of novel DNA-based components that allow for facile functionalization with nanoparticles, electrode surfaces and optical fibres (WP1) To take the components developed in WP1 and assemble functional optoelectronic materials that exhibit superlative recognition properties (WP2) To demonstrate the electrochemical and optical detection of targeted water and food contaminants within microfluidic units (WP3). To embedd the DNA-hybrid components and fluid management systems into optical a",
+        "source_url": "https://cordis.europa.eu/project/id/101343987",
+        "source_date": "2026-09-23 17:21:14",
+        "project_id": "101343987",
+        "institution_role": "coordinator",
+        "institution_source_name": "UNIVERSITY OF NEWCASTLE UPON TYNE",
+        "project_dates": "2026-11-01 - 2030-10-31",
+        "participants": [
+          {
+            "name": "TARTU ULIKOOL",
+            "country": "EE",
+            "role": "participant",
+            "ended": "false"
+          },
+          {
+            "name": "UNIVERSIDAD DEL PAIS VASCO/ EUSKAL HERRIKO UNIBERTSITATEA",
+            "country": "ES",
+            "role": "participant",
+            "ended": "false"
+          },
+          {
+            "name": "JYVASKYLAN YLIOPISTO",
+            "country": "FI",
+            "role": "participant",
+            "ended": "false"
+          },
+          {
+            "name": "UNIVERSITY OF NEWCASTLE UPON TYNE",
+            "country": "GB",
+            "role": "coordinator",
+            "ended": "false"
+          },
+          {
+            "name": "UNIVERSITY OF NORTHUMBRIA AT NEWCASTLE",
+            "country": "GB",
+            "role": "participant",
+            "ended": "false"
+          },
+          {
+            "name": "UNIVERSITY COLLEGE DUBLIN, NATIONAL UNIVERSITY OF IRELAND, DUBLIN",
+            "country": "IE",
+            "role": "participant",
+            "ended": "false"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "email",
+            "value": "engage@ncl.ac.uk",
+            "purpose": "Institutional collaboration referral; ask for relevant project team",
+            "person": "University engagement team",
+            "source_url": "https://www.ncl.ac.uk/who-we-are/strategy/supporting-strategies/business-partnerships-place/",
+            "institution_id": "university:newcastle",
+            "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+            "observed_at": "2026-11-24T17:16:42.167199+00:00",
+            "priority": 12
+          }
+        ],
+        "email": "engage@ncl.ac.uk",
+        "fit": "promising",
+        "reason": "Potential research discussion. The project objective states: “The key research objectives are: To develop and expand the range of novel DNA-based components that allow for facile functionalization with nanoparticles, electrode surfaces and optical fibres (WP1) To take the components developed in WP1 and assemble functional optoelectronic materials that exhibit superlative recognition properties (WP2) To demonstrate the electrochemical and optical detection of targeted water and food contaminants within microfluidic units (WP3).” Newcastle University is listed as coordinator in the project record; its individual contribution and access need confirmation. Proposed question: Could the documented approach inform our work on Documented scientific work on microfluidic liquid handling, flow control, or small-volume sensing that could transfer to river-water sample preparation, without assuming validated environmental performance? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+        "next_step": "Could the documented approach inform our work on Documented scientific work on microfluidic liquid handling, flow control, or small-volume sensing that could transfer to river-water sample preparation, without assuming validated environmental performance? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+        "gaps": [
+          "Scheduled dates are not proof of current activity, resources or interest.",
+          "The quotation describes project-level work, not verified institution-owned resources or willingness.",
+          "Environmental sample-prep transfer is hypothetical; no validated river-water performance claimed."
+        ],
+        "website": "https://cordis.europa.eu/project/id/101343987",
+        "logo_url": "/assets/organisations/1a6ee9a3981811b98ad8666a2b31139c.jpg",
+        "logo_kind": "official_logo",
+        "logo_source_url": "https://www.ncl.ac.uk/",
+        "logo_verification": "official_page_identity_inspected",
+        "logo_background": "light",
+        "evidence_quote": "The key research objectives are: To develop and expand the range of novel DNA-based components that allow for facile functionalization with nanoparticles, electrode surfaces and optical fibres (WP1) To take the components developed in WP1 and assemble functional optoelectronic materials that exhibit superlative recognition properties (WP2) To demonstrate the electrochemical and optical detection of targeted water and food contaminants within microfluidic units (WP3).",
+        "contribution_bridge": {
+          "id": "academic:101343987",
+          "requested_contribution": "Documented microfluidic liquid-handling or flow-control method transferable to river-water sample preparation",
+          "evidence_index": 8,
+          "shared_method_or_input": "Electrochemical/optical detection within microfluidic units plus fluid management systems",
+          "question": "Could the documented approach inform our work on Documented scientific work on microfluidic liquid handling, flow control, or small-volume sensing that could transfer to river-water sample preparation, without assuming validated environmental performance? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+          "limitation": "Environmental sample-prep transfer is hypothetical; no validated river-water performance claimed.",
+          "quote": "The key research objectives are: To develop and expand the range of novel DNA-based components that allow for facile functionalization with nanoparticles, electrode surfaces and optical fibres (WP1) To take the components developed in WP1 and assemble functional optoelectronic materials that exhibit superlative recognition properties (WP2) To demonstrate the electrochemical and optical detection of targeted water and food contaminants within microfluidic units (WP3).",
+          "compatibility_quote": "The key research objectives are: To develop and expand the range of novel DNA-based components that allow for facile functionalization with nanoparticles, electrode surfaces and optical fibres (WP1) To take the components developed in WP1 and assemble functional optoelectronic materials that exhibit superlative recognition properties (WP2) To demonstrate the electrochemical and optical detection of targeted water and food contaminants within microfluidic units (WP3).",
+          "compatibility_explanation": "Source explicitly documents detection within microfluidic units and mentions embedded fluid management systems, giving a concrete small-volume handling/sensing bridge for aliquoting or pre-concentration discussions.",
+          "contribution_type": "direct",
+          "input_compatible": true,
+          "research_need": "Documented scientific work on microfluidic liquid handling, flow control, or small-volume sensing that could transfer to river-water sample preparation, without assuming validated environmental performance."
+        },
+        "matched_contribution": "Could the documented approach inform our work on Documented scientific work on microfluidic liquid handling, flow control, or small-volume sensing that could transfer to river-water sample preparation, without assuming validated environmental performance? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+        "evidence_label": "Published project objective and institution participation record",
+        "recommendation_sections": {
+          "documented_evidence": "The key research objectives are: To develop and expand the range of novel DNA-based components that allow for facile functionalization with nanoparticles, electrode surfaces and optical fibres (WP1) To take the components developed in WP1 and assemble functional optoelectronic materials that exhibit superlative recognition properties (WP2) To demonstrate the electrochemical and optical detection of targeted water and food contaminants within microfluidic units (WP3).",
+          "potential_contribution": "Research need from your request: Documented scientific work on microfluidic liquid handling, flow control, or small-volume sensing that could transfer to river-water sample preparation, without assuming validated environmental performance. Exploratory question: Could the documented approach inform our work on Documented scientific work on microfluidic liquid handling, flow control, or small-volume sensing that could transfer to river-water sample preparation, without assuming validated environmental performance? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+          "verification_needed": "Environmental sample-prep transfer is hypothetical; no validated river-water performance claimed. The quotation describes project-level work; the institution’s individual contribution, activity, access and interest need confirmation."
+        }
+      },
+      {
+        "id": "cordis:996643767:FR",
+        "kind": "market",
+        "category": "Industry partner",
+        "name": "FLUIGENT SA",
+        "title": "Organisation",
+        "country": "FR",
+        "location": "France",
+        "description": "About us The microfluidic laboratories and industry were struggling to perform their research and develop equipment to the level and precision required in terms of fluid control. Fluigent was the first company to solve this problem by introducing an innovative technology: pressure pumps. Fluigent’s unique broad range of solutions for use in microfluidic and nanofluidics",
+        "source_url": "https://www.fluigent.com/company/",
+        "source_date": "2026-11-18T20:26:09+00:00",
+        "contacts": [
+          {
+            "kind": "email",
+            "value": "contact@fluigent.com",
+            "purpose": "Published general enquiry / routing contact",
+            "person": "Published organisational routing contact",
+            "source_url": "https://www.fluigent.com/contact-us/",
+            "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+            "observed_at": "2026-11-18T20:26:09+00:00"
+          }
+        ],
+        "email": "contact@fluigent.com",
+        "fit": "promising",
+        "evidence_level": "automatically_source_checked_description",
+        "evidence_label": "Automatically checked website description",
+        "evidence_quote": "Fluigent was the first company to solve this problem by introducing an innovative technology: pressure pumps. Fluigent’s unique broad range of solutions for use in microfluidic and nanofluidics",
+        "matched_contribution": "Could your pressure-pump microfluidic flow-control approach be adapted for precise handling of small river-water sample volumes during preparation?",
+        "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “Fluigent was the first company to solve this problem by introducing an innovative technology: pressure pumps. Fluigent’s unique broad range of solutions for use in microfluidic and nanofluidics” Suggested question: Could your pressure-pump microfluidic flow-control approach be adapted for precise handling of small river-water sample volumes during preparation?",
+        "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+        "gaps": [
+          "Organisation identity and capability scope require confirmation.",
+          "Current interest, resource access and contact suitability are unconfirmed.",
+          "A potential discussion does not establish interest, resources, access or market validation.",
+          "No documented environmental validation or river-water performance."
+        ],
+        "identity_note": "Automatic website/name/provenance checks passed (declared_organisation_identity). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+        "project_links": [
+          {
+            "project_id": "101072930",
+            "title": "Training Alliance for Computational Systems chemistry",
+            "source_id": "cordis-project:101072930",
+            "source_url": "https://cordis.europa.eu/project/id/101072930",
+            "start_date": "2023-03-01",
+            "end_date": "2027-02-28",
+            "scheduled_current": true,
+            "academic_participants": [
+              {
+                "id": "cordis:999854564:DE",
+                "name": "UNIVERSITAET LEIPZIG",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999866883:AT",
+                "name": "UNIVERSITAT WIEN",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999868726:DE",
+                "name": "FRIEDRICH-SCHILLER-UNIVERSITÄT JENA",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999904616:DK",
+                "name": "SYDDANSK UNIVERSITET",
+                "activity_type": "HES",
+                "role": "coordinator",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999976881:GB",
+                "name": "THE UNIVERSITY OF SHEFFIELD",
+                "activity_type": "HES",
+                "role": "associatedPartner",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999979888:AT",
+                "name": "TECHNISCHE UNIVERSITAET WIEN",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999988230:DE",
+                "name": "EUROPEAN MOLECULAR BIOLOGY LABORATORY",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              }
+            ],
+            "market_participations": [
+              {
+                "name": "FLUIGENT SA",
+                "activity_type": "PRC",
+                "role": "associatedPartner",
+                "ended": "false"
+              }
+            ]
+          }
+        ],
+        "website": "https://www.fluigent.com/company/",
+        "contribution_bridge": {
+          "requested_contribution": "A European company with fluid-control or instrumentation capability relevant to controlled small-volume liquid handling.",
+          "quote": "Fluigent was the first company to solve this problem by introducing an innovative technology: pressure pumps. Fluigent’s unique broad range of solutions for use in microfluidic and nanofluidics",
+          "shared_method_or_input": "Pressure-pump fluid control for microfluidic/nanofluidic flows.",
+          "question": "Could your pressure-pump microfluidic flow-control approach be adapted for precise handling of small river-water sample volumes during preparation?",
+          "limitation": "No documented environmental validation or river-water performance.",
+          "compatibility_quote": "Fluigent was the first company to solve this problem by introducing an innovative technology: pressure pumps. Fluigent’s unique broad range of solutions for use in microfluidic and nanofluidics",
+          "compatibility_explanation": "Documented pressure-pump control for microfluidic/nanofluidic flows is a concrete fluid-control method relevant to precise small-volume handling workflows.",
+          "contribution_type": "direct",
+          "research_need": "A European company with fluid-control or instrumentation capability relevant to controlled small-volume liquid handling.",
+          "input_compatible": true
+        },
+        "logo_url": "/assets/organisations/c0467bd83d9ae861e10e29f1162ced2c.png",
+        "logo_kind": "website_icon",
+        "logo_source_url": "https://www.fluigent.com/",
+        "logo_verification": "signature_checked_identity_not_visually_reviewed",
+        "logo_background": "light",
+        "recommendation_sections": {
+          "documented_evidence": "Fluigent was the first company to solve this problem by introducing an innovative technology: pressure pumps. Fluigent’s unique broad range of solutions for use in microfluidic and nanofluidics",
+          "potential_contribution": "Research need from your request: A European company with fluid-control or instrumentation capability relevant to controlled small-volume liquid handling. Exploratory question: Could your pressure-pump microfluidic flow-control approach be adapted for precise handling of small river-water sample volumes during preparation?",
+          "verification_needed": "No documented environmental validation or river-water performance. Compatibility, current scope and interest need confirmation; this is not market validation."
+        }
+      }
+    ],
+    "market_trace": {
+      "selection": {
+        "request_scope": "requested",
+        "decisions": {
+          "cordis:900670221:NO": {
+            "strength": 1,
+            "reason": "Flow characterization overlaps; no small-volume control documented."
+          },
+          "cordis:972171734:AT": {
+            "strength": 0,
+            "reason": "Beam instrumentation, not fluid handling or sensing."
+          },
+          "cordis:999691895:DE": {
+            "strength": 2,
+            "reason": "Explicit microfluidics and Lab-on-a-Chip solutions."
+          },
+          "cordis:996643767:FR": {
+            "strength": 3,
+            "reason": "Explicit microfluidic fluid-control via pressure pumps."
+          },
+          "cordis:889371758:RO": {
+            "strength": 1,
+            "reason": "Flow meters documented, but heavy-duty not small-volume."
+          },
+          "cordis:941100888:FR": {
+            "strength": 2,
+            "reason": "Designs microfluidic solutions, including water monitoring."
+          },
+          "cordis:918612893:IT": {
+            "strength": 1,
+            "reason": "Valve maker; macro-scale flow control only."
+          },
+          "cordis:953977638:ES": {
+            "strength": 0,
+            "reason": "Industrial inspection, no fluid-control method shown."
+          },
+          "cordis:882508523:BE": {
+            "strength": 0,
+            "reason": "Liquid-filled transformers unrelated to liquid handling."
+          },
+          "cordis:991495880:CH": {
+            "strength": 1,
+            "reason": "Generic measurement instruments; no fluid method documented."
+          },
+          "cordis:997834539:NL": {
+            "strength": 0,
+            "reason": "Acoustic testing equipment, not liquid handling."
+          },
+          "cordis:971016464:DE": {
+            "strength": 1,
+            "reason": "Chemical sensing generic; no small-volume method documented."
+          }
+        },
+        "ranked": [
+          {
+            "id": "cordis:996643767:FR",
+            "requested_contribution": "A European company with fluid-control or instrumentation capability relevant to controlled small-volume liquid handling.",
+            "evidence_index": 3,
+            "shared_method_or_input": "Pressure-pump fluid control for microfluidic/nanofluidic flows.",
+            "question": "Could your pressure-pump microfluidic flow-control approach be adapted for precise handling of small river-water sample volumes during preparation?",
+            "limitation": "No documented environmental validation or river-water performance."
+          },
+          {
+            "id": "cordis:999691895:DE",
+            "requested_contribution": "A European company with fluid-control or instrumentation capability relevant to controlled small-volume liquid handling.",
+            "evidence_index": 2,
+            "shared_method_or_input": "Lab-on-a-Chip and customized microfluidic system development.",
+            "question": "Do your customized Lab-on-a-Chip microfluidic solutions support transferable liquid-handling architectures for controlled small-volume river-water sample preparation?",
+            "limitation": "Source does not specify exact pumps, valves, or sensing method."
+          },
+          {
+            "id": "cordis:941100888:FR",
+            "requested_contribution": "A European company with fluid-control or instrumentation capability relevant to controlled small-volume liquid handling.",
+            "evidence_index": 0,
+            "shared_method_or_input": "Microfluidic solution design, including water-monitoring applications.",
+            "question": "Could your documented microfluidic solution-design work transfer to controlled small-volume handling steps in river-water sample preparation?",
+            "limitation": "Method details for flow control or sensing are not given."
+          }
+        ]
+      },
+      "verification": [
+        {
+          "checks": {
+            "cordis:996643767:FR": {
+              "accept": true,
+              "activity_supported": true,
+              "input_compatible": true,
+              "material_gap": false,
+              "contribution_type": "direct",
+              "compatibility_evidence_index": 3,
+              "compatibility_explanation": "Documented pressure-pump control for microfluidic/nanofluidic flows is a concrete fluid-control method relevant to precise small-volume handling workflows.",
+              "evidence_index": 3,
+              "question": "Could your pressure-pump microfluidic flow-control approach be adapted for precise handling of small river-water sample volumes during preparation?",
+              "reason": "Concrete pressure-based microfluidic flow-control capability documented."
+            },
+            "cordis:999691895:DE": {
+              "accept": true,
+              "activity_supported": true,
+              "input_compatible": true,
+              "material_gap": false,
+              "contribution_type": "direct",
+              "compatibility_evidence_index": 2,
+              "compatibility_explanation": "The source explicitly documents Lab-on-a-Chip and customized microfluidic solutions, which are compatible with small-volume liquid-handling architectures, though no specific actuation method is stated.",
+              "evidence_index": 2,
+              "question": "Do your customized Lab-on-a-Chip microfluidic solutions support transferable liquid-handling architectures for controlled small-volume river-water sample preparation?",
+              "reason": "Customized microfluidic systems documented, but method detail is thinner."
+            },
+            "cordis:941100888:FR": {
+              "accept": false,
+              "activity_supported": false,
+              "input_compatible": false,
+              "material_gap": false,
+              "contribution_type": "topic_only",
+              "compatibility_evidence_index": 0,
+              "compatibility_explanation": "Only generic microfluidic solution design and application areas are stated; no concrete flow-control, handling, or sensing method is documented.",
+              "evidence_index": 0,
+              "question": "Could your documented microfluidic solution-design work transfer to controlled small-volume handling steps in river-water sample preparation?",
+              "reason": "No specific liquid-handling method documented."
+            }
+          },
+          "best_id": "cordis:996643767:FR",
+          "equivalent_ids": []
+        }
+      ],
+      "recovery_used": false,
+      "model": "replayed historical decision — not a new model call",
+      "request_scope": "requested",
+      "discarded_duplicate_proposals": [],
+      "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+    },
+    "notice": "Potential introductions supported by organisation descriptions; confirm scope and interest before outreach.",
+    "created_at": "2026-11-24T17:41:57.212621+00:00",
+    "academic_method": "Scientific-intent retrieval with literal objective evidence and participation-role checks",
+    "market_method": "Organisation-description hybrid BM25 + embeddings; hard constraints and independent fit verification",
+    "market_corpus": {
+      "built_at": "2026-11-22T11:03:09.538795+00:00",
+      "source_archive_sha256": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+      "searchable_organisations": 15056,
+      "recommendable_organisations": 1351,
+      "recommendable_evidence_levels": {
+        "automatically_source_checked_description": 1323,
+        "reviewed_description": 28
+      },
+      "description_quality_exclusions": 15,
+      "policy": "Organisation descriptions only; description and sourced email required; country/role filters before ranking. Original catalogue retained."
+    },
+    "academic_trace": {
+      "selection": {
+        "request_scope": "requested",
+        "decisions": {
+          "academic:101135435": {
+            "strength": 1,
+            "reason": "Small-volume sensing, but no documented fluid handling method."
+          },
+          "academic:101343987": {
+            "strength": 3,
+            "reason": "Microfluidic units and fluid management explicitly documented."
+          },
+          "academic:101082394": {
+            "strength": 2,
+            "reason": "Microchannel flow-control methods could transfer to liquid handling."
+          },
+          "academic:101247218": {
+            "strength": 1,
+            "reason": "Porous sensing only; lacks microfluidic handling or flow control."
+          },
+          "academic:101298601": {
+            "strength": 2,
+            "reason": "Microfluidics integrated with sensing in compact platform."
+          },
+          "academic:101163880": {
+            "strength": 2,
+            "reason": "Continuous-operation membrane monitoring may inform sample-prep instrumentation."
+          },
+          "academic:101092723": {
+            "strength": 2,
+            "reason": "Microfluidics explicitly support multisensor integration."
+          },
+          "academic:101095098": {
+            "strength": 1,
+            "reason": "Controlled liquid-phase phenomena, but not microfluidic handling."
+          },
+          "academic:101116461": {
+            "strength": 0,
+            "reason": "Solvent extraction chemistry, not small-volume fluidics."
+          },
+          "academic:101091915": {
+            "strength": 2,
+            "reason": "Hydrodynamic module optimisation is relevant fluid control."
+          },
+          "academic:101115215": {
+            "strength": 0,
+            "reason": "DNA data storage, no liquid-handling method documented."
+          },
+          "academic:101040383": {
+            "strength": 1,
+            "reason": "Small-volume sensing implied, but no method documented."
+          }
+        },
+        "ranked": [
+          {
+            "id": "academic:101343987",
+            "requested_contribution": "Documented microfluidic liquid-handling or flow-control method transferable to river-water sample preparation",
+            "evidence_index": 8,
+            "shared_method_or_input": "Electrochemical/optical detection within microfluidic units plus fluid management systems",
+            "question": "Could your microfluidic units and fluid management systems be adapted for controlled pre-concentration or aliquoting of river-water samples?",
+            "limitation": "Environmental sample-prep transfer is hypothetical; no validated river-water performance claimed."
+          },
+          {
+            "id": "academic:101082394",
+            "requested_contribution": "Documented microfluidic liquid-handling or flow-control method transferable to river-water sample preparation",
+            "evidence_index": 4,
+            "shared_method_or_input": "Microchannel-based flow control and resistance management at microscale",
+            "question": "Could your microchannel design methods for controlling flow and resistance transfer to low-volume river-water handling stages?",
+            "limitation": "Project focuses on thermal management, not analytical sample preparation."
+          },
+          {
+            "id": "academic:101298601",
+            "requested_contribution": "Documented microfluidic liquid-handling or flow-control method transferable to river-water sample preparation",
+            "evidence_index": 14,
+            "shared_method_or_input": "Compact microfluidic routing coupled to label-free optical/acoustic readout",
+            "question": "Might the microfluidic routing in your compact sensing platform transfer to controlled handling of small river-water aliquots?",
+            "limitation": "Documented application is cells/particles, not environmental sample preparation."
+          },
+          {
+            "id": "academic:101092723",
+            "requested_contribution": "Documented microfluidic liquid-handling or flow-control method transferable to river-water sample preparation",
+            "evidence_index": 6,
+            "shared_method_or_input": "Microfluidics for integrating and packaging complementary sensor modules",
+            "question": "Could your microfluidic integration approach support front-end conditioning or splitting of small river-water samples across assays?",
+            "limitation": "Validation target is in situ monitoring, not lab sample-prep workflows."
+          },
+          {
+            "id": "academic:101163880",
+            "requested_contribution": "Documented microfluidic liquid-handling or flow-control method transferable to river-water sample preparation",
+            "evidence_index": 11,
+            "shared_method_or_input": "Continuous-operation monitoring with experimental data feeding modelling",
+            "question": "Could your continuous-operation monitoring approach inform controlled flow instrumentation for membrane-based river-water sample preparation?",
+            "limitation": "Evidence centers on membrane fouling, not microfluidic miniaturisation."
+          },
+          {
+            "id": "academic:101091915",
+            "requested_contribution": "Documented microfluidic liquid-handling or flow-control method transferable to river-water sample preparation",
+            "evidence_index": 10,
+            "shared_method_or_input": "Hydrodynamic optimisation and multiscale modelling of fluid modules",
+            "question": "Could your hydrodynamic module-optimisation methods be scaled down for precise low-volume river-water flow control?",
+            "limitation": "Project concerns membrane distillation modules, not microfluidic sample handling."
+          }
+        ]
+      },
+      "verification": [
+        {
+          "checks": {
+            "academic:101343987": {
+              "accept": true,
+              "activity_supported": true,
+              "input_compatible": true,
+              "material_gap": false,
+              "contribution_type": "direct",
+              "compatibility_evidence_index": 8,
+              "compatibility_explanation": "Source explicitly documents detection within microfluidic units and mentions embedded fluid management systems, giving a concrete small-volume handling/sensing bridge for aliquoting or pre-concentration discussions.",
+              "evidence_index": 8,
+              "question": "Could the microfluidic units and embedded fluid management systems documented in your project inform controlled aliquoting or pre-concentration steps for river-water sample preparation, without assuming validated environmental performance?",
+              "reason": "Microfluidic units and fluid management are explicitly documented."
+            },
+            "academic:101082394": {
+              "accept": false,
+              "activity_supported": false,
+              "input_compatible": false,
+              "material_gap": false,
+              "contribution_type": "topic_only",
+              "compatibility_evidence_index": 4,
+              "compatibility_explanation": "Only microchannel use for thermal management is documented; no microfluidic liquid handling, sensing workflow, or small-volume sample-prep method is shown.",
+              "evidence_index": 4,
+              "question": "Could your microchannel design methods for controlling flow and resistance transfer to low-volume river-water handling stages?",
+              "reason": "Microchannels are for cooling, not documented liquid-handling method."
+            },
+            "academic:101298601": {
+              "accept": true,
+              "activity_supported": true,
+              "input_compatible": true,
+              "material_gap": false,
+              "contribution_type": "complementary",
+              "compatibility_evidence_index": 14,
+              "compatibility_explanation": "Source explicitly documents a compact platform integrating microfluidics with particle-level sensing, which is compatible with controlled handling of small liquid aliquots even though application is non-environmental.",
+              "evidence_index": 14,
+              "question": "Might the microfluidic routing in your compact sensing platform inform controlled handling of small river-water aliquots during sample preparation, without assuming environmental validation?",
+              "reason": "Microfluidics plus small-particle sensing is explicitly documented."
+            }
+          },
+          "best_id": "academic:101343987",
+          "equivalent_ids": []
+        }
+      ],
+      "recovery_used": false,
+      "model": "replayed historical decision — not a new model call",
+      "request_scope": "requested",
+      "discarded_duplicate_proposals": [],
+      "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+    },
+    "contact_policy": "research_leads",
+    "academic_contact_filter": {
+      "policy": "research_leads",
+      "retrieved_candidates": 12,
+      "eligible_candidates": 12,
+      "excluded_without_published_email": []
+    }
+  },
+  "drafts": [
+    {
+      "kind": "academic",
+      "match_id": "academic:101343987",
+      "result": {
+        "status": "drafted",
+        "recipient": "engage@ncl.ac.uk",
+        "subject": "Research discussion: A Deeper Dive into Advancing Genomic Sensor Devices for Environmental monitoring",
+        "body": "Hello Newcastle University team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nResearch context and goals, quoted from my submitted description:\nOur lab is investigating controlled handling of small liquid volumes for river-water sample preparation.\nWe seek one European academic project with an explicitly documented microfluidic handling, flow-control or small-volume sensing method, and one fluid-control or instrumentation company.\n\nI came across the project “A Deeper Dive into Advancing Genomic Sensor Devices for Environmental monitoring”. Its participation record lists Newcastle University as coordinator. The project objective states: \"The key research objectives are: To develop and expand the range of novel DNA-based components that allow for facile functionalization with nanoparticles, electrode surfaces and optical fibres (WP1) To take the components developed in WP1 and assemble functional optoelectronic materials that exhibit superlative recognition properties (WP2) To demonstrate the electrochemical and optical detection of targeted water and food contaminants within microfluidic units (WP3).\"\nSource: https://cordis.europa.eu/project/id/101343987\n\nThis is a project-level description. I would like to clarify your institution’s own contribution; I am not assuming that a particular lab owns the methods, data or facilities mentioned.\n\nCould the documented approach inform our work on Documented scientific work on microfluidic liquid handling, flow control, or small-volume sensing that could transfer to river-water sample preparation, without assuming validated environmental performance? Which team could clarify your institution’s role and who is best placed to discuss this work?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+        "generator": "template",
+        "match_id": "academic:101343987",
+        "research_quotes": [
+          "Our lab is investigating controlled handling of small liquid volumes for river-water sample preparation.",
+          "We seek one European academic project with an explicitly documented microfluidic handling, flow-control or small-volume sensing method, and one fluid-control or instrumentation company."
+        ],
+        "recipient_source": {
+          "kind": "email",
+          "value": "engage@ncl.ac.uk",
+          "purpose": "Institutional collaboration referral; ask for relevant project team",
+          "person": "University engagement team",
+          "source_url": "https://www.ncl.ac.uk/who-we-are/strategy/supporting-strategies/business-partnerships-place/",
+          "institution_id": "university:newcastle",
+          "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+          "observed_at": "2026-11-24T17:16:42.167199+00:00",
+          "priority": 12
+        },
+        "notice": "Editable draft only. Research sentences and recipient facts are source-bound; review this exact recipient and message before opening your email app."
+      }
+    },
+    {
+      "kind": "market",
+      "match_id": "cordis:996643767:FR",
+      "result": {
+        "status": "drafted",
+        "recipient": "contact@fluigent.com",
+        "subject": "Research discussion: Organisation",
+        "body": "Hello FLUIGENT SA team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nResearch context and goals, quoted from my submitted description:\nOur lab is investigating controlled handling of small liquid volumes for river-water sample preparation.\nWe seek one European academic project with an explicitly documented microfluidic handling, flow-control or small-volume sensing method, and one fluid-control or instrumentation company.\n\nYour organisation’s published description states: \"Fluigent was the first company to solve this problem by introducing an innovative technology: pressure pumps. Fluigent’s unique broad range of solutions for use in microfluidic and nanofluidics\"\nSource: https://www.fluigent.com/company/\n\nThis prompted me to explore whether the documented activity could be relevant to our research. I am seeking feedback without assuming available facilities, data, funding or an agreed collaboration.\n\nWe have not established whether this activity is compatible with our research. Could your pressure-pump microfluidic flow-control approach be adapted for precise handling of small river-water sample volumes during preparation?\n\nCould the documented activity quoted above be relevant to our research, and what practical constraints should we consider?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+        "generator": "template",
+        "match_id": "cordis:996643767:FR",
+        "research_quotes": [
+          "Our lab is investigating controlled handling of small liquid volumes for river-water sample preparation.",
+          "We seek one European academic project with an explicitly documented microfluidic handling, flow-control or small-volume sensing method, and one fluid-control or instrumentation company."
+        ],
+        "recipient_source": {
+          "kind": "email",
+          "value": "contact@fluigent.com",
+          "purpose": "Published general enquiry / routing contact",
+          "person": "Published organisational routing contact",
+          "source_url": "https://www.fluigent.com/contact-us/",
+          "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+          "observed_at": "2026-11-18T20:26:09+00:00"
+        },
+        "notice": "Editable draft only. Research sentences and recipient facts are source-bound; review this exact recipient and message before opening your email app."
+      }
+    }
+  ]
+}

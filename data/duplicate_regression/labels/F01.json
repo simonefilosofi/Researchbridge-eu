@@ -1,0 +1,99 @@
+{
+  "labels": {
+    "academic:101295795": {
+      "relevance": 2,
+      "reason": "Explicit heat-pump testing and compensation-method uncertainty work via round-robin tests directly matches measurement comparison needs."
+    },
+    "academic:101110852": {
+      "relevance": 0,
+      "reason": "District-heating PCM and MPC focus; no explicit thermal testing or measurement uncertainty method for heat pumps."
+    },
+    "academic:101147078": {
+      "relevance": 1,
+      "reason": "Heat-pump lab validation exists, but source lacks explicit measurement or uncertainty methodology."
+    },
+    "academic:101267081": {
+      "relevance": 1,
+      "reason": "Heat-pump test setup mentioned, but emphasis is AI control, not documented thermal testing methodology."
+    },
+    "academic:101147440": {
+      "relevance": 1,
+      "reason": "Mentions standardize testing and embedded sensors, but no explicit thermal measurement or uncertainty method described."
+    },
+    "academic:101082394": {
+      "relevance": 1,
+      "reason": "Flow and heat-transfer measurement themes overlap, but not heat-pump testing or uncertainty methods."
+    },
+    "academic:101103552": {
+      "relevance": 1,
+      "reason": "Heat-pump lab validation and control overlap broadly; no explicit testing or uncertainty method documented."
+    },
+    "academic:101114987": {
+      "relevance": 0,
+      "reason": "Thermal storage with embedded heat pumping; no explicit measurement, testing, or uncertainty methodology described."
+    },
+    "academic:101178624": {
+      "relevance": 1,
+      "reason": "Industrial heat-pump technologies and digital twins overlap broadly; explicit measurement methodology absent."
+    },
+    "academic:101096368": {
+      "relevance": 0,
+      "reason": "Thermal storage project; heat pump is ancillary and no explicit testing or uncertainty method shown."
+    },
+    "academic:101150392": {
+      "relevance": 0,
+      "reason": "Thermoelectric materials for waste heat recovery are unrelated to heat-pump thermal measurements."
+    },
+    "cordis:917626985:CH": {
+      "relevance": 1,
+      "reason": "Precision probe calibration and measurement campaigns fit instrumentation discussion, but aero-thermal focus is indirect for heat pumps."
+    },
+    "cordis:892448889:DK": {
+      "relevance": 0,
+      "reason": "Cooling solutions via additive manufacturing; no clear instrumentation or measurement feasibility offering."
+    },
+    "cordis:930621881:GB": {
+      "relevance": 0,
+      "reason": "Passive ventilation with heat recovery, not instrumentation for thermal testing measurements."
+    },
+    "cordis:889371758:RO": {
+      "relevance": 2,
+      "reason": "Flow, temperature, pressure and energy metering for heating appliances and heat pumps directly fits feasibility discussions."
+    },
+    "cordis:885588467:DE": {
+      "relevance": 0,
+      "reason": "Medical MR-guided thermal ultrasound instrumentation is outside heat-pump measurement scope."
+    },
+    "cordis:946553064:DE": {
+      "relevance": 1,
+      "reason": "Infrared temperature sensors fit thermal measurement feasibility, but no explicit heat-pump or uncertainty/testing context."
+    },
+    "cordis:991495880:CH": {
+      "relevance": 0,
+      "reason": "Generic test-and-measurement description lacks thermal, flow, or heat-pump instrumentation fit."
+    },
+    "cordis:900670221:NO": {
+      "relevance": 2,
+      "reason": "Characterizes complex process-fluid flows; directly relevant for discussing feasible flow measurements in test rigs."
+    },
+    "cordis:966244355:DE": {
+      "relevance": 0,
+      "reason": "Generic metrology/optoelectronics statement gives no thermal or flow instrumentation relevance."
+    },
+    "cordis:994705901:DE": {
+      "relevance": 0,
+      "reason": "Photonics and frequency-comb metrology unrelated to heat-pump thermal or flow measurements."
+    },
+    "cordis:996643767:FR": {
+      "relevance": 0,
+      "reason": "Microfluidic pressure pumps target micro/nanofluidics, not heat-pump lab thermal testing instrumentation."
+    },
+    "cordis:886081324:GB": {
+      "relevance": 0,
+      "reason": "High-voltage aerospace equipment testing is outside thermal measurement scope for heat-pump efficiency labs."
+    }
+  },
+  "source_sha256": "0e84b309f6e09d410d5be99ea5b4ef9ac5ead5a3094abcf8fc20e00ba16397aa",
+  "created_at": "2026-11-23T20:15:12.726903+00:00",
+  "human_ground_truth": false
+}

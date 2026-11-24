@@ -1,0 +1,38 @@
+{
+  "completed": true,
+  "all_ten_original_cases_retained": true,
+  "raw_metric_coverage": {
+    "faithfulness": {
+      "mean": 0.4134375147437199,
+      "scored": 9,
+      "applicable": 9,
+      "total_cases": 10,
+      "errors": 0
+    },
+    "answer_relevancy": {
+      "mean": 0.3956379031038193,
+      "scored": 10,
+      "applicable": 10,
+      "total_cases": 10,
+      "errors": 0
+    },
+    "llm_context_precision_without_reference": {
+      "mean": 0.9444444444343952,
+      "scored": 9,
+      "applicable": 9,
+      "total_cases": 10,
+      "errors": 0
+    }
+  },
+  "readable_faithfulness_scored": 9,
+  "readable_faithfulness_applicable": 9,
+  "cost_breakdown_usd": {
+    "ragas_raw": 0.7223223199999997,
+    "representation_diagnostic": 0.11486324999999999,
+    "custom_mini": 0.1014
+  },
+  "total_estimated_usd": 0.93858557,
+  "ceiling_usd": 1,
+  "uncertain_attempts": 0,
+  "no_more_paid_calls_needed": true
+}

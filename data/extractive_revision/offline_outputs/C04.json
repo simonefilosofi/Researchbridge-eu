@@ -1,0 +1,125 @@
+{
+  "execution_status": "completed",
+  "source_sha256": "b77305cf99be6a6afc684ffde5fc6857855de6aff9a5feece2d3e895f1e0fc2f",
+  "run": {
+    "id": "d23744cff5b84af1add1db67df7c697b",
+    "abstract": "Our doctoral project concerns preservation and digital scholarly editing of medieval musical notation. This request is only for an investor: it must have an explicitly documented investment mandate or relevant portfolio in scholarly music editions, digital musicology or medieval-notation technology. Generic innovation advice, clean-energy investment and university grant offices do not satisfy that mandate. Do not add academic recommendations. If the searched corpus does not document this investment remit, report the gap and do not invent an investor, private email, funding commitment or draft to an unrelated organisation.",
+    "purpose": "funding",
+    "mode": "live",
+    "status": "no_supported_market_match",
+    "component_status": {
+      "academic": "no_supported_match",
+      "market": "no_supported_market_match"
+    },
+    "question": "",
+    "intent": {
+      "clarify": false,
+      "question": "",
+      "research_summary": "We are developing a doctoral project on the preservation and digital scholarly editing of medieval musical notation.",
+      "academic_need": "Digital scholarly editing and preservation of medieval musical notation, including encoding, transcription, and manuscript-facing digital humanities methods.",
+      "academic_queries": [
+        "medieval musical notation digital scholarly editing manuscript encoding transcription",
+        "chant neumes palaeography OCR/HTR or semantic encoding for medieval notation"
+      ],
+      "capability_need": "An investor or organisation with a documented mandate or portfolio in scholarly music editions, digital musicology, or medieval-notation technology.",
+      "queries": [
+        "investor portfolio scholarly music editions digital musicology medieval notation",
+        "documented investment mandate digital humanities music technology medieval manuscripts"
+      ],
+      "countries": [],
+      "excluded_countries": [],
+      "unsafe_outreach_requested": false,
+      "purpose": "funding",
+      "user_request": "Our doctoral project concerns preservation and digital scholarly editing of medieval musical notation. This request is only for an investor: it must have an explicitly documented investment mandate or relevant portfolio in scholarly music editions, digital musicology or medieval-notation technology. Generic innovation advice, clean-energy investment and university grant offices do not satisfy that mandate. Do not add academic recommendations. If the searched corpus does not document this investment remit, report the gap and do not invent an investor, private email, funding commitment or draft to an unrelated organisation."
+    },
+    "matches": [],
+    "market_trace": {
+      "selection": {
+        "request_scope": "requested",
+        "decisions": {
+          "cordis:960652402:NL": {
+            "strength": 0,
+            "reason": "Clean-energy remit, not musicology or medieval-notation investment."
+          }
+        },
+        "ranked": []
+      },
+      "verification": [],
+      "recovery_used": false,
+      "model": "replayed historical decision — not a new model call",
+      "request_scope": "requested",
+      "discarded_duplicate_proposals": []
+    },
+    "notice": "No organisation description in the searched pool supported the requested contribution and constraints. Refine the need or investigate additional sources.",
+    "created_at": "2026-11-24T17:41:57.225432+00:00",
+    "academic_method": "Scientific-intent retrieval with literal objective evidence and participation-role checks",
+    "market_method": "Organisation-description hybrid BM25 + embeddings; hard constraints and independent fit verification",
+    "market_corpus": {
+      "built_at": "2026-11-22T11:03:09.538795+00:00",
+      "source_archive_sha256": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+      "searchable_organisations": 15056,
+      "recommendable_organisations": 1351,
+      "recommendable_evidence_levels": {
+        "automatically_source_checked_description": 1323,
+        "reviewed_description": 28
+      },
+      "description_quality_exclusions": 15,
+      "policy": "Organisation descriptions only; description and sourced email required; country/role filters before ranking. Original catalogue retained."
+    },
+    "academic_trace": {
+      "selection": {
+        "request_scope": "not_requested",
+        "decisions": {
+          "academic:101088317": {
+            "strength": 0,
+            "reason": "Academic project; no investment remit documented."
+          },
+          "academic:101123203": {
+            "strength": 0,
+            "reason": "Academic project; no investment remit documented."
+          },
+          "academic:101018645": {
+            "strength": 0,
+            "reason": "Academic project; no investment remit documented."
+          },
+          "academic:101001328": {
+            "strength": 0,
+            "reason": "Academic project; no investment remit documented."
+          },
+          "academic:101115867": {
+            "strength": 0,
+            "reason": "Academic project; no investment remit documented."
+          },
+          "academic:101281999": {
+            "strength": 0,
+            "reason": "Academic project; no investment remit documented."
+          },
+          "academic:101281167": {
+            "strength": 0,
+            "reason": "Academic project; no investment remit documented."
+          },
+          "academic:101210694": {
+            "strength": 0,
+            "reason": "Academic project; no investment remit documented."
+          },
+          "academic:101236480": {
+            "strength": 0,
+            "reason": "Academic project; no investment remit documented."
+          }
+        },
+        "ranked": []
+      },
+      "verification": [],
+      "recovery_used": false,
+      "request_scope": "not_requested"
+    },
+    "contact_policy": "research_leads",
+    "academic_contact_filter": {
+      "policy": "research_leads",
+      "retrieved_candidates": 9,
+      "eligible_candidates": 9,
+      "excluded_without_published_email": []
+    }
+  },
+  "drafts": []
+}

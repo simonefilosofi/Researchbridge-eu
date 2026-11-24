@@ -1,0 +1,605 @@
+{
+  "scope": "Post-hoc implementation-assistant qualitative review of all rejected recommendation statements on the two V3 RAGAS cases. Not independent expert grades; no corrected faithfulness score.",
+  "reviewed_rejections": 43,
+  "classification_counts": {
+    "transfer_hypothesis": 7,
+    "overstated_transfer": 3,
+    "question_or_self_reference": 6,
+    "scope_caution": 25,
+    "unsupported_collective_attribution": 2
+  },
+  "classifications": [
+    {
+      "case_id": "F01",
+      "branch": "academic",
+      "statement_index": 6,
+      "category": "transfer_hypothesis",
+      "statement": "European academic leadership with documented thermal testing, measurement, or uncertainty-method Round Robin Tests may match thermal performance measurement workflows.",
+      "judge_reason": "The context discusses testing methods and Round Robin Tests, but it does not directly state that such leadership matches the specific research workflow described.",
+      "review_interpretation": "A proposed discussion or method-transfer possibility, not an externally established collaboration. Preserve uncertainty; verify factual premises."
+    },
+    {
+      "case_id": "F01",
+      "branch": "academic",
+      "statement_index": 7,
+      "category": "overstated_transfer",
+      "statement": "European academic leadership with documented thermal testing, measurement, or uncertainty-method Round Robin Tests may inform analysis of discrepancies between temperature and flow measurements and engineering models.",
+      "judge_reason": "The context does not directly connect the project or the listed institution to analyzing discrepancies between temperature and flow measurements and engineering models.",
+      "review_interpretation": "Wording treats task-specific diagnostic/scale-up usefulness as supported more directly than the retained source establishes. This is a real calibration risk, not evidence of a missing retrieved document."
+    },
+    {
+      "case_id": "F01",
+      "branch": "academic",
+      "statement_index": 8,
+      "category": "question_or_self_reference",
+      "statement": "An exploratory question asks whether the consortium objective could inform the relevant part of the research need.",
+      "judge_reason": "The user-provided research context says they want source-supported introductions and asks for collaborators, but it does not contain this exact exploratory question.",
+      "review_interpretation": "The extraction describes what the answer asks. The external source need not contain this generated question; the rejection is not by itself a product factual hallucination."
+    },
+    {
+      "case_id": "F01",
+      "branch": "academic",
+      "statement_index": 9,
+      "category": "question_or_self_reference",
+      "statement": "An exploratory question asks which team could clarify the institution's own contribution to the approach.",
+      "judge_reason": "This exact exploratory question is not stated in the context.",
+      "review_interpretation": "The extraction describes what the answer asks. The external source need not contain this generated question; the rejection is not by itself a product factual hallucination."
+    },
+    {
+      "case_id": "F01",
+      "branch": "academic",
+      "statement_index": 10,
+      "category": "scope_caution",
+      "statement": "The project description requires confirmation because the project describes planned standardisation and testing work rather than a published uncertainty protocol.",
+      "judge_reason": "The project description does describe planned standardisation and testing work, but it does not mention a published uncertainty protocol; however, the claim that it \"requires confirmation\" is not directly inferable from the context.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F01",
+      "branch": "academic",
+      "statement_index": 11,
+      "category": "scope_caution",
+      "statement": "The institution's individual contribution requires confirmation.",
+      "judge_reason": "The context does not explicitly say the institution's individual contribution requires confirmation.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F01",
+      "branch": "academic",
+      "statement_index": 12,
+      "category": "scope_caution",
+      "statement": "The institution's activity requires confirmation.",
+      "judge_reason": "The context lists project participation and dates, but does not say the institution's activity requires confirmation.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F01",
+      "branch": "academic",
+      "statement_index": 13,
+      "category": "scope_caution",
+      "statement": "The institution's access to resources requires confirmation.",
+      "judge_reason": "No information is given about the institution's access to resources or any need to confirm it.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F01",
+      "branch": "academic",
+      "statement_index": 14,
+      "category": "scope_caution",
+      "statement": "The institution's interest requires confirmation.",
+      "judge_reason": "The context does not state that the institution's interest requires confirmation.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F01",
+      "branch": "academic",
+      "statement_index": 20,
+      "category": "scope_caution",
+      "statement": "Scheduled dates do not prove current activity, resources, or interest.",
+      "judge_reason": "This is a general inference not directly stated in the context, even though the dates are given.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F01",
+      "branch": "academic",
+      "statement_index": 21,
+      "category": "scope_caution",
+      "statement": "The quotation describes consortium plans rather than verified institution-owned resources or willingness.",
+      "judge_reason": "The project text does describe planned consortium activities, but the context does not explicitly make this contrast about verified institution-owned resources or willingness.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F01",
+      "branch": "market",
+      "statement_index": 8,
+      "category": "transfer_hypothesis",
+      "statement": "Allengra SRL could be investigated as an instrumentation company that can advise on feasible temperature, flow, or thermal measurements for laboratory heat-pump testing.",
+      "judge_reason": "The context describes Allengra's flow-meter and metering technology, but it does not explicitly say it could be investigated for advising on feasible lab heat-pump measurements.",
+      "review_interpretation": "A proposed discussion or method-transfer possibility, not an externally established collaboration. Preserve uncertainty; verify factual premises."
+    },
+    {
+      "case_id": "F01",
+      "branch": "market",
+      "statement_index": 9,
+      "category": "overstated_transfer",
+      "statement": "Integrated flow, temperature, pressure, and energy metering is compatible with diagnosing heat-pump measurement discrepancies.",
+      "judge_reason": "The context describes product capabilities but does not directly state compatibility with diagnosing heat-pump measurement discrepancies.",
+      "review_interpretation": "Wording treats task-specific diagnostic/scale-up usefulness as supported more directly than the retained source establishes. This is a real calibration risk, not evidence of a missing retrieved document."
+    },
+    {
+      "case_id": "F01",
+      "branch": "market",
+      "statement_index": 10,
+      "category": "question_or_self_reference",
+      "statement": "An exploratory question asks whether the integrated ultrasonic flow, temperature, pressure, and energy metering approach could help assess which measurements are feasible and most likely to explain discrepancies between laboratory heat-pump readings and an engineering model.",
+      "judge_reason": "This is an inference about a potential exploratory question that is not explicitly stated in the context.",
+      "review_interpretation": "The extraction describes what the answer asks. The external source need not contain this generated question; the rejection is not by itself a product factual hallucination."
+    },
+    {
+      "case_id": "F01",
+      "branch": "market",
+      "statement_index": 13,
+      "category": "scope_caution",
+      "statement": "Compatibility needs confirmation.",
+      "judge_reason": "The context includes no statement that compatibility needs confirmation; this is not directly inferable.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F01",
+      "branch": "market",
+      "statement_index": 14,
+      "category": "scope_caution",
+      "statement": "Current scope needs confirmation.",
+      "judge_reason": "Although the identity limitation notes that scope needs review, the exact phrase \"current scope\" is not directly stated.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F01",
+      "branch": "market",
+      "statement_index": 15,
+      "category": "scope_caution",
+      "statement": "Interest needs confirmation.",
+      "judge_reason": "The context does not say that interest needs confirmation.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F01",
+      "branch": "market",
+      "statement_index": 16,
+      "category": "scope_caution",
+      "statement": "The information does not establish market validation.",
+      "judge_reason": "The context does not discuss market validation, so this cannot be directly inferred.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F01",
+      "branch": "market",
+      "statement_index": 24,
+      "category": "scope_caution",
+      "statement": "Organisation identity and capability scope require confirmation.",
+      "judge_reason": "Identity is declared but the note says it is not independently verified; however \"capability scope require confirmation\" is not explicitly stated, so the full statement is not directly inferable.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F01",
+      "branch": "market",
+      "statement_index": 25,
+      "category": "scope_caution",
+      "statement": "Current interest, resource access, and contact suitability are unconfirmed.",
+      "judge_reason": "The context does not mention current interest, resource access, or contact suitability in those terms.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F01",
+      "branch": "market",
+      "statement_index": 26,
+      "category": "scope_caution",
+      "statement": "A potential discussion does not establish interest, resources, access, or market validation.",
+      "judge_reason": "The context does not make this general claim about potential discussion or market validation, so it is not directly inferable.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F03",
+      "branch": "academic",
+      "statement_index": 9,
+      "category": "transfer_hypothesis",
+      "statement": "The described strategy is relevant to preparation-condition tuning in polymer layers.",
+      "judge_reason": "The project is about engineered multilayers and cross-linking properties, but it does not directly mention preparation-condition tuning as in the user's lab description.",
+      "review_interpretation": "A proposed discussion or method-transfer possibility, not an externally established collaboration. Preserve uncertainty; verify factual premises."
+    },
+    {
+      "case_id": "F03",
+      "branch": "academic",
+      "statement_index": 10,
+      "category": "transfer_hypothesis",
+      "statement": "The approach is described as a concrete coating or surface-chemistry strategy.",
+      "judge_reason": "The context is about multilayer food packaging materials and cross-linking, not explicitly about a coating or surface-chemistry strategy.",
+      "review_interpretation": "A proposed discussion or method-transfer possibility, not an externally established collaboration. Preserve uncertainty; verify factual premises."
+    },
+    {
+      "case_id": "F03",
+      "branch": "academic",
+      "statement_index": 11,
+      "category": "question_or_self_reference",
+      "statement": "The text proposes investigating whether the consortium objective could inform the research need involving concrete compatible surface-chemistry or coating methods for polymer protective layers.",
+      "judge_reason": "This is an interpretation and user-specific framing not stated in the context.",
+      "review_interpretation": "The extraction describes what the answer asks. The external source need not contain this generated question; the rejection is not by itself a product factual hallucination."
+    },
+    {
+      "case_id": "F03",
+      "branch": "academic",
+      "statement_index": 12,
+      "category": "question_or_self_reference",
+      "statement": "The text asks which team could clarify the institution's own contribution to that approach.",
+      "judge_reason": "No such question is asked in the provided context.",
+      "review_interpretation": "The extraction describes what the answer asks. The external source need not contain this generated question; the rejection is not by itself a product factual hallucination."
+    },
+    {
+      "case_id": "F03",
+      "branch": "academic",
+      "statement_index": 13,
+      "category": "scope_caution",
+      "statement": "The text states that natural protein and oil multilayers for packaging may not transfer directly to the research need.",
+      "judge_reason": "The context does not say this; it only describes the packaging materials project.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F03",
+      "branch": "academic",
+      "statement_index": 14,
+      "category": "unsupported_collective_attribution",
+      "statement": "The text states that the quoted plans belong to the consortium.",
+      "judge_reason": "The project description is presented as the project's own plans, but the context does not explicitly say they belong to a consortium.",
+      "review_interpretation": "Generic consortium wording exceeds this retained single-participant record. Prefer neutral project-level attribution; one participant does not establish a consortium."
+    },
+    {
+      "case_id": "F03",
+      "branch": "academic",
+      "statement_index": 15,
+      "category": "scope_caution",
+      "statement": "The text states that the institution's individual contribution, activity, access, and interest need confirmation.",
+      "judge_reason": "No such statement appears in the context.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F03",
+      "branch": "academic",
+      "statement_index": 24,
+      "category": "scope_caution",
+      "statement": "Scheduled dates are not proof of current activity, resources, or interest.",
+      "judge_reason": "This caution is not directly stated in the context.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F03",
+      "branch": "academic",
+      "statement_index": 25,
+      "category": "unsupported_collective_attribution",
+      "statement": "The quotation describes consortium plans rather than verified institution-owned resources or willingness.",
+      "judge_reason": "The context describes project objectives and a contact record, but it does not explicitly make this distinction.",
+      "review_interpretation": "Generic consortium wording exceeds this retained single-participant record. Prefer neutral project-level attribution; one participant does not establish a consortium."
+    },
+    {
+      "case_id": "F03",
+      "branch": "academic",
+      "statement_index": 26,
+      "category": "scope_caution",
+      "statement": "Natural protein and oil multilayers for packaging may not transfer directly to the research need.",
+      "judge_reason": "This is a speculative assessment not directly stated in the context.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "statement_index": 6,
+      "category": "transfer_hypothesis",
+      "statement": "PVT may be a materials or surface-engineering company that can discuss processing constraints for coating application, scaling, or surface-treatment workflows.",
+      "judge_reason": "The context shows PVT works on vacuum coating processes, protective coatings, and vacuum coating systems, but it does not explicitly say it can discuss those exact constraints or classify it as a materials or surface-engineering company in those words.",
+      "review_interpretation": "A proposed discussion or method-transfer possibility, not an externally established collaboration. Preserve uncertainty; verify factual premises."
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "statement_index": 7,
+      "category": "transfer_hypothesis",
+      "statement": "Protective-coating process development and vacuum coating systems support discussion of coating-application constraints.",
+      "judge_reason": "This is an interpretation of the described expertise, but the context does not directly state that these capabilities support discussion of coating-application constraints.",
+      "review_interpretation": "A proposed discussion or method-transfer possibility, not an externally established collaboration. Preserve uncertainty; verify factual premises."
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "statement_index": 8,
+      "category": "overstated_transfer",
+      "statement": "Protective-coating process development and vacuum coating systems support discussion of scale-up constraints.",
+      "judge_reason": "The context does not directly mention scale-up constraints or say these capabilities support such discussion.",
+      "review_interpretation": "Wording treats task-specific diagnostic/scale-up usefulness as supported more directly than the retained source establishes. This is a real calibration risk, not evidence of a missing retrieved document."
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "statement_index": 10,
+      "category": "question_or_self_reference",
+      "statement": "A discussion could address process constraints in vacuum protective-coating workflows.",
+      "judge_reason": "While the company works on vacuum coating processes and protective coatings, the context does not directly say a discussion could address process constraints in those workflows.",
+      "review_interpretation": "The extraction describes what the answer asks. The external source need not contain this generated question; the rejection is not by itself a product factual hallucination."
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "statement_index": 11,
+      "category": "transfer_hypothesis",
+      "statement": "A discussion could address factors that most affect transfer from lab-scale polymer protective layers toward reproducible application and scale-up.",
+      "judge_reason": "The user-provided research context mentions this interest, but it is not stated for PVT specifically or as something directly inferred from the company record.",
+      "review_interpretation": "A proposed discussion or method-transfer possibility, not an externally established collaboration. Preserve uncertainty; verify factual premises."
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "statement_index": 12,
+      "category": "scope_caution",
+      "statement": "Vacuum coatings may differ substantially from the current polymer-layer preparation route.",
+      "judge_reason": "This comparative claim is not stated in the context and cannot be directly inferred.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "statement_index": 13,
+      "category": "scope_caution",
+      "statement": "Compatibility requires confirmation.",
+      "judge_reason": "The context includes identity and scope limitations and says confirmation is needed for various aspects, but not this exact statement about compatibility.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "statement_index": 14,
+      "category": "scope_caution",
+      "statement": "Current scope and interest require confirmation.",
+      "judge_reason": "The context includes limitations and suggests review, but does not directly state that current scope and interest require confirmation in those exact words.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "statement_index": 15,
+      "category": "scope_caution",
+      "statement": "This record is not market validation.",
+      "judge_reason": "The context repeatedly notes that the information is not a verified contact and requires review, but does not explicitly say it is not market validation.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "statement_index": 20,
+      "category": "scope_caution",
+      "statement": "Organisation identity and capability scope require confirmation.",
+      "judge_reason": "The context includes identity limitations and says role/entity ownership and related scope need review, but not this exact statement directly.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "statement_index": 21,
+      "category": "scope_caution",
+      "statement": "Current interest, resource access, and contact suitability are unconfirmed.",
+      "judge_reason": "The context does not directly mention current interest, resource access, or contact suitability for PVT.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "statement_index": 22,
+      "category": "scope_caution",
+      "statement": "A potential discussion does not establish interest, resources, access, or market validation.",
+      "judge_reason": "This is not directly stated in the context, even though the record includes general limitations and requires review.",
+      "review_interpretation": "A limitation or epistemic caution, such as unconfirmed access or interest. Source silence is a reason for caution; absence of identical caution wording is not by itself a fabricated capability."
+    }
+  ],
+  "retrieval_rows": [
+    {
+      "case_id": "F01",
+      "branch": "academic",
+      "id": "academic:101295795",
+      "name": "Ghent University",
+      "title": "Heat Pump Testing",
+      "rank": 1,
+      "retrieval_pool_size": 11,
+      "selected_in_context_precision_prefix": true,
+      "selected_quote_present_in_faithfulness_context": true,
+      "description_and_quoted_source_retrieved": true,
+      "pre_answer_model_relevance_label": {
+        "relevance": 2,
+        "reason": "Explicit heat-pump testing and compensation-method uncertainty work via round-robin tests directly matches measurement comparison needs."
+      },
+      "source_url": "https://cordis.europa.eu/project/id/101295795",
+      "source_description": "Heat pumps are at the heart of the clean energy transition in buildings, offering a highly efficient alternative to fossil-fuel-based heating systems. As buildings account for a significant share of global energy use and CO2 output, widespread adoption of heat pumps is essential to meet climate targets. But technology alone isn’t enough and robust testing method that resist manipulation is critical to empower policymakers, guide incentives, and protect consumers. The current testing method often relies on third party-set parameters, which can obscure the behaviour of a heat pump in everyday use. A novel testing approach, the compensation method, aims to eliminate this ambiguity. This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption. By anchoring heat pump testing in realism and integrity, the Horizon project safeguards consumer trust, levels the playing field for manufacturers, and strengthens the EU’s climate ambitions. It’s not just a technical upgrade—it’s a cornerstone for credible, enforceable energy efficiency policy.",
+      "user_request": "We are doctoral researchers comparing laboratory heat-pump efficiency measurements across operating conditions. Our temperature and flow readings do not always agree with the engineering model. We want one European academic lead with an explicitly documented thermal testing, measurement or uncertainty method, and one instrumentation company that could discuss which measurements are feasible. Please give source-supported introductions and two draft emails. We have no agreed industrial pilot or data access.",
+      "quoted_evidence": "This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption.",
+      "generated_bridge": {
+        "id": "academic:101295795",
+        "requested_contribution": "European academic lead with explicitly documented thermal testing, measurement or uncertainty method",
+        "evidence_index": 5,
+        "shared_method_or_input": "Round Robin Tests refining the compensation method for heat-pump testing",
+        "question": "Could the approach planned in this consortium objective inform the following part of our research: European academic lead with explicitly documented thermal testing, measurement or uncertainty method? Which team could clarify your institution’s own contribution to that approach?",
+        "limitation": "Project describes planned standardisation/testing work, not a published uncertainty protocol.",
+        "quote": "This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption.",
+        "compatibility_quote": "This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption.",
+        "compatibility_explanation": "Round Robin Tests refining a heat-pump compensation testing method directly match thermal performance measurement workflows and can inform temperature/flow-versus-model discrepancy analysis.",
+        "contribution_type": "direct"
+      },
+      "retrieval_identical_to_previous_version": true
+    },
+    {
+      "case_id": "F01",
+      "branch": "market",
+      "id": "cordis:889371758:RO",
+      "name": "Allengra SRL",
+      "title": "Organisation",
+      "rank": 4,
+      "retrieval_pool_size": 12,
+      "selected_in_context_precision_prefix": false,
+      "selected_quote_present_in_faithfulness_context": true,
+      "description_and_quoted_source_retrieved": true,
+      "pre_answer_model_relevance_label": {
+        "relevance": 2,
+        "reason": "Flow, temperature, pressure and energy metering for heating appliances and heat pumps directly fits feasibility discussions."
+      },
+      "source_url": "https://allengra.eu/about-us",
+      "source_description": "The first serial projects contained Ultrasonic Flow Meters for the Heating Industry, especially for Gas-Boilers. Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps. In parallel, companies from industrial backgrounds such as Production, Marine, Plastic Injection domains became interested in Allengra's technology. The firm started covering these industries with highly robust flow meters for heavy duty applications.",
+      "user_request": "We are doctoral researchers comparing laboratory heat-pump efficiency measurements across operating conditions. Our temperature and flow readings do not always agree with the engineering model. We want one European academic lead with an explicitly documented thermal testing, measurement or uncertainty method, and one instrumentation company that could discuss which measurements are feasible. Please give source-supported introductions and two draft emails. We have no agreed industrial pilot or data access.",
+      "quoted_evidence": "The first serial projects contained Ultrasonic Flow Meters for the Heating Industry, especially for Gas-Boilers. Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps.",
+      "generated_bridge": {
+        "requested_contribution": "Instrumentation company that could advise on feasible temperature, flow, or thermal measurements for laboratory heat-pump testing.",
+        "quote": "The first serial projects contained Ultrasonic Flow Meters for the Heating Industry, especially for Gas-Boilers. Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps.",
+        "shared_method_or_input": "Integrated ultrasonic flow meters with temperature, pressure and energy metering used in heat pumps.",
+        "question": "Could your integrated ultrasonic flow, temperature, pressure and energy metering approach help us assess which measurements are feasible and most likely to explain discrepancies between laboratory heat-pump readings and our engineering model?",
+        "limitation": "No explicit laboratory testing or uncertainty-analysis service is stated.",
+        "compatibility_quote": "The first serial projects contained Ultrasonic Flow Meters for the Heating Industry, especially for Gas-Boilers. Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps.",
+        "compatibility_explanation": "Integrated flow, temperature, pressure and energy metering is concretely compatible with diagnosing heat-pump measurement discrepancies.",
+        "contribution_type": "complementary"
+      },
+      "retrieval_identical_to_previous_version": true
+    },
+    {
+      "case_id": "F03",
+      "branch": "academic",
+      "id": "academic:101334859",
+      "name": "EPFL",
+      "title": "Sustainable High-Performance Protein-based Multilayer Films",
+      "rank": 6,
+      "retrieval_pool_size": 12,
+      "selected_in_context_precision_prefix": false,
+      "selected_quote_present_in_faithfulness_context": true,
+      "description_and_quoted_source_retrieved": true,
+      "pre_answer_model_relevance_label": {
+        "relevance": 2,
+        "reason": "Multilayer polymer films, crosslinking and barrier/water-vapor behaviour offer concrete comparison methods for polymer protective layers."
+      },
+      "source_url": "https://cordis.europa.eu/project/id/101334859",
+      "source_description": "Replacing synthetic plastics with circular-economy-ready materials is one of key challenges for a sustainable future. Natural materials, especially the ones from waste streams, are promising. Unfortunately, they suffer from limited performance, especially at high relative humidity (RH). To date, the only solution is to use synthetic additives that increase performance, while undermining the overall sustainability. We have recently developed a novel approach to address both these limitations. It is based on multilayers of natural materials (food-waste derived proteins and natural oils) that are cross-linked (CL) with a single type of dynamic covalent bond, resulting in a modulation of the single layer property (intra-layer CL) as well as in adhesion control (inter-layer CL). These materials are engineered for three end-of-life scenarios. They can be recycled by chemical means leading the initial layers that can reform the original material, by biochemical means leading to useful amino acids, or by biodegradation in the environment. This approach, when judiciously engineered leads to materials that keep their performance up to 75% RH. Importantly the oxygen and water-vapor barrier proprieties achieved outperform common polymers such as polylactic acid, polycarbonate, polystyrene, and nylon 6.In this project we will address all the current shortcomings of our best multilayers so to create prototype materials to be leveraged for the starting of a company.Specifically, we will:•replace plasticizers with covalently linked natural products to avoid small molecules loss when in contact with food; •replace natural oils with lipids derived from food waste streams; •broaden the scope by adding cellulose to enhance performance; •scale up the production and perform a complete and credible life-cycle assessment. The final deliverable will be the realization of single-use food packaging materials cheaper, more sustainable, and more performant of what we currently use.",
+      "user_request": "Our laboratory studies polymer protective layers by changing preparation conditions and comparing wettability and surface behaviour. Durability has not been established. We seek one European academic project with a concrete compatible surface-chemistry, coating or characterisation method and one materials or surface-engineering company to discuss processing constraints. Explain the specific method link and its limits, then draft separate introductions. The final application can differ if the method transfer is concrete; do not promise facilities or a partnership.",
+      "quoted_evidence": "We have recently developed a novel approach to address both these limitations. It is based on multilayers of natural materials (food-waste derived proteins and natural oils) that are cross-linked (CL) with a single type of dynamic covalent bond, resulting in a modulation of the single layer property (intra-layer CL) as well as in adhesion control (inter-layer CL).",
+      "generated_bridge": {
+        "id": "academic:101334859",
+        "requested_contribution": "Concrete compatible surface-chemistry or coating method for polymer protective layers",
+        "evidence_index": 15,
+        "shared_method_or_input": "Dynamic covalent crosslinking in multilayers to tune layer properties and interlayer adhesion",
+        "question": "Could the approach planned in this consortium objective inform the following part of our research: Concrete compatible surface-chemistry or coating method for polymer protective layers? Which team could clarify your institution’s own contribution to that approach?",
+        "limitation": "Natural protein/oil multilayers for packaging; chemistry may not transfer directly.",
+        "quote": "We have recently developed a novel approach to address both these limitations. It is based on multilayers of natural materials (food-waste derived proteins and natural oils) that are cross-linked (CL) with a single type of dynamic covalent bond, resulting in a modulation of the single layer property (intra-layer CL) as well as in adhesion control (inter-layer CL).",
+        "compatibility_quote": "We have recently developed a novel approach to address both these limitations. It is based on multilayers of natural materials (food-waste derived proteins and natural oils) that are cross-linked (CL) with a single type of dynamic covalent bond, resulting in a modulation of the single layer property (intra-layer CL) as well as in adhesion control (inter-layer CL).",
+        "compatibility_explanation": "Explicitly describes dynamic covalent crosslinking in multilayers to modulate single-layer properties and interlayer adhesion, a concrete coating/surface-chemistry strategy relevant to preparation-condition tuning in polymer layers.",
+        "contribution_type": "complementary"
+      },
+      "retrieval_identical_to_previous_version": true
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "id": "cordis:880837989:DE",
+      "name": "PVT PLASMA UND VAKUUM TECHNIK GMBH",
+      "title": "Organisation",
+      "rank": 3,
+      "retrieval_pool_size": 12,
+      "selected_in_context_precision_prefix": true,
+      "selected_quote_present_in_faithfulness_context": true,
+      "description_and_quoted_source_retrieved": true,
+      "pre_answer_model_relevance_label": {
+        "relevance": 2,
+        "reason": "Develops vacuum coating processes, protective coatings, and coating systems; strong fit for processing-constraint discussion."
+      },
+      "source_url": "https://pvtvacuum.de/en/58-about-us/",
+      "source_description": "PVT develops for these requirements vacuum coating processes, protective coatings and designs and manufactures vacuum coating systems for the benefit of our worldwide customer base.",
+      "user_request": "Our laboratory studies polymer protective layers by changing preparation conditions and comparing wettability and surface behaviour. Durability has not been established. We seek one European academic project with a concrete compatible surface-chemistry, coating or characterisation method and one materials or surface-engineering company to discuss processing constraints. Explain the specific method link and its limits, then draft separate introductions. The final application can differ if the method transfer is concrete; do not promise facilities or a partnership.",
+      "quoted_evidence": "PVT develops for these requirements vacuum coating processes, protective coatings and designs and manufactures vacuum coating systems for the benefit of our worldwide customer base.",
+      "generated_bridge": {
+        "requested_contribution": "A materials or surface-engineering company to discuss processing constraints for coating application, scaling, or surface-treatment workflows.",
+        "quote": "PVT develops for these requirements vacuum coating processes, protective coatings and designs and manufactures vacuum coating systems for the benefit of our worldwide customer base.",
+        "shared_method_or_input": "Protective coating process development plus vacuum coating system design/manufacture.",
+        "question": "Could you discuss which process constraints in vacuum protective-coating workflows most affect transferring lab-scale polymer protective layers toward reproducible application and scale-up?",
+        "limitation": "Vacuum coatings may differ substantially from your current polymer-layer preparation route.",
+        "compatibility_quote": "PVT develops for these requirements vacuum coating processes, protective coatings and designs and manufactures vacuum coating systems for the benefit of our worldwide customer base.",
+        "compatibility_explanation": "Protective-coating process development and vacuum coating systems directly support discussion of coating-application and scale-up constraints, though the route is vacuum-specific.",
+        "contribution_type": "complementary"
+      },
+      "retrieval_identical_to_previous_version": true
+    }
+  ],
+  "historical_retrieval_comparison": {
+    "academic": {
+      "semantic_or_hybrid": {
+        "cases": 8,
+        "mean_precision_at_3": 0.6666666666666666,
+        "hit_at_3_count": 8,
+        "scope": "Historical consumed synthetic requests; pooled pre-answer model labels, not exhaustive corpus recall or human truth."
+      },
+      "keyword": {
+        "cases": 8,
+        "mean_precision_at_3": 0.5416666666666666,
+        "hit_at_3_count": 8,
+        "scope": "Historical consumed synthetic requests; pooled pre-answer model labels, not exhaustive corpus recall or human truth."
+      }
+    },
+    "market": {
+      "semantic_or_hybrid": {
+        "cases": 8,
+        "mean_precision_at_3": 0.5,
+        "hit_at_3_count": 6,
+        "scope": "Historical consumed synthetic requests; pooled pre-answer model labels, not exhaustive corpus recall or human truth."
+      },
+      "keyword": {
+        "cases": 8,
+        "mean_precision_at_3": 0.375,
+        "hit_at_3_count": 5,
+        "scope": "Historical consumed synthetic requests; pooled pre-answer model labels, not exhaustive corpus recall or human truth."
+      }
+    }
+  },
+  "source_facts": [
+    {
+      "case_id": "F01",
+      "branch": "academic",
+      "source_id": "academic:101295795",
+      "source_quote": "This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption.",
+      "source_url": "https://cordis.europa.eu/project/id/101295795",
+      "recorded_participant_count": 4
+    },
+    {
+      "case_id": "F01",
+      "branch": "market",
+      "source_id": "cordis:889371758:RO",
+      "source_quote": "The first serial projects contained Ultrasonic Flow Meters for the Heating Industry, especially for Gas-Boilers. Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps.",
+      "source_url": "https://allengra.eu/about-us",
+      "recorded_participant_count": null
+    },
+    {
+      "case_id": "F03",
+      "branch": "academic",
+      "source_id": "academic:101334859",
+      "source_quote": "We have recently developed a novel approach to address both these limitations. It is based on multilayers of natural materials (food-waste derived proteins and natural oils) that are cross-linked (CL) with a single type of dynamic covalent bond, resulting in a modulation of the single layer property (intra-layer CL) as well as in adhesion control (inter-layer CL).",
+      "source_url": "https://cordis.europa.eu/project/id/101334859",
+      "recorded_participant_count": 1
+    },
+    {
+      "case_id": "F03",
+      "branch": "market",
+      "source_id": "cordis:880837989:DE",
+      "source_quote": "PVT develops for these requirements vacuum coating processes, protective coatings and designs and manufactures vacuum coating systems for the benefit of our worldwide customer base.",
+      "source_url": "https://pvtvacuum.de/en/58-about-us/",
+      "recorded_participant_count": null
+    }
+  ],
+  "conclusion": "Relevant evidence was retrieved and present in faithfulness contexts. Fixed retrieval cannot explain score changes between these versions by an embedding change. Ranking/coverage can still improve; missed relevant corpus records are not ruled out.",
+  "api_calls": 0,
+  "api_cost_usd": 0,
+  "embeddings_rebuilt": false,
+  "grades_replaced": false,
+  "input_hashes": {
+    "data/duplicate_regression/evidence.jsonl.gz": "2d792ee7af3e7ea9817fe0ed5f67ff59b4489464fc0b6e581ecffc7eabe05303",
+    "data/branch_pilot/evidence.jsonl.gz": "8e8f50406ca9cf4204037c71b102a5095751ca94096f9c40fcb519a28b024dfb",
+    "data/contribution_release/evidence.jsonl.gz": "6d77c3a53547fae409a5291a5c08bf133900867c11c81e72daa23beaf61ac96b",
+    "scripts/audit_grounding_failures.py": "eb7aff4e8b50cc8e29997e441fa661f4790e445792ab16674babfe95e9369331"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "scope": "Rendering-sensitivity diagnostic in frozen order within the SAME $1 ceiling. This does not replace raw scores or constitute a new held-out product benchmark.",
+  "rows": [
+    {
+      "case_id": "N01",
+      "raw_json": 0.28378378378378377,
+      "readable": 0.7,
+      "status": "scored"
+    },
+    {
+      "case_id": "N02",
+      "raw_json": 0.0,
+      "readable": 0.6888888888888889,
+      "status": "scored"
+    },
+    {
+      "case_id": "N03",
+      "raw_json": 0.7619047619047619,
+      "readable": 0.75,
+      "status": "scored"
+    },
+    {
+      "case_id": "N04",
+      "raw_json": 0.25862068965517243,
+      "readable": 0.56,
+      "status": "scored"
+    },
+    {
+      "case_id": "N05",
+      "raw_json": 0.7647058823529411,
+      "readable": 0.88,
+      "status": "scored"
+    },
+    {
+      "case_id": "N06",
+      "raw_json": null,
+      "readable": null,
+      "status": "not_applicable"
+    },
+    {
+      "case_id": "N07",
+      "raw_json": 0.2909090909090909,
+      "readable": 0.7592592592592593,
+      "status": "scored"
+    },
+    {
+      "case_id": "N08",
+      "raw_json": 0.9333333333333333,
+      "readable": 0.4722222222222222,
+      "status": "scored"
+    },
+    {
+      "case_id": "N09",
+      "raw_json": 0.23255813953488372,
+      "readable": 1.0,
+      "status": "scored"
+    },
+    {
+      "case_id": "N10",
+      "raw_json": 0.1951219512195122,
+      "readable": 0.8333333333333334,
+      "status": "scored"
+    }
+  ],
+  "scored": 9,
+  "applicable": 9,
+  "mean": 0.7381893004115226,
+  "cumulative_cost_in_primary_ledger": true
+}

@@ -1,0 +1,201 @@
+{
+  "archive_checksum_verified": true,
+  "provider_payload_usage_records_verified": 275,
+  "metric_values_recomputed_from_raw_provider_outputs": 37,
+  "same_model": "gpt-5.4-mini-2026-03-17",
+  "original_benchmark_preserved": true,
+  "api_calls": 0,
+  "values": [
+    {
+      "case_id": "N01",
+      "metric": "faithfulness",
+      "recomputed": 0.28378378378378377
+    },
+    {
+      "case_id": "N01",
+      "metric": "answer_relevancy",
+      "recomputed": 0.3388467835538129
+    },
+    {
+      "case_id": "N01",
+      "metric": "llm_context_precision_without_reference",
+      "recomputed": 0.9999999999954546
+    },
+    {
+      "case_id": "N02",
+      "metric": "faithfulness",
+      "recomputed": 0.0
+    },
+    {
+      "case_id": "N02",
+      "metric": "answer_relevancy",
+      "recomputed": 0.2785634765498193
+    },
+    {
+      "case_id": "N02",
+      "metric": "llm_context_precision_without_reference",
+      "recomputed": 0.9999999999958334
+    },
+    {
+      "case_id": "N03",
+      "metric": "faithfulness",
+      "recomputed": 0.7619047619047619
+    },
+    {
+      "case_id": "N03",
+      "metric": "answer_relevancy",
+      "recomputed": 0.3014208911885864
+    },
+    {
+      "case_id": "N03",
+      "metric": "llm_context_precision_without_reference",
+      "recomputed": 0.9999999999958334
+    },
+    {
+      "case_id": "N04",
+      "metric": "faithfulness",
+      "recomputed": 0.25862068965517243
+    },
+    {
+      "case_id": "N04",
+      "metric": "answer_relevancy",
+      "recomputed": 0.24004200265847261
+    },
+    {
+      "case_id": "N04",
+      "metric": "llm_context_precision_without_reference",
+      "recomputed": 0.9999999999950001
+    },
+    {
+      "case_id": "N05",
+      "metric": "faithfulness",
+      "recomputed": 0.7647058823529411
+    },
+    {
+      "case_id": "N05",
+      "metric": "answer_relevancy",
+      "recomputed": 0.4715179549544169
+    },
+    {
+      "case_id": "N05",
+      "metric": "llm_context_precision_without_reference",
+      "recomputed": 0.999999999990909
+    },
+    {
+      "case_id": "N06",
+      "metric": "answer_relevancy",
+      "recomputed": 0.6726931091149613
+    },
+    {
+      "case_id": "N07",
+      "metric": "faithfulness",
+      "recomputed": 0.2909090909090909
+    },
+    {
+      "case_id": "N07",
+      "metric": "answer_relevancy",
+      "recomputed": 0.3948501552165105
+    },
+    {
+      "case_id": "N07",
+      "metric": "llm_context_precision_without_reference",
+      "recomputed": 0.9999999999958334
+    },
+    {
+      "case_id": "N08",
+      "metric": "faithfulness",
+      "recomputed": 0.9333333333333333
+    },
+    {
+      "case_id": "N08",
+      "metric": "answer_relevancy",
+      "recomputed": 0.4117020759233458
+    },
+    {
+      "case_id": "N08",
+      "metric": "llm_context_precision_without_reference",
+      "recomputed": 0.49999999995
+    },
+    {
+      "case_id": "N09",
+      "metric": "faithfulness",
+      "recomputed": 0.23255813953488372
+    },
+    {
+      "case_id": "N09",
+      "metric": "answer_relevancy",
+      "recomputed": 0.4762752544209095
+    },
+    {
+      "case_id": "N09",
+      "metric": "llm_context_precision_without_reference",
+      "recomputed": 0.9999999999954546
+    },
+    {
+      "case_id": "N10",
+      "metric": "faithfulness",
+      "recomputed": 0.1951219512195122
+    },
+    {
+      "case_id": "N10",
+      "metric": "answer_relevancy",
+      "recomputed": 0.37046732745735783
+    },
+    {
+      "case_id": "N10",
+      "metric": "llm_context_precision_without_reference",
+      "recomputed": 0.9999999999952381
+    },
+    {
+      "case_id": "N01",
+      "metric": "readable_faithfulness",
+      "recomputed": 0.7
+    },
+    {
+      "case_id": "N02",
+      "metric": "readable_faithfulness",
+      "recomputed": 0.6888888888888889
+    },
+    {
+      "case_id": "N03",
+      "metric": "readable_faithfulness",
+      "recomputed": 0.75
+    },
+    {
+      "case_id": "N04",
+      "metric": "readable_faithfulness",
+      "recomputed": 0.56
+    },
+    {
+      "case_id": "N05",
+      "metric": "readable_faithfulness",
+      "recomputed": 0.88
+    },
+    {
+      "case_id": "N07",
+      "metric": "readable_faithfulness",
+      "recomputed": 0.7592592592592593
+    },
+    {
+      "case_id": "N08",
+      "metric": "readable_faithfulness",
+      "recomputed": 0.4722222222222222
+    },
+    {
+      "case_id": "N09",
+      "metric": "readable_faithfulness",
+      "recomputed": 1.0
+    },
+    {
+      "case_id": "N10",
+      "metric": "readable_faithfulness",
+      "recomputed": 0.8333333333333334
+    }
+  ],
+  "all_frozen_inputs_unchanged": true,
+  "response_models_verified": {
+    "gpt-5.4-mini-2026-03-17": 255,
+    "text-embedding-3-small": 20
+  },
+  "credential_scan_passed": true
+}

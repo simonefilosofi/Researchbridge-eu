@@ -1,0 +1,705 @@
+{
+  "created_at": "2026-11-23T13:42:11.060428+00:00",
+  "model": "gpt-5.4-2026-03-05",
+  "metrics": {
+    "readable_faithfulness": {
+      "mini_mean": 0.7381893004115226,
+      "strong_mean": 0.5908990863613359,
+      "mean_delta": -0.14729021405018666,
+      "paired_cases": 9,
+      "applicable_cases": 9,
+      "higher": 2,
+      "lower": 7,
+      "errors": 0
+    },
+    "answer_relevancy": {
+      "mini_mean": 0.3956379031038193,
+      "strong_mean": 0.5824906327773839,
+      "mean_delta": 0.1868527296735646,
+      "paired_cases": 10,
+      "applicable_cases": 10,
+      "higher": 9,
+      "lower": 1,
+      "errors": 0
+    },
+    "llm_context_precision_without_reference": {
+      "mini_mean": 0.9999999999946061,
+      "strong_mean": 0.31325618823884716,
+      "mean_delta": -0.686743811755759,
+      "paired_cases": 5,
+      "applicable_cases": 9,
+      "higher": 0,
+      "lower": 5,
+      "errors": 4
+    }
+  },
+  "rows": [
+    {
+      "case_id": "N01",
+      "readable_faithfulness": {
+        "mini": 0.7,
+        "strong": 0.7948717948717948,
+        "applicable": true,
+        "error": null,
+        "delta": 0.09487179487179487
+      },
+      "answer_relevancy": {
+        "mini": 0.33884678355381287,
+        "strong": 0.6959563736564158,
+        "applicable": true,
+        "error": null,
+        "delta": 0.35710959010260296
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999954546,
+        "strong": 0.5909090908795455,
+        "applicable": true,
+        "error": null,
+        "delta": -0.4090909091159092
+      }
+    },
+    {
+      "case_id": "N02",
+      "readable_faithfulness": {
+        "mini": 0.6888888888888889,
+        "strong": 0.6794871794871795,
+        "applicable": true,
+        "error": null,
+        "delta": -0.009401709401709368
+      },
+      "answer_relevancy": {
+        "mini": 0.2785634765498193,
+        "strong": 0.7068874922810825,
+        "applicable": true,
+        "error": null,
+        "delta": 0.4283240157312632
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999958334,
+        "strong": 0.07692307691538462,
+        "applicable": true,
+        "error": null,
+        "delta": -0.9230769230804489
+      }
+    },
+    {
+      "case_id": "N03",
+      "readable_faithfulness": {
+        "mini": 0.75,
+        "strong": 0.43956043956043955,
+        "applicable": true,
+        "error": null,
+        "delta": -0.31043956043956045
+      },
+      "answer_relevancy": {
+        "mini": 0.30142089118858634,
+        "strong": 0.0,
+        "applicable": true,
+        "error": null,
+        "delta": -0.30142089118858634
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999958334,
+        "strong": 0.19642857141875,
+        "applicable": true,
+        "error": null,
+        "delta": -0.8035714285770834
+      }
+    },
+    {
+      "case_id": "N04",
+      "readable_faithfulness": {
+        "mini": 0.56,
+        "strong": 0.8125,
+        "applicable": true,
+        "error": null,
+        "delta": 0.25249999999999995
+      },
+      "answer_relevancy": {
+        "mini": 0.24004200265847264,
+        "strong": 0.6943589121794762,
+        "applicable": true,
+        "error": null,
+        "delta": 0.45431690952100356
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999950001,
+        "strong": 0.6111111110805556,
+        "applicable": true,
+        "error": null,
+        "delta": -0.3888888889144445
+      }
+    },
+    {
+      "case_id": "N05",
+      "readable_faithfulness": {
+        "mini": 0.88,
+        "strong": 0.5206611570247934,
+        "applicable": true,
+        "error": null,
+        "delta": -0.3593388429752066
+      },
+      "answer_relevancy": {
+        "mini": 0.4715179549544169,
+        "strong": 0.7318787601614994,
+        "applicable": true,
+        "error": null,
+        "delta": 0.26036080520708255
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.999999999990909,
+        "strong": 0.0909090909,
+        "applicable": true,
+        "error": null,
+        "delta": -0.9090909090909091
+      }
+    },
+    {
+      "case_id": "N06",
+      "readable_faithfulness": {
+        "mini": null,
+        "strong": null,
+        "applicable": false,
+        "error": null,
+        "delta": null
+      },
+      "answer_relevancy": {
+        "mini": 0.6726931091149613,
+        "strong": 0.6754217702551654,
+        "applicable": true,
+        "error": null,
+        "delta": 0.0027286611402040917
+      },
+      "llm_context_precision_without_reference": {
+        "mini": null,
+        "strong": null,
+        "applicable": false,
+        "error": null,
+        "delta": null
+      }
+    },
+    {
+      "case_id": "N07",
+      "readable_faithfulness": {
+        "mini": 0.7592592592592593,
+        "strong": 0.5084745762711864,
+        "applicable": true,
+        "error": null,
+        "delta": -0.2507846829880729
+      },
+      "answer_relevancy": {
+        "mini": 0.3948501552165105,
+        "strong": 0.4221869722092089,
+        "applicable": true,
+        "error": null,
+        "delta": 0.02733681699269841
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999958334,
+        "strong": null,
+        "applicable": true,
+        "error": "RuntimeError: Request reservation would exceed the development spending ceiling.",
+        "delta": null
+      }
+    },
+    {
+      "case_id": "N08",
+      "readable_faithfulness": {
+        "mini": 0.4722222222222222,
+        "strong": 0.4533333333333333,
+        "applicable": true,
+        "error": null,
+        "delta": -0.0188888888888889
+      },
+      "answer_relevancy": {
+        "mini": 0.4117020759233458,
+        "strong": 0.4439799309060662,
+        "applicable": true,
+        "error": null,
+        "delta": 0.0322778549827204
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.49999999995,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      }
+    },
+    {
+      "case_id": "N09",
+      "readable_faithfulness": {
+        "mini": 1.0,
+        "strong": 0.45535714285714285,
+        "applicable": true,
+        "error": null,
+        "delta": -0.5446428571428572
+      },
+      "answer_relevancy": {
+        "mini": 0.47627525442090946,
+        "strong": 0.7369786324185293,
+        "applicable": true,
+        "error": null,
+        "delta": 0.2607033779976199
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999954546,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      }
+    },
+    {
+      "case_id": "N10",
+      "readable_faithfulness": {
+        "mini": 0.8333333333333334,
+        "strong": 0.6538461538461539,
+        "applicable": true,
+        "error": null,
+        "delta": -0.17948717948717952
+      },
+      "answer_relevancy": {
+        "mini": 0.3704673274573578,
+        "strong": 0.7172574837063949,
+        "applicable": true,
+        "error": null,
+        "delta": 0.3467901562490371
+      },
+      "llm_context_precision_without_reference": {
+        "mini": 0.9999999999952381,
+        "strong": null,
+        "applicable": true,
+        "error": "Not executed",
+        "delta": null
+      }
+    }
+  ],
+  "faithfulness_is_resource_adjusted": true,
+  "other_metrics_model_only_settings": true,
+  "initial_equal_limit_trial": {
+    "created_at": "2026-11-23T13:24:29.764350+00:00",
+    "protocol_sha256": "9a0dedc1b320c7fda119fc8c00a13a1e85214bf790e1b8c6fcc91674d37aa07b",
+    "models": {
+      "mini": "gpt-5.4-mini-2026-03-17",
+      "strong": "gpt-5.4-2026-03-05"
+    },
+    "ragas_version": "0.4.4",
+    "same_frozen_inputs": true,
+    "metrics": {
+      "readable_faithfulness": {
+        "mini_mean_all_scored": 0.7381893004115226,
+        "strong_mean_scored": null,
+        "paired_cases": 0,
+        "applicable_cases": 9,
+        "paired_mini_mean": null,
+        "paired_strong_mean": null,
+        "mean_paired_delta": null,
+        "higher": 0,
+        "lower": 0,
+        "equal": 0,
+        "errors": 9
+      },
+      "answer_relevancy": {
+        "mini_mean_all_scored": 0.3956379031038193,
+        "strong_mean_scored": null,
+        "paired_cases": 0,
+        "applicable_cases": 10,
+        "paired_mini_mean": null,
+        "paired_strong_mean": null,
+        "mean_paired_delta": null,
+        "higher": 0,
+        "lower": 0,
+        "equal": 0,
+        "errors": 10
+      },
+      "llm_context_precision_without_reference": {
+        "mini_mean_all_scored": 0.9444444444343952,
+        "strong_mean_scored": null,
+        "paired_cases": 0,
+        "applicable_cases": 9,
+        "paired_mini_mean": null,
+        "paired_strong_mean": null,
+        "mean_paired_delta": null,
+        "higher": 0,
+        "lower": 0,
+        "equal": 0,
+        "errors": 9
+      },
+      "faithfulness": {
+        "mini_mean_all_scored": 0.4134375147437199,
+        "strong_mean_scored": null,
+        "paired_cases": 0,
+        "applicable_cases": 9,
+        "paired_mini_mean": null,
+        "paired_strong_mean": null,
+        "mean_paired_delta": null,
+        "higher": 0,
+        "lower": 0,
+        "equal": 0,
+        "errors": 9
+      }
+    },
+    "rows": [
+      {
+        "case_id": "N01",
+        "readable_faithfulness": {
+          "mini": 0.7,
+          "strong": null,
+          "applicable": true,
+          "error": "RuntimeError: Incomplete RAGAS model response",
+          "delta": null
+        },
+        "answer_relevancy": {
+          "mini": 0.33884678355381287,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "llm_context_precision_without_reference": {
+          "mini": 0.9999999999954546,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "faithfulness": {
+          "mini": 0.28378378378378377,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        }
+      },
+      {
+        "case_id": "N02",
+        "readable_faithfulness": {
+          "mini": 0.6888888888888889,
+          "strong": null,
+          "applicable": true,
+          "error": "RuntimeError: Incomplete RAGAS model response",
+          "delta": null
+        },
+        "answer_relevancy": {
+          "mini": 0.2785634765498193,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "llm_context_precision_without_reference": {
+          "mini": 0.9999999999958334,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "faithfulness": {
+          "mini": 0.0,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        }
+      },
+      {
+        "case_id": "N03",
+        "readable_faithfulness": {
+          "mini": 0.75,
+          "strong": null,
+          "applicable": true,
+          "error": "RuntimeError: Incomplete RAGAS model response",
+          "delta": null
+        },
+        "answer_relevancy": {
+          "mini": 0.30142089118858634,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "llm_context_precision_without_reference": {
+          "mini": 0.9999999999958334,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "faithfulness": {
+          "mini": 0.7619047619047619,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        }
+      },
+      {
+        "case_id": "N04",
+        "readable_faithfulness": {
+          "mini": 0.56,
+          "strong": null,
+          "applicable": true,
+          "error": "RuntimeError: Incomplete RAGAS model response",
+          "delta": null
+        },
+        "answer_relevancy": {
+          "mini": 0.24004200265847264,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "llm_context_precision_without_reference": {
+          "mini": 0.9999999999950001,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "faithfulness": {
+          "mini": 0.25862068965517243,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        }
+      },
+      {
+        "case_id": "N05",
+        "readable_faithfulness": {
+          "mini": 0.88,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "answer_relevancy": {
+          "mini": 0.4715179549544169,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "llm_context_precision_without_reference": {
+          "mini": 0.999999999990909,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "faithfulness": {
+          "mini": 0.7647058823529411,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        }
+      },
+      {
+        "case_id": "N06",
+        "readable_faithfulness": {
+          "mini": null,
+          "strong": null,
+          "applicable": false,
+          "error": "Not executed",
+          "delta": null
+        },
+        "answer_relevancy": {
+          "mini": 0.6726931091149613,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "llm_context_precision_without_reference": {
+          "mini": null,
+          "strong": null,
+          "applicable": false,
+          "error": "Not executed",
+          "delta": null
+        },
+        "faithfulness": {
+          "mini": null,
+          "strong": null,
+          "applicable": false,
+          "error": "Not executed",
+          "delta": null
+        }
+      },
+      {
+        "case_id": "N07",
+        "readable_faithfulness": {
+          "mini": 0.7592592592592593,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "answer_relevancy": {
+          "mini": 0.3948501552165105,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "llm_context_precision_without_reference": {
+          "mini": 0.9999999999958334,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "faithfulness": {
+          "mini": 0.2909090909090909,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        }
+      },
+      {
+        "case_id": "N08",
+        "readable_faithfulness": {
+          "mini": 0.4722222222222222,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "answer_relevancy": {
+          "mini": 0.4117020759233458,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "llm_context_precision_without_reference": {
+          "mini": 0.49999999995,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "faithfulness": {
+          "mini": 0.9333333333333333,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        }
+      },
+      {
+        "case_id": "N09",
+        "readable_faithfulness": {
+          "mini": 1.0,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "answer_relevancy": {
+          "mini": 0.47627525442090946,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "llm_context_precision_without_reference": {
+          "mini": 0.9999999999954546,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "faithfulness": {
+          "mini": 0.23255813953488372,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        }
+      },
+      {
+        "case_id": "N10",
+        "readable_faithfulness": {
+          "mini": 0.8333333333333334,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "answer_relevancy": {
+          "mini": 0.3704673274573578,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "llm_context_precision_without_reference": {
+          "mini": 0.9999999999952381,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        },
+        "faithfulness": {
+          "mini": 0.1951219512195122,
+          "strong": null,
+          "applicable": true,
+          "error": "Not executed",
+          "delta": null
+        }
+      }
+    ],
+    "ledger": {
+      "physical_provider_attempts": 8,
+      "estimated_known_cost_usd": 0.49174249999999997,
+      "unknown_or_interrupted_attempts": 0,
+      "ceiling_usd": 3.0,
+      "pricing": {
+        "checked_at": "2026-11-23",
+        "sources": [
+          "https://developers.openai.com/api/docs/models/gpt-5.4"
+        ],
+        "notice": "Standard USD token estimates, not invoice. Separate $3 stronger-RAGAS-judge ceiling; previous Mini cost unchanged."
+      }
+    },
+    "existing_custom_rubric": {
+      "mini_accepted": 1,
+      "mini_strict": 1,
+      "strong_accepted": 9,
+      "strong_strict": 7,
+      "new_custom_grading_calls": 0
+    },
+    "disposition": {
+      "stop_reason": "Repeated shared 4096-token faithfulness truncation; stopped only between completed provider requests.",
+      "physical_attempts": 8,
+      "known_cost_usd": 0.49174249999999997,
+      "uncertain_attempts": 0,
+      "no_more_paid_calls_in_this_configuration": true,
+      "followup": "A separately frozen larger-output variant may use only the remaining cumulative $3 budget."
+    },
+    "interpretation": "Evaluator sensitivity only. Different continuous metrics are not pass rates; an increase is not evidence the product improved. Prior scores unchanged."
+  },
+  "ledger": {
+    "physical_provider_attempts": 192,
+    "estimated_known_cost_usd": 2.46074552,
+    "unknown_or_interrupted_attempts": 0,
+    "ceiling_usd": 2.5082575,
+    "pricing": {
+      "checked_at": "2026-11-23",
+      "sources": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4"
+      ],
+      "notice": "Standard USD token estimate. This ledger may use only the remaining balance of the cumulative $3 stronger-judge ceiling."
+    }
+  },
+  "cumulative_known_cost_usd": 2.95248802,
+  "cumulative_ceiling_usd": 3.0,
+  "disposition": {
+    "stop_reason": "spending_reservation_blocked",
+    "further_paid_calls_required": false
+  },
+  "interpretation": "Same saved product outputs, evaluator comparison only. Faithfulness also changes output allowance; do not claim a pure model causal effect or new workflow accuracy. Original Mini and full-workflow benchmarks preserved."
+}

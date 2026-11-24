@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-23T23:20:44.843318+00:00",
+  "version": "contribution-evidence-calibrated-candidate",
+  "scope": "Post-hoc grounding audit and small user-facing calibration; not a new paid quality/RAGAS score.",
+  "changes": [
+    "Neutral project-level attribution without asserting an unestablished consortium.",
+    "Literal evidence and researcher need separated from exploratory transfer question.",
+    "Generated compatibility explanation retained internally, not published as an established capability."
+  ],
+  "verification": {
+    "python_tests_passed": 357,
+    "api_calls": 0,
+    "api_cost_usd": 0,
+    "embedding_changes": false,
+    "ranking_code_changes": false,
+    "historical_grade_replacement": false,
+    "frontend_checks_passed": 27
+  },
+  "hashes": {
+    "scripts/contribution_matching.py": "399c1a134aa4446e7af994739da02dff10208e57bc38b46a17075cb2177b51a1",
+    "scripts/revised_discovery.py": "60081c8b5b1019f2c361c3fe3d583c18768d0ea0eaf718ba6bc47f4ac1dadf15",
+    "scripts/guided_discovery.py": "bb22892a0e9fcfc92cb3ea0375d6108c3e6b3e145f8cf72a8020b546f956fbd1",
+    "scripts/audit_grounding_failures.py": "eb7aff4e8b50cc8e29997e441fa661f4790e445792ab16674babfe95e9369331",
+    "tests/test_grounding_calibration.py": "c6a52bc681fa627912bbf962516676ce3b7588e5348e1433a51d5d5761849a75",
+    "tests/test_branch_evaluation.py": "2c0fc02a3f1c85a49443fef43796281c91f1212ce2c804dbb0b854641c69cd67",
+    "tests/test_academic_matching.py": "d129d71ef1ea1fc4976ac02af4f602dc96c5cc557a2a35e1483c21cd6dac1305",
+    "data/matching_policy.json": "d6a54cd59666326e3502bbb48ede6e99b9d9b02b6b02d1736d2bbb7bf9989aa7"
+  },
+  "input_hashes": {
+    "data/duplicate_regression/evidence.jsonl.gz": "2d792ee7af3e7ea9817fe0ed5f67ff59b4489464fc0b6e581ecffc7eabe05303",
+    "data/branch_pilot/evidence.jsonl.gz": "8e8f50406ca9cf4204037c71b102a5095751ca94096f9c40fcb519a28b024dfb",
+    "data/expanded/strategy_selection.json": "27debd54a55f3566166e7a1bb66006942625a7ae1a2336ad3dd768c2c2bb1746",
+    "data/release/academic_assets_manifest.json": "e3930175024fe3e725c0fe5a65a745b641d2bf86f3c46328c55e657abe1dbd62",
+    "data/market/guided_market_index_manifest.json": "173f9c223e57f081ce85f6d31b387f3906279a042f348579142dd70b90fa2451"
+  }
+}
