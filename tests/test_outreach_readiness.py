@@ -19,7 +19,7 @@ class OutreachReadinessTests(unittest.TestCase):
         helper=fixtures.GuidedMarketTests()
         with tempfile.TemporaryDirectory() as folder:
             root,rows=helper.root(folder);portal=r.RevisedDiscoveryPortal(root,root/'state');intent=helper.intent();prepared={'abstract':'We investigate thermal storage and seek investment.','purpose':'funding','mode':'local','intent':intent,'candidates':g.market.search(intent,root,hybrid=False)};cards,_=portal.market_cards(prepared,assessment=False,limit=1);run=portal.finish(prepared,cards,{},include_academic=False)
-            with patch.object(a.api,'structured_response',return_value=({'research_summary':'We investigate thermal storage.'},{},'test')):
+            with patch.object(a.api,'structured_response',return_value=({'sentence_indices':[0]},{},'test')):
                 draft=portal.draft({'discovery_id':run['id'],'match_id':cards[0]['id'],'sender':'Demo Researcher','mode':'model'})
             self.assertIn('investment or commercialisation remit',draft['body']);self.assertIn('milestones',draft['body']);self.assertEqual(draft['recipient'],cards[0]['email']);self.assertFalse(draft.get('recipient_approved'))
 if __name__=='__main__':unittest.main()

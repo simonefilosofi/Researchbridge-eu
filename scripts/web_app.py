@@ -56,10 +56,11 @@ class WebApplication:
 
     def status(self):
         env=openai_client.load_environment();source=ROOT/'runtime/evaluation_development_v4'
+        decision_model=revised_discovery.contribution_matching.model(self.portal.root) if revised_discovery.contribution_matching.enabled(self.portal.root) else None
         return {'key_configured':env['key_configured'],'model':env['generation_model'],'ledger':self.ledger.summary(),
             'recorded_examples_available':source.exists(),'examples':[{'id':k,'title':v} for k,v in DEMO_CASES.items()],
             'data_notice':('Expanded profile: '+str(self.profile_info['projects'])+' curated projects; '+self.profile_info['representation']+' retrieval. Industry evidence covers five bounded themes; query adapter disabled.') if self.profile=='expanded' else 'Baseline V4: curated 250-project semantic pilot. Industry evidence covers heat pumps and forest inventory.',
-            'models':{'academic':(json.loads((ROOT/'data/workflow_repair/selected_configuration.json').read_text())['academic_model'] if (ROOT/'data/workflow_repair/selected_configuration.json').exists() else academic_matching.MODEL),'market_planner':guided_discovery.market.PLANNER,'market_assessor':guided_discovery.market.MATCHER,'market_writer':guided_discovery.market.MATCHER,'embeddings':env['embedding_model']},'runtime_profile':self.profile_info,'portal_available':True,'market_profile_count':self.portal.market_status().get('recommendable_organisations',self.portal.market_status()['searchable_organisations']),'market_corpus':self.portal.market_status(),
+            'models':{'academic':decision_model or (json.loads((ROOT/'data/workflow_repair/selected_configuration.json').read_text())['academic_model'] if (ROOT/'data/workflow_repair/selected_configuration.json').exists() else academic_matching.MODEL),'market_planner':guided_discovery.market.PLANNER,'market_assessor':decision_model or guided_discovery.market.MATCHER,'market_writer':guided_discovery.market.MATCHER,'embeddings':env['embedding_model']},'runtime_profile':self.profile_info,'portal_available':True,'market_profile_count':self.portal.market_status().get('recommendable_organisations',self.portal.market_status()['searchable_organisations']),'market_corpus':self.portal.market_status(),
             'simulation':True}
 
     def run(self,rid):
@@ -156,6 +157,7 @@ class WebApplication:
 
     def _api(self,path,data):
         key=data.get('request_id')
+        if path=='/api/demo-discovery':return self.portal.recorded_demo(data)
         if path=='/api/extract-document':return discovery_portal.extract_document(data)
         if path=='/api/discovery':return self.submit('portal_discovery',data,key,lambda:self.portal.discover(data),paid=data.get('mode','live')=='live')
         if path=='/api/connection-draft':return self.submit('portal_email_draft',data,key,lambda:self.portal.draft(data),paid=data.get('mode','model')=='model')

@@ -30,9 +30,9 @@ class AcademicMatchingTests(unittest.TestCase):
             root,rows=helper.root(folder);p=r.RevisedDiscoveryPortal(root,root/'state');c=self.card();c['evidence_quote']=c['description']
             prepared={'abstract':'We investigate thermal measurement.','mode':'local','purpose':'collaboration','intent':helper.intent(),'candidates':[]}
             run=p.finish(prepared,[c],{},include_academic=False)
-            with patch.object(a.api,'structured_response',return_value=({'research_summary':'We investigate thermal measurement.'},{},'test')) as writer:
+            with patch.object(a.api,'structured_response',return_value=({'sentence_indices':[0]},{},'test')) as writer:
                 draft=p.draft({'discovery_id':run['id'],'match_id':c['id'],'sender':'Demo Researcher','mode':'model'})
-            self.assertEqual(json.loads(writer.call_args.args[0][1]['content']),{'research':prepared['abstract']});self.assertIn('lists Example University as participant',draft['body']);self.assertIn('project-level plans',draft['body']);self.assertEqual(draft['recipient'],c['email']);self.assertNotIn('your effort',draft['body'])
+            self.assertEqual(json.loads(writer.call_args.args[0][1]['content']),{'research_sentences':[{'index':0,'text':prepared['abstract']}]});self.assertIn('lists Example University as participant',draft['body']);self.assertIn('project-level description',draft['body']);self.assertEqual(draft['recipient'],c['email']);self.assertNotIn('your effort',draft['body']);self.assertEqual(draft['research_quotes'],[prepared['abstract']])
             self.assertFalse(draft.get('recipient_approved'))
 
     def test_partial_candidate_requires_independent_acceptance(self):

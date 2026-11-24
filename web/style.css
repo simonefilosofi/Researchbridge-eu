@@ -140,3 +140,5 @@ select { font-size:15px; padding:12px 38px 12px 12px; min-height:46px; appearanc
 .card-evidence{font-size:.875rem;line-height:1.5;color:var(--green,#194d3c);padding:.5rem .7rem;background:#eef2e8;border-radius:.35rem;margin:0 0 1rem;}
 
 .contact-policy-choice{display:flex;align-items:flex-start;gap:10px;margin:15px 0;color:var(--forest,#173e35);font-size:.85rem;line-height:1.5}.contact-policy-choice input{width:auto;margin:4px 0 0;accent-color:#173e35;flex-shrink:0}
+
+.recorded-walkthroughs{border-top:1px solid var(--line,#dde2d4);margin-top:1rem;padding-top:1rem}.recorded-walkthroughs p{font-size:.8rem;line-height:1.5;color:var(--muted,#66765c)}.recorded-walkthroughs button{margin:.35rem .8rem .2rem 0}
