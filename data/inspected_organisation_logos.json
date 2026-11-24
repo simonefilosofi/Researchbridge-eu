@@ -1316,6 +1316,64 @@
         "ror:02kkvpp62",
         "university:tum"
       ]
+    },
+    {
+      "asset_url": "https://www.qmul.ac.uk/media/ow-assets/assets/icons/Queen-Mary_Est_1785_RGB_White_Dark-Yellow-3.png",
+      "retrieved_at": "2026-11-19T08:40:16.638644+00:00",
+      "cache_key": "c6d8d7855b18c7a33fb1ac4e",
+      "file": "web/assets/organisations/3d8dcec06b744a33b43f014bfc58223b.png",
+      "sha256": "3d8dcec06b744a33b43f014bfc58223b3417b114e908e4f218ed9a8d1e9c5695",
+      "format": "png",
+      "kind": "official_logo",
+      "verification": "official_page_identity_inspected",
+      "source_sha256": "3d8dcec06b744a33b43f014bfc58223b3417b114e908e4f218ed9a8d1e9c5695",
+      "transformation": "none",
+      "page_url": "https://www.qmul.ac.uk/",
+      "score": 105,
+      "website": "https://www.qmul.ac.uk/",
+      "association": "ror_source_website",
+      "display_eligible": true,
+      "entity_id": "university:qmul",
+      "entity_name": "Queen Mary University of London",
+      "entity_ids": [
+        "university:qmul",
+        "ror:026zzn846",
+        "cordis:999847677:GB"
+      ],
+      "country": "GB",
+      "official_page_url": "https://www.qmul.ac.uk/",
+      "logo_icon_distinction": "Official named Queen Mary University of London wordmark and crest; not favicon.",
+      "visually_validated": true,
+      "background": "dark",
+      "rights_source_notes": "Official website asset inspected on a dark display background; original image bytes unchanged. No blanket reuse licence claimed."
+    },
+    {
+      "asset_url": "https://www.univ-ubs.fr/skins/UBS/resources/img/logo.png",
+      "retrieved_at": "2026-11-23T20:13:58.595674+00:00",
+      "file": "web/assets/organisations/d63b0dd9a55a1c8422993d412fb955ba.png",
+      "sha256": "d63b0dd9a55a1c8422993d412fb955ba4a3f0cd59c8cf97286244a3004d62de1",
+      "source_sha256": "d63b0dd9a55a1c8422993d412fb955ba4a3f0cd59c8cf97286244a3004d62de1",
+      "format": "png",
+      "kind": "official_logo",
+      "verification": "official_page_identity_inspected",
+      "transformation": "none",
+      "page_url": "https://www.univ-ubs.fr/fr/entreprises-salaries/innover/recherche.html",
+      "website": "https://www.univ-ubs.fr/",
+      "association": "inspected_exact_entity",
+      "display_eligible": true,
+      "entity_id": "university:ubs",
+      "entity_name": "Université Bretagne Sud",
+      "country": "FR",
+      "entity_ids": [
+        "university:ubs",
+        "ror:04ed7fw48",
+        "cordis:999862227:FR"
+      ],
+      "official_page_url": "https://www.univ-ubs.fr/fr/entreprises-salaries/innover/recherche.html",
+      "logo_icon_distinction": "Named university wordmark and UBS mark on official page header; not favicon.",
+      "background": "light",
+      "visually_validated": true,
+      "rights_source_notes": "Original official PNG bytes inspected; no blanket reuse licence claimed."
     }
   ],
   "contact_expansion_logo_check_at": "2026-11-22T21:55:12.633456+00:00"

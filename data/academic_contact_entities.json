@@ -353,6 +353,26 @@
         "TECHNISCHE UNIVERSITAET MUENCHEN"
       ],
       "organisation_ids": []
+    },
+    {
+      "entity_id": "university:qmul",
+      "name": "Queen Mary University of London",
+      "country": "GB",
+      "source_names": [
+        "QUEEN MARY UNIVERSITY OF LONDON"
+      ],
+      "organisation_ids": []
+    },
+    {
+      "entity_id": "university:ubs",
+      "name": "Université Bretagne Sud",
+      "country": "FR",
+      "source_names": [
+        "UNIVERSITE DE BRETAGNE SUD"
+      ],
+      "organisation_ids": [
+        "999862227"
+      ]
     }
   ],
   "contact_update_at": "2026-11-22T20:14:04.930586+00:00"
