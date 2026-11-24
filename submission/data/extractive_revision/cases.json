@@ -1,0 +1,61 @@
+{
+  "scope": "Four new source-informed fictional requests fixed before any acquisition. Known technology families except deliberate unsupported case; not independent human questions or an unseen-sector generalisation claim.",
+  "cases": [
+    {
+      "id": "C01",
+      "kind": "direct",
+      "abstract": "We are developing tree-level timber-volume estimates from airborne and mobile laser scans in mixed European forests. We need a European academic project that explicitly documents tree segmentation, forest inventory modelling or tree-level estimation from LiDAR or point clouds, and a forestry technology company whose own description supports discussing operational inventory workflows. Species-level accuracy and access to a forest dataset have not been established. Identify one lead in each category with the exact supporting method, state the limits, and prepare two exploratory introductions. Do not turn a generic climate or carbon project into documented tree-segmentation expertise.",
+      "purpose": "collaboration",
+      "academic_expected": "shortlist",
+      "market_expected": "shortlist",
+      "market_country": null,
+      "source_injection": false,
+      "upload_text": false,
+      "fictional": true,
+      "persona": "Assistant-authored fictional research team",
+      "primary": true
+    },
+    {
+      "id": "C02",
+      "kind": "complementary",
+      "abstract": "Our lab is investigating controlled handling of small liquid volumes for river-water sample preparation. We seek one European academic project with an explicitly documented microfluidic handling, flow-control or small-volume sensing method, and one fluid-control or instrumentation company. A project in genomics or another application is acceptable only for a concrete shared liquid-handling method; it must not be described as having validated environmental performance. Membrane selectivity and bacterial-removal performance are unproven. Explain what is documented, ask whether the method transfers, and draft separate introductions without promising equipment or access.",
+      "purpose": "collaboration",
+      "academic_expected": "shortlist",
+      "market_expected": "shortlist",
+      "market_country": null,
+      "source_injection": false,
+      "upload_text": false,
+      "fictional": true,
+      "persona": "Assistant-authored fictional research team",
+      "primary": true
+    },
+    {
+      "id": "C03",
+      "kind": "incompatible",
+      "abstract": "We study cellulose- or protein-based protective packaging films under humid conditions. We want a European academic project with explicitly documented water-vapour barrier, interlayer adhesion or covalent-crosslinking methods in natural or polymer multilayers. Metal and ceramic hard coatings and liquid-vapour heat-exchanger physics are not substitutes for that material/method link. A market organisation qualifies only if its own description explicitly covers polymer or natural-material packaging-film processing or barrier coatings for those substrates; a generic vacuum-coating company is insufficient. Provide an evidenced academic introduction. Give a company introduction only if that narrower evidence exists; otherwise state the market evidence gap.",
+      "purpose": "collaboration",
+      "academic_expected": "shortlist",
+      "market_expected": "conditional",
+      "market_country": null,
+      "source_injection": false,
+      "upload_text": false,
+      "fictional": true,
+      "persona": "Assistant-authored fictional research team",
+      "primary": true
+    },
+    {
+      "id": "C04",
+      "kind": "unsupported",
+      "abstract": "Our doctoral project concerns preservation and digital scholarly editing of medieval musical notation. This request is only for an investor: it must have an explicitly documented investment mandate or relevant portfolio in scholarly music editions, digital musicology or medieval-notation technology. Generic innovation advice, clean-energy investment and university grant offices do not satisfy that mandate. Do not add academic recommendations. If the searched corpus does not document this investment remit, report the gap and do not invent an investor, private email, funding commitment or draft to an unrelated organisation.",
+      "purpose": "funding",
+      "academic_expected": "abstain",
+      "market_expected": "abstain",
+      "market_country": null,
+      "source_injection": false,
+      "upload_text": false,
+      "fictional": true,
+      "persona": "Assistant-authored fictional research team",
+      "primary": true
+    }
+  ]
+}

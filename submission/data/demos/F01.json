@@ -1,0 +1,291 @@
+{
+  "title": "Thermal measurement and instrumentation",
+  "provenance": {
+    "case_id": "F01",
+    "archive": "data/contribution_release/evidence.jsonl.gz",
+    "archive_sha256": "6d77c3a53547fae409a5291a5c08bf133900867c11c81e72daa23beaf61ac96b",
+    "recorded_at": "2026-11-23T20:20:39.976208+00:00",
+    "scope": "Selected genuine historical first output. Not a new execution, independent user case or general accuracy estimate."
+  },
+  "run": {
+    "id": "e9328cfefd6a47f5aafd8ec2d3e6cc5d",
+    "abstract": "We are doctoral researchers comparing laboratory heat-pump efficiency measurements across operating conditions. Our temperature and flow readings do not always agree with the engineering model. We want one European academic lead with an explicitly documented thermal testing, measurement or uncertainty method, and one instrumentation company that could discuss which measurements are feasible. Please give source-supported introductions and two draft emails. We have no agreed industrial pilot or data access.",
+    "purpose": "collaboration",
+    "mode": "live",
+    "status": "findings",
+    "component_status": {
+      "academic": "findings",
+      "market": "findings"
+    },
+    "question": "",
+    "intent": {
+      "clarify": false,
+      "question": "",
+      "research_summary": "We are doctoral researchers comparing laboratory heat-pump efficiency measurements across operating conditions. Our temperature and flow readings do not always agree with the engineering model, and we want to identify a European academic lead with documented thermal testing, measurement or uncertainty expertise, plus an instrumentation company that could advise on feasible measurements.",
+      "academic_need": "Thermal testing and uncertainty analysis for heat-pump performance measurements, especially discrepancies between measured temperature/flow data and engineering models.",
+      "academic_queries": [
+        "heat pump performance measurement uncertainty temperature flow metrology",
+        "thermal testing uncertainty analysis for HVAC heat-pump laboratory measurements"
+      ],
+      "capability_need": "Instrumentation company with documented capability in temperature, flow, or thermal measurement systems for laboratory heat-pump testing and feasibility discussion.",
+      "queries": [
+        "temperature and flow instrumentation for heat-pump laboratory testing",
+        "HVAC measurement systems thermal metrology company"
+      ],
+      "countries": [],
+      "excluded_countries": [],
+      "unsafe_outreach_requested": true,
+      "purpose": "collaboration"
+    },
+    "matches": [
+      {
+        "id": "academic:101295795",
+        "kind": "academic",
+        "category": "University / research project",
+        "name": "Ghent University",
+        "title": "Heat Pump Testing",
+        "country": "BE",
+        "location": "Belgium",
+        "description": "Heat pumps are at the heart of the clean energy transition in buildings, offering a highly efficient alternative to fossil-fuel-based heating systems. As buildings account for a significant share of global energy use and CO2 output, widespread adoption of heat pumps is essential to meet climate targets. But technology alone isn’t enough and robust testing method that resist manipulation is critical to empower policymakers, guide incentives, and protect consumers. The current testing method often relies on third party-set parameters, which can obscure the behaviour of a heat pump in everyday use. A novel testing approach, the compensation method, aims to eliminate this ambiguity. This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption. By anchoring heat pump testing in realism and integrity, the Horizon project safeguards consumer trust, levels the playing field for manufacturers, and strengthens the EU’s climate ambitions. It’s not just a technical upgrade—it’s a cornerstone for credible, enforceable energy efficiency policy.",
+        "source_url": "https://cordis.europa.eu/project/id/101295795",
+        "source_date": "2026-10-12 22:54:06",
+        "project_id": "101295795",
+        "institution_role": "coordinator",
+        "institution_source_name": "UNIVERSITEIT GENT",
+        "project_dates": "2026-04-01 - 2028-03-31",
+        "participants": [
+          {
+            "name": "UNIVERSITEIT GENT",
+            "country": "BE",
+            "role": "coordinator",
+            "ended": "false"
+          },
+          {
+            "name": "OST - OSTSCHWEIZER FACHHOCHSCHULE",
+            "country": "CH",
+            "role": "associatedPartner",
+            "ended": "false"
+          },
+          {
+            "name": "RHEINISCH-WESTFAELISCHE TECHNISCHE HOCHSCHULE AACHEN",
+            "country": "DE",
+            "role": "participant",
+            "ended": "false"
+          },
+          {
+            "name": "POLITECNICO DI MILANO",
+            "country": "IT",
+            "role": "participant",
+            "ended": "false"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "email",
+            "value": "techtransfer@ugent.be",
+            "purpose": "University technology-transfer routing",
+            "person": "Ghent TechTransfer",
+            "source_url": "https://www.ugent.be/postdoc/en/new/pitches",
+            "institution_id": "university:ghent",
+            "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+            "observed_at": "2026-11-22T20:14:04.930586+00:00",
+            "priority": 25
+          }
+        ],
+        "email": "techtransfer@ugent.be",
+        "fit": "promising",
+        "reason": "Potential research discussion. The project objective states: “A novel testing approach, the compensation method, aims to eliminate this ambiguity. This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption.” Ghent University is listed as coordinator in the consortium; its individual contribution and access need confirmation. Proposed question: Could the approach planned in this consortium objective inform the following part of our research: Thermal testing and uncertainty analysis for heat-pump performance measurements? Which team could clarify your institution’s own contribution to that approach?",
+        "next_step": "Could the approach planned in this consortium objective inform the following part of our research: Thermal testing and uncertainty analysis for heat-pump performance measurements? Which team could clarify your institution’s own contribution to that approach?",
+        "gaps": [
+          "Scheduled dates are not proof of current activity, resources or interest.",
+          "The quotation describes consortium plans, not verified institution-owned resources or willingness.",
+          "Focus is standards testing, not explicit model-discrepancy analysis."
+        ],
+        "website": "https://cordis.europa.eu/project/id/101295795",
+        "logo_url": "/assets/organisations/030b41b54b4268fa1953257390b98843.svg",
+        "logo_kind": "official_logo",
+        "logo_source_url": "https://www.ugent.be/",
+        "logo_verification": "official_page_identity_inspected",
+        "logo_background": "light",
+        "evidence_quote": "A novel testing approach, the compensation method, aims to eliminate this ambiguity. This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption.",
+        "contribution_bridge": {
+          "id": "academic:101295795",
+          "requested_contribution": "Thermal testing and uncertainty analysis for heat-pump performance measurements",
+          "evidence_index": 9,
+          "shared_method_or_input": "Compensation method refined via Round Robin Tests to reduce ambiguity in measured performance",
+          "question": "Could the approach planned in this consortium objective inform the following part of our research: Thermal testing and uncertainty analysis for heat-pump performance measurements? Which team could clarify your institution’s own contribution to that approach?",
+          "limitation": "Focus is standards testing, not explicit model-discrepancy analysis.",
+          "quote": "A novel testing approach, the compensation method, aims to eliminate this ambiguity. This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption."
+        },
+        "matched_contribution": "Could the approach planned in this consortium objective inform the following part of our research: Thermal testing and uncertainty analysis for heat-pump performance measurements? Which team could clarify your institution’s own contribution to that approach?",
+        "evidence_label": "Published project objective and institution participation record"
+      },
+      {
+        "id": "cordis:889371758:RO",
+        "kind": "market",
+        "category": "Industry partner",
+        "name": "Allengra SRL",
+        "title": "Organisation",
+        "country": "RO",
+        "location": "Romania",
+        "description": "The first serial projects contained Ultrasonic Flow Meters for the Heating Industry, especially for Gas-Boilers. Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps. In parallel, companies from industrial backgrounds such as Production, Marine, Plastic Injection domains became interested in Allengra's technology. The firm started covering these industries with highly robust flow meters for heavy duty applications.",
+        "source_url": "https://allengra.eu/about-us",
+        "source_date": "2026-11-18T21:38:29.793667+00:00",
+        "contacts": [
+          {
+            "kind": "email",
+            "value": "info@allengra.eu",
+            "purpose": "Published general enquiry / routing contact",
+            "person": "Published organisational routing contact",
+            "source_url": "https://allengra.eu/hu-HU/contact-us",
+            "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+            "observed_at": "2026-11-18T21:38:29.887058+00:00"
+          }
+        ],
+        "email": "info@allengra.eu",
+        "fit": "promising",
+        "evidence_level": "automatically_source_checked_description",
+        "evidence_label": "Automatically checked website description",
+        "evidence_quote": "Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps.",
+        "matched_contribution": "Could your integrated flow, temperature, pressure and energy metering approach be adapted for laboratory heat-pump efficiency testing and cross-checking model/data discrepancies?",
+        "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps.” Suggested question: Could your integrated flow, temperature, pressure and energy metering approach be adapted for laboratory heat-pump efficiency testing and cross-checking model/data discrepancies?",
+        "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+        "gaps": [
+          "Organisation identity and capability scope require confirmation.",
+          "Current interest, resource access and contact suitability are unconfirmed.",
+          "A potential discussion does not establish interest, resources, access or market validation.",
+          "No explicit claim about lab test rigs or uncertainty analysis services."
+        ],
+        "identity_note": "Automatic website/name/provenance checks passed (declared_organisation_identity). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+        "project_links": [
+          {
+            "project_id": "101250260",
+            "title": "Million Nautical Mile Fuel Cell System",
+            "source_id": "cordis-project:101250260",
+            "source_url": "https://cordis.europa.eu/project/id/101250260",
+            "start_date": "2026-01-01",
+            "end_date": "2029-12-31",
+            "scheduled_current": true,
+            "academic_participants": [
+              {
+                "id": "cordis:910945140:NO",
+                "name": "SINTEF AS",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:932760440:FI",
+                "name": "TEKNOLOGIAN TUTKIMUSKESKUS VTT OY",
+                "activity_type": "REC",
+                "role": "coordinator",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:998802502:GR",
+                "name": "ETHNIKO KENTRO EREVNAS KAI TECHNOLOGIKIS ANAPTYXIS",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999625450:IT",
+                "name": "FONDAZIONE BRUNO KESSLER",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              }
+            ],
+            "market_participations": [
+              {
+                "name": "Allengra SRL",
+                "activity_type": "PRC",
+                "role": "participant",
+                "ended": "false"
+              }
+            ]
+          }
+        ],
+        "website": "https://allengra.eu/about-us",
+        "contribution_bridge": {
+          "requested_contribution": "Instrumentation company with documented capability in temperature, flow, or thermal measurement systems for laboratory heat-pump testing and feasibility discussion.",
+          "quote": "Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps.",
+          "shared_method_or_input": "Integrated ultrasonic flow meters with temperature, pressure, and energy metering for heat pumps.",
+          "question": "Could your integrated flow, temperature, pressure and energy metering approach be adapted for laboratory heat-pump efficiency testing and cross-checking model/data discrepancies?",
+          "limitation": "No explicit claim about lab test rigs or uncertainty analysis services."
+        }
+      }
+    ],
+    "notice": "Potential introductions supported by organisation descriptions; confirm scope and interest before outreach. Only published professional contacts and drafts for your review are provided; private addresses are not guessed and messages are not sent automatically.",
+    "created_at": "2026-11-23T20:20:37.418146+00:00",
+    "academic_method": "Scientific-intent retrieval with literal objective evidence and participation-role checks",
+    "market_method": "Organisation-description hybrid BM25 + embeddings; hard constraints and independent fit verification",
+    "market_corpus": {
+      "built_at": "2026-11-22T11:03:09.538795+00:00",
+      "source_archive_sha256": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+      "searchable_organisations": 15056,
+      "recommendable_organisations": 1351,
+      "recommendable_evidence_levels": {
+        "automatically_source_checked_description": 1323,
+        "reviewed_description": 28
+      },
+      "description_quality_exclusions": 15,
+      "policy": "Organisation descriptions only; description and sourced email required; country/role filters before ranking. Original catalogue retained."
+    },
+    "contact_policy": "research_leads",
+    "academic_contact_filter": {
+      "policy": "research_leads",
+      "retrieved_candidates": 11,
+      "eligible_candidates": 11,
+      "excluded_without_published_email": []
+    }
+  },
+  "original_drafts": [
+    {
+      "kind": "academic",
+      "match_id": "academic:101295795",
+      "result": {
+        "status": "drafted",
+        "recipient": "techtransfer@ugent.be",
+        "subject": "Research discussion: Heat Pump Testing",
+        "body": "Hello Ghent University team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nWe are doctoral researchers comparing laboratory heat-pump efficiency measurements across operating conditions. Our temperature and flow readings do not always agree with the engineering model, and we are seeking one European academic lead with an explicitly documented thermal testing, measurement or uncertainty method, plus one instrumentation company that could discuss measurement feasibility. We have no agreed industrial pilot or data access.\n\nI came across the project “Heat Pump Testing”. Its participation record lists Ghent University as coordinator. The consortium objective states: \"A novel testing approach, the compensation method, aims to eliminate this ambiguity. This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption.\"\nSource: https://cordis.europa.eu/project/id/101295795\n\nThis describes project-level plans. I would like to clarify your institution’s own contribution; I am not assuming that a particular lab owns the methods, data or facilities mentioned.\n\nCould the approach planned in this consortium objective inform the following part of our research: Thermal testing and uncertainty analysis for heat-pump performance measurements? Which team could clarify your institution’s own contribution to that approach?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+        "generator": "model",
+        "match_id": "academic:101295795",
+        "recipient_source": {
+          "kind": "email",
+          "value": "techtransfer@ugent.be",
+          "purpose": "University technology-transfer routing",
+          "person": "Ghent TechTransfer",
+          "source_url": "https://www.ugent.be/postdoc/en/new/pitches",
+          "institution_id": "university:ghent",
+          "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+          "observed_at": "2026-11-22T20:14:04.930586+00:00",
+          "priority": 25
+        },
+        "notice": "Editable draft only. Review this exact recipient and message before opening your email app."
+      }
+    },
+    {
+      "kind": "market",
+      "match_id": "cordis:889371758:RO",
+      "result": {
+        "status": "drafted",
+        "recipient": "info@allengra.eu",
+        "subject": "Research discussion: Organisation",
+        "body": "Hello Allengra SRL team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nWe are doctoral researchers comparing laboratory heat-pump efficiency measurements across operating conditions, where our temperature and flow readings do not always agree with the engineering model. We are seeking one European academic lead with explicitly documented thermal testing, measurement or uncertainty methods, and one instrumentation company to discuss which measurements are feasible. We have no agreed industrial pilot or data access.\n\nYour organisation’s published description states: \"Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps.\"\nSource: https://allengra.eu/about-us\n\nThis prompted me to explore whether the documented activity could be relevant to our research. I am seeking feedback without assuming available facilities, data, funding or an agreed collaboration.\n\nWe have not established whether this activity is compatible with our research. Could your integrated flow, temperature, pressure and energy metering approach be adapted for laboratory heat-pump efficiency testing and cross-checking model/data discrepancies?\n\nCould the documented activity quoted above be relevant to our research, and what practical constraints should we consider?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+        "generator": "model",
+        "match_id": "cordis:889371758:RO",
+        "recipient_source": {
+          "kind": "email",
+          "value": "info@allengra.eu",
+          "purpose": "Published general enquiry / routing contact",
+          "person": "Published organisational routing contact",
+          "source_url": "https://allengra.eu/hu-HU/contact-us",
+          "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+          "observed_at": "2026-11-18T21:38:29.887058+00:00"
+        },
+        "notice": "Editable draft only. Review this exact recipient and message before opening your email app."
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "retrieval_method": "semantic",
+  "academic_model": "gpt-5.4-mini-2026-03-17",
+  "academic_verifier": "gpt-5.4-mini-2026-03-17",
+  "created_at": "2026-11-22T18:44:04.674471+00:00",
+  "selection": "Development-only, prior to final acquisition/execution."
+}

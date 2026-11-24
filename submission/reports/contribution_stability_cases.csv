@@ -1,0 +1,4 @@
+case_id,arm,source_success,strict_success,outreach_applicable,outreach_ready,draft_statuses
+F01R2,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}"
+F03R2,current,False,False,True,False,"{'academic': 'drafted', 'market': 'drafted'}"
+F07R2,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}"

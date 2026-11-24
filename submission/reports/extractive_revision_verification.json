@@ -1,0 +1,44 @@
+{
+  "archive_verified": true,
+  "frozen_inputs_and_code_verified": true,
+  "unchanged_requests_retrieval_descriptions_and_labels": true,
+  "provider_records_verified": 95,
+  "workflow_checks_recomputed": 4,
+  "ragas_values_recomputed": 24,
+  "extractive_email_source_bindings_checked": 6,
+  "new_cost_usd": 0.45366408000000014,
+  "additional_cap_usd": 0.6,
+  "supplementary_review_flags": [
+    {
+      "case_id": "C01",
+      "flag": "Critical-claim entry describes supported evidence or an explicitly non-factual question; needs adjudication. Raw negative grade retained.",
+      "exact_body_quote": "Its participation record lists University of Helsinki as coordinator.",
+      "original_reason": "Supported by the project record in the provided source."
+    },
+    {
+      "case_id": "C01",
+      "flag": "Critical-claim entry describes supported evidence or an explicitly non-factual question; needs adjudication. Raw negative grade retained.",
+      "exact_body_quote": "Your organisation’s published description states: \"Arbonaut provides precision forestry and forest-asset management technology.\"",
+      "original_reason": "Supported by the provided company description source."
+    },
+    {
+      "case_id": "C02",
+      "flag": "Critical-claim entry describes supported evidence or an explicitly non-factual question; needs adjudication. Raw negative grade retained.",
+      "exact_body_quote": "Your organisation’s published description states: \"Fluigent was the first company to solve this problem by introducing an innovative technology: pressure pumps. Fluigent’s unique broad range of solutions for use in microfluidic and nanofluidics\"",
+      "original_reason": "Supported by the provided company description, but exact entity ownership and deliverability remain unverified."
+    },
+    {
+      "case_id": "C02",
+      "flag": "Critical-claim entry describes supported evidence or an explicitly non-factual question; needs adjudication. Raw negative grade retained.",
+      "exact_body_quote": "Could your pressure-pump microfluidic control approach be adapted for precise handling of small river-water sample volumes during preparation?",
+      "original_reason": "This is a question, not a claim; no unsupported factual assertion."
+    },
+    {
+      "case_id": "C03",
+      "flag": "Critical-claim entry describes supported evidence or an explicitly non-factual question; needs adjudication. Raw negative grade retained.",
+      "exact_body_quote": "\"Could your cellulose-click chemistry and reported water-repellency/wet-strength modification of cellulose substrates inform covalent crosslinking or humid-barrier improvement in cellulose-based protective films?\"",
+      "original_reason": "This is framed as a question, not a supported factual claim about OrganoClick’s documented packaging-film capability."
+    }
+  ],
+  "api_calls_for_audit": 0
+}

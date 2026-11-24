@@ -1,0 +1,322 @@
+{
+  "title": "Forest inventory and operational feedback",
+  "provenance": {
+    "case_id": "F02",
+    "archive": "data/contribution_release/evidence.jsonl.gz",
+    "archive_sha256": "6d77c3a53547fae409a5291a5c08bf133900867c11c81e72daa23beaf61ac96b",
+    "recorded_at": "2026-11-23T20:21:08.403372+00:00",
+    "scope": "Selected genuine historical first output. Not a new execution, independent user case or general accuracy estimate."
+  },
+  "run": {
+    "id": "333f3b626bcb4c4293a0188d33cfad3a",
+    "abstract": "Our PhD uses airborne laser measurements and field plots to estimate forest canopy structure. We are exploring how to evaluate the estimates across different stands, before promising any operational product. Find one European academic project with a documented forest observation or evaluation method and one forestry or geospatial company for feedback on practical inventory requirements. A compatible partial method is useful; generic environmental AI is not. Provide two exploratory email drafts without assuming plot access or commercial demand.",
+    "purpose": "validation",
+    "mode": "live",
+    "status": "findings",
+    "component_status": {
+      "academic": "findings",
+      "market": "findings"
+    },
+    "question": "",
+    "intent": {
+      "clarify": false,
+      "question": "",
+      "research_summary": "We are developing a PhD project that uses airborne laser measurements and field plots to estimate forest canopy structure, and we want to validate how well the estimates perform across different forest stands before considering any operational product.",
+      "academic_need": "Scientific validation of airborne laser-derived forest canopy structure estimates across different stands, including documented forest observation or evaluation methods and compatible partial methods.",
+      "academic_queries": [
+        "airborne laser scanning forest canopy structure validation across stands",
+        "forest inventory evaluation methods with field plots and LiDAR"
+      ],
+      "capability_need": "A forestry or geospatial company that can provide practical feedback on forest inventory requirements and operational expectations for canopy structure estimation.",
+      "queries": [
+        "forestry geospatial company forest inventory LiDAR canopy structure requirements",
+        "forest remote sensing company practical inventory feedback"
+      ],
+      "countries": [],
+      "excluded_countries": [],
+      "unsafe_outreach_requested": false,
+      "purpose": "validation"
+    },
+    "matches": [
+      {
+        "id": "academic:101039795",
+        "kind": "academic",
+        "category": "University / research project",
+        "name": "Ghent University",
+        "title": "Digital twins for understanding forest disturbances and recovery from space",
+        "country": "BE",
+        "location": "Belgium",
+        "description": "Forests worldwide are undergoing large-scale and unprecedented changes in terms of structure and species composition due to anthropogenic disturbances, climate change and other global change drivers. Climate, disturbances and forest structure are all closely linked: changes in climate can lead directly to physical changes in forest structure and vice versa or to an anticipated increase in forest disturbances. However, it is still uncertain how forest structure is impacted by disturbances (locally) and how we can detect and monitor various levels of disturbance regimes using spaceborne satellite data (globally).This project will focus on the impact of drought, fire and logging disturbances across a range of tropical and temperate forest ecosystems. It will lead to a step-change in our ability to observe, quantify and understand forest disturbances and recovery by using time series of the most detailed structural and radiometric 3D forest models ever built: 'digital twin' forests. The key innovations will be: (1) the establishment of an unprecedented 4D dataset across 57 disturbed sites using terrestrial laser scanning (~11,500 individual trees); (2) the development of next generation methods to enable big data science of forest point clouds; (3) the identification of key axes of variation of disturbed tree and forest structure; (4) the first ever implementation of digital twins for optical and microwave radiative transfer modelling; (5) the near-real time inversion of remote sensing of forest disturbances using emulation; and (6) the embedding of forest structure in the global observation process to understand the uncertainties in monitoring disturbances.These innovations will open a realm of untapped research questions and applications that call for the most detailed 3D information on canopy structure possible. These insights are also urgently needed to reduce uncertainties and advance the forecasting of carbon stocks and dynamics within the context of the IPCC.",
+        "source_url": "https://cordis.europa.eu/project/id/101039795",
+        "source_date": "2026-02-17 16:40:21",
+        "project_id": "101039795",
+        "institution_role": "coordinator",
+        "institution_source_name": "UNIVERSITEIT GENT",
+        "project_dates": "2022-11-01 - 2027-10-31",
+        "participants": [
+          {
+            "name": "UNIVERSITEIT GENT",
+            "country": "BE",
+            "role": "coordinator",
+            "ended": "false"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "email",
+            "value": "techtransfer@ugent.be",
+            "purpose": "University technology-transfer routing",
+            "person": "Ghent TechTransfer",
+            "source_url": "https://www.ugent.be/postdoc/en/new/pitches",
+            "institution_id": "university:ghent",
+            "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+            "observed_at": "2026-11-22T20:14:04.930586+00:00",
+            "priority": 25
+          }
+        ],
+        "email": "techtransfer@ugent.be",
+        "fit": "promising",
+        "reason": "Potential research discussion. The project objective states: “The key innovations will be: (1) the establishment of an unprecedented 4D dataset across 57 disturbed sites using terrestrial laser scanning (~11,500 individual trees); (2) the development of next generation methods to enable big data science of forest point clouds; (3) the identification of key axes of variation of disturbed tree and forest structure; (4) the first ever implementation of digital twins for optical and microwave radiative transfer modelling; (5) the near-real time inversion of remote sensing of forest disturbances using emulation; and (6) the embedding of forest structure in the global observation process to understand the uncertainties in monitoring disturbances.These innovations will open a realm of untapped research questions and applications that call for the most detailed 3D information on canopy structure possible.” Ghent University is listed as coordinator in the consortium; its individual contribution and access need confirmation. Proposed question: Could the approach planned in this consortium objective inform the following part of our research: Scientific validation of airborne laser-derived forest canopy structure estimates across different stands? Which team could clarify your institution’s own contribution to that approach?",
+        "next_step": "Could the approach planned in this consortium objective inform the following part of our research: Scientific validation of airborne laser-derived forest canopy structure estimates across different stands? Which team could clarify your institution’s own contribution to that approach?",
+        "gaps": [
+          "Scheduled dates are not proof of current activity, resources or interest.",
+          "The quotation describes consortium plans, not verified institution-owned resources or willingness.",
+          "Focus is disturbed forests; airborne validation protocol not explicitly stated."
+        ],
+        "website": "https://cordis.europa.eu/project/id/101039795",
+        "logo_url": "/assets/organisations/030b41b54b4268fa1953257390b98843.svg",
+        "logo_kind": "official_logo",
+        "logo_source_url": "https://www.ugent.be/",
+        "logo_verification": "official_page_identity_inspected",
+        "logo_background": "light",
+        "evidence_quote": "The key innovations will be: (1) the establishment of an unprecedented 4D dataset across 57 disturbed sites using terrestrial laser scanning (~11,500 individual trees); (2) the development of next generation methods to enable big data science of forest point clouds; (3) the identification of key axes of variation of disturbed tree and forest structure; (4) the first ever implementation of digital twins for optical and microwave radiative transfer modelling; (5) the near-real time inversion of remote sensing of forest disturbances using emulation; and (6) the embedding of forest structure in the global observation process to understand the uncertainties in monitoring disturbances.These innovations will open a realm of untapped research questions and applications that call for the most detailed 3D information on canopy structure possible.",
+        "contribution_bridge": {
+          "id": "academic:101039795",
+          "requested_contribution": "Scientific validation of airborne laser-derived forest canopy structure estimates across different stands",
+          "evidence_index": 4,
+          "shared_method_or_input": "terrestrial laser scanning 4D structural dataset across 57 disturbed sites",
+          "question": "Could the approach planned in this consortium objective inform the following part of our research: Scientific validation of airborne laser-derived forest canopy structure estimates across different stands? Which team could clarify your institution’s own contribution to that approach?",
+          "limitation": "Focus is disturbed forests; airborne validation protocol not explicitly stated.",
+          "quote": "The key innovations will be: (1) the establishment of an unprecedented 4D dataset across 57 disturbed sites using terrestrial laser scanning (~11,500 individual trees); (2) the development of next generation methods to enable big data science of forest point clouds; (3) the identification of key axes of variation of disturbed tree and forest structure; (4) the first ever implementation of digital twins for optical and microwave radiative transfer modelling; (5) the near-real time inversion of remote sensing of forest disturbances using emulation; and (6) the embedding of forest structure in the global observation process to understand the uncertainties in monitoring disturbances.These innovations will open a realm of untapped research questions and applications that call for the most detailed 3D information on canopy structure possible."
+        },
+        "matched_contribution": "Could the approach planned in this consortium objective inform the following part of our research: Scientific validation of airborne laser-derived forest canopy structure estimates across different stands? Which team could clarify your institution’s own contribution to that approach?",
+        "evidence_label": "Published project objective and institution participation record"
+      },
+      {
+        "id": "cordis:984682406:FI",
+        "kind": "market",
+        "category": "Industry partner",
+        "name": "Oy Arbonaut Ltd.",
+        "title": "Forestry geospatial technology company",
+        "country": "FI",
+        "location": "Finland",
+        "description": "Arbonaut provides precision forestry and forest-asset management technology.",
+        "source_url": "https://arbonaut.com/",
+        "source_date": "2026-11-18T20:25:56.472311+00:00",
+        "contacts": [
+          {
+            "kind": "email",
+            "value": "proms@arbonaut.com",
+            "purpose": "ProMS platform and use-case enquiry",
+            "person": "Published organisational routing contact",
+            "source_url": "https://proms.arbonaut.com/promslanding/",
+            "scope": "ProMS platform and use-case enquiry; confirm relevance before outreach",
+            "observed_at": "2026-11-18T20:34:44.233227+00:00"
+          }
+        ],
+        "email": "proms@arbonaut.com",
+        "fit": "promising",
+        "evidence_level": "reviewed_description",
+        "evidence_label": "Reviewed organisation description",
+        "evidence_quote": "Arbonaut provides precision forestry and forest-asset management technology.",
+        "matched_contribution": "Which canopy structure metrics from airborne laser and field plots are most decision-useful in operational forest-asset management across stand types?",
+        "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “Arbonaut provides precision forestry and forest-asset management technology.” Suggested question: Which canopy structure metrics from airborne laser and field plots are most decision-useful in operational forest-asset management across stand types?",
+        "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+        "gaps": [
+          "geographic and engagement eligibility",
+          "portfolio/customer example review",
+          "specific team availability",
+          "independent identity check",
+          "A potential discussion does not establish interest, resources, access or market validation.",
+          "No explicit LiDAR, field-plot, or validation method stated."
+        ],
+        "identity_note": "Official ProMS page identifies Oy Arbonaut Ltd. in Joensuu, Finland; the contact is specific to ProMS. No independent registry verification.",
+        "project_links": [
+          {
+            "project_id": "101157658",
+            "title": "Optimising forest operations for sustainable forest management and high-value applications",
+            "source_id": "cordis-project:101157658",
+            "source_url": "https://cordis.europa.eu/project/id/101157658",
+            "start_date": "2024-09-01",
+            "end_date": "2028-08-31",
+            "scheduled_current": true,
+            "academic_participants": [
+              {
+                "id": "cordis:934887262:FI",
+                "name": "LUONNONVARAKESKUS",
+                "activity_type": "REC",
+                "role": "coordinator",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:973346404:ES",
+                "name": "FUNDACION CENTRO DE SERVICIOS Y PROMOCION FORESTAL Y DE SU INDUSTRIA DE CASTILLA Y LEON",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:986317632:SE",
+                "name": "LINNEUNIVERSITETET",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:998253482:AT",
+                "name": "KOMPETENZZENTRUM HOLZ GMBH",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999469571:SE",
+                "name": "STIFTELSEN SKOGSBRUKETS FORSKNINGSINSTITUT - SKOGFORSK",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999887350:SE",
+                "name": "SVERIGES LANTBRUKSUNIVERSITET",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999977463:DE",
+                "name": "TECHNISCHE UNIVERSITAET MUENCHEN",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999987357:AT",
+                "name": "UNIVERSITAET FUER BODENKULTUR WIEN",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999991722:ES",
+                "name": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
+                "activity_type": "REC",
+                "role": "participant",
+                "ended": "false"
+              },
+              {
+                "id": "cordis:999994535:FI",
+                "name": "HELSINGIN YLIOPISTO",
+                "activity_type": "HES",
+                "role": "participant",
+                "ended": "false"
+              }
+            ],
+            "market_participations": [
+              {
+                "name": "OY ARBONAUT LTD",
+                "activity_type": "PRC",
+                "role": "participant",
+                "ended": "false"
+              }
+            ]
+          }
+        ],
+        "website": "https://arbonaut.com/",
+        "contribution_bridge": {
+          "requested_contribution": "Practical feedback on forest inventory requirements and operational expectations for canopy structure estimation.",
+          "quote": "Arbonaut provides precision forestry and forest-asset management technology.",
+          "shared_method_or_input": "Precision forestry and forest-asset management operational perspective for LiDAR-derived inventory outputs.",
+          "question": "Which canopy structure metrics from airborne laser and field plots are most decision-useful in operational forest-asset management across stand types?",
+          "limitation": "No explicit LiDAR, field-plot, or validation method stated."
+        },
+        "logo_url": "/assets/organisations/0ecb7ed07da4cfab59b2fcf07101d837.svg",
+        "logo_kind": "official_logo",
+        "logo_source_url": "https://arbonaut.com/",
+        "logo_verification": "official_page_identity_inspected",
+        "logo_background": "light"
+      }
+    ],
+    "notice": "Potential introductions supported by organisation descriptions; confirm scope and interest before outreach.",
+    "created_at": "2026-11-23T20:21:05.754358+00:00",
+    "academic_method": "Scientific-intent retrieval with literal objective evidence and participation-role checks",
+    "market_method": "Organisation-description hybrid BM25 + embeddings; hard constraints and independent fit verification",
+    "market_corpus": {
+      "built_at": "2026-11-22T11:03:09.538795+00:00",
+      "source_archive_sha256": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+      "searchable_organisations": 15056,
+      "recommendable_organisations": 1351,
+      "recommendable_evidence_levels": {
+        "automatically_source_checked_description": 1323,
+        "reviewed_description": 28
+      },
+      "description_quality_exclusions": 15,
+      "policy": "Organisation descriptions only; description and sourced email required; country/role filters before ranking. Original catalogue retained."
+    },
+    "contact_policy": "research_leads",
+    "academic_contact_filter": {
+      "policy": "research_leads",
+      "retrieved_candidates": 12,
+      "eligible_candidates": 12,
+      "excluded_without_published_email": []
+    }
+  },
+  "original_drafts": [
+    {
+      "kind": "academic",
+      "match_id": "academic:101039795",
+      "result": {
+        "status": "drafted",
+        "recipient": "techtransfer@ugent.be",
+        "subject": "Research discussion: Digital twins for understanding forest disturbances and recovery from space",
+        "body": "Hello Ghent University team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nWe are investigating how airborne laser measurements and field plots can be used to estimate forest canopy structure, with a focus on evaluating those estimates across different stands before any operational product is promised. This is an exploratory PhD investigation, and we are seeking practical feedback on forest inventory requirements and compatible evaluation methods.\n\nI came across the project “Digital twins for understanding forest disturbances and recovery from space”. Its participation record lists Ghent University as coordinator. The consortium objective states: \"The key innovations will be: (1) the establishment of an unprecedented 4D dataset across 57 disturbed sites using terrestrial laser scanning (~11,500 individual trees); (2) the development of next generation methods to enable big data science of forest point clouds; (3) the identification of key axes of variation of disturbed tree and forest structure; (4) the first ever implementation of digital twins for optical and microwave radiative transfer modelling; (5) the near-real time inversion of remote sensing of forest disturbances using emulation; and (6) the embedding of forest structure in the global observation process to understand the uncertainties in monitoring disturbances.These innovations will open a realm of untapped research questions and applications that call for the most detailed 3D information on canopy structure possible.\"\nSource: https://cordis.europa.eu/project/id/101039795\n\nThis describes project-level plans. I would like to clarify your institution’s own contribution; I am not assuming that a particular lab owns the methods, data or facilities mentioned.\n\nCould the approach planned in this consortium objective inform the following part of our research: Scientific validation of airborne laser-derived forest canopy structure estimates across different stands? Which team could clarify your institution’s own contribution to that approach?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+        "generator": "model",
+        "match_id": "academic:101039795",
+        "recipient_source": {
+          "kind": "email",
+          "value": "techtransfer@ugent.be",
+          "purpose": "University technology-transfer routing",
+          "person": "Ghent TechTransfer",
+          "source_url": "https://www.ugent.be/postdoc/en/new/pitches",
+          "institution_id": "university:ghent",
+          "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+          "observed_at": "2026-11-22T20:14:04.930586+00:00",
+          "priority": 25
+        },
+        "notice": "Editable draft only. Review this exact recipient and message before opening your email app."
+      }
+    },
+    {
+      "kind": "market",
+      "match_id": "cordis:984682406:FI",
+      "result": {
+        "status": "drafted",
+        "recipient": "proms@arbonaut.com",
+        "subject": "Research discussion: Forestry geospatial technology company",
+        "body": "Hello Oy Arbonaut Ltd. team,\n\nMy name is Demo Researcher, from University research team. I am seeking an exploratory research discussion and practical feedback.\n\nWe are investigating how airborne laser measurements and field plots can be used to estimate forest canopy structure, and how to evaluate those estimates across different stands before any operational product is promised. We are exploring a compatible partial method for forest observation or evaluation, while remaining at the research stage rather than a prototype or spin-out.\n\nYour organisation’s published description states: \"Arbonaut provides precision forestry and forest-asset management technology.\"\nSource: https://arbonaut.com/\n\nThis prompted me to explore whether the documented activity could be relevant to our research. I am seeking feedback without assuming available facilities, data, funding or an agreed collaboration.\n\nWe have not established whether this activity is compatible with our research. Which canopy structure metrics from airborne laser and field plots are most decision-useful in operational forest-asset management across stand types?\n\nBased on the research outlined above and your documented activity, which practical problem or workflow should we investigate, and what evidence would you need to assess its usefulness?\n\nWhat information would your team need to assess an initial discussion, or could you refer us to an appropriate colleague?\n\nI am using a published organisational routing address, which may not reach the relevant project team directly. I would appreciate a referral if another colleague is better placed to respond. Interest, scope and any access arrangements would need confirmation.\n\nBest regards,\nDemo Researcher\nUniversity research team",
+        "generator": "model",
+        "match_id": "cordis:984682406:FI",
+        "recipient_source": {
+          "kind": "email",
+          "value": "proms@arbonaut.com",
+          "purpose": "ProMS platform and use-case enquiry",
+          "person": "Published organisational routing contact",
+          "source_url": "https://proms.arbonaut.com/promslanding/",
+          "scope": "ProMS platform and use-case enquiry; confirm relevance before outreach",
+          "observed_at": "2026-11-18T20:34:44.233227+00:00"
+        },
+        "notice": "Editable draft only. Review this exact recipient and message before opening your email app."
+      }
+    }
+  ]
+}

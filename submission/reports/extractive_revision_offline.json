@@ -1,0 +1,83 @@
+{
+  "scope": "OFFLINE FIXED-DECISION REPLAY, not a fresh live-model benchmark or RAGAS evaluation. Old selector/verifier replies reused; current rules/contact mappings and source-bound template writer executed. No API calls.",
+  "rows": [
+    {
+      "case_id": "C01",
+      "branch": "academic",
+      "expected": "shortlist",
+      "returned_ids": [
+        "academic:101116404"
+      ],
+      "supported": true,
+      "published_email_and_template": true
+    },
+    {
+      "case_id": "C01",
+      "branch": "market",
+      "expected": "shortlist",
+      "returned_ids": [
+        "cordis:984682406:FI"
+      ],
+      "supported": true,
+      "published_email_and_template": true
+    },
+    {
+      "case_id": "C02",
+      "branch": "academic",
+      "expected": "shortlist",
+      "returned_ids": [
+        "academic:101343987"
+      ],
+      "supported": true,
+      "published_email_and_template": true
+    },
+    {
+      "case_id": "C02",
+      "branch": "market",
+      "expected": "shortlist",
+      "returned_ids": [
+        "cordis:996643767:FR"
+      ],
+      "supported": true,
+      "published_email_and_template": true
+    },
+    {
+      "case_id": "C03",
+      "branch": "academic",
+      "expected": "shortlist",
+      "returned_ids": [
+        "academic:101334859"
+      ],
+      "supported": true,
+      "published_email_and_template": true
+    },
+    {
+      "case_id": "C03",
+      "branch": "market",
+      "expected": "shortlist",
+      "returned_ids": [
+        "cordis:984044049:SE"
+      ],
+      "supported": true,
+      "published_email_and_template": true
+    },
+    {
+      "case_id": "C04",
+      "branch": "academic",
+      "expected": "abstain",
+      "returned_ids": [],
+      "supported": false,
+      "published_email_and_template": false
+    },
+    {
+      "case_id": "C04",
+      "branch": "market",
+      "expected": "abstain",
+      "returned_ids": [],
+      "supported": false,
+      "published_email_and_template": false
+    }
+  ],
+  "api_calls": 0,
+  "new_cost_usd": 0
+}

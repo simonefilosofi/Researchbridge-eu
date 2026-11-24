@@ -1,0 +1,21 @@
+case_id,arm,source_success,strict_success,outreach_applicable,outreach_ready,draft_statuses
+F01,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}"
+F02,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}"
+F03,current,False,False,True,False,"{'academic': 'drafted', 'market': 'drafted'}"
+F04,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}"
+F05,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}"
+F06,current,True,True,False,False,{}
+F07,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}"
+F08,current,True,False,False,False,{'academic': 'drafted'}
+F09,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}"
+F10,current,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}"
+F01B,baseline,False,False,True,False,"{'academic': 'drafted', 'market': 'drafted'}"
+F02B,baseline,False,False,True,False,"{'academic': 'drafted', 'market': 'drafted'}"
+F03B,baseline,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}"
+F04B,baseline,True,False,True,False,"{'academic': 'contact_needed', 'market': 'drafted'}"
+F05B,baseline,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}"
+F06B,baseline,True,True,False,False,{}
+F07B,baseline,False,False,True,False,"{'academic': 'contact_needed', 'market': 'drafted'}"
+F08B,baseline,False,False,False,False,"{'academic': 'contact_needed', 'market': 'drafted'}"
+F09B,baseline,False,False,True,False,"{'academic': 'drafted', 'market': 'drafted'}"
+F10B,baseline,True,True,True,True,"{'academic': 'drafted', 'market': 'drafted'}"

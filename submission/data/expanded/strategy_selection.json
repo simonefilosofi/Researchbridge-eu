@@ -1,0 +1,14 @@
+{
+  "selected_representation": "full_abstract",
+  "dataset_sha256": "b5e3a4788b6f80403061840dfcc79816ce726779c1c249c4ddead241fc5125c9",
+  "embedding_model": "text-embedding-3-small",
+  "layout_fingerprints": {
+    "full_abstract": "03c999913c1b204d3866ef8b6b336e83e1cae8bd6716dce19d2738f726e1f855",
+    "sliding_window": "cc7f10dc9b3f1fcbad64e1a31e4e0552df26f5e2f42c2e84f7b42de13d1c4720"
+  },
+  "selection_rule": "Validation Recall@5, MRR@10, fewer vectors; no test ranks observed.",
+  "code_sha256": "5b336b2ea49d9e11c3cd7108f137e856a72be9391e66e2cfb53c4a26df26942d",
+  "created_at": "2026-11-18T14:42:57.445871+00:00",
+  "adapter_sha256": "6a992a6fad3f0845feb49a8964b995386c0a12df9bf93b9fe5082a5522fc1d86",
+  "adapter_application_enabled": false
+}

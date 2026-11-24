@@ -1,0 +1,25 @@
+{
+  "discovery_status": "failed",
+  "error": "Request reservation would exceed the development spending ceiling.",
+  "matches": [],
+  "draft_statuses": [],
+  "ledger": {
+    "physical_provider_attempts": 7,
+    "estimated_known_cost_usd": 0.02552045,
+    "unknown_or_interrupted_attempts": 0,
+    "ceiling_usd": 0.14,
+    "pricing": {
+      "checked_at": "2026-11-24",
+      "sources": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4",
+        "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+        "https://developers.openai.com/api/docs/models/text-embedding-3-small"
+      ],
+      "notice": "Standard public USD token rates, not an invoice/account-specific billing promise. Model availability must be checked; no automatic substitution."
+    }
+  },
+  "combined_cost_usd": 1.8840830999999996,
+  "scope": "One selected known-family live smoke test. First output retained; no retries, independent grading, RAGAS, or general success claim.",
+  "email_sent": false
+}

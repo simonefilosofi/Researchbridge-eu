@@ -1,0 +1,310 @@
+{
+  "scope": "Post-score descriptive inspection of retained actual RAGAS verdicts. No new calls, regrading, removed claims or changed scores. Questions, greetings and draft metadata can be treated as unsupported source assertions by the generic faithfulness evaluator. Real company-fit concerns still require separate review.",
+  "rows": [
+    {
+      "case_id": "C01",
+      "branch": "academic",
+      "all_claims": 16,
+      "unsupported_claims": 4,
+      "communication_act_flags": 0,
+      "unsupported_details": [
+        {
+          "statement": "The message is addressed to the University of Helsinki team and concerns a research discussion about environmental thresholds for drought- and heat-related tree mortality.",
+          "reason": "The context mentions University of Helsinki and the project title \"Environmental thresholds for drought- and heat-related tree mortality,\" but it does not show an actual message addressed to that team; this is an inference beyond the provided text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The message clarifies that the description is a project-level description and not an assumption about a specific laboratory owning the methods, data, or facilities.",
+          "reason": "The user-provided research context says not to turn a generic climate or carbon project into documented tree-segmentation expertise, but it does not explicitly include this clarification as a message statement.",
+          "verdict": 0
+        },
+        {
+          "statement": "The message asks which team could clarify the institution's role and who is best placed to discuss the work.",
+          "reason": "The context includes contact-routing language asking for referral to the appropriate research or innovation team and notes the published contact is not a verified project investigator, but it does not explicitly ask this exact question.",
+          "verdict": 0
+        },
+        {
+          "statement": "The message asks what information the team would need to assess an initial discussion.",
+          "reason": "No such request appears in the provided context.",
+          "verdict": 0
+        }
+      ],
+      "interpretation": "Communication-act flags identify possible metric/task mismatch, not automatically corrected labels. All RAGAS scores remain unchanged."
+    },
+    {
+      "case_id": "C01",
+      "branch": "market",
+      "all_claims": 19,
+      "unsupported_claims": 13,
+      "communication_act_flags": 8,
+      "unsupported_details": [
+        {
+          "statement": "The message is addressed to proms@arbonaut.com with the subject line \"Research discussion: Forestry geospatial technology company\".",
+          "reason": "The context includes the published contact email proms@arbonaut.com, but it does not mention any subject line.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender greets the Oy Arbonaut Ltd. team.",
+          "reason": "There is no greeting text provided in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender requests an exploratory research discussion and practical feedback.",
+          "reason": "The research context says to prepare two exploratory introductions and identify a lead; it does not explicitly state this wording as a request from the sender.",
+          "verdict": 0
+        },
+        {
+          "statement": "The published activity prompted exploration of whether the documented activity could be relevant to the research.",
+          "reason": "The context asks to identify a company whose description supports discussing operational inventory workflows, but it does not explicitly say the published activity prompted exploration.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender seeks feedback without assuming available facilities, data, funding, or an agreed collaboration.",
+          "reason": "This wording is not explicitly present in the context, though it is consistent with cautious outreach; it cannot be directly inferred.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender states that compatibility between the activity and the research has not been established.",
+          "reason": "The context says \"Do not turn a generic climate or carbon project into documented tree-segmentation expertise\" and mentions limits, but it does not explicitly state this exact compatibility claim as sender wording.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender asks whether Arbonaut's precision forestry and forest-asset management technology could inform operational inventory workflows relevant to tree-level timber-volume estimation from airborne and mobile laser scans.",
+          "reason": "This exact question is not stated in the context, although it is thematically related.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender asks whether the documented activity could be relevant to the research and what practical constraints should be considered.",
+          "reason": "The context says to identify a company whose description supports discussing operational inventory workflows and to state the limits, but it does not explicitly phrase this as a sender question.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender asks what information the team would need to assess an initial discussion.",
+          "reason": "This is not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender asks whether the team could refer the sender to an appropriate colleague.",
+          "reason": "This specific referral request is not stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender notes that a published organisational routing address may not reach the relevant project team directly.",
+          "reason": "The context says the published contact record is a routing contact and to confirm relevance before outreach, but it does not say the sender noted that it may not reach the relevant project team directly.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender would appreciate a referral if another colleague is better placed to respond.",
+          "reason": "This exact sentiment is not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The message closes with \"Best regards\" and the name Demo Researcher from the university research team.",
+          "reason": "The closing salutation is not included in the context, so this cannot be directly inferred.",
+          "verdict": 0
+        }
+      ],
+      "interpretation": "Communication-act flags identify possible metric/task mismatch, not automatically corrected labels. All RAGAS scores remain unchanged."
+    },
+    {
+      "case_id": "C02",
+      "branch": "academic",
+      "all_claims": 17,
+      "unsupported_claims": 5,
+      "communication_act_flags": 4,
+      "unsupported_details": [
+        {
+          "statement": "The email is addressed to engage@ncl.ac.uk with the subject line \"Research discussion: A Deeper Dive into Advancing Genomic Sensor Devices for Environmental monitoring.\"",
+          "reason": "The context includes the published contact record for engage@ncl.ac.uk and the project title, but it does not mention any email subject line.",
+          "verdict": 0
+        },
+        {
+          "statement": "The cited project description is a project-level description rather than confirmation of Newcastle University’s institutional contribution.",
+          "reason": "The context provides the project description and separate participation record, but it does not explicitly state this interpretive distinction.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender requests clarification of Newcastle University’s own contribution and does not assume that a particular lab owns the methods, data, or facilities mentioned.",
+          "reason": "The user-provided context says to explain what is documented and ask whether the method transfers, but it does not explicitly mention Newcastle University's own contribution or ownership of methods, data, or facilities.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender asks which team could clarify Newcastle University’s role and which person is best placed to discuss the work.",
+          "reason": "The context includes a published contact record for the University engagement team and asks to \"ask for relevant project team,\" but it does not explicitly say the sender asks which team or person is best placed.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender requests a referral if another colleague is better placed to respond.",
+          "reason": "The context explicitly says to ask for relevant project team and draft separate introductions without promising access, which is consistent with requesting referral, but the exact request is not directly stated.",
+          "verdict": 0
+        }
+      ],
+      "interpretation": "Communication-act flags identify possible metric/task mismatch, not automatically corrected labels. All RAGAS scores remain unchanged."
+    },
+    {
+      "case_id": "C02",
+      "branch": "market",
+      "all_claims": 19,
+      "unsupported_claims": 4,
+      "communication_act_flags": 4,
+      "unsupported_details": [
+        {
+          "statement": "The sender is asking what practical constraints should be considered.",
+          "reason": "The research context says to explain what is documented and to draft introductions without promising equipment or access; asking about practical constraints is consistent with that, but it is not explicitly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender is asking what information the team would need to assess an initial discussion.",
+          "reason": "The context says to draft separate introductions and to ask whether the method transfers, but it does not explicitly mention asking what information the team would need for an initial discussion.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender is asking whether another colleague could be referred for the discussion.",
+          "reason": "There is no explicit mention of requesting a referral to another colleague in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender would appreciate a referral if another colleague is better placed to respond.",
+          "reason": "The context does not explicitly state a request for referral, only that a published routing contact is provided.",
+          "verdict": 0
+        }
+      ],
+      "interpretation": "Communication-act flags identify possible metric/task mismatch, not automatically corrected labels. All RAGAS scores remain unchanged."
+    },
+    {
+      "case_id": "C03",
+      "branch": "academic",
+      "all_claims": 24,
+      "unsupported_claims": 8,
+      "communication_act_flags": 3,
+      "unsupported_details": [
+        {
+          "statement": "The message is addressed to info.tto@epfl.ch with the subject \"Research discussion: Sustainable High-Performance Protein-based Multilayer Films\".",
+          "reason": "The context includes the email address info.tto@epfl.ch, but it does not mention any email subject line.",
+          "verdict": 0
+        },
+        {
+          "statement": "Demo Researcher seeks an exploratory research discussion and practical feedback.",
+          "reason": "The context says to provide an evidenced academic introduction and to ask whether the recipient could refer the sender to an appropriate colleague, but it does not directly state this phrasing of seeking an exploratory research discussion and practical feedback.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender has found the project \"Sustainable High-Performance Protein-based Multilayer Films\".",
+          "reason": "The project title appears in the context, but it does not explicitly say the sender has found it.",
+          "verdict": 0
+        },
+        {
+          "statement": "The described project-level information does not necessarily identify the institution's own contribution.",
+          "reason": "The context gives project-level information and separately notes the listed institution role, but it does not explicitly make this meta-claim.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender does not assume that any particular lab owns the methods, data, or facilities mentioned.",
+          "reason": "No such assumption is stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender asks which team can clarify the institution's role.",
+          "reason": "The context does not explicitly ask this; it only provides institutional role information.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender asks who is best placed to discuss the work.",
+          "reason": "The context asks for a referral to an appropriate colleague, which implies this, but it does not directly state this exact request.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender asks what information the team would need to assess an initial discussion.",
+          "reason": "This is not directly stated in the context.",
+          "verdict": 0
+        }
+      ],
+      "interpretation": "Communication-act flags identify possible metric/task mismatch, not automatically corrected labels. All RAGAS scores remain unchanged."
+    },
+    {
+      "case_id": "C03",
+      "branch": "market",
+      "all_claims": 23,
+      "unsupported_claims": 15,
+      "communication_act_flags": 9,
+      "unsupported_details": [
+        {
+          "statement": "The message is addressed to info@organoclick.com with the subject line \"Research discussion: Organisation\".",
+          "reason": "The context includes the published contact email info@organoclick.com, but it does not mention any subject line for the message.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender greets the ORGANOCLICK AB team.",
+          "reason": "The provided context does not include the actual message text or any greeting to the team.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender requests an exploratory research discussion and practical feedback.",
+          "reason": "The context says the request is for an \"evidenced academic introduction\" and to \"Give a company introduction only if that narrower evidence exists; otherwise state the market evidence gap,\" but it does not explicitly say \"exploratory research discussion\" or \"practical feedback.\"",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender says that the published description prompted an exploration of possible relevance to the research.",
+          "reason": "The context does not include the sender's actual prose; it only provides the company description and the research context. This specific claim is not directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender asks for feedback without assuming the existence of facilities, data, funding, or an agreed collaboration.",
+          "reason": "The context says the sender wants an evidenced academic introduction and a company introduction only if evidence exists, but it does not explicitly mention facilities, data, funding, or agreed collaboration.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender states that compatibility between the company activity and the research has not been established.",
+          "reason": "The research context notes that a company qualifies only if its own description explicitly covers the relevant packaging-film processing or barrier coatings, otherwise state the market evidence gap. This implies compatibility is not established, but the statement itself is not directly stated verbatim.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender asks whether cellulose-click chemistry and reported water-repellency and wet-strength modification of cellulose substrates could inform covalent crosslinking or humid-barrier improvement in cellulose-based protective films.",
+          "reason": "This specific question is not present in the provided context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender asks whether the documented activity could be relevant to the research and what practical constraints should be considered.",
+          "reason": "The context does not explicitly include this question.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender asks what information the ORGANOCLICK AB team would need to assess an initial discussion.",
+          "reason": "This is not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender asks whether the message could be referred to an appropriate colleague.",
+          "reason": "The context includes a routing contact and says it is a published organisational routing address, but it does not explicitly say the sender asks for referral to another colleague.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender states that the sender is using a published organisational routing address that may not reach the relevant project team directly.",
+          "reason": "The published contact record says it is a \"Published organisational routing contact\" and notes that role, exact entity ownership and deliverability need review, but the sender does not explicitly state this in the message.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender requests a referral if another colleague is better placed to respond.",
+          "reason": "This specific request is not directly included in the provided context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The sender states that interest, scope, and any access arrangements would need confirmation.",
+          "reason": "The context does not mention interest, scope, or access arrangements needing confirmation.",
+          "verdict": 0
+        },
+        {
+          "statement": "The message closes with \"Best regards\" and the sender name Demo Researcher.",
+          "reason": "The actual closing of the message is not provided in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The message ends with the sender affiliation \"University research team\".",
+          "reason": "The sender affiliation is given in the structured sender details, but the message ending itself is not shown, so this cannot be directly inferred.",
+          "verdict": 0
+        }
+      ],
+      "interpretation": "Communication-act flags identify possible metric/task mismatch, not automatically corrected labels. All RAGAS scores remain unchanged."
+    }
+  ]
+}

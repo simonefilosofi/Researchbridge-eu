@@ -1,0 +1,7 @@
+{
+  "version": "delivery-candidate-2026-11-24",
+  "model": "gpt-5.4-2026-03-05",
+  "recovery_verification_batches": 2,
+  "contact_policy": "Scientific usefulness first; published routes break only independently judged equivalent-usefulness ties.",
+  "scope": "Selector ordering retained among independently accepted sources; complementary market workflow discussions may have explicitly unverified method compatibility only when no material gap is judged. Central Newcastle referral added. Unit and offline checks only; no new full benchmark or RAGAS score. Historical scores remain tied to their frozen versions."
+}

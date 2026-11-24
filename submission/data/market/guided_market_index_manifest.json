@@ -1,0 +1,10 @@
+{
+  "organisations": 1351,
+  "embedding_model": "text-embedding-3-small",
+  "dimensions": 1536,
+  "archive_sha256": "5e7d0a520ae0f84111abd98704855e630ff2a3c602fcf132bd1a6bb29c9bc5c8",
+  "uncompressed_sha256": "db528fc4163506f8f98590a02fb1d190560d71bb95d8c4053970e68279dfbe60",
+  "source_archive_sha256": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+  "contains_user_queries": false,
+  "policy": "Public sourced descriptions, contacts and organisation-only embeddings; no credentials or user requests."
+}
