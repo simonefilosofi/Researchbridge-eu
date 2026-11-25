@@ -28,9 +28,4 @@ See [`submission/README.md`](submission/README.md), [`submission/docs/PROJECT.md
 
 [`development/`](development/) holds the full working history: every script, experiment, test suite (367 Python tests, 27 frontend checks), intermediate benchmark and report produced while building the project. It is kept for transparency and reproducibility; it is not needed to run or assess the submission.
 
-`submission/` is generated from it with:
-
-```sh
-cd development
-python3 scripts/build_submission.py ../submission --revision
-```
+`submission/` was first generated from it with `development/scripts/build_submission.py ../submission --revision`, then trimmed to the modules the delivered app actually runs. The unused earlier pipeline (V4 coordinator and specialist agents, including the single-agent comparison) and the data-building tools remain in `development/scripts/`.

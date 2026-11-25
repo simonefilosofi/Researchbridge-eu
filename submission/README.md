@@ -32,10 +32,23 @@ archived first outputs, source labels and saved model grades in isolation.
 Network connections are blocked during reproduction. It does not acquire new
 answers, regrade them or perform another paid evaluation.
 
+## Run the tests
+
+```sh
+python3 -m unittest discover -s tests
+node tests/frontend_contract.js   # optional, requires Node.js
+```
+
+84 offline Python tests cover retrieval, academic and market matching, source and
+recipient binding, the HTTP contract and delivery checks; the frontend contract
+checks email, image and contact-policy behaviour. No API key or network is needed.
+
 ## Contents
 
-- `scripts/`: application and its imported backend dependencies; the legacy names
-  of some modules reflect shared implementation, not extra deliverables.
+- `scripts/`: the web application and the modules it runs (retrieval, academic and
+  market matching, verification, drafting), plus `verify_submission.py` and the
+  report scripts it uses to recompute the saved benchmarks.
+- `tests/`: offline test suite for the delivered code.
 - `web/`: hand-written interface, images and display-eligible organisation assets.
 - `data/`: required source records, contact provenance, cached document vectors,
   model configuration and compressed evaluation evidence.

@@ -4,9 +4,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
 try:
-    from . import rag_pilot,select_market_corpus,openai_client,organisation_logos,expand_market_corpus
+    from . import rag_pilot,openai_client,organisation_logos,market_index
 except ImportError:
-    import rag_pilot,select_market_corpus,openai_client,organisation_logos,expand_market_corpus
+    import rag_pilot,openai_client,organisation_logos,market_index
 ROOT=Path(__file__).resolve().parent.parent
 STOP=set('a an and are as at be been by can could data describe do does for from have i in into is it its my of on or our research project study studies that the their this to using use uses we with would you your also based need want work working find collaboration potential partners european europe university universities'.split())
 COUNTRIES={'AT':'Austria','BE':'Belgium','CH':'Switzerland','CY':'Cyprus','CZ':'Czechia','DE':'Germany','DK':'Denmark','EE':'Estonia','ES':'Spain','FI':'Finland','FR':'France','GB':'United Kingdom','GR':'Greece','HU':'Hungary','IE':'Ireland','IT':'Italy','LU':'Luxembourg','NL':'Netherlands','NO':'Norway','PL':'Poland','PT':'Portugal','RO':'Romania','SE':'Sweden','SI':'Slovenia','SK':'Slovakia','BG':'Bulgaria'}
@@ -59,19 +59,19 @@ class DiscoveryPortal:
         self.root=Path(root);self.state=Path(state or self.root/'runtime/discovery_portal');self.state.mkdir(parents=True,exist_ok=True)
         self.logos=organisation_logos.LogoRegistry(self.root/'data/organisation_logos.jsonl.gz')
     def market_status(self):
-        database=self.root/'runtime'/expand_market_corpus.DB_NAME
-        if database.exists():return expand_market_corpus.summary(database)
+        database=self.root/'runtime'/market_index.DB_NAME
+        if database.exists():return market_index.summary(database)
         snapshot=self.root/'data/market/expanded_matching_snapshot.json'
         if snapshot.exists():return json.loads(snapshot.read_text())
         corpus=json.loads((self.root/'data/market/matching_corpus.json').read_text())
         count=len(corpus.get('entities',[]))
         return {'searchable_organisations':count,'organisation_descriptions':count,'evidence_levels':{'reviewed_description':count}}
     def _market_search(self,query,purpose):
-        database=self.root/'runtime'/expand_market_corpus.DB_NAME
+        database=self.root/'runtime'/market_index.DB_NAME
         if not database.exists() and (self.root/'data/market/expanded_matching_snapshot.json').exists():
-            expand_market_corpus.restore(self.root,database)
-        if database.exists():return expand_market_corpus.search(database,query,8,purpose=purpose,require_contact=True)
-        return select_market_corpus.search(self.root/'runtime/market_corpus.db',query,8)
+            market_index.restore(self.root,database)
+        if database.exists():return market_index.search(database,query,8,purpose=purpose,require_contact=True)
+        raise ValueError('Market index unavailable; run python3 scripts/prepare_release.py restore.')
     def _path(self,rid):
         if not isinstance(rid,str) or not re.fullmatch('[a-f0-9]{32}',rid):raise ValueError('Unknown discovery session.')
         return self.state/(rid+'.json')
@@ -120,7 +120,7 @@ class DiscoveryPortal:
         matches=unique
         for item in self._market_search(market_query,purpose):
             p=item['entity']
-            if not expand_market_corpus.recommendation_eligible(p):continue
+            if not market_index.recommendation_eligible(p):continue
             investor='investor' in p['entity_type'];category='Investor / commercialisation' if investor else ('Expert / adviser' if any(t in p['entity_type'] for t in ('consultancy','intermediary')) else 'Industry partner')
             if purpose=='funding' and not investor:continue
             level=p.get('evidence_level','reviewed_description')

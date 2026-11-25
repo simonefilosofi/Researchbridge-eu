@@ -3,12 +3,24 @@ import datetime as dt
 import hashlib
 import json
 import math
+import os
 from pathlib import Path
 import time
-try:
-    from .refresh_data import write_json
-except ImportError:
-    from refresh_data import write_json
+import uuid
+
+
+def write_json(path, value):
+    """Atomically replace a JSON file."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name('.'+path.name+'.'+uuid.uuid4().hex)
+    try:
+        with temporary.open('w') as stream:
+            json.dump(value, stream, indent=2, ensure_ascii=False)
+            stream.write('\n'); stream.flush(); os.fsync(stream.fileno())
+        os.replace(temporary, path)
+    finally:
+        temporary.unlink(missing_ok=True)
 
 RATES={'gpt-5.4-nano-2026-03-17':{'input':.20,'cached':.02,'output':1.25},
        'text-embedding-3-small':{'input':.02,'cached':.02,'output':0}}

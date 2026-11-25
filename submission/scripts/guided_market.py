@@ -7,11 +7,11 @@ import collections,datetime as dt,gzip,hashlib,json,math,re,sqlite3,struct
 from contextlib import closing
 from pathlib import Path
 try:
-    from . import openai_client as api,expand_market_corpus as corpus
+    from . import openai_client as api,market_index as corpus
     from .discovery_portal import object_schema,array,COUNTRIES,query_from
     from .evaluation_transport import RATES
 except ImportError:
-    import openai_client as api,expand_market_corpus as corpus
+    import openai_client as api,market_index as corpus
     from discovery_portal import object_schema,array,COUNTRIES,query_from
     from evaluation_transport import RATES
 ROOT=Path(__file__).resolve().parent.parent

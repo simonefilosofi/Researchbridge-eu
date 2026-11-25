@@ -22,16 +22,7 @@ def validate(folder,root):
         for row in rows:
             v=db.execute('SELECT vector_json,dimensions FROM embeddings WHERE model=? AND content_hash=?',(MODEL,rag_pilot.content_key(rag_pilot.document_text(row)))).fetchone()
             if not v or v[1]!=1536 or len(json.loads(v[0]))!=1536:raise ValueError('Incomplete academic document vectors.')
-    industry=json.loads((root/'data/expanded/industry_evidence.json').read_text());cache=json.loads((folder/'industry_embeddings.json').read_text())
-    if cache['model']!=MODEL:raise ValueError('Industry embedding model mismatch.')
-    try:
-        from .industry_knowledge import IndustryKnowledge
-    except ImportError:
-        from industry_knowledge import IndustryKnowledge
-    for record in industry['records']:
-        key=hashlib.sha256(IndustryKnowledge.input_text(record).encode()).hexdigest()
-        if len(cache['vectors'].get(key,[]))!=1536:raise ValueError('Incomplete industry document vectors.')
-    return {'projects':len({r['project_id'] for r in rows}),'document_vectors':len(rows),'industry_notes':len(industry['records']),'corpus_fingerprint':fingerprint}
+    return {'projects':len({r['project_id'] for r in rows}),'document_vectors':len(rows),'corpus_fingerprint':fingerprint}
 def export(root=ROOT):
     root=Path(root);folder=root/'runtime/expanded';target=root/ARCHIVE;target.parent.mkdir(parents=True,exist_ok=True)
     rows,_,_=rag_pilot.passages(folder/'full_abstract.db')
