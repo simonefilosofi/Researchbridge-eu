@@ -22,7 +22,7 @@ Verify the saved results offline, with no API calls:
 python3 scripts/verify_submission.py
 ```
 
-See [`submission/README.md`](submission/README.md), [`submission/docs/PROJECT.md`](submission/docs/PROJECT.md) and [`submission/docs/BENCHMARK.md`](submission/docs/BENCHMARK.md).
+See [`submission/README.md`](submission/README.md), [`submission/docs/PROJECT.md`](submission/docs/PROJECT.md) and [`submission/docs/RESULTS.md`](submission/docs/RESULTS.md).
 
 ## `development/`
 

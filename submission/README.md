@@ -54,7 +54,7 @@ checks email, image and contact-policy behaviour. No API key or network is neede
   model configuration and compressed evaluation evidence.
 - `reports/`: latest workflow benchmark, repeat checks and offline audit.
 - `docs/PROJECT.md`: business proposition, architecture and limitations.
-- `docs/BENCHMARK.md`: method, results and interpretation.
+- `docs/RESULTS.md`: evaluation design, results against the keyword baseline and limits.
 - `submission-manifest.json`: SHA-256 inventory, excluding generated runtime state.
 
 This is a curated, frozen data snapshot, not an always-current web search service.
@@ -72,6 +72,6 @@ academic and market records, not just demo examples.
 
 ## Latest extractive revision
 
-This variant includes source-bound research sentence selection and a separately frozen paid four-case development rerun. See `docs/REVISION_RESULTS.md` for actual before/after RAGAS and branch outcomes, including failures. Older result tables describe their original versions. The saved outputs are fresh; retrieval and requests were reused. Current setup/test details: `reports/extractive_revision_setup.json`.
+This variant includes source-bound research sentence selection and a separately frozen paid four-case development rerun. See `docs/RESULTS.md` (section 2) for before/after RAGAS and branch outcomes. Older result tables describe their original versions. The saved outputs are fresh; retrieval and requests were reused. Current setup/test details: `reports/extractive_revision_setup.json`.
 
 For a stable no-cost presentation use the visibly labelled Recorded walkthroughs (Forest inventory or Thermal measurements), then choose editable template drafting. These replay selected genuine older model results; they are not a new live search or a population accuracy estimate. See `docs/DEMO.md`.

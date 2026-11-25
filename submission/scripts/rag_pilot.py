@@ -12,10 +12,9 @@ except ImportError:
     from openai_client import embed, load_environment, normalise
 
 ROOT=Path(__file__).resolve().parent.parent
-try:
-    from .evidence_paths import PILOT as DEFAULT_DB, EMBEDDINGS as DEFAULT_CACHE
-except ImportError:
-    from evidence_paths import PILOT as DEFAULT_DB, EMBEDDINGS as DEFAULT_CACHE
+# The academic corpus and its cached document vectors, restored by prepare_release.py.
+DEFAULT_DB=ROOT/'runtime/expanded/full_abstract.db'
+DEFAULT_CACHE=ROOT/'runtime/expanded/rag_embeddings.db'
 
 
 
@@ -27,7 +26,7 @@ except ImportError:
 def passages(db_path):
     path=Path(db_path).resolve()
     if not path.is_file():
-        raise FileNotFoundError('Pilot database missing. Run scripts/prepare_rag_pilot.py first.')
+        raise FileNotFoundError('Academic corpus missing. Run python3 scripts/prepare_release.py restore first.')
     with closing(sqlite3.connect(path.as_uri()+'?mode=ro',uri=True)) as conn:
         conn.row_factory=sqlite3.Row
         rows=[dict(r) for r in conn.execute('SELECT rowid,* FROM passages ORDER BY id')]
@@ -80,7 +79,7 @@ def retrieve(query,method='semantic',db_path=DEFAULT_DB,cache_path=DEFAULT_CACHE
                 cached=conn.execute('SELECT vector_json FROM embeddings WHERE model=? AND content_hash=?',
                                     (model,content_key(document_text(row)))).fetchone()
                 if cached is None:
-                    raise RuntimeError('Pilot embedding cache is incomplete. Rebuild published evidence with refresh_data.py --force --rebuild, or index the initial legacy pilot before the first refresh.')
+                    raise RuntimeError('Academic embedding cache is incomplete. Run python3 scripts/prepare_release.py restore to reinstall the published vectors.')
                 vectors.append((row['id'],normalise(json.loads(cached[0]))))
         q_vectors,usage,_=embed([query],model,timeout=timeout);q=q_vectors[0]
         if any(len(v)!=len(q) for _,v in vectors):
