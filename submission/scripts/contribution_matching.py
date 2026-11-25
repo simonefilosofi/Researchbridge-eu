@@ -10,6 +10,7 @@ except ImportError:
     import academic_matching as academic,guided_market as market,openai_client as api,discovery_portal as legacy
 
 MODEL='gpt-5.4-2026-03-05'
+MAX_MATCHES=3  # independently accepted sources returned per branch (academic / market)
 # Register this optional production policy's priced model on normal app import,
 # as guided_market already does for Mini; do not depend on evaluation setup.
 # Standard USD / million tokens checked 2026-11-24:
@@ -86,6 +87,7 @@ def assess(need,sources,kind,selected_model=MODEL,verify=True,request_context=No
         proposals.append(dict(p,quote=quote))
     trace={'selection':selected,'verification':[],'recovery_used':False,'model':actual,'request_scope':scope,'discarded_duplicate_proposals':duplicates}
     if not verify:return proposals[:1],trace
+    accepted=[]
     for start in (0,3):
         batch=proposals[start:start+3]
         if not batch:break
@@ -122,8 +124,11 @@ def assess(need,sources,kind,selected_model=MODEL,verify=True,request_context=No
         if best not in equivalents:equivalents.insert(0,best)
         if not byid[best].get('public_routing_available'):
             best=next((i for i in equivalents if byid[i].get('public_routing_available')),best)
-        return [valid[best]],trace
-    return [],trace
+        # Best first, then every other independently accepted source in selector order.
+        for i in [best]+[p['id'] for p in batch if p['id'] in valid and p['id']!=best]:
+            if i not in (a['id'] for a in accepted):accepted.append(valid[i])
+        if len(accepted)>=MAX_MATCHES:break
+    return accepted[:MAX_MATCHES],trace
 
 def presentation(card):
     """Keep source facts separate from proposed transfer and unresolved questions."""

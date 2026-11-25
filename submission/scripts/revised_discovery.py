@@ -82,7 +82,7 @@ class RevisedDiscoveryPortal(base.GuidedDiscoveryPortal):
                 cards,trace=contribution_matching.academic_assess(prepared['intent']['academic_need'],cards,contribution_matching.model(self.root),request_context=prepared['abstract'])
             else:cards,trace=academic.assess(prepared['intent']['academic_need'],cards,selected['academic_model'])
             self.academic_trace=trace
-        return cards[:1] if assess else cards
+        return cards[:contribution_matching.MAX_MATCHES] if assess else cards
     def finish(self,*args,**kwargs):
         self.academic_trace={};self.academic_contact_trace={}
         result=super().finish(*args,**kwargs);result['academic_method']='Scientific-intent retrieval with literal objective evidence and participation-role checks';result['academic_trace']=getattr(self,'academic_trace',{})
