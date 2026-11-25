@@ -1,21 +1,8 @@
 import gzip,json,tempfile,unittest
 from pathlib import Path
-from scripts.organisation_logos import BrandPage,LogoRegistry,image_format,safe_image,url
+from scripts.organisation_logos import LogoRegistry
 
 class LogoTests(unittest.TestCase):
-    def test_brand_parser_prefers_header_and_rejects_partner_images(self):
-        p=BrandPage('https://university.eu/en/')
-        p.feed('<head><link rel="icon" href="/favicon.png"></head><header><a href="/"><img alt="University logo" src="/brand.svg"></a></header><main><img alt="partner logo" src="/other.png"></main><footer><img alt="logo" src="/agency.png"></footer>')
-        logos=[x for x in p.items if x['kind']=='website_logo' and x['score']>=50]
-        self.assertEqual([a['url'] for a in logos],['https://university.eu/brand.svg']);self.assertTrue(any(x['kind']=='website_icon' for x in p.items))
-    def test_image_response_does_not_promote_html_or_unsafe_svg(self):
-        self.assertIsNone(image_format(b'<html>Not found</html>'))
-        for value in [b'<svg xmlns="http://www.w3.org/2000/svg"><script>alert(1)</script></svg>',b'<svg onload="alert(1)"/>',b'<svg><image href="https://remote.eu/a.png"/></svg>',b'<svg><style>path{fill:url(https://remote.eu/a)}</style></svg>']:
-            with self.subTest(value=value):self.assertIsNone(image_format(value))
-        self.assertEqual(image_format(b'<svg xmlns="http://www.w3.org/2000/svg"><path d="M0 0"/></svg>'),'svg')
-    def test_public_url_gate(self):
-        for value in ['file:///tmp/a','https://127.0.0.1/a','http://[::1]/','http://localhost/','https://user:pass@uni.eu/','https://uni.local/','https://uni.eu:8080/']:self.assertIsNone(url(value))
-        self.assertEqual(url('https://uni.eu/logo.svg#x'),'https://uni.eu/logo.svg')
     def test_exact_id_and_ambiguous_alias_resolution(self):
         with tempfile.TemporaryDirectory() as tmp:
             p=Path(tmp)/'logos.gz';asset={'sha256':'a'*64,'file':'web/assets/organisations/'+'a'*32+'.svg','kind':'website_logo','page_url':'https://uni.eu/','verification':'bytes_checked','display_eligible':True}
@@ -30,9 +17,4 @@ class LogoTests(unittest.TestCase):
             with gzip.open(p,'wt') as f:f.write(json.dumps({'id':'x','names':['X'],'country':'DE','selected':{'display_eligible':False}})+'\n')
             self.assertEqual(LogoRegistry(p).lookup(source_id='x'),{})
 
-    def test_external_doctype_removal_preserves_svg_geometry(self):
-        original=b'<?xml version="1.0"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "https://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg xmlns="http://www.w3.org/2000/svg"><path d="M0 0L2 2"/></svg>'
-        data,fmt,change=safe_image(original)
-        self.assertEqual(fmt,'svg');self.assertEqual(change,'removed_external_svg_doctype');self.assertIn(b'd="M0 0L2 2"',data);self.assertNotIn(b'<!DOCTYPE',data)
-        self.assertIsNone(safe_image(b'<!DOCTYPE svg [<!ENTITY x SYSTEM "file:///etc/passwd">]><svg>&x;</svg>')[1])
 

@@ -3,7 +3,7 @@
 No API calls, credentials, user queries, drafts or application databases are exported.
 Existing runtime files are never overwritten.
 """
-import argparse,gzip,hashlib,json,os,sqlite3,tempfile,zipfile
+import argparse,hashlib,json,os,sqlite3,tempfile,zipfile
 from contextlib import closing
 from pathlib import Path
 try:

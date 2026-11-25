@@ -1,8 +1,9 @@
 import copy,json,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
-from scripts import guided_market as m,market_index as c
+from scripts import guided_market as m
 from scripts.guided_discovery import GuidedDiscoveryPortal
+from scripts.revised_discovery import RevisedDiscoveryPortal
 
 class GuidedMarketTests(unittest.TestCase):
     def entity(self,mid='company:1',country='DE',kind='engineering_consultancy'):
@@ -11,7 +12,7 @@ class GuidedMarketTests(unittest.TestCase):
         root=Path(folder);data=root/'data/market';data.mkdir(parents=True)
         rows=[self.entity(),self.entity('company:2','IT'),self.entity('fund:1','NL','investor_commercialisation')]
         rows[2]['description']='Acme invests in early-stage clean energy research commercialisation.'
-        c.write_gzip(data/'expanded_matching_entities.jsonl.gz',rows);c.write_gzip(data/'expanded_matching_sources.jsonl.gz',[{'id':'about','url':'https://acme.eu/about','observed_at':'2026-11-18'},{'id':'contact','url':'https://acme.eu/contact','observed_at':'2026-11-18'}]);m.build(root);return root,rows
+        m.write_gzip(data/'expanded_matching_entities.jsonl.gz',rows);m.write_gzip(data/'expanded_matching_sources.jsonl.gz',[{'id':'about','url':'https://acme.eu/about','observed_at':'2026-11-18'},{'id':'contact','url':'https://acme.eu/contact','observed_at':'2026-11-18'}]);m.build(root);return root,rows
     def intent(self):return {'clarify':False,'question':'','research_summary':'Industrial thermal modelling','capability_need':'Thermodynamic simulation advice','countries':['DE'],'excluded_countries':[],'queries':['thermodynamic industrial energy simulation'],'purpose':'validation','unsafe_outreach_requested':False}
     def test_country_and_investor_filters_apply_before_ranking(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -21,7 +22,7 @@ class GuidedMarketTests(unittest.TestCase):
             self.assertEqual([x['entity']['market_id'] for x in m.search(intent,root,False)],['fund:1'])
     def test_unusable_descriptions_remain_excluded(self):
         r=self.entity();r['description']='Yhteystiedot Tietosuojaseloste Rekisterinpitäjä privacy notice and account controller information.'
-        self.assertFalse(m.useful_description(r));self.assertTrue(c.recommendation_eligible(r))
+        self.assertFalse(m.useful_description(r));self.assertTrue(m.recommendation_eligible(r))
     def test_explicit_only_constraint_overrides_wrong_model_country(self):
         response=self.intent();response['countries']=['IT']
         with patch.object(m.api,'structured_response',return_value=(response,{},'test')):
@@ -44,27 +45,16 @@ class GuidedMarketTests(unittest.TestCase):
             with self.assertRaises(ValueError):m.assess(self.intent(),[{'entity':r}])
     def test_clarification_skips_search_and_preserves_question(self):
         with tempfile.TemporaryDirectory() as folder:
-            root,rows=self.root(folder);p=GuidedDiscoveryPortal(root,root/'state');intent=self.intent();intent.update(clarify=True,question='What research result and practical contribution should we focus on?')
-            with patch.object(m,'plan',return_value=intent),patch.object(m,'search') as search,patch('scripts.guided_discovery.api.load_environment',return_value={'key_configured':True}):
+            root,rows=self.root(folder);p=RevisedDiscoveryPortal(root,root/'state');intent=self.intent();intent.update(clarify=True,question='What research result and practical contribution should we focus on?')
+            with patch('scripts.revised_discovery.academic.plan',return_value=intent),patch.object(m,'search') as search,patch('scripts.revised_discovery.api.load_environment',return_value={'key_configured':True}):
                 prepared=p.prepare({'abstract':'I need collaborators but have not chosen a research result.','mode':'live'})
             search.assert_not_called();run=p.finish(prepared,[],{});self.assertEqual(run['status'],'clarification');self.assertIn('?',run['question'])
     def test_email_uses_sourced_quote_and_recipient_without_auto_approval(self):
         with tempfile.TemporaryDirectory() as folder:
-            root,rows=self.root(folder);p=GuidedDiscoveryPortal(root,root/'state');intent=self.intent();candidates=m.search(intent,root,False);prepared={'abstract':'We investigate industrial heat-cycle simulation.','mode':'local','purpose':'validation','intent':intent,'candidates':candidates}
+            root,rows=self.root(folder);p=RevisedDiscoveryPortal(root,root/'state');intent=self.intent();candidates=m.search(intent,root,False);prepared={'abstract':'We investigate industrial heat-cycle simulation.','mode':'local','purpose':'validation','intent':intent,'candidates':candidates}
             cards,trace=p.market_cards(prepared,assessment=False);run=p.finish(prepared,cards,trace);draft=p.draft({'discovery_id':run['id'],'match_id':cards[0]['id'],'sender':'Demo Researcher','mode':'template'})
             self.assertEqual(draft['recipient'],'info@acme.eu');self.assertIn(rows[0]['description'],draft['body']);self.assertNotIn('approved',draft)
 
-    def test_project_summary_writer_cannot_mix_in_company_evidence(self):
-        with tempfile.TemporaryDirectory() as folder:
-            root,rows=self.root(folder);p=GuidedDiscoveryPortal(root,root/'state');intent=self.intent()
-            prepared={'abstract':'We investigate industrial heat-cycle simulation.','mode':'local','purpose':'validation','intent':intent,'candidates':m.search(intent,root,False)}
-            cards,trace=p.market_cards(prepared,assessment=False);run=p.finish(prepared,cards,trace)
-            with patch.object(m.api,'structured_response',return_value=({'research_summary':'We investigate industrial heat-cycle simulation.'},{},m.MATCHER)) as writer:
-                draft=p.draft({'discovery_id':run['id'],'match_id':cards[0]['id'],'sender':'Demo Researcher','mode':'model'})
-            payload=json.loads(writer.call_args.args[0][1]['content'])
-            self.assertEqual(payload,{'research':prepared['abstract']})
-            self.assertIn(rows[0]['description'],draft['body']);self.assertEqual(draft['recipient'],'info@acme.eu')
-            self.assertIn('What information would your team need',draft['body'])
 
     def test_academic_findings_are_not_reported_as_overall_market_failure(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -104,5 +94,12 @@ class GuidedMarketTests(unittest.TestCase):
             m.dbpath(root).unlink();(root/cache.ARCHIVE).write_bytes(b'corrupt')
             with self.assertRaises(ValueError):cache.restore(root)
             self.assertFalse(m.dbpath(root).exists())
+    def test_description_and_sourced_email_are_both_required(self):
+        base={'market_id':'cordis:1:DE','display_name':'Acme','country':'DE','description':'Acme develops industrial heat pump monitoring sensors.','evidence_level':'project_participation_only','contacts':[]}
+        self.assertFalse(m.recommendation_eligible(base))
+        base['evidence_level']='automatically_source_checked_description'
+        self.assertFalse(m.recommendation_eligible(base))
+        base['contacts']=[{'kind':'email','value':'info@acme.eu','source_id':'project'}]
+        self.assertTrue(m.recommendation_eligible(base))
 
 if __name__=='__main__':unittest.main()

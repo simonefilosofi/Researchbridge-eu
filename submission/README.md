@@ -39,7 +39,7 @@ python3 -m unittest discover -s tests
 node tests/frontend_contract.js   # optional, requires Node.js
 ```
 
-84 offline Python tests cover retrieval, academic and market matching, source and
+68 offline Python tests cover retrieval, academic and market matching, source and
 recipient binding, the HTTP contract and delivery checks; the frontend contract
 checks email, image and contact-policy behaviour. No API key or network is needed.
 

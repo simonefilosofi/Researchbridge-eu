@@ -6,11 +6,6 @@ from pathlib import Path
 import urllib.error
 import urllib.request
 
-try:
-    from .execution_budget import current_budget
-except ImportError:
-    from execution_budget import current_budget
-
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_EMBEDDING_MODEL = 'text-embedding-3-small'
 DEFAULT_GENERATION_MODEL = 'gpt-5.4-nano-2026-03-17'
@@ -57,16 +52,7 @@ def request(endpoint, payload, timeout=90):
 
 
 def tracked_request(endpoint,payload,timeout=90):
-    budget=current_budget()
-    if budget is None:return request(endpoint,payload,timeout=timeout)
-    kind='embedding_calls' if endpoint=='embeddings' else 'model_calls'
-    event=budget.reserve(kind,payload['model']);event['usage']=None
-    try:
-        response=request(endpoint,payload,timeout=budget.timeout(min(timeout,25)))
-    except Exception:
-        event['status']='failed';raise
-    event.update(status='completed',usage=response.get('usage'))
-    return response
+    return request(endpoint,payload,timeout=timeout)
 
 
 def normalise(vector):
