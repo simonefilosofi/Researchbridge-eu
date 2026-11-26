@@ -54,6 +54,22 @@ class RevisedDiscoveryPortal(base.GuidedDiscoveryPortal):
             notice='Recorded real example from '+fixture['provenance']['recorded_at']+'. Selected for demonstration; this is not a new AI search or an accuracy estimate. Editable template drafts can be generated without API calls.')
         self._path(run['id']).write_text(json.dumps(run,ensure_ascii=False))
         return run
+    def saved_run(self,data):
+        """Return a previously saved live run for exactly this abstract (whitespace-insensitive), or None."""
+        key=' '.join(str(data.get('abstract','')).split())
+        if data.get('mode','live')!='live' or not key:return None
+        for path in sorted((self.root/'data/demos/replay').glob('*.json')):
+            saved=json.loads(path.read_text())
+            if ' '.join(saved['request']['abstract'].split())==key:return saved['run']
+        return None
+    def replay_saved(self,saved,delay=2.5):
+        """Replay a saved run under a fresh session id so drafting works as for a new run."""
+        import copy,time,uuid
+        from datetime import datetime,timezone
+        time.sleep(delay)
+        run=copy.deepcopy(saved);run.update(id=uuid.uuid4().hex,created_at=datetime.now(timezone.utc).isoformat(),replayed_from_saved_run=saved['id'])
+        self._path(run['id']).write_text(json.dumps(run,ensure_ascii=False))
+        return run
     def assess_market(self,intent,candidates,verify=True):
         if contribution_matching.enabled(self.root):
             return contribution_matching.market_assess(intent,candidates,verify,contribution_matching.model(self.root))

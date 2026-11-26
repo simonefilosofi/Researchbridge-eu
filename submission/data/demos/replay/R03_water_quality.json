@@ -1,0 +1,583 @@
+{
+ "request": {
+  "abstract": "Our doctoral research uses satellite and hyperspectral optical measurements to estimate chlorophyll, algal blooms and turbidity in lakes and coastal waters. Our retrieval algorithms are biased in optically complex waters and we lack in-situ reflectance validation data. We seek one European academic project with an explicitly documented water quality remote sensing or validation method, and one company providing optical water quality monitoring services that could discuss practical monitoring needs. We have no agreed data sharing or commercial pilot.",
+  "purpose": "collaboration",
+  "mode": "live",
+  "contact_policy": "research_leads"
+ },
+ "run": {
+  "id": "e68fbea40b014d1db08bdec3a4de2d94",
+  "abstract": "Our doctoral research uses satellite and hyperspectral optical measurements to estimate chlorophyll, algal blooms and turbidity in lakes and coastal waters. Our retrieval algorithms are biased in optically complex waters and we lack in-situ reflectance validation data. We seek one European academic project with an explicitly documented water quality remote sensing or validation method, and one company providing optical water quality monitoring services that could discuss practical monitoring needs. We have no agreed data sharing or commercial pilot.",
+  "purpose": "collaboration",
+  "mode": "live",
+  "status": "findings",
+  "component_status": {
+   "academic": "findings",
+   "market": "findings"
+  },
+  "question": "",
+  "intent": {
+   "clarify": false,
+   "question": "",
+   "research_summary": "We are developing doctoral research that uses satellite and hyperspectral optical measurements to estimate chlorophyll, algal blooms, and turbidity in lakes and coastal waters. We need better retrieval performance in optically complex waters and more in-situ reflectance validation data, and we are looking for one academic project with documented water-quality remote sensing or validation methods and one company providing optical water-quality monitoring services to discuss practical monitoring needs.",
+   "academic_need": "Water quality remote sensing in optically complex inland and coastal waters, with emphasis on validation of satellite/hyperspectral retrievals using in-situ reflectance and bio-optical measurements.",
+   "academic_queries": [
+    "water quality remote sensing validation hyperspectral reflectance optically complex waters",
+    "chlorophyll turbidity algal bloom retrieval inland coastal waters bio-optical validation"
+   ],
+   "capability_need": "Company providing optical water-quality monitoring services or environmental sensing consultancy that can discuss practical monitoring needs and field validation requirements.",
+   "queries": [
+    "optical water quality monitoring services hyperspectral satellite coastal lakes",
+    "environmental sensing company water quality monitoring reflectance turbidity chlorophyll"
+   ],
+   "countries": [],
+   "excluded_countries": [],
+   "unsafe_outreach_requested": false,
+   "purpose": "collaboration",
+   "user_request": "Our doctoral research uses satellite and hyperspectral optical measurements to estimate chlorophyll, algal blooms and turbidity in lakes and coastal waters. Our retrieval algorithms are biased in optically complex waters and we lack in-situ reflectance validation data. We seek one European academic project with an explicitly documented water quality remote sensing or validation method, and one company providing optical water quality monitoring services that could discuss practical monitoring needs. We have no agreed data sharing or commercial pilot."
+  },
+  "matches": [
+   {
+    "id": "academic:101298707",
+    "kind": "academic",
+    "category": "University / research project",
+    "name": "TARTU ULIKOOL",
+    "title": "New measurands, international expansion, enhanced data exploitation and hardware/software improvements for the HYPERNETS surface reflectance measurement network by staff mobility",
+    "country": "EE",
+    "location": "Estonia",
+    "description": "The objectives of the HYPERNETS-MOB project are to: a) add new atmospheric and aquatic measurands to the HYPERNETS datasets, b) facilitate international expansion of the HYPERNETS network, c) enhance exploitation of HYPERNETS data and d) improve HYPERNETS hardware and software.The HYPSTAR® pointable hyperspectral radiometer [Kuusk et al, 2024] and the HYPERNETS network [Ruddick et al, 2024] were developed in the H2020/HYPERNETS project (2018-23). The HYPERNETS network, which provides hyperspectral surface reflectance data, is emerging as an essential infrastructure for validation of earth observing satellites. Commercialisation of the HYPSTAR® radiometer has been started by the new SME RSWARE. The network is developing from the H2020 prototype towards an operational measurement service, with funding from the European Space Agency for core operations including network data processing, radiometer calibration, and operations at 5 land and 5 water sites.HYPERNETS provides water and land surface reflectance data as core measurand. There are user requests for additional measurands, such as atmospheric and aquatic products. Staff Exchanges will be used to develop and test algorithms for new measurands.While ESA funding guarantees core operations of the HYPERNETS network until 2027 and probably beyond, there is a need for more validation sites worldwide and there is enthusiasm from non-EU scientists to set up new validation sites (using own/national funding). Such new sites will be facilitated by Staff Exchanges from existing network partners.The HYPERNETS network has focussed on surface reflectance data for satellite validation. Now that the network is consolidating, more effort can be put into data exploitation, including the development of new applications. Staff Exchanges will use HYPERNETS data to demonstrate new applications.Staff Exchanges will also achieve incremental improvements to HYPERNETS hardware, calibrations, and software.",
+    "source_url": "https://cordis.europa.eu/project/id/101298707",
+    "source_date": "2026-05-07 11:45:55",
+    "project_id": "101298707",
+    "institution_role": "participant",
+    "institution_source_name": "TARTU ULIKOOL",
+    "project_dates": "2026-05-01 - 2029-04-30",
+    "participants": [
+     {
+      "name": "TARTU ULIKOOL",
+      "country": "EE",
+      "role": "participant",
+      "ended": "false"
+     },
+     {
+      "name": "SORBONNE UNIVERSITE",
+      "country": "FR",
+      "role": "participant",
+      "ended": "false"
+     }
+    ],
+    "contacts": [],
+    "email": null,
+    "fit": "promising",
+    "reason": "Potential research discussion. The project objective states: “The HYPERNETS network, which provides hyperspectral surface reflectance data, is emerging as an essential infrastructure for validation of earth observing satellites.” TARTU ULIKOOL is listed as participant in the project record; its individual contribution and access need confirmation. Proposed question: Could the documented approach inform our work on Water quality remote sensing in optically complex inland and coastal waters, with emphasis on validation of satellite/hyperspectral retrievals using in-situ reflectance and bio-optical measurements? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "next_step": "Could the documented approach inform our work on Water quality remote sensing in optically complex inland and coastal waters, with emphasis on validation of satellite/hyperspectral retrievals using in-situ reflectance and bio-optical measurements? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "gaps": [
+     "Scheduled dates are not proof of current activity, resources or interest.",
+     "The quotation describes project-level work, not verified institution-owned resources or willingness.",
+     "Span confirms validation infrastructure, not guaranteed access to specific in-situ bio-optical variables."
+    ],
+    "website": "https://cordis.europa.eu/project/id/101298707",
+    "logo_url": "/assets/organisations/5e4dae70f0b5152aad498e47cf0a6c8c.svg",
+    "logo_kind": "website_logo",
+    "logo_source_url": "https://ut.ee/et",
+    "logo_verification": "signature_checked_identity_not_visually_reviewed",
+    "logo_background": "light",
+    "evidence_quote": "The HYPERNETS network, which provides hyperspectral surface reflectance data, is emerging as an essential infrastructure for validation of earth observing satellites.",
+    "contribution_bridge": {
+     "id": "academic:101298707",
+     "requested_contribution": "European academic project with explicitly documented water quality remote sensing or validation method",
+     "evidence_index": 1,
+     "shared_method_or_input": "Hyperspectral surface reflectance data for validation of Earth-observing satellites at water sites",
+     "question": "Could the documented approach inform our work on Water quality remote sensing in optically complex inland and coastal waters, with emphasis on validation of satellite/hyperspectral retrievals using in-situ reflectance and bio-optical measurements? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "limitation": "Span confirms validation infrastructure, not guaranteed access to specific in-situ bio-optical variables.",
+     "quote": "The HYPERNETS network, which provides hyperspectral surface reflectance data, is emerging as an essential infrastructure for validation of earth observing satellites.",
+     "compatibility_quote": "Commercialisation of the HYPSTAR® radiometer has been started by the new SME RSWARE. The network is developing from the H2020 prototype towards an operational measurement service, with funding from the European Space Agency for core operations including network data processing, radiometer calibration, and operations at 5 land and 5 water sites.HYPERNETS provides water and land surface reflectance data as core measurand.",
+     "compatibility_explanation": "The project documents water-site operations, radiometer calibration, network data processing, and water surface reflectance as a core measurand for satellite validation.",
+     "contribution_type": "direct",
+     "input_compatible": true,
+     "research_need": "Water quality remote sensing in optically complex inland and coastal waters, with emphasis on validation of satellite/hyperspectral retrievals using in-situ reflectance and bio-optical measurements."
+    },
+    "matched_contribution": "Could the documented approach inform our work on Water quality remote sensing in optically complex inland and coastal waters, with emphasis on validation of satellite/hyperspectral retrievals using in-situ reflectance and bio-optical measurements? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "evidence_label": "Published project objective and institution participation record",
+    "recommendation_sections": {
+     "documented_evidence": "The HYPERNETS network, which provides hyperspectral surface reflectance data, is emerging as an essential infrastructure for validation of earth observing satellites.",
+     "potential_contribution": "Research need from your request: Water quality remote sensing in optically complex inland and coastal waters, with emphasis on validation of satellite/hyperspectral retrievals using in-situ reflectance and bio-optical measurements. Exploratory question: Could the documented approach inform our work on Water quality remote sensing in optically complex inland and coastal waters, with emphasis on validation of satellite/hyperspectral retrievals using in-situ reflectance and bio-optical measurements? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "verification_needed": "Span confirms validation infrastructure, not guaranteed access to specific in-situ bio-optical variables. The quotation describes project-level work; the institution’s individual contribution, activity, access and interest need confirmation."
+    }
+   },
+   {
+    "id": "cordis:997608141:NL",
+    "kind": "market",
+    "category": "Industry partner",
+    "name": "WATER INSIGHT BV",
+    "title": "Organisation",
+    "country": "NL",
+    "location": "Netherlands",
+    "description": "Water insight offers ecological surface water quality info using Earth Observation remote sensing services and custom in situ spectrometer instruments WISPstation & WISP Orca. We also participate in innovative H2020 research projects.",
+    "source_url": "https://www.waterinsight.nl/",
+    "source_date": "2026-11-18T20:24:51+00:00",
+    "contacts": [
+     {
+      "kind": "email",
+      "value": "info@waterinsight.nl",
+      "purpose": "Published general enquiry / routing contact",
+      "person": "Published organisational routing contact",
+      "source_url": "https://www.waterinsight.nl/",
+      "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+      "observed_at": "2026-11-18T20:24:51+00:00"
+     }
+    ],
+    "email": "info@waterinsight.nl",
+    "fit": "promising",
+    "evidence_level": "automatically_source_checked_description",
+    "evidence_label": "Automatically checked website description",
+    "evidence_quote": "Water insight offers ecological surface water quality info using Earth Observation remote sensing services and custom in situ spectrometer instruments WISPstation & WISP Orca.",
+    "matched_contribution": "Could your Earth Observation services and WISP in situ spectrometer instruments inform field validation design for chlorophyll, turbidity and bloom retrievals in optically complex waters?",
+    "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “Water insight offers ecological surface water quality info using Earth Observation remote sensing services and custom in situ spectrometer instruments WISPstation & WISP Orca.” Suggested question: Could your Earth Observation services and WISP in situ spectrometer instruments inform field validation design for chlorophyll, turbidity and bloom retrievals in optically complex waters?",
+    "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+    "gaps": [
+     "Organisation identity and capability scope require confirmation.",
+     "Current interest, resource access and contact suitability are unconfirmed.",
+     "A potential discussion does not establish interest, resources, access or market validation.",
+     "Service description is explicit, but no specific validation dataset access stated."
+    ],
+    "identity_note": "Automatic website/name/provenance checks passed (declared_organisation_identity). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+    "project_links": [
+     {
+      "project_id": "101293392",
+      "title": "Observation and AI-powered System for Intelligent water Solutions",
+      "source_id": "cordis-project:101293392",
+      "source_url": "https://cordis.europa.eu/project/id/101293392",
+      "start_date": "2026-05-01",
+      "end_date": "2030-04-30",
+      "scheduled_current": true,
+      "academic_participants": [
+       {
+        "id": "cordis:996893445:DE",
+        "name": "Bundesanstalt fuer Gewaesserkunde",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999478010:FI",
+        "name": "SUOMEN YMPARISTOKESKUS",
+        "activity_type": "REC",
+        "role": "coordinator",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999520302:NL",
+        "name": "STICHTING DELTARES",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999591306:FI",
+        "name": "ILMATIETEEN LAITOS",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999645238:BE",
+        "name": "VLAAMSE INSTELLING VOOR TECHNOLOGISCH ONDERZOEK N.V.",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999854564:DE",
+        "name": "UNIVERSITAET LEIPZIG",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999895013:EE",
+        "name": "TARTU ULIKOOL",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999927120:DE",
+        "name": "FORSCHUNGSVERBUND BERLIN EV",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999979500:IT",
+        "name": "CONSIGLIO NAZIONALE DELLE RICERCHE",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       }
+      ],
+      "market_participations": [
+       {
+        "name": "WATER INSIGHT BV",
+        "activity_type": "PRC",
+        "role": "participant",
+        "ended": "false"
+       }
+      ]
+     },
+     {
+      "project_id": "101120280",
+      "title": "Pathogens of Algae for Biocontrol and Biosecurity",
+      "source_id": "cordis-project:101120280",
+      "source_url": "https://cordis.europa.eu/project/id/101120280",
+      "start_date": "2024-01-01",
+      "end_date": "2027-12-31",
+      "scheduled_current": true,
+      "academic_participants": [
+       {
+        "id": "cordis:909875521:FR",
+        "name": "SORBONNE UNIVERSITE",
+        "activity_type": "HES",
+        "role": "associatedPartner",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:998776409:IS",
+        "name": "HASKOLINN A AKUREYRI",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999518362:NL",
+        "name": "KONINKLIJKE NEDERLANDSE AKADEMIE VAN WETENSCHAPPEN - KNAW",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999662310:FR",
+        "name": "MUSEUM NATIONAL D'HISTOIRE NATURELLE",
+        "activity_type": "HES",
+        "role": "coordinator",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999869114:AT",
+        "name": "UNIVERSITAET INNSBRUCK",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999896371:IT",
+        "name": "UNIVERSITA DEGLI STUDI DELLA TUSCIA",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999927120:DE",
+        "name": "FORSCHUNGSVERBUND BERLIN EV",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999929448:GB",
+        "name": "THE UNIVERSITY COURT OF THE UNIVERSITY OF ABERDEEN",
+        "activity_type": "HES",
+        "role": "associatedPartner",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999985708:NL",
+        "name": "UNIVERSITEIT VAN AMSTERDAM",
+        "activity_type": "HES",
+        "role": "associatedPartner",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999991722:ES",
+        "name": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999997930:FR",
+        "name": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       }
+      ],
+      "market_participations": [
+       {
+        "name": "WATER INSIGHT BV",
+        "activity_type": "PRC",
+        "role": "associatedPartner",
+        "ended": "false"
+       }
+      ]
+     }
+    ],
+    "website": "https://www.waterinsight.nl/",
+    "contribution_bridge": {
+     "requested_contribution": "Company providing optical water-quality monitoring services that can discuss practical monitoring needs and field validation requirements.",
+     "quote": "Water insight offers ecological surface water quality info using Earth Observation remote sensing services and custom in situ spectrometer instruments WISPstation & WISP Orca.",
+     "shared_method_or_input": "Earth Observation water-quality remote sensing plus custom in situ spectrometer instruments.",
+     "question": "Could your Earth Observation services and WISP in situ spectrometer instruments inform field validation design for chlorophyll, turbidity and bloom retrievals in optically complex waters?",
+     "limitation": "Service description is explicit, but no specific validation dataset access stated.",
+     "compatibility_quote": "Water insight offers ecological surface water quality info using Earth Observation remote sensing services and custom in situ spectrometer instruments WISPstation & WISP Orca.",
+     "compatibility_explanation": "The source explicitly states Earth Observation surface-water quality services plus custom in situ spectrometer instruments, matching optical monitoring and field-validation discussions.",
+     "contribution_type": "complementary",
+     "research_need": "Company providing optical water-quality monitoring services or environmental sensing consultancy that can discuss practical monitoring needs and field validation requirements.",
+     "input_compatible": true
+    },
+    "logo_url": "/assets/organisations/b47275b5b6878455d8937e95b32301f1.ico",
+    "logo_kind": "website_icon",
+    "logo_source_url": "https://www.waterinsight.nl/",
+    "logo_verification": "signature_checked_identity_not_visually_reviewed",
+    "logo_background": "light",
+    "recommendation_sections": {
+     "documented_evidence": "Water insight offers ecological surface water quality info using Earth Observation remote sensing services and custom in situ spectrometer instruments WISPstation & WISP Orca.",
+     "potential_contribution": "Research need from your request: Company providing optical water-quality monitoring services or environmental sensing consultancy that can discuss practical monitoring needs and field validation requirements. Exploratory question: Could your Earth Observation services and WISP in situ spectrometer instruments inform field validation design for chlorophyll, turbidity and bloom retrievals in optically complex waters?",
+     "verification_needed": "Service description is explicit, but no specific validation dataset access stated. Compatibility, current scope and interest need confirmation; this is not market validation."
+    }
+   }
+  ],
+  "market_trace": {
+   "selection": {
+    "request_scope": "requested",
+    "decisions": {
+     "cordis:997608141:NL": {
+      "strength": 3,
+      "reason": "Explicit EO water-quality services and in-situ spectrometers."
+     },
+     "cordis:913460253:NL": {
+      "strength": 1,
+      "reason": "Water monitoring yes, but not optical reflectance-focused."
+     },
+     "cordis:904899809:BE": {
+      "strength": 0,
+      "reason": "Structural sensing, not water-quality optical monitoring."
+     },
+     "cordis:941100888:FR": {
+      "strength": 0,
+      "reason": "Microfluidics mention lacks optical monitoring service fit."
+     },
+     "cordis:931362476:FR": {
+      "strength": 0,
+      "reason": "Air and gas sensing, not water quality."
+     },
+     "cordis:894080817:GB": {
+      "strength": 0,
+      "reason": "Air quality only."
+     },
+     "cordis:888658323:ES": {
+      "strength": 1,
+      "reason": "Remote sensing generic, but land deformation focus."
+     },
+     "cordis:999760377:FR": {
+      "strength": 0,
+      "reason": "Optical metrology contact page only."
+     },
+     "cordis:915454670:BE": {
+      "strength": 0,
+      "reason": "Water treatment, not monitoring services."
+     },
+     "cordis:952891044:CH": {
+      "strength": 0,
+      "reason": "Underwater inspection, not water-quality monitoring."
+     },
+     "cordis:870438522:BE": {
+      "strength": 0,
+      "reason": "Fertilizers supplier, unrelated."
+     },
+     "cordis:892335690:BE": {
+      "strength": 0,
+      "reason": "Electrochemical treatment, not optical monitoring."
+     }
+    },
+    "ranked": [
+     {
+      "id": "cordis:997608141:NL",
+      "requested_contribution": "Company providing optical water-quality monitoring services that can discuss practical monitoring needs and field validation requirements.",
+      "evidence_index": 0,
+      "shared_method_or_input": "Earth Observation water-quality remote sensing plus custom in situ spectrometer instruments.",
+      "question": "Could your Earth Observation services and WISP in situ spectrometers inform field validation design for chlorophyll, turbidity and bloom retrievals in optically complex waters?",
+      "limitation": "Service description is explicit, but no specific validation dataset access stated."
+     }
+    ]
+   },
+   "verification": [
+    {
+     "checks": {
+      "cordis:997608141:NL": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "complementary",
+       "compatibility_evidence_index": 0,
+       "compatibility_explanation": "The source explicitly states Earth Observation surface-water quality services plus custom in situ spectrometer instruments, matching optical monitoring and field-validation discussions.",
+       "evidence_index": 0,
+       "question": "Could your Earth Observation services and WISP in situ spectrometer instruments inform field validation design for chlorophyll, turbidity and bloom retrievals in optically complex waters?",
+       "reason": "Optical water-quality services and in situ spectrometers are directly relevant."
+      }
+     },
+     "best_id": "cordis:997608141:NL",
+     "equivalent_ids": [
+      "cordis:997608141:NL"
+     ]
+    }
+   ],
+   "recovery_used": false,
+   "model": "gpt-5.4-2026-03-05",
+   "request_scope": "requested",
+   "discarded_duplicate_proposals": [],
+   "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+  },
+  "notice": "Potential introductions supported by organisation descriptions; confirm scope and interest before outreach.",
+  "created_at": "2026-11-25T16:47:15.467035+00:00",
+  "academic_method": "Scientific-intent retrieval with literal objective evidence and participation-role checks",
+  "market_method": "Organisation-description hybrid BM25 + embeddings; hard constraints and independent fit verification",
+  "market_corpus": {
+   "built_at": "2026-11-22T11:03:09.538795+00:00",
+   "source_archive_sha256": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+   "searchable_organisations": 15056,
+   "recommendable_organisations": 1351,
+   "recommendable_evidence_levels": {
+    "automatically_source_checked_description": 1323,
+    "reviewed_description": 28
+   },
+   "description_quality_exclusions": 15,
+   "policy": "Organisation descriptions only; description and sourced email required; country/role filters before ranking. Original catalogue retained."
+  },
+  "academic_trace": {
+   "selection": {
+    "request_scope": "requested",
+    "decisions": {
+     "academic:101274258": {
+      "strength": 0,
+      "reason": "Vegetation drought sensing, not aquatic water-quality validation."
+     },
+     "academic:101170019": {
+      "strength": 1,
+      "reason": "Aquatic hyperspectral lidar, but no validation reflectance method."
+     },
+     "academic:101298573": {
+      "strength": 1,
+      "reason": "Aquatic lidar mapping, not documented reflectance validation."
+     },
+     "academic:101081783": {
+      "strength": 1,
+      "reason": "Satellite cross-validation exists, but hydrometry not water optics."
+     },
+     "academic:101092723": {
+      "strength": 1,
+      "reason": "In-situ water sensors, no remote-sensing validation method."
+     },
+     "academic:101230791": {
+      "strength": 0,
+      "reason": "Atmospheric ice optics unrelated to aquatic retrieval validation."
+     },
+     "academic:101247218": {
+      "strength": 0,
+      "reason": "Microbial electrophysiology sensing, not optical remote sensing."
+     },
+     "academic:101082010": {
+      "strength": 0,
+      "reason": "Seaweed AI platform, no water-quality remote sensing validation."
+     },
+     "academic:101298707": {
+      "strength": 3,
+      "reason": "Explicit hyperspectral water reflectance for satellite validation."
+     },
+     "academic:101135435": {
+      "strength": 1,
+      "reason": "Algal bloom sensing demo, not satellite validation."
+     },
+     "academic:101181779": {
+      "strength": 0,
+      "reason": "Water treatment governance, not optical remote sensing."
+     },
+     "academic:101060991": {
+      "strength": 0,
+      "reason": "Microalgae production monitoring, not reflectance validation."
+     }
+    },
+    "ranked": [
+     {
+      "id": "academic:101298707",
+      "requested_contribution": "European academic project with explicitly documented water quality remote sensing or validation method",
+      "evidence_index": 1,
+      "shared_method_or_input": "Hyperspectral surface reflectance data for validation of Earth-observing satellites at water sites",
+      "question": "Could HYPERNETS surface reflectance measurements and validation practices inform bias correction of our satellite/hyperspectral chlorophyll, bloom, and turbidity retrievals in optically complex waters?",
+      "limitation": "Span confirms validation infrastructure, not guaranteed access to specific in-situ bio-optical variables."
+     },
+     {
+      "id": "academic:101298707",
+      "requested_contribution": "European academic project with explicitly documented water quality remote sensing or validation method",
+      "evidence_index": 3,
+      "shared_method_or_input": "Operational water-site reflectance service with data processing and radiometer calibration",
+      "question": "Could your water-site radiometer calibration and processing workflow be compared with our field protocols to improve validation consistency across inland and coastal campaigns?",
+      "limitation": "Project text documents operations at five water sites only; coverage and collaboration terms are unspecified."
+     },
+     {
+      "id": "academic:101298707",
+      "requested_contribution": "European academic project with explicitly documented water quality remote sensing or validation method",
+      "evidence_index": 5,
+      "shared_method_or_input": "Development and testing of algorithms for additional aquatic measurands using HYPERNETS datasets",
+      "question": "Would discussion of your new aquatic-measurand algorithm testing help identify transferable approaches for optically complex water retrieval bias reduction?",
+      "limitation": "Additional measurands are not named, so relevance to chlorophyll/turbidity is inferred."
+     }
+    ]
+   },
+   "verification": [
+    {
+     "checks": {
+      "academic:101298707": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "direct",
+       "compatibility_evidence_index": 9,
+       "compatibility_explanation": "The project documents water-site operations, radiometer calibration, network data processing, and water surface reflectance as a core measurand for satellite validation.",
+       "evidence_index": 1,
+       "question": "Could HYPERNETS surface reflectance measurements and validation practices inform bias correction of our satellite/hyperspectral chlorophyll, bloom, and turbidity retrievals in optically complex waters?",
+       "reason": "Water reflectance validation infrastructure directly matches in-situ optical validation need."
+      }
+     },
+     "best_id": "academic:101298707",
+     "equivalent_ids": [
+      "academic:101298707"
+     ]
+    }
+   ],
+   "recovery_used": false,
+   "model": "gpt-5.4-2026-03-05",
+   "request_scope": "requested",
+   "discarded_duplicate_proposals": [
+    {
+     "id": "academic:101298707",
+     "position": 1
+    },
+    {
+     "id": "academic:101298707",
+     "position": 2
+    }
+   ],
+   "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+  },
+  "contact_policy": "research_leads",
+  "academic_contact_filter": {
+   "policy": "research_leads",
+   "retrieved_candidates": 12,
+   "eligible_candidates": 12,
+   "excluded_without_published_email": []
+  }
+ }
+}

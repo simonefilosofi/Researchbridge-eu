@@ -1,0 +1,503 @@
+{
+ "request": {
+  "abstract": "Our PhD project studies the durability of fuel cell systems and hydrogen storage for zero-emission drones and light aircraft. We measure stack voltage degradation under rapid load cycling and model how hydrogen supply limits flight endurance, but our models do not yet capture real mission profiles. We are looking for one European academic project with a documented fuel cell durability or testing method, and one hydrogen or fuel cell company that could give feedback on realistic operating profiles. No pilot or industrial data access has been agreed.",
+  "purpose": "collaboration",
+  "mode": "live",
+  "contact_policy": "research_leads"
+ },
+ "run": {
+  "id": "d8240e12b16642b4819eca0f233c06e4",
+  "abstract": "Our PhD project studies the durability of fuel cell systems and hydrogen storage for zero-emission drones and light aircraft. We measure stack voltage degradation under rapid load cycling and model how hydrogen supply limits flight endurance, but our models do not yet capture real mission profiles. We are looking for one European academic project with a documented fuel cell durability or testing method, and one hydrogen or fuel cell company that could give feedback on realistic operating profiles. No pilot or industrial data access has been agreed.",
+  "purpose": "collaboration",
+  "mode": "live",
+  "status": "findings",
+  "component_status": {
+   "academic": "findings",
+   "market": "findings"
+  },
+  "question": "",
+  "intent": {
+   "clarify": false,
+   "question": "",
+   "research_summary": "We are studying the durability of fuel cell systems and hydrogen storage for zero-emission drones and light aircraft. We measure stack voltage degradation under rapid load cycling and model how hydrogen supply limits flight endurance, but our models do not yet capture real mission profiles.",
+   "academic_need": "Fuel cell durability and testing methods for aerospace electrification, especially under rapid load cycling and mission-profile operation.",
+   "academic_queries": [
+    "fuel cell durability testing rapid load cycling aerospace",
+    "hydrogen fuel cell degradation mission profile modelling"
+   ],
+   "capability_need": "European company active in hydrogen or fuel cell systems for aviation or unmanned aircraft, able to provide feedback on realistic operating profiles.",
+   "queries": [
+    "hydrogen fuel cell aviation company Europe",
+    "fuel cell drone light aircraft operating profiles company"
+   ],
+   "countries": [],
+   "excluded_countries": [],
+   "unsafe_outreach_requested": false,
+   "purpose": "collaboration",
+   "user_request": "Our PhD project studies the durability of fuel cell systems and hydrogen storage for zero-emission drones and light aircraft. We measure stack voltage degradation under rapid load cycling and model how hydrogen supply limits flight endurance, but our models do not yet capture real mission profiles. We are looking for one European academic project with a documented fuel cell durability or testing method, and one hydrogen or fuel cell company that could give feedback on realistic operating profiles. No pilot or industrial data access has been agreed."
+  },
+  "matches": [
+   {
+    "id": "academic:101137965",
+    "kind": "academic",
+    "category": "University / research project",
+    "name": "EPFL",
+    "title": "Hydrogen PEM fuel cell stack for marine applications",
+    "country": "CH",
+    "location": "Switzerland",
+    "description": "The overarching objective of the H2MARINE project is to design, build, test and validate two (2) PEM stacks generating 250 - 300 kW electric power designed for marine applications. The H2MARINE project takes a top-down approach, building on a proof of concept of two PEM stacks that are developed in the EU and Switzerland. The H2MARINE project will: Identify the requirements for the tests and conditions as well as load curves that the FC stacks will have to be tested against with the integrated knowledge of a major ship building industry (ThyssenKrupp Marine Systems) and ship owners (Cleos) representing Gaslog, Drylog Ltd. And Olympic Shipping (totaling more than 100 large ships). - Both PowerCell and EHGroup stack manufactures will benefit from a great consortium surrounding their development, testing and upscaling with unique testing facilities (Beyond Gravity, ZSW, Greenerity, University of Freiburg), industrial partners like DANA, upscaling capacities of stacks by CERTH, EPFL and novel diagnostics development by VTT. This will allow them to enhance the state of the art (SoA) of PEMFC stacks, advance and scale up the system to reach ambitious targets set in the call which will be disseminated by CLUBE member of numerous FCH projects. - Test the proposed solutions in relevant environment/ecosystem, which are designed to fully represent the actual implementation conditions. - Design the stack modules in an optimum manner for up-scaling up to 10MW power train systems. - Test several diagnostics for the stack and overall system integrity as well as for the health status prognosis of critical components.- Assess the technology and economic feasibility of the solution, in order to know its valuable end-use, which will allow the partners to research the potential market/s and identification of the best opportunities.",
+    "source_url": "https://cordis.europa.eu/project/id/101137965",
+    "source_date": "2026-06-17 15:02:31",
+    "project_id": "101137965",
+    "institution_role": "associatedPartner",
+    "institution_source_name": "ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE",
+    "project_dates": "2024-01-01 - 2027-06-30",
+    "participants": [
+     {
+      "name": "ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE",
+      "country": "CH",
+      "role": "associatedPartner",
+      "ended": "false"
+     },
+     {
+      "name": "ALBERT-LUDWIGS-UNIVERSITAET FREIBURG",
+      "country": "DE",
+      "role": "participant",
+      "ended": "false"
+     }
+    ],
+    "contacts": [
+     {
+      "kind": "email",
+      "value": "info.tto@epfl.ch",
+      "purpose": "Technology-transfer office",
+      "person": "Technology Transfer Office",
+      "source_url": "https://www.epfl.ch/research/technology-transfer/contact-the-tto/",
+      "institution_id": "university:epfl",
+      "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+      "observed_at": "2026-11-18T12:57:02.267113+00:00",
+      "priority": 30
+     },
+     {
+      "kind": "email",
+      "value": "mauro.lattuada@epfl.ch",
+      "purpose": "Technology Transfer Manager",
+      "person": "Mauro Lattuada",
+      "source_url": "https://www.epfl.ch/research/technology-transfer/contact-the-tto/",
+      "institution_id": "university:epfl",
+      "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+      "observed_at": "2026-11-18T12:57:02.267113+00:00",
+      "priority": 30
+     }
+    ],
+    "email": "info.tto@epfl.ch",
+    "fit": "promising",
+    "reason": "Potential research discussion. The project objective states: “The H2MARINE project will: Identify the requirements for the tests and conditions as well as load curves that the FC stacks will have to be tested against with the integrated knowledge of a major ship building industry (ThyssenKrupp Marine Systems) and ship owners (Cleos) representing Gaslog, Drylog Ltd.” EPFL is listed as associatedPartner in the project record; its individual contribution and access need confirmation. Proposed question: Could the documented approach inform our work on Fuel cell durability and testing methods for aerospace electrification, especially under rapid load cycling and mission-profile operation? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "next_step": "Could the documented approach inform our work on Fuel cell durability and testing methods for aerospace electrification, especially under rapid load cycling and mission-profile operation? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "gaps": [
+     "Scheduled dates are not proof of current activity, resources or interest.",
+     "The quotation describes project-level work, not verified institution-owned resources or willingness.",
+     "Marine duty cycles and very high power scale differ from aerospace."
+    ],
+    "website": "https://cordis.europa.eu/project/id/101137965",
+    "logo_url": "/assets/organisations/7c6fbcbb18452b73f5a32b17f8abfd8c.svg",
+    "logo_kind": "official_logo",
+    "logo_source_url": "https://www.epfl.ch/about/overview/identity/",
+    "logo_verification": "official_page_identity_inspected",
+    "logo_background": "light",
+    "evidence_quote": "The H2MARINE project will: Identify the requirements for the tests and conditions as well as load curves that the FC stacks will have to be tested against with the integrated knowledge of a major ship building industry (ThyssenKrupp Marine Systems) and ship owners (Cleos) representing Gaslog, Drylog Ltd.",
+    "contribution_bridge": {
+     "id": "academic:101137965",
+     "requested_contribution": "Documented fuel cell durability or testing method",
+     "evidence_index": 2,
+     "shared_method_or_input": "Load curves and test conditions for PEM stack testing under implementation-like conditions",
+     "question": "Could the documented approach inform our work on Fuel cell durability and testing methods for aerospace electrification, especially under rapid load cycling and mission-profile operation? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "limitation": "Marine duty cycles and very high power scale differ from aerospace.",
+     "quote": "The H2MARINE project will: Identify the requirements for the tests and conditions as well as load curves that the FC stacks will have to be tested against with the integrated knowledge of a major ship building industry (ThyssenKrupp Marine Systems) and ship owners (Cleos) representing Gaslog, Drylog Ltd.",
+     "compatibility_quote": "The H2MARINE project will: Identify the requirements for the tests and conditions as well as load curves that the FC stacks will have to be tested against with the integrated knowledge of a major ship building industry (ThyssenKrupp Marine Systems) and ship owners (Cleos) representing Gaslog, Drylog Ltd.",
+     "compatibility_explanation": "Explicitly defines stack test requirements, conditions, and load curves for PEM stacks under implementation-like conditions, which matches mission-profile durability-testing needs despite marine context.",
+     "contribution_type": "direct",
+     "input_compatible": true,
+     "research_need": "Fuel cell durability and testing methods for aerospace electrification, especially under rapid load cycling and mission-profile operation."
+    },
+    "matched_contribution": "Could the documented approach inform our work on Fuel cell durability and testing methods for aerospace electrification, especially under rapid load cycling and mission-profile operation? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "evidence_label": "Published project objective and institution participation record",
+    "recommendation_sections": {
+     "documented_evidence": "The H2MARINE project will: Identify the requirements for the tests and conditions as well as load curves that the FC stacks will have to be tested against with the integrated knowledge of a major ship building industry (ThyssenKrupp Marine Systems) and ship owners (Cleos) representing Gaslog, Drylog Ltd.",
+     "potential_contribution": "Research need from your request: Fuel cell durability and testing methods for aerospace electrification, especially under rapid load cycling and mission-profile operation. Exploratory question: Could the documented approach inform our work on Fuel cell durability and testing methods for aerospace electrification, especially under rapid load cycling and mission-profile operation? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "verification_needed": "Marine duty cycles and very high power scale differ from aerospace. The quotation describes project-level work; the institution’s individual contribution, activity, access and interest need confirmation."
+    }
+   },
+   {
+    "id": "cordis:886034085:FR",
+    "kind": "market",
+    "category": "Industry partner",
+    "name": "H3 DYNAMICS",
+    "title": "Organisation",
+    "country": "FR",
+    "location": "France",
+    "description": "Original Equipment Manufacturer for hydrogen fuel cell systems for aircraft and drones, and airport infrastructure solutions.",
+    "source_url": "https://www.h3dynamics.com/aboutus",
+    "source_date": "2026-11-18T21:36:47.357331+00:00",
+    "contacts": [
+     {
+      "kind": "email",
+      "value": "contact@h3dynamics.com",
+      "purpose": "Published general enquiry / routing contact",
+      "person": "Published organisational routing contact",
+      "source_url": "https://www.h3dynamics.com/contact",
+      "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+      "observed_at": "2026-11-18T21:36:47.105082+00:00"
+     }
+    ],
+    "email": "contact@h3dynamics.com",
+    "fit": "promising",
+    "evidence_level": "automatically_source_checked_description",
+    "evidence_label": "Automatically checked website description",
+    "evidence_quote": "Original Equipment Manufacturer for hydrogen fuel cell systems for aircraft and drones, and airport infrastructure solutions.",
+    "matched_contribution": "Could an aircraft-and-drone fuel-cell OEM comment on representative mission power-demand and hydrogen-use profiles for small UAV or light-aircraft operation?",
+    "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “Original Equipment Manufacturer for hydrogen fuel cell systems for aircraft and drones, and airport infrastructure solutions.” Suggested question: Could an aircraft-and-drone fuel-cell OEM comment on representative mission power-demand and hydrogen-use profiles for small UAV or light-aircraft operation?",
+    "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+    "gaps": [
+     "Organisation identity and capability scope require confirmation.",
+     "Current interest, resource access and contact suitability are unconfirmed.",
+     "A potential discussion does not establish interest, resources, access or market validation.",
+     "No explicit statement of profile-sharing or testing capability."
+    ],
+    "identity_note": "Automatic website/name/provenance checks passed (name_in_site_title). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+    "project_links": [
+     {
+      "project_id": "101192497",
+      "title": "Versatile Hydrogen Transfer for Transport Applications",
+      "source_id": "cordis-project:101192497",
+      "source_url": "https://cordis.europa.eu/project/id/101192497",
+      "start_date": "2025-12-01",
+      "end_date": "2029-11-30",
+      "scheduled_current": true,
+      "academic_participants": [
+       {
+        "id": "cordis:916248033:BE",
+        "name": "EUROPEAN RESEARCH INSTITUTE FOR GAS AND ENERGY INNOVATION",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999958063:FR",
+        "name": "INSTITUT NATIONAL DE L ENVIRONNEMENT INDUSTRIEL ET DES RISQUES - INERIS",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999974747:DE",
+        "name": "UNIVERSITY OF STUTTGART",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999989782:NL",
+        "name": "RIJKSUNIVERSITEIT GRONINGEN",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       }
+      ],
+      "market_participations": [
+       {
+        "name": "H3 DYNAMICS",
+        "activity_type": "PRC",
+        "role": "participant",
+        "ended": "false"
+       }
+      ]
+     }
+    ],
+    "website": "https://www.h3dynamics.com/aboutus",
+    "contribution_bridge": {
+     "requested_contribution": "feedback on realistic operating profiles",
+     "quote": "Original Equipment Manufacturer for hydrogen fuel cell systems for aircraft and drones, and airport infrastructure solutions.",
+     "shared_method_or_input": "hydrogen fuel cell systems for aircraft and drones",
+     "question": "Could an aircraft-and-drone fuel-cell OEM comment on representative mission power-demand and hydrogen-use profiles for small UAV or light-aircraft operation?",
+     "limitation": "No explicit statement of profile-sharing or testing capability.",
+     "compatibility_quote": "Original Equipment Manufacturer for hydrogen fuel cell systems for aircraft and drones, and airport infrastructure solutions.",
+     "compatibility_explanation": "As an OEM for hydrogen fuel cell systems for aircraft and drones, they plausibly work with mission power-demand and hydrogen-use profiles in the exact application domain.",
+     "contribution_type": "direct",
+     "research_need": "European company active in hydrogen or fuel cell systems for aviation or unmanned aircraft, able to provide feedback on realistic operating profiles.",
+     "input_compatible": true
+    },
+    "recommendation_sections": {
+     "documented_evidence": "Original Equipment Manufacturer for hydrogen fuel cell systems for aircraft and drones, and airport infrastructure solutions.",
+     "potential_contribution": "Research need from your request: European company active in hydrogen or fuel cell systems for aviation or unmanned aircraft, able to provide feedback on realistic operating profiles. Exploratory question: Could an aircraft-and-drone fuel-cell OEM comment on representative mission power-demand and hydrogen-use profiles for small UAV or light-aircraft operation?",
+     "verification_needed": "No explicit statement of profile-sharing or testing capability. Compatibility, current scope and interest need confirmation; this is not market validation."
+    }
+   }
+  ],
+  "market_trace": {
+   "selection": {
+    "request_scope": "requested",
+    "decisions": {
+     "cordis:886034085:FR": {
+      "strength": 2,
+      "reason": "Aircraft/drone fuel-cell OEM could discuss operating profiles."
+     },
+     "cordis:899827776:DK": {
+      "strength": 1,
+      "reason": "Fuel-cell maker, but methanol and non-aviation focus."
+     },
+     "cordis:999532039:SE": {
+      "strength": 1,
+      "reason": "Generic hydrogen integration claim; no concrete method shown."
+     },
+     "cordis:916088565:DE": {
+      "strength": 2,
+      "reason": "Explicit hydrogen testing services fit durability-method discussion."
+     },
+     "cordis:952208649:SE": {
+      "strength": 1,
+      "reason": "Flow-plate supplier, not operating profiles or testing."
+     },
+     "cordis:899227249:FR": {
+      "strength": 1,
+      "reason": "Hydrogen components only; no testing or aviation link."
+     },
+     "cordis:884606827:DE": {
+      "strength": 1,
+      "reason": "Drone operator/manufacturer, but no hydrogen or fuel-cell link."
+     },
+     "cordis:906611277:CH": {
+      "strength": 1,
+      "reason": "Hydrogen solutions claim is too vague for need."
+     },
+     "cordis:924870557:BE": {
+      "strength": 1,
+      "reason": "Drone airspace platform, not hydrogen or fuel cells."
+     },
+     "cordis:872479014:DE": {
+      "strength": 0,
+      "reason": "Battery aircraft electrification, not hydrogen/fuel cells."
+     },
+     "cordis:874195138:FR": {
+      "strength": 0,
+      "reason": "Biomedical company unrelated to request."
+     },
+     "cordis:886081324:GB": {
+      "strength": 1,
+      "reason": "Aerospace testing, but not fuel-cell durability or profiles."
+     }
+    },
+    "ranked": [
+     {
+      "id": "cordis:916088565:DE",
+      "requested_contribution": "documented fuel cell durability or testing method",
+      "evidence_index": 0,
+      "shared_method_or_input": "testing services for hydrogen technologies",
+      "question": "Could your hydrogen-technology testing services inform durability protocols or load-cycling test design for aerospace fuel-cell systems?",
+      "limitation": "Evidence names testing services, not a specific published rapid-cycling method."
+     },
+     {
+      "id": "cordis:886034085:FR",
+      "requested_contribution": "feedback on realistic operating profiles",
+      "evidence_index": 0,
+      "shared_method_or_input": "hydrogen fuel cell systems for aircraft and drones",
+      "question": "Could an aircraft-and-drone fuel-cell OEM comment on representative mission power-demand and hydrogen-use profiles for small UAV or light-aircraft operation?",
+      "limitation": "No explicit statement of profile-sharing or testing capability."
+     }
+    ]
+   },
+   "verification": [
+    {
+     "checks": {
+      "cordis:916088565:DE": {
+       "accept": false,
+       "activity_supported": false,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "complementary",
+       "compatibility_evidence_index": 0,
+       "compatibility_explanation": "Hydrogen-technology testing could be relevant to fuel-cell durability protocol design, but no specific durability or load-cycling method is documented.",
+       "evidence_index": 0,
+       "question": "Could your hydrogen-technology testing services inform durability protocols or load-cycling test design for aerospace fuel-cell systems?",
+       "reason": "Testing relevant, but no documented durability method."
+      },
+      "cordis:886034085:FR": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "direct",
+       "compatibility_evidence_index": 0,
+       "compatibility_explanation": "As an OEM for hydrogen fuel cell systems for aircraft and drones, they plausibly work with mission power-demand and hydrogen-use profiles in the exact application domain.",
+       "evidence_index": 0,
+       "question": "Could an aircraft-and-drone fuel-cell OEM comment on representative mission power-demand and hydrogen-use profiles for small UAV or light-aircraft operation?",
+       "reason": "Exact aviation fuel-cell domain fits profile-feedback need."
+      }
+     },
+     "best_id": "cordis:886034085:FR",
+     "equivalent_ids": [
+      "cordis:886034085:FR"
+     ]
+    }
+   ],
+   "recovery_used": false,
+   "model": "gpt-5.4-2026-03-05",
+   "request_scope": "requested",
+   "discarded_duplicate_proposals": [],
+   "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+  },
+  "notice": "Potential introductions supported by organisation descriptions; confirm scope and interest before outreach.",
+  "created_at": "2026-11-25T16:46:45.998030+00:00",
+  "academic_method": "Scientific-intent retrieval with literal objective evidence and participation-role checks",
+  "market_method": "Organisation-description hybrid BM25 + embeddings; hard constraints and independent fit verification",
+  "market_corpus": {
+   "built_at": "2026-11-22T11:03:09.538795+00:00",
+   "source_archive_sha256": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+   "searchable_organisations": 15056,
+   "recommendable_organisations": 1351,
+   "recommendable_evidence_levels": {
+    "automatically_source_checked_description": 1323,
+    "reviewed_description": 28
+   },
+   "description_quality_exclusions": 15,
+   "policy": "Organisation descriptions only; description and sourced email required; country/role filters before ranking. Original catalogue retained."
+  },
+  "academic_trace": {
+   "selection": {
+    "request_scope": "requested",
+    "decisions": {
+     "academic:101137965": {
+      "strength": 2,
+      "reason": "Load-curve testing and stack diagnostics explicitly described."
+     },
+     "academic:101101420": {
+      "strength": 2,
+      "reason": "Durability testing procedures and modelling explicitly described."
+     },
+     "academic:101319227": {
+      "strength": 0,
+      "reason": "Battery validation, not fuel cells or hydrogen storage."
+     },
+     "academic:101101479": {
+      "strength": 2,
+      "reason": "Harmonized cell-level testing procedures explicitly described."
+     },
+     "academic:101270728": {
+      "strength": 0,
+      "reason": "Hydrogen ICE for ships, not fuel cells/testing."
+     },
+     "academic:101280972": {
+      "strength": 0,
+      "reason": "Pipeline embrittlement, not fuel-cell durability/testing."
+     },
+     "academic:101103997": {
+      "strength": 0,
+      "reason": "Battery testing only; method gap too large."
+     },
+     "academic:101211789": {
+      "strength": 1,
+      "reason": "Fuel-cell modelling only; no durability/testing method."
+     },
+     "academic:101101967": {
+      "strength": 1,
+      "reason": "Aerospace fuel cells, but no durability/testing method stated."
+     },
+     "academic:101275253": {
+      "strength": 0,
+      "reason": "Underground storage, unrelated to aircraft FC durability."
+     },
+     "academic:101070788": {
+      "strength": 0,
+      "reason": "Hydrogen production concept, not durability/testing."
+     },
+     "academic:101136656": {
+      "strength": 0,
+      "reason": "Hydrogen turbine durability, not fuel cells."
+     }
+    },
+    "ranked": [
+     {
+      "id": "academic:101137965",
+      "requested_contribution": "Documented fuel cell durability or testing method",
+      "evidence_index": 2,
+      "shared_method_or_input": "Load curves and test conditions for PEM stack testing under implementation-like conditions",
+      "question": "Could your load-curve definition method be adapted to drone or light-aircraft mission-profile durability testing for PEM stacks?",
+      "limitation": "Marine duty cycles and very high power scale differ from aerospace."
+     },
+     {
+      "id": "academic:101101420",
+      "requested_contribution": "Documented fuel cell durability or testing method",
+      "evidence_index": 2,
+      "shared_method_or_input": "Combined experimental and simulation approach for MEA durability with testing-procedure development",
+      "question": "Could your testing-procedure and modelling framework help translate rapid load cycling into mission-profile durability predictions for PEM fuel cells?",
+      "limitation": "Focus is HT-PEM MEAs for heavy-duty vehicles, not full aerospace systems."
+     },
+     {
+      "id": "academic:101101479",
+      "requested_contribution": "Documented fuel cell durability or testing method",
+      "evidence_index": 4,
+      "shared_method_or_input": "Harmonized cell-level testing procedures for fuel-cell technologies",
+      "question": "Are your harmonized cell-level testing procedures transferable to evaluating degradation under aerospace-relevant cycling profiles?",
+      "limitation": "Cell-level validation only; no mission-profile or aviation-specific method stated."
+     }
+    ]
+   },
+   "verification": [
+    {
+     "checks": {
+      "academic:101137965": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "direct",
+       "compatibility_evidence_index": 2,
+       "compatibility_explanation": "Explicitly defines stack test requirements, conditions, and load curves for PEM stacks under implementation-like conditions, which matches mission-profile durability-testing needs despite marine context.",
+       "evidence_index": 2,
+       "question": "Could your load-curve definition method be adapted to drone or light-aircraft mission-profile durability testing for PEM stacks?",
+       "reason": "PEM stack test conditions and load curves are explicitly documented."
+      },
+      "academic:101101420": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "direct",
+       "compatibility_evidence_index": 2,
+       "compatibility_explanation": "Documents experimental plus modelling work to predict MEA durability and develop testing procedures; compatible as a durability-testing framework, though for HT-PEM/HDV rather than full aerospace stacks.",
+       "evidence_index": 2,
+       "question": "Could your testing-procedure and modelling framework help translate rapid load cycling into mission-profile durability predictions for PEM fuel cells?",
+       "reason": "Durability testing procedures and modelling are explicitly documented."
+      },
+      "academic:101101479": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "complementary",
+       "compatibility_evidence_index": 4,
+       "compatibility_explanation": "Harmonized cell-level testing procedures are a concrete fuel-cell testing method, useful but narrower than stack-level mission-profile durability work.",
+       "evidence_index": 4,
+       "question": "Are your harmonized cell-level testing procedures transferable to evaluating degradation under aerospace-relevant cycling profiles?",
+       "reason": "Concrete harmonized testing method, but only cell-level."
+      }
+     },
+     "best_id": "academic:101137965",
+     "equivalent_ids": []
+    }
+   ],
+   "recovery_used": false,
+   "model": "gpt-5.4-2026-03-05",
+   "request_scope": "requested",
+   "discarded_duplicate_proposals": [],
+   "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+  },
+  "contact_policy": "research_leads",
+  "academic_contact_filter": {
+   "policy": "research_leads",
+   "retrieved_candidates": 12,
+   "eligible_candidates": 12,
+   "excluded_without_published_email": []
+  }
+ }
+}

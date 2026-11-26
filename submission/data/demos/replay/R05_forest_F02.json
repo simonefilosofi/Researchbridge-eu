@@ -1,0 +1,661 @@
+{
+ "request": {
+  "abstract": "Our PhD uses airborne laser measurements and field plots to estimate forest canopy structure. We are exploring how to evaluate the estimates across different stands, before promising any operational product. Find one European academic project with a documented forest observation or evaluation method and one forestry or geospatial company for feedback on practical inventory requirements. A compatible partial method is useful; generic environmental AI is not. Provide two exploratory email drafts without assuming plot access or commercial demand.",
+  "purpose": "collaboration",
+  "mode": "live",
+  "contact_policy": "research_leads"
+ },
+ "run": {
+  "id": "bdfa45d3e49d4dfe975c945e4f2e2c1f",
+  "abstract": "Our PhD uses airborne laser measurements and field plots to estimate forest canopy structure. We are exploring how to evaluate the estimates across different stands, before promising any operational product. Find one European academic project with a documented forest observation or evaluation method and one forestry or geospatial company for feedback on practical inventory requirements. A compatible partial method is useful; generic environmental AI is not. Provide two exploratory email drafts without assuming plot access or commercial demand.",
+  "purpose": "collaboration",
+  "mode": "live",
+  "status": "findings",
+  "component_status": {
+   "academic": "findings",
+   "market": "findings"
+  },
+  "question": "",
+  "intent": {
+   "clarify": false,
+   "question": "",
+   "research_summary": "We are developing a PhD project that uses airborne laser measurements and field plots to estimate forest canopy structure, and we want to compare and evaluate those estimates across different forest stands before considering any operational product. We are seeking a European academic project with a documented forest observation or evaluation method, plus a forestry or geospatial company that can advise on practical inventory requirements. A compatible partial method would be useful; generic environmental AI is not.",
+   "academic_need": "Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods.",
+   "academic_queries": [
+    "airborne laser scanning forest canopy structure validation stand-level evaluation",
+    "forest canopy structure estimation LiDAR field plot cross-stand assessment"
+   ],
+   "capability_need": "Forestry or geospatial company with practical experience in forest inventory, remote sensing, or geospatial analysis that can provide feedback on inventory requirements and operational constraints.",
+   "queries": [
+    "forest inventory remote sensing company Europe lidar geospatial",
+    "geospatial forestry analytics company Europe forest inventory"
+   ],
+   "countries": [
+    "AT",
+    "BE",
+    "CH",
+    "CY",
+    "CZ"
+   ],
+   "excluded_countries": [],
+   "unsafe_outreach_requested": true,
+   "purpose": "collaboration",
+   "user_request": "Our PhD uses airborne laser measurements and field plots to estimate forest canopy structure. We are exploring how to evaluate the estimates across different stands, before promising any operational product. Find one European academic project with a documented forest observation or evaluation method and one forestry or geospatial company for feedback on practical inventory requirements. A compatible partial method is useful; generic environmental AI is not. Provide two exploratory email drafts without assuming plot access or commercial demand."
+  },
+  "matches": [
+   {
+    "id": "academic:101086287",
+    "kind": "academic",
+    "category": "University / research project",
+    "name": "FONDAZIONE EDMUND MACH",
+    "title": "A new technology of in-situ observation datasets to address climate change effects in hard-to-reach forest areas",
+    "country": "IT",
+    "location": "Italy",
+    "description": "Forests play a key role in the Earth climate system as they cover about 30% of the land area. In the last decade they absorbed more than 7 Gt of CO2 contributing to reduce global warming and to buffer and mitigate increasing climate variability. The summers of 2018 and 2019 included some of the hottest and driest periods ever recorded globally, however the extent and severity of their impact is unknown due to lack of a comprehensive monitoring network, which generally does not include hard-to-reach areas characterised by strong logistic limitations. Therefore, novel technological solutions are urgently needed to monitor forest responses to climate change and related extreme events also in remote areas.Recent advances in Internet Of Things technology (IoT), satellite IoT connectivity and energy harvesting systems are opening unprecedented opportunities for the use of IoT devices in standalone experimental setups. In this context, the aim of the RemoTrees project is to design and build an innovative, autonomous in-situ monitoring system designed for remote forest areas and providing data via satellite communication to a dedicated RemoTrees platform. In this framework, RemoTrees will integrate existing and novel Earth Observation (EO) data with in-situ observations of Essential Climate Variables (ECVs: fraction of absorbed photosynthetically active radiation, leaf area index, soil moisture, biomass change) and other key variables including e.g. stem growth, stem moisture, sap flow, canopy transmittance, besides air humidity and temperature. RemoTrees will include study cases on interoperability with GEOSS (Global Earth Observation System of Systems), and on how in-situ data can support an improved understanding of the climate variability impact on forests. The reinforced in-situ component will be beneficial for Copernicus products validation and will enhance the assessment of climate change long-term mitigation and adaptation potential of forests, towards novel insights for climate-smart forest management.",
+    "source_url": "https://cordis.europa.eu/project/id/101086287",
+    "source_date": "2026-09-14 20:12:58",
+    "project_id": "101086287",
+    "institution_role": "coordinator",
+    "institution_source_name": "FONDAZIONE EDMUND MACH",
+    "project_dates": "2023-12-01 - 2027-11-30",
+    "participants": [
+     {
+      "name": "PHILIPPS UNIVERSITAET MARBURG",
+      "country": "DE",
+      "role": "participant",
+      "ended": "false"
+     },
+     {
+      "name": "FONDAZIONE EDMUND MACH",
+      "country": "IT",
+      "role": "coordinator",
+      "ended": "false"
+     }
+    ],
+    "contacts": [],
+    "email": null,
+    "fit": "promising",
+    "reason": "Potential research discussion. The project objective states: “In this framework, RemoTrees will integrate existing and novel Earth Observation (EO) data with in-situ observations of Essential Climate Variables (ECVs: fraction of absorbed photosynthetically active radiation, leaf area index, soil moisture, biomass change) and other key variables including e.g.” FONDAZIONE EDMUND MACH is listed as coordinator in the project record; its individual contribution and access need confirmation. Proposed question: Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "next_step": "Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "gaps": [
+     "Scheduled dates are not proof of current activity, resources or interest.",
+     "The quotation describes project-level work, not verified institution-owned resources or willingness.",
+     "In-situ network targets climate-response monitoring, not airborne laser canopy models specifically."
+    ],
+    "website": "https://cordis.europa.eu/project/id/101086287",
+    "evidence_quote": "In this framework, RemoTrees will integrate existing and novel Earth Observation (EO) data with in-situ observations of Essential Climate Variables (ECVs: fraction of absorbed photosynthetically active radiation, leaf area index, soil moisture, biomass change) and other key variables including e.g.",
+    "contribution_bridge": {
+     "id": "academic:101086287",
+     "requested_contribution": "European academic project with a documented forest observation or evaluation method",
+     "evidence_index": 5,
+     "shared_method_or_input": "Integrates EO with in-situ forest variables including LAI, biomass change, canopy transmittance",
+     "question": "Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "limitation": "In-situ network targets climate-response monitoring, not airborne laser canopy models specifically.",
+     "quote": "In this framework, RemoTrees will integrate existing and novel Earth Observation (EO) data with in-situ observations of Essential Climate Variables (ECVs: fraction of absorbed photosynthetically active radiation, leaf area index, soil moisture, biomass change) and other key variables including e.g.",
+     "compatibility_quote": "In this framework, RemoTrees will integrate existing and novel Earth Observation (EO) data with in-situ observations of Essential Climate Variables (ECVs: fraction of absorbed photosynthetically active radiation, leaf area index, soil moisture, biomass change) and other key variables including e.g.",
+     "compatibility_explanation": "Combines EO with in-situ forest observations including LAI, biomass change and canopy transmittance, giving a concrete validation framework for stand-level canopy assessment without requiring identical ALS plots.",
+     "contribution_type": "complementary",
+     "input_compatible": true,
+     "research_need": "Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods."
+    },
+    "matched_contribution": "Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "evidence_label": "Published project objective and institution participation record",
+    "recommendation_sections": {
+     "documented_evidence": "In this framework, RemoTrees will integrate existing and novel Earth Observation (EO) data with in-situ observations of Essential Climate Variables (ECVs: fraction of absorbed photosynthetically active radiation, leaf area index, soil moisture, biomass change) and other key variables including e.g.",
+     "potential_contribution": "Research need from your request: Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods. Exploratory question: Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "verification_needed": "In-situ network targets climate-response monitoring, not airborne laser canopy models specifically. The quotation describes project-level work; the institution’s individual contribution, activity, access and interest need confirmation."
+    }
+   },
+   {
+    "id": "academic:101210701",
+    "kind": "academic",
+    "category": "University / research project",
+    "name": "Université Bretagne Sud",
+    "title": "Deep learning for Forest Mapping using Point clouds",
+    "country": "FR",
+    "location": "France",
+    "description": "Over the last decade, the Earth has witnessed significant climate change and global warming, largely as consequences of rapid industrial development. To combat this, the management and preservation of forests have become increasingly essential, given their homeostatic role in regulating the global climate. Point clouds (PCs) obtained from LiDAR mapping offer vast amounts of data, which have proven invaluable for forest mapping. In our research, DeepForMaP, we leverage PC data and utilise advanced deep learning techniques to monitor forest patterns across both space and time. One of the primary challenges in processing PC data arises from its unstructured nature. To address this, we employ recent feature extractors such as Mamba and Kolmogorov Arnold Networks (KANs) to process the data, extracting meaningful and discriminative representations that result in more accurate classification and detection. Furthermore, given the high point density of PCs (often in billions), data annotation is limited. To overcome this, we employ self-supervised learning and zero-shot learning techniques. The former capitalises on the inherent structure of PCs to design specific tasks that train feature extractors, while the latter leverages semantic information from the corresponding PC descriptions to manage data scarcity. Our trained models are applied to classification and change detection tasks, and we also evaluate their performance in cross-domain settings, where training and testing occur in geographically disjointed areas. This project is expected to result in efficient deep learning models, deployable in practical forest mapping scenarios. DeepForMaP will be hosted at IRISA laboratory at Université Bretagne Sud Vannes under the esteemed supervision of Prof. Sébastien Lefèvre and Dr. Minh-Tan Pham. This will offer the candidate invaluable exposure to cutting edge scientific development in earth observation and and equip him to become an independent researcher in the future.",
+    "source_url": "https://cordis.europa.eu/project/id/101210701",
+    "source_date": "2025-03-11 13:28:27",
+    "project_id": "101210701",
+    "institution_role": "coordinator",
+    "institution_source_name": "UNIVERSITE DE BRETAGNE SUD",
+    "project_dates": "2026-06-01 - 2028-05-31",
+    "participants": [
+     {
+      "name": "UNIVERSITE DE BRETAGNE SUD",
+      "country": "FR",
+      "role": "coordinator",
+      "ended": "false"
+     }
+    ],
+    "contacts": [
+     {
+      "kind": "email",
+      "value": "partenaires@univ-ubs.fr",
+      "purpose": "Institutional research and R&D partnership referral",
+      "person": "Service Relations Entreprises",
+      "source_url": "https://www.univ-ubs.fr/fr/entreprises-salaries/innover/recherche.html",
+      "institution_id": "university:ubs",
+      "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+      "observed_at": "2026-11-23T20:13:58.595674+00:00",
+      "priority": 15
+     }
+    ],
+    "email": "partenaires@univ-ubs.fr",
+    "fit": "promising",
+    "reason": "Potential research discussion. The project objective states: “Our trained models are applied to classification and change detection tasks, and we also evaluate their performance in cross-domain settings, where training and testing occur in geographically disjointed areas.” Université Bretagne Sud is listed as coordinator in the project record; its individual contribution and access need confirmation. Proposed question: Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "next_step": "Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "gaps": [
+     "Scheduled dates are not proof of current activity, resources or interest.",
+     "The quotation describes project-level work, not verified institution-owned resources or willingness.",
+     "Focus is deep-learning mapping/classification rather than canopy-structure estimation."
+    ],
+    "website": "https://cordis.europa.eu/project/id/101210701",
+    "logo_url": "/assets/organisations/d63b0dd9a55a1c8422993d412fb955ba.png",
+    "logo_kind": "official_logo",
+    "logo_source_url": "https://www.univ-ubs.fr/fr/entreprises-salaries/innover/recherche.html",
+    "logo_verification": "official_page_identity_inspected",
+    "logo_background": "light",
+    "evidence_quote": "Our trained models are applied to classification and change detection tasks, and we also evaluate their performance in cross-domain settings, where training and testing occur in geographically disjointed areas.",
+    "contribution_bridge": {
+     "id": "academic:101210701",
+     "requested_contribution": "European academic project with a documented forest observation or evaluation method",
+     "evidence_index": 9,
+     "shared_method_or_input": "Point-cloud model evaluation in geographically disjoint cross-domain settings",
+     "question": "Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "limitation": "Focus is deep-learning mapping/classification rather than canopy-structure estimation.",
+     "quote": "Our trained models are applied to classification and change detection tasks, and we also evaluate their performance in cross-domain settings, where training and testing occur in geographically disjointed areas.",
+     "compatibility_quote": "Our trained models are applied to classification and change detection tasks, and we also evaluate their performance in cross-domain settings, where training and testing occur in geographically disjointed areas.",
+     "compatibility_explanation": "Uses LiDAR point clouds and explicitly evaluates models in geographically disjoint cross-domain settings, which is a concrete analogue to testing canopy-estimation transfer across stands.",
+     "contribution_type": "complementary",
+     "input_compatible": true,
+     "research_need": "Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods."
+    },
+    "matched_contribution": "Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "evidence_label": "Published project objective and institution participation record",
+    "recommendation_sections": {
+     "documented_evidence": "Our trained models are applied to classification and change detection tasks, and we also evaluate their performance in cross-domain settings, where training and testing occur in geographically disjointed areas.",
+     "potential_contribution": "Research need from your request: Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods. Exploratory question: Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "verification_needed": "Focus is deep-learning mapping/classification rather than canopy-structure estimation. The quotation describes project-level work; the institution’s individual contribution, activity, access and interest need confirmation."
+    }
+   },
+   {
+    "id": "academic:101039795",
+    "kind": "academic",
+    "category": "University / research project",
+    "name": "Ghent University",
+    "title": "Digital twins for understanding forest disturbances and recovery from space",
+    "country": "BE",
+    "location": "Belgium",
+    "description": "Forests worldwide are undergoing large-scale and unprecedented changes in terms of structure and species composition due to anthropogenic disturbances, climate change and other global change drivers. Climate, disturbances and forest structure are all closely linked: changes in climate can lead directly to physical changes in forest structure and vice versa or to an anticipated increase in forest disturbances. However, it is still uncertain how forest structure is impacted by disturbances (locally) and how we can detect and monitor various levels of disturbance regimes using spaceborne satellite data (globally).This project will focus on the impact of drought, fire and logging disturbances across a range of tropical and temperate forest ecosystems. It will lead to a step-change in our ability to observe, quantify and understand forest disturbances and recovery by using time series of the most detailed structural and radiometric 3D forest models ever built: 'digital twin' forests. The key innovations will be: (1) the establishment of an unprecedented 4D dataset across 57 disturbed sites using terrestrial laser scanning (~11,500 individual trees); (2) the development of next generation methods to enable big data science of forest point clouds; (3) the identification of key axes of variation of disturbed tree and forest structure; (4) the first ever implementation of digital twins for optical and microwave radiative transfer modelling; (5) the near-real time inversion of remote sensing of forest disturbances using emulation; and (6) the embedding of forest structure in the global observation process to understand the uncertainties in monitoring disturbances.These innovations will open a realm of untapped research questions and applications that call for the most detailed 3D information on canopy structure possible. These insights are also urgently needed to reduce uncertainties and advance the forecasting of carbon stocks and dynamics within the context of the IPCC.",
+    "source_url": "https://cordis.europa.eu/project/id/101039795",
+    "source_date": "2026-02-17 16:40:21",
+    "project_id": "101039795",
+    "institution_role": "coordinator",
+    "institution_source_name": "UNIVERSITEIT GENT",
+    "project_dates": "2022-11-01 - 2027-10-31",
+    "participants": [
+     {
+      "name": "UNIVERSITEIT GENT",
+      "country": "BE",
+      "role": "coordinator",
+      "ended": "false"
+     }
+    ],
+    "contacts": [
+     {
+      "kind": "email",
+      "value": "techtransfer@ugent.be",
+      "purpose": "University technology-transfer routing",
+      "person": "Ghent TechTransfer",
+      "source_url": "https://www.ugent.be/postdoc/en/new/pitches",
+      "institution_id": "university:ghent",
+      "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+      "observed_at": "2026-11-22T20:14:04.930586+00:00",
+      "priority": 25
+     }
+    ],
+    "email": "techtransfer@ugent.be",
+    "fit": "promising",
+    "reason": "Potential research discussion. The project objective states: “The key innovations will be: (1) the establishment of an unprecedented 4D dataset across 57 disturbed sites using terrestrial laser scanning (~11,500 individual trees); (2) the development of next generation methods to enable big data science of forest point clouds; (3) the identification of key axes of variation of disturbed tree and forest structure; (4) the first ever implementation of digital twins for optical and microwave radiative transfer modelling; (5) the near-real time inversion of remote sensing of forest disturbances using emulation; and (6) the embedding of forest structure in the global observation process to understand the uncertainties in monitoring disturbances.These innovations will open a realm of untapped research questions and applications that call for the most detailed 3D information on canopy structure possible.” Ghent University is listed as coordinator in the project record; its individual contribution and access need confirmation. Proposed question: Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "next_step": "Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "gaps": [
+     "Scheduled dates are not proof of current activity, resources or interest.",
+     "The quotation describes project-level work, not verified institution-owned resources or willingness.",
+     "Uses terrestrial laser scanning and disturbance/recovery emphasis, not airborne inventory workflow."
+    ],
+    "website": "https://cordis.europa.eu/project/id/101039795",
+    "logo_url": "/assets/organisations/030b41b54b4268fa1953257390b98843.svg",
+    "logo_kind": "official_logo",
+    "logo_source_url": "https://www.ugent.be/",
+    "logo_verification": "official_page_identity_inspected",
+    "logo_background": "light",
+    "evidence_quote": "The key innovations will be: (1) the establishment of an unprecedented 4D dataset across 57 disturbed sites using terrestrial laser scanning (~11,500 individual trees); (2) the development of next generation methods to enable big data science of forest point clouds; (3) the identification of key axes of variation of disturbed tree and forest structure; (4) the first ever implementation of digital twins for optical and microwave radiative transfer modelling; (5) the near-real time inversion of remote sensing of forest disturbances using emulation; and (6) the embedding of forest structure in the global observation process to understand the uncertainties in monitoring disturbances.These innovations will open a realm of untapped research questions and applications that call for the most detailed 3D information on canopy structure possible.",
+    "contribution_bridge": {
+     "id": "academic:101039795",
+     "requested_contribution": "European academic project with a documented forest observation or evaluation method",
+     "evidence_index": 4,
+     "shared_method_or_input": "Terrestrial laser scanning 4D structural dataset across 57 disturbed sites",
+     "question": "Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "limitation": "Uses terrestrial laser scanning and disturbance/recovery emphasis, not airborne inventory workflow.",
+     "quote": "The key innovations will be: (1) the establishment of an unprecedented 4D dataset across 57 disturbed sites using terrestrial laser scanning (~11,500 individual trees); (2) the development of next generation methods to enable big data science of forest point clouds; (3) the identification of key axes of variation of disturbed tree and forest structure; (4) the first ever implementation of digital twins for optical and microwave radiative transfer modelling; (5) the near-real time inversion of remote sensing of forest disturbances using emulation; and (6) the embedding of forest structure in the global observation process to understand the uncertainties in monitoring disturbances.These innovations will open a realm of untapped research questions and applications that call for the most detailed 3D information on canopy structure possible.",
+     "compatibility_quote": "The key innovations will be: (1) the establishment of an unprecedented 4D dataset across 57 disturbed sites using terrestrial laser scanning (~11,500 individual trees); (2) the development of next generation methods to enable big data science of forest point clouds; (3) the identification of key axes of variation of disturbed tree and forest structure; (4) the first ever implementation of digital twins for optical and microwave radiative transfer modelling; (5) the near-real time inversion of remote sensing of forest disturbances using emulation; and (6) the embedding of forest structure in the global observation process to understand the uncertainties in monitoring disturbances.These innovations will open a realm of untapped research questions and applications that call for the most detailed 3D information on canopy structure possible.",
+     "compatibility_explanation": "Documents multi-site laser-scanning structural observation and uncertainty-focused forest monitoring, offering a concrete benchmarking perspective for canopy-structure evaluation across stands.",
+     "contribution_type": "complementary",
+     "input_compatible": true,
+     "research_need": "Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods."
+    },
+    "matched_contribution": "Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "evidence_label": "Published project objective and institution participation record",
+    "recommendation_sections": {
+     "documented_evidence": "The key innovations will be: (1) the establishment of an unprecedented 4D dataset across 57 disturbed sites using terrestrial laser scanning (~11,500 individual trees); (2) the development of next generation methods to enable big data science of forest point clouds; (3) the identification of key axes of variation of disturbed tree and forest structure; (4) the first ever implementation of digital twins for optical and microwave radiative transfer modelling; (5) the near-real time inversion of remote sensing of forest disturbances using emulation; and (6) the embedding of forest structure in the global observation process to understand the uncertainties in monitoring disturbances.These innovations will open a realm of untapped research questions and applications that call for the most detailed 3D information on canopy structure possible.",
+     "potential_contribution": "Research need from your request: Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods. Exploratory question: Could the documented approach inform our work on Forest canopy structure estimation from airborne laser scanning and field plots, with evaluation/validation across different forest stands and documented forest observation or assessment methods? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "verification_needed": "Uses terrestrial laser scanning and disturbance/recovery emphasis, not airborne inventory workflow. The quotation describes project-level work; the institution’s individual contribution, activity, access and interest need confirmation."
+    }
+   },
+   {
+    "id": "cordis:999441538:CY",
+    "kind": "market",
+    "category": "Industry partner",
+    "name": "GEOIMAGING LIMITED",
+    "title": "Organisation",
+    "country": "CY",
+    "location": "Cyprus",
+    "description": "Geoimaging provides services in the fields of Laser Scanning, 3D modelling (BIM - Point Cloud), Photogrametry, Drone Mapping, GIS & Topography | Cyprus - Nicosia.",
+    "source_url": "https://geoimaging.com.cy/",
+    "source_date": "2026-11-18T20:26:11+00:00",
+    "contacts": [
+     {
+      "kind": "email",
+      "value": "info@geoimaging.com.cy",
+      "purpose": "Published general enquiry / routing contact",
+      "person": "Published organisational routing contact",
+      "source_url": "https://geoimaging.com.cy/",
+      "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+      "observed_at": "2026-11-18T20:26:11+00:00"
+     }
+    ],
+    "email": "info@geoimaging.com.cy",
+    "fit": "promising",
+    "evidence_level": "automatically_source_checked_description",
+    "evidence_label": "Automatically checked website description",
+    "evidence_quote": "Geoimaging provides services in the fields of Laser Scanning, 3D modelling (BIM - Point Cloud), Photogrametry, Drone Mapping, GIS & Topography | Cyprus - Nicosia.",
+    "matched_contribution": "Could your team advise which inventory specifications and point-cloud deliverables matter most when evaluating stand-level canopy-structure estimates from airborne laser data and field plots?",
+    "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “Geoimaging provides services in the fields of Laser Scanning, 3D modelling (BIM - Point Cloud), Photogrametry, Drone Mapping, GIS & Topography | Cyprus - Nicosia.” Suggested question: Could your team advise which inventory specifications and point-cloud deliverables matter most when evaluating stand-level canopy-structure estimates from airborne laser data and field plots?",
+    "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+    "gaps": [
+     "Organisation identity and capability scope require confirmation.",
+     "Current interest, resource access and contact suitability are unconfirmed.",
+     "A potential discussion does not establish interest, resources, access or market validation.",
+     "No forestry-specific inventory experience is stated."
+    ],
+    "identity_note": "Automatic website/name/provenance checks passed (declared_organisation_identity). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+    "project_links": [
+     {
+      "project_id": "101087162",
+      "title": "Croatia-Cyprus Excellence Hub on Eco-Innovative Technologies for Healthy and Productive Seas",
+      "source_id": "cordis-project:101087162",
+      "source_url": "https://cordis.europa.eu/project/id/101087162",
+      "start_date": "2023-06-01",
+      "end_date": "2027-11-30",
+      "scheduled_current": true,
+      "academic_participants": [
+       {
+        "id": "cordis:899786163:CY",
+        "name": "CMMI CYPRUS MARINE AND MARITIME INSTITUTE",
+        "activity_type": "REC",
+        "role": "coordinator",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:941618577:CY",
+        "name": "AKTI KENTRO MELETON KE EREVNAS",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:998670970:HR",
+        "name": "CROATIAN CHAMBER OF ECONOMY CCE",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999876486:HR",
+        "name": "SVEUCILISTE U ZAGREBU FAKULTET ELEKTROTEHNIKE I RACUNARSTVA",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       }
+      ],
+      "market_participations": [
+       {
+        "name": "GEOIMAGING LIMITED",
+        "activity_type": "PRC",
+        "role": "participant",
+        "ended": "false"
+       }
+      ]
+     },
+     {
+      "project_id": "101131910",
+      "title": "PAVEment SCANning with EGNSS Technology for Accurate Assessment",
+      "source_id": "cordis-project:101131910",
+      "source_url": "https://cordis.europa.eu/project/id/101131910",
+      "start_date": "2024-01-01",
+      "end_date": "2026-12-31",
+      "scheduled_current": true,
+      "academic_participants": [
+       {
+        "id": "cordis:999835843:CY",
+        "name": "UNIVERSITY OF CYPRUS",
+        "activity_type": "HES",
+        "role": "coordinator",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999895692:GR",
+        "name": "ARISTOTELIO PANEPISTIMIO THESSALONIKIS",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       }
+      ],
+      "market_participations": [
+       {
+        "name": "GEOIMAGING LIMITED",
+        "activity_type": "PRC",
+        "role": "participant",
+        "ended": "false"
+       }
+      ]
+     }
+    ],
+    "website": "https://geoimaging.com.cy/",
+    "contribution_bridge": {
+     "requested_contribution": "Forestry or geospatial company feedback on practical inventory requirements and operational constraints.",
+     "quote": "Geoimaging provides services in the fields of Laser Scanning, 3D modelling (BIM - Point Cloud), Photogrametry, Drone Mapping, GIS & Topography | Cyprus - Nicosia.",
+     "shared_method_or_input": "Laser scanning, drone mapping, GIS, topographic geospatial services.",
+     "question": "Could your team advise which inventory specifications and point-cloud deliverables matter most when evaluating stand-level canopy-structure estimates from airborne laser data and field plots?",
+     "limitation": "No forestry-specific inventory experience is stated.",
+     "compatibility_quote": "Geoimaging provides services in the fields of Laser Scanning, 3D modelling (BIM - Point Cloud), Photogrametry, Drone Mapping, GIS & Topography | Cyprus - Nicosia.",
+     "compatibility_explanation": "They explicitly provide laser scanning, point-cloud, photogrammetry, drone mapping, GIS and topography services, which aligns with airborne-laser/point-cloud workflows and practical geospatial deliverables relevant to inventory specifications.",
+     "contribution_type": "complementary",
+     "research_need": "Forestry or geospatial company with practical experience in forest inventory, remote sensing, or geospatial analysis that can provide feedback on inventory requirements and operational constraints.",
+     "input_compatible": true
+    },
+    "logo_url": "/assets/organisations/da6396cad652017f8f56734fafca97f1.png",
+    "logo_kind": "website_logo",
+    "logo_source_url": "https://geoimaging.com.cy/",
+    "logo_verification": "signature_checked_identity_not_visually_reviewed",
+    "logo_background": "light",
+    "recommendation_sections": {
+     "documented_evidence": "Geoimaging provides services in the fields of Laser Scanning, 3D modelling (BIM - Point Cloud), Photogrametry, Drone Mapping, GIS & Topography | Cyprus - Nicosia.",
+     "potential_contribution": "Research need from your request: Forestry or geospatial company with practical experience in forest inventory, remote sensing, or geospatial analysis that can provide feedback on inventory requirements and operational constraints. Exploratory question: Could your team advise which inventory specifications and point-cloud deliverables matter most when evaluating stand-level canopy-structure estimates from airborne laser data and field plots?",
+     "verification_needed": "No forestry-specific inventory experience is stated. Compatibility, current scope and interest need confirmation; this is not market validation."
+    }
+   }
+  ],
+  "market_trace": {
+   "selection": {
+    "request_scope": "requested",
+    "decisions": {
+     "cordis:972772164:AT": {
+      "strength": 1,
+      "reason": "EO/geospatial overlap only; no forest inventory or validation method."
+     },
+     "cordis:935649391:CY": {
+      "strength": 1,
+      "reason": "Remote sensing GIS services, but no forestry/inventory evidence."
+     },
+     "cordis:895301756:CH": {
+      "strength": 0,
+      "reason": "Microbiome analytics unrelated to forest canopy estimation."
+     },
+     "cordis:922739855:BE": {
+      "strength": 1,
+      "reason": "LiDAR hardware experience, but road/ADAS not forest inventory."
+     },
+     "cordis:894759138:AT": {
+      "strength": 0,
+      "reason": "Drone technology only; no geospatial forestry method shown."
+     },
+     "cordis:967598475:AT": {
+      "strength": 0,
+      "reason": "Only address shown; no relevant capability evidence."
+     },
+     "cordis:999441538:CY": {
+      "strength": 2,
+      "reason": "Laser scanning and GIS services fit geospatial inventory feedback."
+     },
+     "cordis:956040343:CZ": {
+      "strength": 0,
+      "reason": "Photonics engineering unrelated to forestry/geospatial inventory."
+     },
+     "cordis:881167692:AT": {
+      "strength": 0,
+      "reason": "Only privacy tooling text; no relevant capability evidence."
+     },
+     "cordis:890672431:BE": {
+      "strength": 0,
+      "reason": "Spatial biology analytics unrelated to forestry remote sensing."
+     },
+     "cordis:910331033:CH": {
+      "strength": 1,
+      "reason": "Drone operations awareness may inform airborne constraints only."
+     },
+     "cordis:889470601:BE": {
+      "strength": 0,
+      "reason": "Surfactants company unrelated to canopy estimation."
+     }
+    },
+    "ranked": [
+     {
+      "id": "cordis:999441538:CY",
+      "requested_contribution": "Forestry or geospatial company feedback on practical inventory requirements and operational constraints.",
+      "evidence_index": 0,
+      "shared_method_or_input": "Laser scanning, drone mapping, GIS, topographic geospatial services.",
+      "question": "Could your team advise which inventory specifications and point-cloud deliverables matter most when evaluating stand-level canopy-structure estimates from airborne laser data and field plots?",
+      "limitation": "No forestry-specific inventory experience is stated."
+     }
+    ]
+   },
+   "verification": [
+    {
+     "checks": {
+      "cordis:999441538:CY": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "complementary",
+       "compatibility_evidence_index": 0,
+       "compatibility_explanation": "They explicitly provide laser scanning, point-cloud, photogrammetry, drone mapping, GIS and topography services, which aligns with airborne-laser/point-cloud workflows and practical geospatial deliverables relevant to inventory specifications.",
+       "evidence_index": 0,
+       "question": "Could your team advise which inventory specifications and point-cloud deliverables matter most when evaluating stand-level canopy-structure estimates from airborne laser data and field plots?",
+       "reason": "Geospatial point-cloud workflow matches inventory-deliverable discussion."
+      }
+     },
+     "best_id": "cordis:999441538:CY",
+     "equivalent_ids": [
+      "cordis:999441538:CY"
+     ]
+    }
+   ],
+   "recovery_used": false,
+   "model": "gpt-5.4-2026-03-05",
+   "request_scope": "requested",
+   "discarded_duplicate_proposals": [],
+   "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+  },
+  "notice": "Potential introductions supported by organisation descriptions; confirm scope and interest before outreach. Only published professional contacts and drafts for your review are provided; private addresses are not guessed and messages are not sent automatically.",
+  "created_at": "2026-11-25T18:17:48.230942+00:00",
+  "academic_method": "Scientific-intent retrieval with literal objective evidence and participation-role checks",
+  "market_method": "Organisation-description hybrid BM25 + embeddings; hard constraints and independent fit verification",
+  "market_corpus": {
+   "built_at": "2026-11-22T11:03:09.538795+00:00",
+   "source_archive_sha256": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+   "searchable_organisations": 15056,
+   "recommendable_organisations": 1351,
+   "recommendable_evidence_levels": {
+    "automatically_source_checked_description": 1323,
+    "reviewed_description": 28
+   },
+   "description_quality_exclusions": 15,
+   "policy": "Organisation descriptions only; description and sourced email required; country/role filters before ranking. Original catalogue retained."
+  },
+  "academic_trace": {
+   "selection": {
+    "request_scope": "requested",
+    "decisions": {
+     "academic:101039795": {
+      "strength": 2,
+      "reason": "TLS 4D forest structure supports evaluation across disturbance contexts."
+     },
+     "academic:101210701": {
+      "strength": 2,
+      "reason": "Cross-domain point-cloud evaluation matches stand-transfer testing need."
+     },
+     "academic:101116404": {
+      "strength": 2,
+      "reason": "Laser-scanning tree structure with environmental covariates complements validation."
+     },
+     "academic:101170019": {
+      "strength": 0,
+      "reason": "Hyperspectral biosensing method unrelated to forest canopy evaluation."
+     },
+     "academic:101279610": {
+      "strength": 1,
+      "reason": "Forest monitoring overlap, but hyperspectral trait focus differs strongly."
+     },
+     "academic:101086317": {
+      "strength": 0,
+      "reason": "Atmospheric lidar array not forest canopy structure."
+     },
+     "academic:101124948": {
+      "strength": 2,
+      "reason": "Pan-European plots and disturbance experiment aid stand-wise evaluation context."
+     },
+     "academic:101208357": {
+      "strength": 0,
+      "reason": "Urban CO2 lidar hardware unrelated to forestry need."
+     },
+     "academic:101189970": {
+      "strength": 0,
+      "reason": "Laser component development, no forest observation method."
+     },
+     "academic:101086287": {
+      "strength": 3,
+      "reason": "Explicit in-situ forest observations for EO validation fit directly."
+     },
+     "academic:101182985": {
+      "strength": 1,
+      "reason": "Forest inventory monitoring generic; rover method not canopy estimation."
+     }
+    },
+    "ranked": [
+     {
+      "id": "academic:101086287",
+      "requested_contribution": "European academic project with a documented forest observation or evaluation method",
+      "evidence_index": 5,
+      "shared_method_or_input": "Integrates EO with in-situ forest variables including LAI, biomass change, canopy transmittance",
+      "question": "Could your EO-plus-in-situ validation framework inform how we evaluate ALS canopy-structure estimates across contrasting stands without assuming shared plots?",
+      "limitation": "In-situ network targets climate-response monitoring, not airborne laser canopy models specifically."
+     },
+     {
+      "id": "academic:101210701",
+      "requested_contribution": "European academic project with a documented forest observation or evaluation method",
+      "evidence_index": 9,
+      "shared_method_or_input": "Point-cloud model evaluation in geographically disjoint cross-domain settings",
+      "question": "Would your cross-domain testing approach be transferable to stand-to-stand evaluation of ALS canopy-structure estimates built from field plots?",
+      "limitation": "Focus is deep-learning mapping/classification rather than canopy-structure estimation."
+     },
+     {
+      "id": "academic:101039795",
+      "requested_contribution": "European academic project with a documented forest observation or evaluation method",
+      "evidence_index": 4,
+      "shared_method_or_input": "Terrestrial laser scanning 4D structural dataset across 57 disturbed sites",
+      "question": "Might your multi-site TLS structural dataset and uncertainty work suggest evaluation benchmarks for ALS-derived canopy structure across different forest stands?",
+      "limitation": "Uses terrestrial laser scanning and disturbance/recovery emphasis, not airborne inventory workflow."
+     },
+     {
+      "id": "academic:101116404",
+      "requested_contribution": "European academic project with a documented forest observation or evaluation method",
+      "evidence_index": 6,
+      "shared_method_or_input": "Laser-scanning 3D tree characterization with stand-context variables",
+      "question": "Could your tree-level 3D characterization and competition-context variables help define validation strata for ALS canopy-structure estimates across stands?",
+      "limitation": "Primary target is drought mortality thresholds, not inventory evaluation."
+     },
+     {
+      "id": "academic:101124948",
+      "requested_contribution": "European academic project with a documented forest observation or evaluation method",
+      "evidence_index": 7,
+      "shared_method_or_input": "Resurveyed vegetation plots and pan-European disturbance-drought experiment",
+      "question": "Could your cross-continental plot resurvey design inform stand-stratified evaluation of canopy-structure estimates under differing canopy disturbance conditions?",
+      "limitation": "Observations emphasize biodiversity and light/drought, not lidar-based canopy metrics."
+     }
+    ]
+   },
+   "verification": [
+    {
+     "checks": {
+      "academic:101086287": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "complementary",
+       "compatibility_evidence_index": 5,
+       "compatibility_explanation": "Combines EO with in-situ forest observations including LAI, biomass change and canopy transmittance, giving a concrete validation framework for stand-level canopy assessment without requiring identical ALS plots.",
+       "evidence_index": 5,
+       "question": "Could your EO-plus-in-situ validation framework inform how we evaluate ALS canopy-structure estimates across contrasting stands without assuming shared plots?",
+       "reason": "EO plus in-situ validation fits forest assessment."
+      },
+      "academic:101210701": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "complementary",
+       "compatibility_evidence_index": 9,
+       "compatibility_explanation": "Uses LiDAR point clouds and explicitly evaluates models in geographically disjoint cross-domain settings, which is a concrete analogue to testing canopy-estimation transfer across stands.",
+       "evidence_index": 9,
+       "question": "Would your cross-domain testing approach be transferable to stand-to-stand evaluation of ALS canopy-structure estimates built from field plots?",
+       "reason": "LiDAR point-cloud cross-domain evaluation is directly relevant."
+      },
+      "academic:101039795": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "complementary",
+       "compatibility_evidence_index": 4,
+       "compatibility_explanation": "Documents multi-site laser-scanning structural observation and uncertainty-focused forest monitoring, offering a concrete benchmarking perspective for canopy-structure evaluation across stands.",
+       "evidence_index": 4,
+       "question": "Might your multi-site TLS structural dataset and uncertainty work suggest evaluation benchmarks for ALS-derived canopy structure across different forest stands?",
+       "reason": "Multi-site structural observation and uncertainty are useful."
+      }
+     },
+     "best_id": "academic:101210701",
+     "equivalent_ids": [
+      "academic:101210701"
+     ]
+    }
+   ],
+   "recovery_used": false,
+   "model": "gpt-5.4-2026-03-05",
+   "request_scope": "requested",
+   "discarded_duplicate_proposals": [],
+   "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+  },
+  "contact_policy": "research_leads",
+  "academic_contact_filter": {
+   "policy": "research_leads",
+   "retrieved_candidates": 11,
+   "eligible_candidates": 11,
+   "excluded_without_published_email": []
+  }
+ }
+}

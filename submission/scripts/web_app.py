@@ -26,7 +26,7 @@ def digest(value):
 
 
 class WebApplication:
-    def __init__(self,database=None,state=None,limit=.50):
+    def __init__(self,database=None,state=None,limit=5.0):
         self.corpus=prepare_release.setup(ROOT)
         self.store=ApplicationStore(database or ROOT/'runtime/web_application.db')
         self.state=Path(state or ROOT/'runtime/web_state');self.state.mkdir(parents=True,exist_ok=True)
@@ -82,6 +82,7 @@ class WebApplication:
         key=data.get('request_id')
         if path=='/api/demo-discovery':return self.portal.recorded_demo(data)
         if path=='/api/extract-document':return discovery_portal.extract_document(data)
+        if path=='/api/discovery' and (saved:=self.portal.saved_run(data)):return self.submit('portal_discovery',data,key,lambda:self.portal.replay_saved(saved))
         if path=='/api/discovery':return self.submit('portal_discovery',data,key,lambda:self.portal.discover(data),paid=data.get('mode','live')=='live')
         if path=='/api/connection-draft':return self.submit('portal_email_draft',data,key,lambda:self.portal.draft(data),paid=data.get('mode','model')=='model')
         raise ValueError('Unknown operation.')
@@ -132,7 +133,7 @@ def handler(application):
 
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--port',type=int,default=8765);p.add_argument('--db',type=Path);p.add_argument('--state',type=Path);p.add_argument('--max-cost-usd',type=float,default=.50);a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--port',type=int,default=8765);p.add_argument('--db',type=Path);p.add_argument('--state',type=Path);p.add_argument('--max-cost-usd',type=float,default=5.0);a=p.parse_args()
     app=WebApplication(a.db,a.state,a.max_cost_usd);server=ThreadingHTTPServer(('127.0.0.1',a.port),handler(app))
     print(f'ResearchBridge EU: http://127.0.0.1:{server.server_port}',flush=True)
     try:server.serve_forever()

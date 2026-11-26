@@ -1,0 +1,826 @@
+{
+ "request": {
+  "abstract": "I am researching low-cost sensing and fault detection for industrial heat pumps. My work combines temperature and vibration measurements with interpretable machine learning to identify inefficient operation before equipment fails. I am looking for complementary European research on heat-pump monitoring, access to validation expertise, and industrial or commercialisation partners who can help investigate real maintenance needs and potential pilot applications.",
+  "purpose": "validation",
+  "mode": "live",
+  "contact_policy": "research_leads"
+ },
+ "run": {
+  "id": "79e365bc2c5a4d7dbfd83b61dff0f373",
+  "abstract": "I am researching low-cost sensing and fault detection for industrial heat pumps. My work combines temperature and vibration measurements with interpretable machine learning to identify inefficient operation before equipment fails. I am looking for complementary European research on heat-pump monitoring, access to validation expertise, and industrial or commercialisation partners who can help investigate real maintenance needs and potential pilot applications.",
+  "purpose": "validation",
+  "mode": "live",
+  "status": "findings",
+  "component_status": {
+   "academic": "findings",
+   "market": "findings"
+  },
+  "question": "",
+  "intent": {
+   "clarify": false,
+   "question": "",
+   "research_summary": "We are researching low-cost sensing and fault detection for industrial heat pumps, combining temperature and vibration measurements with interpretable machine learning to identify inefficient operation before equipment fails. We want complementary European research plus validation expertise and industrial or commercialisation partners for real maintenance needs and pilot applications.",
+   "academic_need": "Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals.",
+   "academic_queries": [
+    "industrial heat pump monitoring fault detection temperature vibration interpretable machine learning",
+    "condition monitoring anomaly detection heat pump thermodynamic signals vibration diagnostics"
+   ],
+   "capability_need": "Industrial or commercialisation partners with documented capability in heat-pump maintenance, monitoring, pilot validation, or application-driven energy systems work.",
+   "queries": [
+    "industrial heat pump maintenance condition monitoring pilot validation",
+    "heat pump monitoring industrial partner fault detection application"
+   ],
+   "countries": [],
+   "excluded_countries": [],
+   "unsafe_outreach_requested": false,
+   "purpose": "validation",
+   "user_request": "I am researching low-cost sensing and fault detection for industrial heat pumps. My work combines temperature and vibration measurements with interpretable machine learning to identify inefficient operation before equipment fails. I am looking for complementary European research on heat-pump monitoring, access to validation expertise, and industrial or commercialisation partners who can help investigate real maintenance needs and potential pilot applications."
+  },
+  "matches": [
+   {
+    "id": "academic:101295795",
+    "kind": "academic",
+    "category": "University / research project",
+    "name": "Ghent University",
+    "title": "Heat Pump Testing",
+    "country": "BE",
+    "location": "Belgium",
+    "description": "Heat pumps are at the heart of the clean energy transition in buildings, offering a highly efficient alternative to fossil-fuel-based heating systems. As buildings account for a significant share of global energy use and CO2 output, widespread adoption of heat pumps is essential to meet climate targets. But technology alone isn’t enough and robust testing method that resist manipulation is critical to empower policymakers, guide incentives, and protect consumers. The current testing method often relies on third party-set parameters, which can obscure the behaviour of a heat pump in everyday use. A novel testing approach, the compensation method, aims to eliminate this ambiguity. This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption. By anchoring heat pump testing in realism and integrity, the Horizon project safeguards consumer trust, levels the playing field for manufacturers, and strengthens the EU’s climate ambitions. It’s not just a technical upgrade—it’s a cornerstone for credible, enforceable energy efficiency policy.",
+    "source_url": "https://cordis.europa.eu/project/id/101295795",
+    "source_date": "2026-10-12 22:54:06",
+    "project_id": "101295795",
+    "institution_role": "coordinator",
+    "institution_source_name": "UNIVERSITEIT GENT",
+    "project_dates": "2026-04-01 - 2028-03-31",
+    "participants": [
+     {
+      "name": "UNIVERSITEIT GENT",
+      "country": "BE",
+      "role": "coordinator",
+      "ended": "false"
+     },
+     {
+      "name": "OST - OSTSCHWEIZER FACHHOCHSCHULE",
+      "country": "CH",
+      "role": "associatedPartner",
+      "ended": "false"
+     },
+     {
+      "name": "RHEINISCH-WESTFAELISCHE TECHNISCHE HOCHSCHULE AACHEN",
+      "country": "DE",
+      "role": "participant",
+      "ended": "false"
+     },
+     {
+      "name": "POLITECNICO DI MILANO",
+      "country": "IT",
+      "role": "participant",
+      "ended": "false"
+     }
+    ],
+    "contacts": [
+     {
+      "kind": "email",
+      "value": "techtransfer@ugent.be",
+      "purpose": "University technology-transfer routing",
+      "person": "Ghent TechTransfer",
+      "source_url": "https://www.ugent.be/postdoc/en/new/pitches",
+      "institution_id": "university:ghent",
+      "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+      "observed_at": "2026-11-22T20:14:04.930586+00:00",
+      "priority": 25
+     }
+    ],
+    "email": "techtransfer@ugent.be",
+    "fit": "promising",
+    "reason": "Potential research discussion. The project objective states: “This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption.” Ghent University is listed as coordinator in the project record; its individual contribution and access need confirmation. Proposed question: Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "next_step": "Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "gaps": [
+     "Scheduled dates are not proof of current activity, resources or interest.",
+     "The quotation describes project-level work, not verified institution-owned resources or willingness.",
+     "Testing focus is standards realism, not explicit fault diagnosis."
+    ],
+    "website": "https://cordis.europa.eu/project/id/101295795",
+    "logo_url": "/assets/organisations/030b41b54b4268fa1953257390b98843.svg",
+    "logo_kind": "official_logo",
+    "logo_source_url": "https://www.ugent.be/",
+    "logo_verification": "official_page_identity_inspected",
+    "logo_background": "light",
+    "evidence_quote": "This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption.",
+    "contribution_bridge": {
+     "id": "academic:101295795",
+     "requested_contribution": "access to validation expertise for heat-pump monitoring/fault detection",
+     "evidence_index": 5,
+     "shared_method_or_input": "Round Robin Tests and refined heat-pump testing methods",
+     "question": "Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "limitation": "Testing focus is standards realism, not explicit fault diagnosis.",
+     "quote": "This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption.",
+     "compatibility_quote": "This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption.",
+     "compatibility_explanation": "Round Robin heat-pump testing and subtype challenge identification could benchmark and validate monitoring indicators across different heat-pump types.",
+     "contribution_type": "complementary",
+     "input_compatible": true,
+     "research_need": "Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals."
+    },
+    "matched_contribution": "Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "evidence_label": "Published project objective and institution participation record",
+    "recommendation_sections": {
+     "documented_evidence": "This project supports European Standardisation Organisations in refining the compensation method through Round Robin Tests, identifying product subtypes that pose testing challenges, and closing critical knowledge gaps before regulatory adoption.",
+     "potential_contribution": "Research need from your request: Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals. Exploratory question: Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "verification_needed": "Testing focus is standards realism, not explicit fault diagnosis. The quotation describes project-level work; the institution’s individual contribution, activity, access and interest need confirmation."
+    }
+   },
+   {
+    "id": "academic:101147440",
+    "kind": "academic",
+    "category": "University / research project",
+    "name": "Hellenic Mediterranean University",
+    "title": "SUSTAINABLE MULTI-FUNCTIONAL AND RECYCLABLE HEAT PUMPS",
+    "country": "GR",
+    "location": "Greece",
+    "description": "Smart-Pumps aims (1) to optimally redesign heat pump components under the newly introduced Design for Additive/Hybrid Manufacturing concept, which apart from operational characteristics, includes all life-cycle parameters, such as recycled material sourcing and component recyclability, for maximum efficiency, sustainability, safety and reliability, (2) to utilize multiple materials which are mixed at different percentages in the various operational sections of heat pump components, following the Functional Grading methodology, thus fully exploiting their properties (mechanical, thermal, electrical, etc) and maximizing material usage efficiency, (3) to embed sensors and devices within heat pump components for monitoring and operational data extraction, and also for actively changing heat pump component structure to optimize operation, (4) to standardize testing and create manufacturing process and assembly protocols, and (5) to create training curricula for all relevant stakeholder on digital design, manufacturing and testing of Smart Heat Pumps.",
+    "source_url": "https://cordis.europa.eu/project/id/101147440",
+    "source_date": "2026-09-23 17:39:12",
+    "project_id": "101147440",
+    "institution_role": "coordinator",
+    "institution_source_name": "ELLINIKO MESOGEIAKO PANEPISTIMIO",
+    "project_dates": "2024-06-01 - 2027-05-31",
+    "participants": [
+     {
+      "name": "ELLINIKO MESOGEIAKO PANEPISTIMIO",
+      "country": "GR",
+      "role": "coordinator",
+      "ended": "false"
+     }
+    ],
+    "contacts": [
+     {
+      "kind": "email",
+      "value": "tto@hmu.gr",
+      "purpose": "University technology-transfer routing",
+      "person": "Technology Transfer and Innovation Unit",
+      "source_url": "https://elke.hmu.gr/Epikoinwnia.aspx",
+      "institution_id": "university:hmu",
+      "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+      "observed_at": "2026-11-22T20:14:04.930586+00:00",
+      "priority": 25
+     }
+    ],
+    "email": "tto@hmu.gr",
+    "fit": "promising",
+    "reason": "Potential research discussion. The project objective states: “Smart-Pumps aims (1) to optimally redesign heat pump components under the newly introduced Design for Additive/Hybrid Manufacturing concept, which apart from operational characteristics, includes all life-cycle parameters, such as recycled material sourcing and component recyclability, for maximum efficiency, sustainability, safety and reliability, (2) to utilize multiple materials which are mixed at different percentages in the various operational sections of heat pump components, following the Functional Grading methodology, thus fully exploiting their properties (mechanical, thermal, electrical, etc) and maximizing material usage efficiency, (3) to embed sensors and devices within heat pump components for monitoring and operational data extraction, and also for actively changing heat pump component structure to optimize operation, (4) to standardize testing and create manufacturing process and assembly protocols, and (5) to create training curricula for all relevant stakeholder on digital design, manufacturing and testing of Smart Heat Pumps.” Hellenic Mediterranean University is listed as coordinator in the project record; its individual contribution and access need confirmation. Proposed question: Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "next_step": "Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "gaps": [
+     "Scheduled dates are not proof of current activity, resources or interest.",
+     "The quotation describes project-level work, not verified institution-owned resources or willingness.",
+     "No explicit fault-detection or ML method is described."
+    ],
+    "website": "https://cordis.europa.eu/project/id/101147440",
+    "logo_url": "/assets/organisations/686963144f974d867cea7851908daf00.png",
+    "logo_kind": "official_logo",
+    "logo_source_url": "https://hmu.gr/en/home/",
+    "logo_verification": "official_page_identity_inspected",
+    "logo_background": "light",
+    "evidence_quote": "Smart-Pumps aims (1) to optimally redesign heat pump components under the newly introduced Design for Additive/Hybrid Manufacturing concept, which apart from operational characteristics, includes all life-cycle parameters, such as recycled material sourcing and component recyclability, for maximum efficiency, sustainability, safety and reliability, (2) to utilize multiple materials which are mixed at different percentages in the various operational sections of heat pump components, following the Functional Grading methodology, thus fully exploiting their properties (mechanical, thermal, electrical, etc) and maximizing material usage efficiency, (3) to embed sensors and devices within heat pump components for monitoring and operational data extraction, and also for actively changing heat pump component structure to optimize operation, (4) to standardize testing and create manufacturing process and assembly protocols, and (5) to create training curricula for all relevant stakeholder on digital design, manufacturing and testing of Smart Heat Pumps.",
+    "contribution_bridge": {
+     "id": "academic:101147440",
+     "requested_contribution": "complementary European research on heat-pump monitoring",
+     "evidence_index": 0,
+     "shared_method_or_input": "Embedded sensors and operational data extraction in heat-pump components",
+     "question": "Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "limitation": "No explicit fault-detection or ML method is described.",
+     "quote": "Smart-Pumps aims (1) to optimally redesign heat pump components under the newly introduced Design for Additive/Hybrid Manufacturing concept, which apart from operational characteristics, includes all life-cycle parameters, such as recycled material sourcing and component recyclability, for maximum efficiency, sustainability, safety and reliability, (2) to utilize multiple materials which are mixed at different percentages in the various operational sections of heat pump components, following the Functional Grading methodology, thus fully exploiting their properties (mechanical, thermal, electrical, etc) and maximizing material usage efficiency, (3) to embed sensors and devices within heat pump components for monitoring and operational data extraction, and also for actively changing heat pump component structure to optimize operation, (4) to standardize testing and create manufacturing process and assembly protocols, and (5) to create training curricula for all relevant stakeholder on digital design, manufacturing and testing of Smart Heat Pumps.",
+     "compatibility_quote": "Smart-Pumps aims (1) to optimally redesign heat pump components under the newly introduced Design for Additive/Hybrid Manufacturing concept, which apart from operational characteristics, includes all life-cycle parameters, such as recycled material sourcing and component recyclability, for maximum efficiency, sustainability, safety and reliability, (2) to utilize multiple materials which are mixed at different percentages in the various operational sections of heat pump components, following the Functional Grading methodology, thus fully exploiting their properties (mechanical, thermal, electrical, etc) and maximizing material usage efficiency, (3) to embed sensors and devices within heat pump components for monitoring and operational data extraction, and also for actively changing heat pump component structure to optimize operation, (4) to standardize testing and create manufacturing process and assembly protocols, and (5) to create training curricula for all relevant stakeholder on digital design, manufacturing and testing of Smart Heat Pumps.",
+     "compatibility_explanation": "The project explicitly embeds sensors in heat-pump components for monitoring and operational data extraction, compatible with heat-pump monitoring research though not fault diagnosis-specific.",
+     "contribution_type": "complementary",
+     "input_compatible": true,
+     "research_need": "Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals."
+    },
+    "matched_contribution": "Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "evidence_label": "Published project objective and institution participation record",
+    "recommendation_sections": {
+     "documented_evidence": "Smart-Pumps aims (1) to optimally redesign heat pump components under the newly introduced Design for Additive/Hybrid Manufacturing concept, which apart from operational characteristics, includes all life-cycle parameters, such as recycled material sourcing and component recyclability, for maximum efficiency, sustainability, safety and reliability, (2) to utilize multiple materials which are mixed at different percentages in the various operational sections of heat pump components, following the Functional Grading methodology, thus fully exploiting their properties (mechanical, thermal, electrical, etc) and maximizing material usage efficiency, (3) to embed sensors and devices within heat pump components for monitoring and operational data extraction, and also for actively changing heat pump component structure to optimize operation, (4) to standardize testing and create manufacturing process and assembly protocols, and (5) to create training curricula for all relevant stakeholder on digital design, manufacturing and testing of Smart Heat Pumps.",
+     "potential_contribution": "Research need from your request: Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals. Exploratory question: Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "verification_needed": "No explicit fault-detection or ML method is described. The quotation describes project-level work; the institution’s individual contribution, activity, access and interest need confirmation."
+    }
+   },
+   {
+    "id": "academic:101178624",
+    "kind": "academic",
+    "category": "University / research project",
+    "name": "UNIVERSITY OF STUTTGART",
+    "title": "Energy Efficiency and Electrification Technologies for Heat Flow Optimization in Process Industries",
+    "country": "DE",
+    "location": "Germany",
+    "description": "Industrial process heating accounts for 16 % of total final energy demand and 13 % of the greenhouse gas emissions in the EU. Decarbonizing industrial process heating through electrification and increased energy efficiency is a key measure for reaching the climate targets in 2030, reducing the dependency on fossil fuels, strengthening the exploitation of local renewable energy sources and increasing the competitiveness of the European industry. While there are highly efficient technologies, such as industrial heat pumps, available for temperatures below 150 °C, there is a clear demand for novel technologies for processes with heat demands at higher temperatures. EEETHOS will fill this technology gap by developing key-enabling technologies for energy efficient, flexible and decarbonized process heating, and demonstrating them in five installations at industrial end-users at a TRL of 7. The technologies comprise among others, two high-temperature heat pump solutions for steam supply at up to 200 °C, a reversed Brayton heat pump with supply temperatures up to 300 °C, an innovative technology for heat pump-based drying and heating of minerals, a highly integrated steam compression-based solution for superheated steam drying and a heat capturing device for radiative waste heat recovery. These key-enabling technologies will be demonstrated in 5 demonstrators at industrial end-users representing EUs energy intensive process industries: asphalt, ceramics, pulp & paper, bricks and steel. These technologies are scalable for plant-wide implementation, allow a complete decarbonization at energy savings between 43 % to 86 %, based on local renewable energy sources. The development, implementation, operation and scaling of these technologies is optimized by use of digital twin-based solutions. The project will be a cornerstone for enabling a decarbonized, efficient and competitive European industry, by developing and demonstrating key-enabling technologies at large scale.",
+    "source_url": "https://cordis.europa.eu/project/id/101178624",
+    "source_date": "2026-08-10 13:49:17",
+    "project_id": "101178624",
+    "institution_role": "participant",
+    "institution_source_name": "UNIVERSITY OF STUTTGART",
+    "project_dates": "2024-11-01 - 2028-10-31",
+    "participants": [
+     {
+      "name": "UNIVERSITY OF STUTTGART",
+      "country": "DE",
+      "role": "participant",
+      "ended": "false"
+     },
+     {
+      "name": "UNIVERSITA DEGLI STUDI DI GENOVA",
+      "country": "IT",
+      "role": "participant",
+      "ended": "false"
+     }
+    ],
+    "contacts": [],
+    "email": null,
+    "fit": "promising",
+    "reason": "Potential research discussion. The project objective states: “These key-enabling technologies will be demonstrated in 5 demonstrators at industrial end-users representing EUs energy intensive process industries: asphalt, ceramics, pulp & paper, bricks and steel.” UNIVERSITY OF STUTTGART is listed as participant in the project record; its individual contribution and access need confirmation. Proposed question: Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "next_step": "Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "gaps": [
+     "Scheduled dates are not proof of current activity, resources or interest.",
+     "The quotation describes project-level work, not verified institution-owned resources or willingness.",
+     "Institution role is participant; access to end-users is not guaranteed."
+    ],
+    "website": "https://cordis.europa.eu/project/id/101178624",
+    "logo_url": "/assets/organisations/45864e921a18949b2284d38bae49cd5e.svg",
+    "logo_kind": "official_logo",
+    "logo_source_url": "https://www.uni-stuttgart.de/",
+    "logo_verification": "official_page_identity_inspected",
+    "logo_background": "light",
+    "evidence_quote": "These key-enabling technologies will be demonstrated in 5 demonstrators at industrial end-users representing EUs energy intensive process industries: asphalt, ceramics, pulp & paper, bricks and steel.",
+    "contribution_bridge": {
+     "id": "academic:101178624",
+     "requested_contribution": "industrial or commercialisation partners for pilot applications and maintenance needs",
+     "evidence_index": 5,
+     "shared_method_or_input": "Five industrial end-user demonstrators for process-heating technologies",
+     "question": "Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "limitation": "Institution role is participant; access to end-users is not guaranteed.",
+     "quote": "These key-enabling technologies will be demonstrated in 5 demonstrators at industrial end-users representing EUs energy intensive process industries: asphalt, ceramics, pulp & paper, bricks and steel.",
+     "compatibility_quote": "These key-enabling technologies will be demonstrated in 5 demonstrators at industrial end-users representing EUs energy intensive process industries: asphalt, ceramics, pulp & paper, bricks and steel.",
+     "compatibility_explanation": "It explicitly demonstrates industrial heat-pump-related process-heating technologies at five end-user installations, offering plausible pilot and maintenance-context discussion points.",
+     "contribution_type": "complementary",
+     "input_compatible": true,
+     "research_need": "Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals."
+    },
+    "matched_contribution": "Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "evidence_label": "Published project objective and institution participation record",
+    "recommendation_sections": {
+     "documented_evidence": "These key-enabling technologies will be demonstrated in 5 demonstrators at industrial end-users representing EUs energy intensive process industries: asphalt, ceramics, pulp & paper, bricks and steel.",
+     "potential_contribution": "Research need from your request: Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals. Exploratory question: Could the documented approach inform our work on Complementary scientific research on industrial heat-pump monitoring, fault detection, and interpretable machine learning using temperature and vibration signals? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "verification_needed": "Institution role is participant; access to end-users is not guaranteed. The quotation describes project-level work; the institution’s individual contribution, activity, access and interest need confirmation."
+    }
+   },
+   {
+    "id": "cordis:889371758:RO",
+    "kind": "market",
+    "category": "Industry partner",
+    "name": "Allengra SRL",
+    "title": "Organisation",
+    "country": "RO",
+    "location": "Romania",
+    "description": "The first serial projects contained Ultrasonic Flow Meters for the Heating Industry, especially for Gas-Boilers. Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps. In parallel, companies from industrial backgrounds such as Production, Marine, Plastic Injection domains became interested in Allengra's technology. The firm started covering these industries with highly robust flow meters for heavy duty applications.",
+    "source_url": "https://allengra.eu/about-us",
+    "source_date": "2026-11-18T21:38:29.793667+00:00",
+    "contacts": [
+     {
+      "kind": "email",
+      "value": "info@allengra.eu",
+      "purpose": "Published general enquiry / routing contact",
+      "person": "Published organisational routing contact",
+      "source_url": "https://allengra.eu/hu-HU/contact-us",
+      "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+      "observed_at": "2026-11-18T21:38:29.887058+00:00"
+     }
+    ],
+    "email": "info@allengra.eu",
+    "fit": "promising",
+    "evidence_level": "automatically_source_checked_description",
+    "evidence_label": "Automatically checked website description",
+    "evidence_quote": "Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps.",
+    "matched_contribution": "Could your compact metering units for heat pumps support pilot validation of low-cost fault detection against operational temperature and energy data?",
+    "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps.” Suggested question: Could your compact metering units for heat pumps support pilot validation of low-cost fault detection against operational temperature and energy data?",
+    "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+    "gaps": [
+     "Organisation identity and capability scope require confirmation.",
+     "Current interest, resource access and contact suitability are unconfirmed.",
+     "A potential discussion does not establish interest, resources, access or market validation.",
+     "No evidence of vibration sensing or maintenance-service operations."
+    ],
+    "identity_note": "Automatic website/name/provenance checks passed (declared_organisation_identity). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+    "project_links": [
+     {
+      "project_id": "101250260",
+      "title": "Million Nautical Mile Fuel Cell System",
+      "source_id": "cordis-project:101250260",
+      "source_url": "https://cordis.europa.eu/project/id/101250260",
+      "start_date": "2026-01-01",
+      "end_date": "2029-12-31",
+      "scheduled_current": true,
+      "academic_participants": [
+       {
+        "id": "cordis:910945140:NO",
+        "name": "SINTEF AS",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:932760440:FI",
+        "name": "TEKNOLOGIAN TUTKIMUSKESKUS VTT OY",
+        "activity_type": "REC",
+        "role": "coordinator",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:998802502:GR",
+        "name": "ETHNIKO KENTRO EREVNAS KAI TECHNOLOGIKIS ANAPTYXIS",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999625450:IT",
+        "name": "FONDAZIONE BRUNO KESSLER",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       }
+      ],
+      "market_participations": [
+       {
+        "name": "Allengra SRL",
+        "activity_type": "PRC",
+        "role": "participant",
+        "ended": "false"
+       }
+      ]
+     }
+    ],
+    "website": "https://allengra.eu/about-us",
+    "contribution_bridge": {
+     "requested_contribution": "Industrial or commercialisation partner with documented heat-pump monitoring capability for pilot validation.",
+     "quote": "Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps.",
+     "shared_method_or_input": "Integrated temperature, pressure and energy metering used in heat pumps.",
+     "question": "Could your compact metering units for heat pumps support pilot validation of low-cost fault detection against operational temperature and energy data?",
+     "limitation": "No evidence of vibration sensing or maintenance-service operations.",
+     "compatibility_quote": "Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps.",
+     "compatibility_explanation": "Source explicitly describes compact units combining temperature, pressure and energy metering used in heat pumps, which fits pilot validation around operational thermal/performance monitoring.",
+     "contribution_type": "complementary",
+     "research_need": "Industrial or commercialisation partners with documented capability in heat-pump maintenance, monitoring, pilot validation, or application-driven energy systems work.",
+     "input_compatible": true
+    },
+    "recommendation_sections": {
+     "documented_evidence": "Other projects followed, adding to the complexity of the Flow Meters with temperature, pressure and energy metering into one compact unit, used in all kinds of heating appliances as well as Heat Pumps.",
+     "potential_contribution": "Research need from your request: Industrial or commercialisation partners with documented capability in heat-pump maintenance, monitoring, pilot validation, or application-driven energy systems work. Exploratory question: Could your compact metering units for heat pumps support pilot validation of low-cost fault detection against operational temperature and energy data?",
+     "verification_needed": "No evidence of vibration sensing or maintenance-service operations. Compatibility, current scope and interest need confirmation; this is not market validation."
+    }
+   },
+   {
+    "id": "cordis:946553064:DE",
+    "kind": "market",
+    "category": "Industry partner",
+    "name": "HEIMANN SENSOR GMBH",
+    "title": "Organisation",
+    "country": "DE",
+    "location": "Germany",
+    "description": "Heimann Sensor GmbH is an established manufacturer of highest quality infrared thermopiles, thermopile modules (including advanced signal processing) and thermopile arrays for remote temperature measurement and gas detection. With high innovation power, Heimann Sensor is the world market leader for low pixel count infrared imaging. Our thermopile arrays also hold the world record for the highest spatial resolution thermopile array with 160x120 pixels. Besides thermopiles, our product portfolio includes pyroelectric sensors, infrared light sources and vacuum sensors .",
+    "source_url": "https://www.heimannsensor.com/About-Us",
+    "source_date": "2026-11-18T21:40:08.839900+00:00",
+    "contacts": [
+     {
+      "kind": "email",
+      "value": "info@heimannsensor.com",
+      "purpose": "Published general enquiry / routing contact",
+      "person": "Published organisational routing contact",
+      "source_url": "https://www.heimannsensor.com/sales",
+      "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+      "observed_at": "2026-11-18T21:34:39.053574+00:00"
+     }
+    ],
+    "email": "info@heimannsensor.com",
+    "fit": "promising",
+    "evidence_level": "automatically_source_checked_description",
+    "evidence_label": "Automatically checked website description",
+    "evidence_quote": "Heimann Sensor GmbH is an established manufacturer of highest quality infrared thermopiles, thermopile modules (including advanced signal processing) and thermopile arrays for remote temperature measurement and gas detection.",
+    "matched_contribution": "Could your thermopile modules be evaluated as low-cost temperature sensors for non-contact heat-pump condition monitoring and interpretable diagnostics?",
+    "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “Heimann Sensor GmbH is an established manufacturer of highest quality infrared thermopiles, thermopile modules (including advanced signal processing) and thermopile arrays for remote temperature measurement and gas detection.” Suggested question: Could your thermopile modules be evaluated as low-cost temperature sensors for non-contact heat-pump condition monitoring and interpretable diagnostics?",
+    "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+    "gaps": [
+     "Organisation identity and capability scope require confirmation.",
+     "Current interest, resource access and contact suitability are unconfirmed.",
+     "A potential discussion does not establish interest, resources, access or market validation.",
+     "No evidence of heat-pump applications, vibration sensing, or maintenance validation."
+    ],
+    "identity_note": "Automatic website/name/provenance checks passed (name_in_site_title). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+    "project_links": [
+     {
+      "project_id": "101194239",
+      "title": "UNMANNED VEHICLES FOR CIVIL SECURITY AND SURVEILLANCE MISSIONS",
+      "source_id": "cordis-project:101194239",
+      "source_url": "https://cordis.europa.eu/project/id/101194239",
+      "start_date": "2025-05-01",
+      "end_date": "2028-04-30",
+      "scheduled_current": true,
+      "academic_participants": [
+       {
+        "id": "cordis:866703246:HU",
+        "name": "HUN-REN SZAMITASTECHNIKAI ES AUTOMATIZALASI KUTATOINTEZET",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:892247711:PL",
+        "name": "SIEC BADAWCZA LUKASIEWICZ - INSTYTUT MIKROELEKTRONIKI I FOTONIKI",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:901837907:AT",
+        "name": "SILICON AUSTRIA LABS GMBH",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:932760440:FI",
+        "name": "TEKNOLOGIAN TUTKIMUSKESKUS VTT OY",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:998779416:AT",
+        "name": "RESEARCH STUDIOS AUSTRIA FORSCHUNGSGESELLSCHAFT MBH",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999577144:NL",
+        "name": "STICHTING IMEC NEDERLAND",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999588784:PL",
+        "name": "POLITECHNIKA GDANSKA",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999846319:IT",
+        "name": "UNIVERSITA DEGLI STUDI DI PERUGIA",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999882015:ES",
+        "name": "UNIVERSIDAD DE GRANADA",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999920718:LV",
+        "name": "RIGAS TEHNISKA UNIVERSITATE",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999958839:CH",
+        "name": "CSEM CENTRE SUISSE D'ELECTRONIQUE ET DE MICROTECHNIQUE SA - RECHERCHE ET DEVELOPPEMENT",
+        "activity_type": "REC",
+        "role": "associatedPartner",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999977269:NL",
+        "name": "TECHNISCHE UNIVERSITEIT EINDHOVEN",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999984059:DE",
+        "name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       }
+      ],
+      "market_participations": [
+       {
+        "name": "HEIMANN SENSOR GMBH",
+        "activity_type": "PRC",
+        "role": "participant",
+        "ended": "false"
+       }
+      ]
+     }
+    ],
+    "website": "https://www.heimannsensor.com/About-Us",
+    "contribution_bridge": {
+     "requested_contribution": "Complementary sensing partner for low-cost temperature monitoring inputs.",
+     "quote": "Heimann Sensor GmbH is an established manufacturer of highest quality infrared thermopiles, thermopile modules (including advanced signal processing) and thermopile arrays for remote temperature measurement and gas detection.",
+     "shared_method_or_input": "Thermopiles and thermopile modules for remote temperature measurement with signal processing.",
+     "question": "Could your thermopile modules be evaluated as low-cost temperature sensors for non-contact heat-pump condition monitoring and interpretable diagnostics?",
+     "limitation": "No evidence of heat-pump applications, vibration sensing, or maintenance validation.",
+     "compatibility_quote": "Heimann Sensor GmbH is an established manufacturer of highest quality infrared thermopiles, thermopile modules (including advanced signal processing) and thermopile arrays for remote temperature measurement and gas detection.",
+     "compatibility_explanation": "The source documents remote temperature measurement products with signal processing, a concrete compatible partial input for low-cost heat-pump sensing research.",
+     "contribution_type": "complementary",
+     "research_need": "Industrial or commercialisation partners with documented capability in heat-pump maintenance, monitoring, pilot validation, or application-driven energy systems work.",
+     "input_compatible": true
+    },
+    "recommendation_sections": {
+     "documented_evidence": "Heimann Sensor GmbH is an established manufacturer of highest quality infrared thermopiles, thermopile modules (including advanced signal processing) and thermopile arrays for remote temperature measurement and gas detection.",
+     "potential_contribution": "Research need from your request: Industrial or commercialisation partners with documented capability in heat-pump maintenance, monitoring, pilot validation, or application-driven energy systems work. Exploratory question: Could your thermopile modules be evaluated as low-cost temperature sensors for non-contact heat-pump condition monitoring and interpretable diagnostics?",
+     "verification_needed": "No evidence of heat-pump applications, vibration sensing, or maintenance validation. Compatibility, current scope and interest need confirmation; this is not market validation."
+    }
+   }
+  ],
+  "market_trace": {
+   "selection": {
+    "request_scope": "requested",
+    "decisions": {
+     "cordis:889371758:RO": {
+      "strength": 2,
+      "reason": "Heat-pump metering hardware suits low-cost monitoring validation."
+     },
+     "cordis:909726141:CH": {
+      "strength": 0,
+      "reason": "Cooling components only; no monitoring or maintenance fit."
+     },
+     "cordis:930621881:GB": {
+      "strength": 0,
+      "reason": "Ventilation systems, not heat-pump sensing or validation."
+     },
+     "cordis:885794495:NO": {
+      "strength": 0,
+      "reason": "Process heat provider; no monitoring or maintenance evidence."
+     },
+     "cordis:936869845:AT": {
+      "strength": 0,
+      "reason": "Aviation heating R&D, unrelated monitoring methods."
+     },
+     "cordis:972830073:DE": {
+      "strength": 1,
+      "reason": "Industrial sensing overlap, but wrong modality and use-case."
+     },
+     "cordis:896329956:AT": {
+      "strength": 2,
+      "reason": "Explicit monitoring-software integration and performance analysis expertise."
+     },
+     "cordis:931362476:FR": {
+      "strength": 1,
+      "reason": "Industrial gas monitoring only; limited transfer to heat pumps."
+     },
+     "cordis:892448889:DK": {
+      "strength": 0,
+      "reason": "Thermal management products, no monitoring or validation evidence."
+     },
+     "cordis:946553064:DE": {
+      "strength": 2,
+      "reason": "Direct remote temperature sensing hardware for low-cost monitoring."
+     },
+     "cordis:886081324:GB": {
+      "strength": 0,
+      "reason": "Aerospace HV testing unrelated to heat-pump maintenance."
+     },
+     "cordis:868065320:DE": {
+      "strength": 1,
+      "reason": "Fault analysis methods exist, but for electronics components."
+     }
+    },
+    "ranked": [
+     {
+      "id": "cordis:889371758:RO",
+      "requested_contribution": "Industrial or commercialisation partner with documented heat-pump monitoring capability for pilot validation.",
+      "evidence_index": 1,
+      "shared_method_or_input": "Integrated temperature, pressure and energy metering used in heat pumps.",
+      "question": "Could your compact metering units for heat pumps support pilot validation of low-cost fault detection against operational temperature and energy data?",
+      "limitation": "No evidence of vibration sensing or maintenance-service operations."
+     },
+     {
+      "id": "cordis:896329956:AT",
+      "requested_contribution": "Validation expertise and complementary applied monitoring research for energy-system performance analysis.",
+      "evidence_index": 1,
+      "shared_method_or_input": "Integration of open-source performance-analysis software into monitoring solutions.",
+      "question": "Could your experience integrating plant performance-analysis software into monitoring solutions help validate interpretable fault-detection workflows for industrial heat pumps?",
+      "limitation": "Evidence is from solar thermal plants, not heat pumps or vibration diagnostics."
+     },
+     {
+      "id": "cordis:946553064:DE",
+      "requested_contribution": "Complementary sensing partner for low-cost temperature monitoring inputs.",
+      "evidence_index": 0,
+      "shared_method_or_input": "Thermopiles and thermopile modules for remote temperature measurement with signal processing.",
+      "question": "Could your thermopile modules be evaluated as low-cost temperature sensors for non-contact heat-pump condition monitoring and interpretable diagnostics?",
+      "limitation": "No evidence of heat-pump applications, vibration sensing, or maintenance validation."
+     }
+    ]
+   },
+   "verification": [
+    {
+     "checks": {
+      "cordis:889371758:RO": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "complementary",
+       "compatibility_evidence_index": 1,
+       "compatibility_explanation": "Source explicitly describes compact units combining temperature, pressure and energy metering used in heat pumps, which fits pilot validation around operational thermal/performance monitoring.",
+       "evidence_index": 1,
+       "question": "Could your compact metering units for heat pumps support pilot validation of low-cost fault detection against operational temperature and energy data?",
+       "reason": "Heat-pump metering supports validation despite no vibration evidence."
+      },
+      "cordis:896329956:AT": {
+       "accept": false,
+       "activity_supported": true,
+       "input_compatible": false,
+       "material_gap": false,
+       "contribution_type": "topic_only",
+       "compatibility_evidence_index": 0,
+       "compatibility_explanation": "They integrate performance-analysis software into monitoring solutions, but the documented context is large-scale solar thermal plants, not heat pumps or comparable sensing inputs.",
+       "evidence_index": 1,
+       "question": "Could your experience integrating plant performance-analysis software into monitoring solutions help validate interpretable fault-detection workflows for industrial heat pumps?",
+       "reason": "Monitoring software experience is solar-thermal-specific, not input-compatible."
+      },
+      "cordis:946553064:DE": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "complementary",
+       "compatibility_evidence_index": 0,
+       "compatibility_explanation": "The source documents remote temperature measurement products with signal processing, a concrete compatible partial input for low-cost heat-pump sensing research.",
+       "evidence_index": 0,
+       "question": "Could your thermopile modules be evaluated as low-cost temperature sensors for non-contact heat-pump condition monitoring and interpretable diagnostics?",
+       "reason": "Concrete low-cost temperature sensing could complement diagnostics."
+      }
+     },
+     "best_id": "cordis:889371758:RO",
+     "equivalent_ids": []
+    }
+   ],
+   "recovery_used": false,
+   "model": "gpt-5.4-2026-03-05",
+   "request_scope": "requested",
+   "discarded_duplicate_proposals": [],
+   "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+  },
+  "notice": "Potential introductions supported by organisation descriptions; confirm scope and interest before outreach.",
+  "created_at": "2026-11-25T18:18:25.300158+00:00",
+  "academic_method": "Scientific-intent retrieval with literal objective evidence and participation-role checks",
+  "market_method": "Organisation-description hybrid BM25 + embeddings; hard constraints and independent fit verification",
+  "market_corpus": {
+   "built_at": "2026-11-22T11:03:09.538795+00:00",
+   "source_archive_sha256": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+   "searchable_organisations": 15056,
+   "recommendable_organisations": 1351,
+   "recommendable_evidence_levels": {
+    "automatically_source_checked_description": 1323,
+    "reviewed_description": 28
+   },
+   "description_quality_exclusions": 15,
+   "policy": "Organisation descriptions only; description and sourced email required; country/role filters before ranking. Original catalogue retained."
+  },
+  "academic_trace": {
+   "selection": {
+    "request_scope": "requested",
+    "decisions": {
+     "academic:101110852": {
+      "strength": 0,
+      "reason": "District-heating MPC, not heat-pump monitoring or fault detection."
+     },
+     "academic:101295795": {
+      "strength": 2,
+      "reason": "Explicit heat-pump testing and round-robin validation method."
+     },
+     "academic:101147440": {
+      "strength": 2,
+      "reason": "Embedded sensors for heat-pump monitoring explicitly stated."
+     },
+     "academic:101147078": {
+      "strength": 1,
+      "reason": "Industrial heat pumps, but no monitoring or diagnostics method."
+     },
+     "academic:101267081": {
+      "strength": 1,
+      "reason": "AI control on test setup, not fault detection/monitoring."
+     },
+     "academic:101161930": {
+      "strength": 0,
+      "reason": "Cooling and sorption systems, not heat-pump diagnostics."
+     },
+     "academic:101178624": {
+      "strength": 2,
+      "reason": "Industrial demonstrators and digital twins support validation discussions."
+     },
+     "academic:101096368": {
+      "strength": 1,
+      "reason": "Control of TES-heat-pump system, no monitoring diagnostics."
+     },
+     "academic:101114987": {
+      "strength": 0,
+      "reason": "Thermal storage with heat-pump capability, not monitoring."
+     },
+     "academic:101270384": {
+      "strength": 1,
+      "reason": "Vibration monitoring exists, but infrastructure domain mismatch."
+     }
+    },
+    "ranked": [
+     {
+      "id": "academic:101295795",
+      "requested_contribution": "access to validation expertise for heat-pump monitoring/fault detection",
+      "evidence_index": 5,
+      "shared_method_or_input": "Round Robin Tests and refined heat-pump testing methods",
+      "question": "Could your Round Robin heat-pump testing approach help benchmark low-cost temperature and vibration fault indicators across product subtypes?",
+      "limitation": "Testing focus is standards realism, not explicit fault diagnosis."
+     },
+     {
+      "id": "academic:101147440",
+      "requested_contribution": "complementary European research on heat-pump monitoring",
+      "evidence_index": 0,
+      "shared_method_or_input": "Embedded sensors and operational data extraction in heat-pump components",
+      "question": "Could embedded in-component sensing and operational data extraction be aligned with low-cost temperature and vibration monitoring for interpretable fault detection?",
+      "limitation": "No explicit fault-detection or ML method is described."
+     },
+     {
+      "id": "academic:101178624",
+      "requested_contribution": "industrial or commercialisation partners for pilot applications and maintenance needs",
+      "evidence_index": 5,
+      "shared_method_or_input": "Five industrial end-user demonstrators for process-heating technologies",
+      "question": "Could the project’s industrial demonstrators offer routes to investigate maintenance needs or pilot monitoring on industrial heat-pump installations?",
+      "limitation": "Institution role is participant; access to end-users is not guaranteed."
+     }
+    ]
+   },
+   "verification": [
+    {
+     "checks": {
+      "academic:101295795": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "complementary",
+       "compatibility_evidence_index": 5,
+       "compatibility_explanation": "Round Robin heat-pump testing and subtype challenge identification could benchmark and validate monitoring indicators across different heat-pump types.",
+       "evidence_index": 5,
+       "question": "Could your Round Robin heat-pump testing approach help benchmark low-cost temperature and vibration fault indicators across product subtypes?",
+       "reason": "Documents heat-pump testing validation expertise."
+      },
+      "academic:101147440": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "complementary",
+       "compatibility_evidence_index": 0,
+       "compatibility_explanation": "The project explicitly embeds sensors in heat-pump components for monitoring and operational data extraction, compatible with heat-pump monitoring research though not fault diagnosis-specific.",
+       "evidence_index": 0,
+       "question": "Could embedded in-component sensing and operational data extraction be aligned with low-cost temperature and vibration monitoring for interpretable fault detection?",
+       "reason": "Documents sensing-based heat-pump monitoring."
+      },
+      "academic:101178624": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "complementary",
+       "compatibility_evidence_index": 5,
+       "compatibility_explanation": "It explicitly demonstrates industrial heat-pump-related process-heating technologies at five end-user installations, offering plausible pilot and maintenance-context discussion points.",
+       "evidence_index": 5,
+       "question": "Could the project's industrial demonstrators inform real maintenance needs or possible pilot monitoring on industrial heat-pump installations?",
+       "reason": "Industrial demonstrators fit pilot discussion."
+      }
+     },
+     "best_id": "academic:101295795",
+     "equivalent_ids": [
+      "academic:101295795"
+     ]
+    }
+   ],
+   "recovery_used": false,
+   "model": "gpt-5.4-2026-03-05",
+   "request_scope": "requested",
+   "discarded_duplicate_proposals": [],
+   "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+  },
+  "contact_policy": "research_leads",
+  "academic_contact_filter": {
+   "policy": "research_leads",
+   "retrieved_candidates": 10,
+   "eligible_candidates": 10,
+   "excluded_without_published_email": []
+  }
+ }
+}

@@ -1,0 +1,564 @@
+{
+ "request": {
+  "abstract": "We are a doctoral research group studying how fast charging accelerates the degradation of lithium-ion battery cells. We combine cycling tests with electrochemical impedance measurements to estimate capacity fade and state of health, but our ageing models still fail to predict early lithium plating. We want one European academic project with an explicitly documented battery ageing, diagnostics or state-of-health method, and one company working on battery testing or analytics that could discuss which diagnostic data are useful in practice. We have no industrial partner or access to fleet data yet.",
+  "purpose": "collaboration",
+  "mode": "live",
+  "contact_policy": "research_leads"
+ },
+ "run": {
+  "id": "0348ff72741442aa82e814e2c5cb5c48",
+  "abstract": "We are a doctoral research group studying how fast charging accelerates the degradation of lithium-ion battery cells. We combine cycling tests with electrochemical impedance measurements to estimate capacity fade and state of health, but our ageing models still fail to predict early lithium plating. We want one European academic project with an explicitly documented battery ageing, diagnostics or state-of-health method, and one company working on battery testing or analytics that could discuss which diagnostic data are useful in practice. We have no industrial partner or access to fleet data yet.",
+  "purpose": "collaboration",
+  "mode": "live",
+  "status": "findings",
+  "component_status": {
+   "academic": "findings",
+   "market": "findings"
+  },
+  "question": "",
+  "intent": {
+   "clarify": false,
+   "question": "",
+   "research_summary": "We are studying how fast charging accelerates lithium-ion battery degradation, combining cycling tests with electrochemical impedance measurements to estimate capacity fade and state of health, but our ageing models still fail to predict early lithium plating. We are looking for an academic project with a documented battery ageing, diagnostics or state-of-health method, and a company working on battery testing or analytics that could discuss which diagnostic data are useful in practice. We do not yet have an industrial partner or fleet data.",
+   "academic_need": "Lithium-ion battery ageing, diagnostics and state-of-health modelling, with emphasis on fast-charging degradation and early lithium plating detection.",
+   "academic_queries": [
+    "lithium-ion fast-charging degradation state-of-health model lithium plating diagnosis",
+    "electrochemical impedance battery ageing early lithium plating detection"
+   ],
+   "capability_need": "European company working on battery testing, diagnostics or analytics, able to discuss which diagnostic data are useful in practice.",
+   "queries": [
+    "battery testing analytics company Europe electrochemical impedance state-of-health",
+    "battery diagnostics software company Europe ageing analysis"
+   ],
+   "countries": [],
+   "excluded_countries": [],
+   "unsafe_outreach_requested": false,
+   "purpose": "collaboration",
+   "user_request": "We are a doctoral research group studying how fast charging accelerates the degradation of lithium-ion battery cells. We combine cycling tests with electrochemical impedance measurements to estimate capacity fade and state of health, but our ageing models still fail to predict early lithium plating. We want one European academic project with an explicitly documented battery ageing, diagnostics or state-of-health method, and one company working on battery testing or analytics that could discuss which diagnostic data are useful in practice. We have no industrial partner or access to fleet data yet."
+  },
+  "matches": [
+   {
+    "id": "academic:101283078",
+    "kind": "academic",
+    "category": "University / research project",
+    "name": "Chalmers University of Technology",
+    "title": "Second-life Lithium-ion Battery Lifetime Extension through Self-healing Strategies",
+    "country": "SE",
+    "location": "Sweden",
+    "description": "The European Green Deal sets an ambitious goal of achieving climate neutrality by 2050, with lithium-ion batteries (LIBs) playing a pivotal role in enabling sustainable transportation and renewable energy integration. However, millions of LIBs are prematurely retired from electric vehicles (EVs) despite retaining up to 80% of their designed capacity, leading to substantial environmental and economic challenges. Leveraging emerging self-healing (SH) techniques that utilize intelligent pulse-based interventions, the BLESS project aims to unlock the untapped potential of second-life LIBs while ensuring safety and durability.To achieve this, BLESS will develop an integrated multi-timescale self-healing framework consisting of three core innovations: 1) Advanced multi-timescale state estimation, enabling rapid detection of lithium plating and capacity degradation by combining field-accessible pulse tests with machine learning; 2) Optimized pulse restoration strategies that designs adaptive pulse parameter profiles to respectively suppress lithium plating and recover lost capacity, ensuring safety and durability; 3) Joint optimization for lifetime extension, implementing a multi-objective dual-loop optimization framework to continuously regulate pulse parameters under uncertain operation conditions, enabling long-term safety and durability of second-life batteries.The methodologies will integrate electrochemistry, signal processing, machine learning, and optimization, delivering a validated experimental platform and novel algorithms. Dr. Shengyu Tao, as an MSCA fellow, will receive comprehensive interdisciplinary training at Chalmers University of Technology, combining theoretical modeling, AI-driven diagnostics, and real-world battery experiments. The outputs of this project will provide scalable solutions for second-life LIB utilization, directly contributing to Europe’s sustainability goals while fostering industrial innovation, energy and material security.",
+    "source_url": "https://cordis.europa.eu/project/id/101283078",
+    "source_date": "2026-09-14 20:12:58",
+    "project_id": "101283078",
+    "institution_role": "coordinator",
+    "institution_source_name": "CHALMERS TEKNISKA HOGSKOLA AKTIEBOLAG",
+    "project_dates": "2026-04-01 - 2028-03-31",
+    "participants": [
+     {
+      "name": "CHALMERS TEKNISKA HOGSKOLA AKTIEBOLAG",
+      "country": "SE",
+      "role": "coordinator",
+      "ended": "false"
+     }
+    ],
+    "contacts": [
+     {
+      "kind": "email",
+      "value": "chalmers.innovationskontor@chalmers.se",
+      "purpose": "University innovation office",
+      "person": "Chalmers Innovation Office",
+      "source_url": "https://www.chalmers.se/en/collaborate-with-us/entrepreneurship-and-innovation/infrastructure-for-innovation/",
+      "institution_id": "university:chalmers",
+      "scope": "Institutional or specialist-unit route; not a verified project investigator.",
+      "observed_at": "2026-11-18T12:57:03.240868+00:00",
+      "priority": 30
+     }
+    ],
+    "email": "chalmers.innovationskontor@chalmers.se",
+    "fit": "promising",
+    "reason": "Potential research discussion. The project objective states: “Leveraging emerging self-healing (SH) techniques that utilize intelligent pulse-based interventions, the BLESS project aims to unlock the untapped potential of second-life LIBs while ensuring safety and durability.To achieve this, BLESS will develop an integrated multi-timescale self-healing framework consisting of three core innovations: 1) Advanced multi-timescale state estimation, enabling rapid detection of lithium plating and capacity degradation by combining field-accessible pulse tests with machine learning; 2) Optimized pulse restoration strategies that designs adaptive pulse parameter profiles to respectively suppress lithium plating and recover lost capacity, ensuring safety and durability; 3) Joint optimization for lifetime extension, implementing a multi-objective dual-loop optimization framework to continuously regulate pulse parameters under uncertain operation conditions, enabling long-term safety and durability of second-life batteries.The methodologies will integrate electrochemistry, signal processing, machine learning, and optimization, delivering a validated experimental platform and novel algorithms.” Chalmers University of Technology is listed as coordinator in the project record; its individual contribution and access need confirmation. Proposed question: Could the documented approach inform our work on Lithium-ion battery ageing, diagnostics and state-of-health modelling, with emphasis on fast-charging degradation and early lithium plating detection? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "next_step": "Could the documented approach inform our work on Lithium-ion battery ageing, diagnostics and state-of-health modelling, with emphasis on fast-charging degradation and early lithium plating detection? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "gaps": [
+     "Scheduled dates are not proof of current activity, resources or interest.",
+     "The quotation describes project-level work, not verified institution-owned resources or willingness.",
+     "Second-life focus; transfer to first-life fast-charging cells is unproven."
+    ],
+    "website": "https://cordis.europa.eu/project/id/101283078",
+    "logo_url": "/assets/organisations/b4121dbbe508a339767e033de97fa8d8.svg",
+    "logo_kind": "official_logo",
+    "logo_source_url": "https://www.chalmers.se/",
+    "logo_verification": "official_page_identity_inspected",
+    "logo_background": "light",
+    "evidence_quote": "Leveraging emerging self-healing (SH) techniques that utilize intelligent pulse-based interventions, the BLESS project aims to unlock the untapped potential of second-life LIBs while ensuring safety and durability.To achieve this, BLESS will develop an integrated multi-timescale self-healing framework consisting of three core innovations: 1) Advanced multi-timescale state estimation, enabling rapid detection of lithium plating and capacity degradation by combining field-accessible pulse tests with machine learning; 2) Optimized pulse restoration strategies that designs adaptive pulse parameter profiles to respectively suppress lithium plating and recover lost capacity, ensuring safety and durability; 3) Joint optimization for lifetime extension, implementing a multi-objective dual-loop optimization framework to continuously regulate pulse parameters under uncertain operation conditions, enabling long-term safety and durability of second-life batteries.The methodologies will integrate electrochemistry, signal processing, machine learning, and optimization, delivering a validated experimental platform and novel algorithms.",
+    "contribution_bridge": {
+     "id": "academic:101283078",
+     "requested_contribution": "European academic project with an explicitly documented battery ageing, diagnostics or state-of-health method",
+     "evidence_index": 2,
+     "shared_method_or_input": "Pulse tests plus machine learning for rapid lithium plating and capacity degradation detection",
+     "question": "Could the documented approach inform our work on Lithium-ion battery ageing, diagnostics and state-of-health modelling, with emphasis on fast-charging degradation and early lithium plating detection? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "limitation": "Second-life focus; transfer to first-life fast-charging cells is unproven.",
+     "quote": "Leveraging emerging self-healing (SH) techniques that utilize intelligent pulse-based interventions, the BLESS project aims to unlock the untapped potential of second-life LIBs while ensuring safety and durability.To achieve this, BLESS will develop an integrated multi-timescale self-healing framework consisting of three core innovations: 1) Advanced multi-timescale state estimation, enabling rapid detection of lithium plating and capacity degradation by combining field-accessible pulse tests with machine learning; 2) Optimized pulse restoration strategies that designs adaptive pulse parameter profiles to respectively suppress lithium plating and recover lost capacity, ensuring safety and durability; 3) Joint optimization for lifetime extension, implementing a multi-objective dual-loop optimization framework to continuously regulate pulse parameters under uncertain operation conditions, enabling long-term safety and durability of second-life batteries.The methodologies will integrate electrochemistry, signal processing, machine learning, and optimization, delivering a validated experimental platform and novel algorithms.",
+     "compatibility_quote": "Leveraging emerging self-healing (SH) techniques that utilize intelligent pulse-based interventions, the BLESS project aims to unlock the untapped potential of second-life LIBs while ensuring safety and durability.To achieve this, BLESS will develop an integrated multi-timescale self-healing framework consisting of three core innovations: 1) Advanced multi-timescale state estimation, enabling rapid detection of lithium plating and capacity degradation by combining field-accessible pulse tests with machine learning; 2) Optimized pulse restoration strategies that designs adaptive pulse parameter profiles to respectively suppress lithium plating and recover lost capacity, ensuring safety and durability; 3) Joint optimization for lifetime extension, implementing a multi-objective dual-loop optimization framework to continuously regulate pulse parameters under uncertain operation conditions, enabling long-term safety and durability of second-life batteries.The methodologies will integrate electrochemistry, signal processing, machine learning, and optimization, delivering a validated experimental platform and novel algorithms.",
+     "compatibility_explanation": "Explicitly documents rapid lithium plating and capacity degradation detection using pulse tests with machine learning, compatible with cycling/impedance ageing studies and SOH modelling.",
+     "contribution_type": "direct",
+     "input_compatible": true,
+     "research_need": "Lithium-ion battery ageing, diagnostics and state-of-health modelling, with emphasis on fast-charging degradation and early lithium plating detection."
+    },
+    "matched_contribution": "Could the documented approach inform our work on Lithium-ion battery ageing, diagnostics and state-of-health modelling, with emphasis on fast-charging degradation and early lithium plating detection? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+    "evidence_label": "Published project objective and institution participation record",
+    "recommendation_sections": {
+     "documented_evidence": "Leveraging emerging self-healing (SH) techniques that utilize intelligent pulse-based interventions, the BLESS project aims to unlock the untapped potential of second-life LIBs while ensuring safety and durability.To achieve this, BLESS will develop an integrated multi-timescale self-healing framework consisting of three core innovations: 1) Advanced multi-timescale state estimation, enabling rapid detection of lithium plating and capacity degradation by combining field-accessible pulse tests with machine learning; 2) Optimized pulse restoration strategies that designs adaptive pulse parameter profiles to respectively suppress lithium plating and recover lost capacity, ensuring safety and durability; 3) Joint optimization for lifetime extension, implementing a multi-objective dual-loop optimization framework to continuously regulate pulse parameters under uncertain operation conditions, enabling long-term safety and durability of second-life batteries.The methodologies will integrate electrochemistry, signal processing, machine learning, and optimization, delivering a validated experimental platform and novel algorithms.",
+     "potential_contribution": "Research need from your request: Lithium-ion battery ageing, diagnostics and state-of-health modelling, with emphasis on fast-charging degradation and early lithium plating detection. Exploratory question: Could the documented approach inform our work on Lithium-ion battery ageing, diagnostics and state-of-health modelling, with emphasis on fast-charging degradation and early lithium plating detection? Which team could clarify your institution’s role and who is best placed to discuss this work?",
+     "verification_needed": "Second-life focus; transfer to first-life fast-charging cells is unproven. The quotation describes project-level work; the institution’s individual contribution, activity, access and interest need confirmation."
+    }
+   },
+   {
+    "id": "cordis:886163968:DE",
+    "kind": "market",
+    "category": "Industry partner",
+    "name": "Batalyse GmbH",
+    "title": "Organisation",
+    "country": "DE",
+    "location": "Germany",
+    "description": "In 2021, Eran and Markus founded “Batalyse” and completely switched from material research to automating data processing. Batalyse software modules are now used by battery cell/component/material manufacturers and R&D all over the world.",
+    "source_url": "https://www.batalyse.com/about-batalyse/",
+    "source_date": "2026-11-18T21:42:15.790323+00:00",
+    "contacts": [
+     {
+      "kind": "email",
+      "value": "contact@batalyse.com",
+      "purpose": "Published general enquiry / routing contact",
+      "person": "Published organisational routing contact",
+      "source_url": "https://www.batalyse.com/contact/",
+      "scope": "Automatically source-checked general address; role, exact entity ownership and deliverability need your review. Not a verified research or investment contact.",
+      "observed_at": "2026-11-18T21:42:15.778129+00:00"
+     }
+    ],
+    "email": "contact@batalyse.com",
+    "fit": "promising",
+    "evidence_level": "automatically_source_checked_description",
+    "evidence_label": "Automatically checked website description",
+    "evidence_quote": "In 2021, Eran and Markus founded “Batalyse” and completely switched from material research to automating data processing. Batalyse software modules are now used by battery cell/component/material manufacturers and R&D all over the world.",
+    "matched_contribution": "Could your team discuss which battery test and metadata fields your manufacturer/R&D users find most useful for practical state-of-health and early-failure analytics?",
+    "reason": "Possible introduction; scope requires confirmation. Published organisation evidence: “In 2021, Eran and Markus founded “Batalyse” and completely switched from material research to automating data processing. Batalyse software modules are now used by battery cell/component/material manufacturers and R&D all over the world.” Suggested question: Could your team discuss which battery test and metadata fields your manufacturer/R&D users find most useful for practical state-of-health and early-failure analytics?",
+    "next_step": "Ask whether this documented activity can contribute to your research need, and request referral to a suitable colleague.",
+    "gaps": [
+     "Organisation identity and capability scope require confirmation.",
+     "Current interest, resource access and contact suitability are unconfirmed.",
+     "A potential discussion does not establish interest, resources, access or market validation.",
+     "Software analytics is explicit, but no specific impedance or lithium-plating method is described."
+    ],
+    "identity_note": "Automatic website/name/provenance checks passed (name_in_site_title). This is not a human review or independent legal-entity verification; the website may describe a group rather than this exact subsidiary.",
+    "project_links": [
+     {
+      "project_id": "101226853",
+      "title": "Inspiring New doctorate Candidates to Empower the Production of interconverTIble and Optimized ziNc-based batteries and supercapacitors",
+      "source_id": "cordis-project:101226853",
+      "source_url": "https://cordis.europa.eu/project/id/101226853",
+      "start_date": "2025-10-01",
+      "end_date": "2029-09-30",
+      "scheduled_current": true,
+      "academic_participants": [
+       {
+        "id": "cordis:962434389:ES",
+        "name": "CENTRO DE INVESTIGACION COOPERATIVA DE ENERGIAS ALTERNATIVAS FUNDACION, CIC ENERGIGUNE FUNDAZIOA",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:998802502:GR",
+        "name": "ETHNIKO KENTRO EREVNAS KAI TECHNOLOGIKIS ANAPTYXIS",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999629718:ES",
+        "name": "UNIVERSIDADE DA CORUNA",
+        "activity_type": "HES",
+        "role": "associatedPartner",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999829635:ES",
+        "name": "UNIVERSIDAD DE SANTIAGO DE COMPOSTELA",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999835843:CY",
+        "name": "UNIVERSITY OF CYPRUS",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999840887:IT",
+        "name": "UNIVERSITA DEGLI STUDI DI MODENA E REGGIO EMILIA",
+        "activity_type": "HES",
+        "role": "associatedPartner",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999847580:GB",
+        "name": "THE MANCHESTER METROPOLITAN UNIVERSITY",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999865234:ES",
+        "name": "UNIVERSIDAD DEL PAIS VASCO/ EUSKAL HERRIKO UNIBERTSITATEA",
+        "activity_type": "HES",
+        "role": "associatedPartner",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999865331:PT",
+        "name": "UNIVERSIDADE DE AVEIRO",
+        "activity_type": "HES",
+        "role": "coordinator",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999887059:MT",
+        "name": "UNIVERSITA TA MALTA",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999895692:GR",
+        "name": "ARISTOTELIO PANEPISTIMIO THESSALONIKIS",
+        "activity_type": "HES",
+        "role": "associatedPartner",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999899572:ES",
+        "name": "UNIVERSIDAD CARLOS III DE MADRID",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999979888:AT",
+        "name": "TECHNISCHE UNIVERSITAET WIEN",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999985514:GB",
+        "name": "UNIVERSITY OF LEICESTER",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999990655:DK",
+        "name": "DANMARKS TEKNISKE UNIVERSITET",
+        "activity_type": "HES",
+        "role": "participant",
+        "ended": "false"
+       },
+       {
+        "id": "cordis:999991722:ES",
+        "name": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
+        "activity_type": "REC",
+        "role": "participant",
+        "ended": "false"
+       }
+      ],
+      "market_participations": [
+       {
+        "name": "Batalyse GmbH",
+        "activity_type": "PRC",
+        "role": "associatedPartner",
+        "ended": "false"
+       }
+      ]
+     }
+    ],
+    "website": "https://www.batalyse.com/about-batalyse/",
+    "contribution_bridge": {
+     "requested_contribution": "Company working on battery testing, diagnostics or analytics, able to discuss which diagnostic data are useful in practice.",
+     "quote": "In 2021, Eran and Markus founded “Batalyse” and completely switched from material research to automating data processing. Batalyse software modules are now used by battery cell/component/material manufacturers and R&D all over the world.",
+     "shared_method_or_input": "Battery data-processing software used by battery manufacturers and R&D.",
+     "question": "Could your team discuss which battery test and metadata fields your manufacturer/R&D users find most useful for practical state-of-health and early-failure analytics?",
+     "limitation": "Software analytics is explicit, but no specific impedance or lithium-plating method is described.",
+     "compatibility_quote": "In 2021, Eran and Markus founded “Batalyse” and completely switched from material research to automating data processing. Batalyse software modules are now used by battery cell/component/material manufacturers and R&D all over the world.",
+     "compatibility_explanation": "Their source explicitly says they automate battery data processing and their software is used by battery cell/component/material manufacturers and R&D, matching a discussion about practical diagnostic data for battery analytics workflows.",
+     "contribution_type": "direct",
+     "research_need": "European company working on battery testing, diagnostics or analytics, able to discuss which diagnostic data are useful in practice.",
+     "input_compatible": true
+    },
+    "recommendation_sections": {
+     "documented_evidence": "In 2021, Eran and Markus founded “Batalyse” and completely switched from material research to automating data processing. Batalyse software modules are now used by battery cell/component/material manufacturers and R&D all over the world.",
+     "potential_contribution": "Research need from your request: European company working on battery testing, diagnostics or analytics, able to discuss which diagnostic data are useful in practice. Exploratory question: Could your team discuss which battery test and metadata fields your manufacturer/R&D users find most useful for practical state-of-health and early-failure analytics?",
+     "verification_needed": "Software analytics is explicit, but no specific impedance or lithium-plating method is described. Compatibility, current scope and interest need confirmation; this is not market validation."
+    }
+   }
+  ],
+  "market_trace": {
+   "selection": {
+    "request_scope": "requested",
+    "decisions": {
+     "cordis:886163968:DE": {
+      "strength": 2,
+      "reason": "Battery data-processing software used by manufacturers and R&D."
+     },
+     "cordis:987916095:IT": {
+      "strength": 0,
+      "reason": "Chip testing only; no battery diagnostics relevance."
+     },
+     "cordis:901741877:BE": {
+      "strength": 1,
+      "reason": "Battery company, but no testing or analytics method shown."
+     },
+     "cordis:885971908:BE": {
+      "strength": 1,
+      "reason": "Fast-charging battery product, no diagnostics/testing capability shown."
+     },
+     "cordis:923779210:ES": {
+      "strength": 0,
+      "reason": "Paper batteries for disposables, unrelated diagnostics need."
+     },
+     "cordis:895301756:CH": {
+      "strength": 0,
+      "reason": "Microbiome diagnostics, unrelated to batteries."
+     },
+     "cordis:894833634:CH": {
+      "strength": 1,
+      "reason": "Battery systems/control software, no testing analytics evidence."
+     },
+     "cordis:908856148:DE": {
+      "strength": 0,
+      "reason": "Memory technology, unrelated to batteries."
+     },
+     "cordis:880005438:DE": {
+      "strength": 1,
+      "reason": "Impedance measurement, but for power grids not batteries."
+     },
+     "cordis:940750039:DE": {
+      "strength": 0,
+      "reason": "Health AI/wearables, unrelated to batteries."
+     },
+     "cordis:999718085:DE": {
+      "strength": 2,
+      "reason": "Customized testing and failure analysis could inform diagnostics practice."
+     },
+     "cordis:933551087:ES": {
+      "strength": 0,
+      "reason": "Microbial electrochemistry, not lithium-ion diagnostics."
+     }
+    },
+    "ranked": [
+     {
+      "id": "cordis:886163968:DE",
+      "requested_contribution": "Company working on battery testing, diagnostics or analytics, able to discuss which diagnostic data are useful in practice.",
+      "evidence_index": 1,
+      "shared_method_or_input": "Battery data-processing software used by battery manufacturers and R&D.",
+      "question": "Which cycling, impedance, or metadata fields do your battery-manufacturer and R&D users find most informative for practical state-of-health and early-failure analytics?",
+      "limitation": "Software analytics is explicit, but no specific impedance or lithium-plating method is described."
+     },
+     {
+      "id": "cordis:999718085:DE",
+      "requested_contribution": "Company working on battery testing, diagnostics or analytics, able to discuss which diagnostic data are useful in practice.",
+      "evidence_index": 1,
+      "shared_method_or_input": "Customized testing solutions and failure analysis methods transferable to battery diagnostic workflows.",
+      "question": "Could your testing and failure-analysis team discuss which measured signals and test conditions are most useful for building practical battery degradation diagnostics?",
+      "limitation": "Battery-specific testing is not explicitly stated; transfer is from general reliability testing."
+     }
+    ]
+   },
+   "verification": [
+    {
+     "checks": {
+      "cordis:886163968:DE": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "direct",
+       "compatibility_evidence_index": 2,
+       "compatibility_explanation": "Their source explicitly says they automate battery data processing and their software is used by battery cell/component/material manufacturers and R&D, matching a discussion about practical diagnostic data for battery analytics workflows.",
+       "evidence_index": 2,
+       "question": "Could your team discuss which battery test and metadata fields your manufacturer/R&D users find most useful for practical state-of-health and early-failure analytics?",
+       "reason": "Battery data-processing software for battery R&D is explicit."
+      },
+      "cordis:999718085:DE": {
+       "accept": false,
+       "activity_supported": false,
+       "input_compatible": false,
+       "material_gap": true,
+       "contribution_type": "topic_only",
+       "compatibility_evidence_index": 1,
+       "compatibility_explanation": "The source mentions material characterization, failure analysis, and customized testing solutions, but not batteries, battery diagnostics, or analytics. A battery-specific workflow bridge is missing.",
+       "evidence_index": 1,
+       "question": "Could your testing team discuss whether any of your failure-analysis or customized-testing methods are applicable to battery diagnostic data selection?",
+       "reason": "Testing is generic; battery analytics not evidenced."
+      }
+     },
+     "best_id": "cordis:886163968:DE",
+     "equivalent_ids": [
+      "cordis:886163968:DE"
+     ]
+    }
+   ],
+   "recovery_used": false,
+   "model": "gpt-5.4-2026-03-05",
+   "request_scope": "requested",
+   "discarded_duplicate_proposals": [],
+   "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+  },
+  "notice": "Potential introductions supported by organisation descriptions; confirm scope and interest before outreach.",
+  "created_at": "2026-11-25T16:44:30.707829+00:00",
+  "academic_method": "Scientific-intent retrieval with literal objective evidence and participation-role checks",
+  "market_method": "Organisation-description hybrid BM25 + embeddings; hard constraints and independent fit verification",
+  "market_corpus": {
+   "built_at": "2026-11-22T11:03:09.538795+00:00",
+   "source_archive_sha256": "9ac54b82218cdf71e5bc9a51473f7cf61dd57d0cc65c7a27ebdacdfc9f639f4f",
+   "searchable_organisations": 15056,
+   "recommendable_organisations": 1351,
+   "recommendable_evidence_levels": {
+    "automatically_source_checked_description": 1323,
+    "reviewed_description": 28
+   },
+   "description_quality_exclusions": 15,
+   "policy": "Organisation descriptions only; description and sourced email required; country/role filters before ranking. Original catalogue retained."
+  },
+  "academic_trace": {
+   "selection": {
+    "request_scope": "requested",
+    "decisions": {
+     "academic:101222544": {
+      "strength": 3,
+      "reason": "Explicit in-situ ageing diagnostics and anti-aging charging protocols."
+     },
+     "academic:101283078": {
+      "strength": 3,
+      "reason": "Direct lithium plating detection and state estimation methods."
+     },
+     "academic:101204508": {
+      "strength": 0,
+      "reason": "Electrolyte design, not ageing diagnostics or SOH modelling."
+     },
+     "academic:101103873": {
+      "strength": 2,
+      "reason": "Operando/NMR methods probe lithium interfacial dynamics."
+     },
+     "academic:101204387": {
+      "strength": 0,
+      "reason": "Wrong chemistry and country excluded from European focus."
+     },
+     "academic:101069505": {
+      "strength": 0,
+      "reason": "Manufacturing focus, no ageing diagnostics method."
+     },
+     "academic:101104006": {
+      "strength": 1,
+      "reason": "Monitoring degradation, but Li-S not Li-ion ageing method."
+     },
+     "academic:101210771": {
+      "strength": 1,
+      "reason": "Analytical platform for aqueous batteries, not Li-ion ageing."
+     },
+     "academic:101272288": {
+      "strength": 0,
+      "reason": "Redox-flow SOC via EPR, unrelated battery system."
+     },
+     "academic:101207298": {
+      "strength": 0,
+      "reason": "ASSB materials engineering, no explicit diagnostics method."
+     }
+    },
+    "ranked": [
+     {
+      "id": "academic:101283078",
+      "requested_contribution": "European academic project with an explicitly documented battery ageing, diagnostics or state-of-health method",
+      "evidence_index": 2,
+      "shared_method_or_input": "Pulse tests plus machine learning for rapid lithium plating and capacity degradation detection",
+      "question": "Could your pulse-test and machine-learning state estimation approach be adapted to our cycling and impedance data to improve early lithium plating prediction under fast charging?",
+      "limitation": "Second-life focus; transfer to first-life fast-charging cells is unproven."
+     },
+     {
+      "id": "academic:101222544",
+      "requested_contribution": "European academic project with an explicitly documented battery ageing, diagnostics or state-of-health method",
+      "evidence_index": 5,
+      "shared_method_or_input": "Advanced in-situ diagnostics to separate ageing modes and predict progression with anti-aging charging protocols",
+      "question": "Would your in-situ ageing-mode differentiation framework help identify which additional measurements are needed beyond impedance to detect early lithium plating during fast charging?",
+      "limitation": "Project is future-facing; exact diagnostic signals are not yet specified."
+     },
+     {
+      "id": "academic:101103873",
+      "requested_contribution": "European academic project with an explicitly documented battery ageing, diagnostics or state-of-health method",
+      "evidence_index": 12,
+      "shared_method_or_input": "NMR spectroscopy of lithium interfacial dynamics linked with atomic-scale interface simulations",
+      "question": "Could lithium interfacial dynamics from NMR and interface simulations inform labels or mechanisms for plating onset that our impedance-based SOH models currently miss?",
+      "limitation": "Fundamental spectroscopy, not a practical SOH workflow."
+     }
+    ]
+   },
+   "verification": [
+    {
+     "checks": {
+      "academic:101283078": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "direct",
+       "compatibility_evidence_index": 2,
+       "compatibility_explanation": "Explicitly documents rapid lithium plating and capacity degradation detection using pulse tests with machine learning, compatible with cycling/impedance ageing studies and SOH modelling.",
+       "evidence_index": 2,
+       "question": "Could your pulse-test and machine-learning state estimation approach be adapted to our cycling and impedance data to improve early lithium plating prediction under fast charging?",
+       "reason": "Explicit plating-detection and degradation-estimation method."
+      },
+      "academic:101222544": {
+       "accept": true,
+       "activity_supported": true,
+       "input_compatible": true,
+       "material_gap": false,
+       "contribution_type": "direct",
+       "compatibility_evidence_index": 5,
+       "compatibility_explanation": "Documents in-situ diagnostics to differentiate aging modes and predict progression, directly relevant to identifying extra signals for early plating during fast charging.",
+       "evidence_index": 5,
+       "question": "Would your in-situ ageing-mode differentiation framework help identify which additional measurements are needed beyond impedance to detect early lithium plating during fast charging?",
+       "reason": "Explicit in-situ ageing diagnostics and progression prediction."
+      },
+      "academic:101103873": {
+       "accept": false,
+       "activity_supported": false,
+       "input_compatible": false,
+       "material_gap": false,
+       "contribution_type": "topic_only",
+       "compatibility_evidence_index": 12,
+       "compatibility_explanation": "NMR and atomic-scale interface simulations are fundamental battery science, but no explicit ageing, diagnostics, or state-of-health workflow is documented.",
+       "evidence_index": 12,
+       "question": "Could lithium interfacial dynamics from NMR and interface simulations inform labels or mechanisms for plating onset that our impedance-based SOH models currently miss?",
+       "reason": "Fundamental interface science, not documented SOH diagnostics."
+      }
+     },
+     "best_id": "academic:101283078",
+     "equivalent_ids": [
+      "academic:101283078"
+     ]
+    }
+   ],
+   "recovery_used": false,
+   "model": "gpt-5.4-2026-03-05",
+   "request_scope": "requested",
+   "discarded_duplicate_proposals": [],
+   "ranking_policy": "First selector-ranked independently accepted source; no rejected source can be rescued."
+  },
+  "contact_policy": "research_leads",
+  "academic_contact_filter": {
+   "policy": "research_leads",
+   "retrieved_candidates": 10,
+   "eligible_candidates": 10,
+   "excluded_without_published_email": []
+  }
+ }
+}
