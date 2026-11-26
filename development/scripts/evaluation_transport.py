@@ -10,8 +10,15 @@ try:
 except ImportError:
     from refresh_data import write_json
 
+try:
+    from .anthropic_client import RATES as _CLAUDE, JUDGE_MODEL as _JUDGE
+except ImportError:
+    from anthropic_client import RATES as _CLAUDE, JUDGE_MODEL as _JUDGE
+CLAUDE_RATES=_CLAUDE[_JUDGE]
+
 RATES={'gpt-5.4-nano-2026-03-17':{'input':.20,'cached':.02,'output':1.25},
-       'text-embedding-3-small':{'input':.02,'cached':.02,'output':0}}
+       'text-embedding-3-small':{'input':.02,'cached':.02,'output':0},
+       _JUDGE:dict(CLAUDE_RATES)}
 PRICING={'checked_at':'2026-11-17','sources':['https://developers.openai.com/api/docs/models/gpt-5.4-nano',
     'https://developers.openai.com/api/docs/models/text-embedding-3-small'],
     'notice':'Standard public USD token rates, not an invoice/account-specific billing promise. Model availability must be checked; no automatic substitution.'}
@@ -45,14 +52,14 @@ class PaidLedger:
             'unknown_or_interrupted_attempts':len(uncertain),'ceiling_usd':self.limit,'pricing':PRICING}
 
     def request(self,endpoint,payload,timeout=25):
-        if endpoint not in ('responses','embeddings') or payload['model'] not in RATES:raise ValueError('Unpriced endpoint/model; inspect configuration before spending.')
+        if endpoint not in ('responses','embeddings','anthropic_messages') or payload['model'] not in RATES:raise ValueError('Unpriced endpoint/model; inspect configuration before spending.')
         summary=self.summary()
         if summary['unknown_or_interrupted_attempts']:
             self.halt_reason='uncertain_provider_usage'
             raise RuntimeError('An earlier provider attempt has uncertain usage; reconcile its record before making more paid calls.')
         rates=RATES[payload['model']]
         # UTF-8 bytes plus generous framing/schema allowance; no cached-input discount assumed.
-        reserve=((len(json.dumps(payload,ensure_ascii=False).encode())+4096)*rates['input']+payload.get('max_output_tokens',0)*rates['output'])/1_000_000
+        reserve=((len(json.dumps(payload,ensure_ascii=False).encode())+4096)*rates['input']+payload.get('max_output_tokens',payload.get('max_tokens',0))*rates['output'])/1_000_000
         if summary['estimated_known_cost_usd']+reserve>self.limit:
             self.halt_reason='spending_reservation_blocked'
             raise RuntimeError('Request reservation would exceed the development spending ceiling.')

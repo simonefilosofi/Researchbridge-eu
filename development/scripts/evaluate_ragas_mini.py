@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ORIGINAL = ROOT/'runtime/outreach_readiness/evaluation'
 RUN = ROOT/'runtime/ragas_mini'
 DATA = ROOT/'data/ragas_mini'
-MODEL = 'gpt-5.4-mini-2026-03-17'
+MODEL = 'claude-opus-5-5'
 EMBEDDING = 'text-embedding-3-small'
 CAP = 1.0
 
@@ -32,7 +32,7 @@ def write(path, value):
 def sha(path): return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 def ledger():
-    transport.RATES[MODEL] = {'input':.75, 'cached':.075, 'output':4.5}
+    transport.RATES[MODEL] = dict(transport.CLAUDE_RATES)
     transport.PRICING = {'checked_at':'2026-11-23',
         'sources':['https://developers.openai.com/api/docs/models/gpt-5.4-mini'],
         'notice':'USD token estimates, not invoice. Separate $1 supplementary RAGAS/custom-Mini ceiling.'}
@@ -82,7 +82,7 @@ def freeze():
         'context_precision':'Unchanged canonical pooled context order. No-reference metric measures support/usefulness for the produced answer, NOT exhaustive recall or a pure retriever ranking score: the pool mixes scientific and market candidates.',
         'answer_relevancy':'Default strictness=3, text-embedding-3-small. Applied to all 10, including clarification; standard QA metric can penalise appropriate uncertainty.',
         'scoring':'Continuous RAGAS values, no post-hoc pass threshold or composite accuracy. Compare custom fidelity/task-fit descriptively, not as interchangeable metrics. Keep every case/error/NA.',
-        'execution':'Sequential; same Mini snapshot and reasoning none. Provider and parser retries disabled. First outcomes retained. No regrading on seeing results.',
+        'execution':'Sequential; same judge snapshot ('+MODEL+'). Provider and parser retries disabled. First outcomes retained. No regrading on seeing results.',
         'hashes':{str(p.relative_to(ROOT)):sha(p) for p in files}}
     write(DATA/'protocol.json', protocol)
     freeze_packages = subprocess.check_output([sys.executable,'-m','pip','freeze'],text=True) if importlib.util.find_spec('pip') else None
@@ -110,6 +110,12 @@ def adapters(paid):
             results = []
             for _ in range(n):
                 maximum = 4096 if self.stage=='faithfulness' else 768
+                if MODEL.startswith('claude-'):
+                    # RAGAS prompts already ask for JSON; Claude has no json_object mode, so its text is parsed by RAGAS.
+                    response = paid.request('anthropic_messages', api.anthropic_client.payload(
+                        [{'role':'user','content':prompt.to_string()}], MODEL, maximum), timeout=120)
+                    results.append(Generation(text=api.anthropic_client.text(response)))
+                    continue
                 response = paid.request('responses', {'model':MODEL,
                     'input':[{'role':'user','content':prompt.to_string()}], 'store':False,
                     'max_output_tokens':maximum,'reasoning':{'effort':'none'},

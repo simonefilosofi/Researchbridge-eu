@@ -12,7 +12,7 @@ PRIMARY=('F01','F02','F03','F08');OBSERVATIONS=PRIMARY+('F01R2','F03R2');RAGAS_C
 read=prep.load;write=prep.save
 
 def ledger():
-    api.load_environment();transport.RATES[pilot.candidate.MODEL]={'input':2.5,'cached':.25,'output':15.};transport.RATES[ragas_adapter.MODEL]={'input':.75,'cached':.075,'output':4.5}
+    api.load_environment();transport.RATES[pilot.candidate.MODEL]={'input':2.5,'cached':.25,'output':15.};transport.RATES[ragas_adapter.MODEL]=dict(transport.CLAUDE_RATES)
     transport.PRICING={'checked_at':'2026-11-23','notice':'Standard USD token estimates, not invoice. $1.21 V3 cap plus frozen prior $0.78602041 stays below original $2 pilot budget.', 'sources':['https://developers.openai.com/api/docs/models/gpt-5.4','https://developers.openai.com/api/docs/models/gpt-5.4-mini','https://developers.openai.com/api/docs/models/text-embedding-3-small']}
     provider=api.request
     def retain(endpoint,payload,timeout=90):

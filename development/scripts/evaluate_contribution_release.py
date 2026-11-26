@@ -12,13 +12,13 @@ except ImportError:
     import evaluate_realistic_workflow as shared,academic_matching as academic
     import revised_discovery,guided_market as market,openai_client as api,evaluation_transport as transport
 ROOT=Path(__file__).resolve().parent.parent;DATA=ROOT/'data/contribution_release';RUN=ROOT/'runtime/contribution_release'
-JUDGE='gpt-5.4-2026-03-05';CAP=5.
+JUDGE='claude-opus-5-5';CAP=5.
 read=shared.read;write=shared.write;sha=shared.e.sha
 
 def bind():
     shared.RUN=RUN;shared.DATA=DATA;shared.JUDGES={'strong':JUDGE};shared.bind();shared.repair.RUN=RUN
 def ledger():
-    transport.RATES[JUDGE]={'input':2.5,'cached':.25,'output':15.}
+    transport.RATES[JUDGE]=dict(transport.CLAUDE_RATES)
     transport.RATES[market.MATCHER]={'input':.75,'cached':.075,'output':4.5}
     transport.PRICING={'checked_at':'2026-11-23','sources':['https://developers.openai.com/api/docs/models/gpt-5.4','https://developers.openai.com/api/docs/models/gpt-5.4-mini'],
         'notice':'Standard USD token estimates. Separate cumulative $5 contribution-repair development plus final ceiling. No automatic budget increase.'}

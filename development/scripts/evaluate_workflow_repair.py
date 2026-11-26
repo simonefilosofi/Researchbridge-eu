@@ -17,7 +17,7 @@ ROOT=old.ROOT;RUN=ROOT/'runtime/workflow_repair';DATA=ROOT/'data/workflow_repair
 BASE_PACKET=old.packet
 
 def ledger():
-    transport.RATES[old.JUDGE]={'input':2.5,'cached':.25,'output':15.};transport.PRICING={'checked_at':'2026-11-22','sources':['https://developers.openai.com/api/docs/models/gpt-5.4','https://developers.openai.com/api/docs/models/gpt-5.4-mini','https://developers.openai.com/api/docs/models/gpt-5.4-nano','https://developers.openai.com/api/docs/models/text-embedding-3-small'],'notice':'Repair cycle $3 ceiling, including all comparisons, development and fresh final. Recorded standard token-rate estimates, not an invoice.'}
+    transport.RATES[old.JUDGE]=dict(transport.CLAUDE_RATES);transport.PRICING={'checked_at':'2026-11-22','sources':['https://developers.openai.com/api/docs/models/gpt-5.4','https://developers.openai.com/api/docs/models/gpt-5.4-mini','https://developers.openai.com/api/docs/models/gpt-5.4-nano','https://developers.openai.com/api/docs/models/text-embedding-3-small'],'notice':'Repair cycle $3 ceiling, including all comparisons, development and fresh final. Recorded standard token-rate estimates, not an invoice.'}
     api.load_environment();provider=api.request
     def retain(endpoint,payload,timeout=90):
         seq=len(list((RUN/'ledger').glob('*.json')));old.write(RUN/'requests'/f'{seq:05d}.json',{'endpoint':endpoint,'payload':payload});result=provider(endpoint,payload,timeout=timeout);old.write(RUN/'responses'/f'{seq:05d}.json',result);return result

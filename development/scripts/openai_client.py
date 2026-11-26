@@ -8,8 +8,10 @@ import urllib.request
 
 try:
     from .execution_budget import current_budget
+    from . import anthropic_client
 except ImportError:
     from execution_budget import current_budget
+    import anthropic_client
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_EMBEDDING_MODEL = 'text-embedding-3-small'
@@ -39,8 +41,11 @@ class NoRedirects(urllib.request.HTTPRedirectHandler):
 def request(endpoint, payload, timeout=90):
     load_environment()
     key = os.getenv('OPENAI_API_KEY')
-    if not key:
+    if not key and endpoint != 'anthropic_messages':
         raise RuntimeError('OPENAI_API_KEY is missing. Configure the ignored local .env file or environment.')
+    if endpoint == 'anthropic_messages':
+        # Claude judges only; routed here so ledgers patching `request` still record them.
+        return anthropic_client.request(payload, timeout=timeout)
     if endpoint not in ('embeddings','responses'):
         raise ValueError('Unsupported OpenAI endpoint.')
     req = urllib.request.Request('https://api.openai.com/v1/' + endpoint,
@@ -92,6 +97,10 @@ def embed(texts, model, timeout=90):
 
 
 def structured_response(messages, schema, model, max_output_tokens=1800, timeout=90):
+    if model.startswith('claude-'):
+        # Evaluation judges on Claude: same call contract, Anthropic structured outputs.
+        response=tracked_request('anthropic_messages',anthropic_client.payload(messages,model,max_output_tokens,schema),timeout=timeout)
+        return anthropic_client.parse_structured(response,schema),response.get('usage',{}),response.get('model',model)
     payload={'model':model,'input':messages,'store':False,'max_output_tokens':max_output_tokens,
              'text':{'format':{'type':'json_schema','name':'research_connections','strict':True,'schema':schema}}}
     if model.startswith('gpt-5'):

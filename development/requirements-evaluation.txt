@@ -1,2 +1,4 @@
 # Optional RAGAS experiment only; not required to run the application.
 ragas==0.4.4
+# Claude Opus judge (evaluation only).
+anthropic==2.14.0

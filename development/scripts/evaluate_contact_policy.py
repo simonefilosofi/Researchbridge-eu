@@ -29,7 +29,7 @@ def observations():
     return rows
 
 def ledger():
-    transport.RATES[shared.e.JUDGE]={'input':2.5,'cached':.25,'output':15.};transport.RATES[shared.MINI]={'input':.75,'cached':.075,'output':4.5}
+    transport.RATES[shared.e.JUDGE]=dict(transport.CLAUDE_RATES);transport.RATES[shared.MINI]={'input':.75,'cached':.075,'output':4.5}
     transport.PRICING={'checked_at':'2026-11-22','sources':['https://developers.openai.com/api/docs/models/gpt-5.4','https://developers.openai.com/api/docs/models/gpt-5.4-mini'],'notice':'Standard token-rate estimates, not invoices. Separate $2 cap for contact-policy comparison; prior studies unchanged.'}
     shared.api.load_environment();provider=shared.api.request
     def retain(endpoint,payload,timeout=90):

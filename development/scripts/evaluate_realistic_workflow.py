@@ -19,7 +19,7 @@ def observations():
 def bind():e.RUN=RUN;e.DATA=DATA
 
 def ledger():
-    transport.RATES[e.JUDGE]={'input':2.5,'cached':.25,'output':15.};transport.RATES[MINI]={'input':.75,'cached':.075,'output':4.5}
+    transport.RATES[e.JUDGE]=dict(transport.CLAUDE_RATES);transport.RATES[MINI]={'input':.75,'cached':.075,'output':4.5}
     transport.PRICING={'checked_at':'2026-11-22','sources':['https://developers.openai.com/api/docs/models/gpt-5.4','https://developers.openai.com/api/docs/models/gpt-5.4-mini','https://developers.openai.com/api/docs/models/text-embedding-3-small'],'notice':'Standard USD token estimates, not invoice. Separate cumulative $3 ceiling for this entire synthetic study.'}
     api.load_environment();provider=api.request
     def retain(endpoint,payload,timeout=90):

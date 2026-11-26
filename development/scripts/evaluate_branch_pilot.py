@@ -19,7 +19,7 @@ FILES=['scripts/evaluate_branch_pilot.py','scripts/prepare_branch_evaluation.py'
 def ledger():
     api.load_environment()
     transport.RATES[candidate.MODEL]={'input':2.5,'cached':.25,'output':15.}
-    transport.RATES[ragas_adapter.MODEL]={'input':.75,'cached':.075,'output':4.5}
+    transport.RATES[ragas_adapter.MODEL]=dict(transport.CLAUDE_RATES)
     transport.PRICING={'checked_at':'2026-11-23','sources':['https://developers.openai.com/api/docs/models/gpt-5.4','https://developers.openai.com/api/docs/models/gpt-5.4-mini','https://developers.openai.com/api/docs/models/text-embedding-3-small'],'notice':'USD token estimates, not invoice. One cumulative $2 ceiling for both fresh arms, drafts, RAGAS and metric embeddings. No automatic increase.'}
     provider=api.request
     def retain(endpoint,payload,timeout=90):
@@ -68,7 +68,7 @@ def freeze():
         'scope':'Four consumed synthetic requests, chosen before new execution: heat measurements/direct, forest method/complementary, coating weak overlap, unsupported investor/optional academic. Paired development diagnostic, not held-out evaluation or production accuracy.',
         'comparison':'Fresh previous and candidate selections, verification and model drafts through actual WebApplication jobs. Shared frozen planner/retrieval packets and contacts; no new planning/retrieval or corpus embeddings. Archived previous three modules restored in isolation; candidate receives full request context as its actual prepare contract now does. Everything else unchanged.',
         'labels':'Existing source labels precede historical answers; reused unchanged after exact source/recipient checks. They are same-family model judgements, not human truth. No new paid custom overall judge, strict full-workflow score, 8/10 target or favourable grade selection.',
-        'ragas_version':version,'ragas_judge':ragas_adapter.MODEL,'embedding_model':ragas_adapter.EMBEDDING,'reasoning':'none','faithfulness_max_output_tokens':4096,'other_metric_max_output_tokens':768,'relevance_strictness':3,
+        'ragas_version':version,'ragas_judge':ragas_adapter.MODEL,'embedding_model':ragas_adapter.EMBEDDING,'reasoning':'effort '+api.anthropic_client.JUDGE_EFFORT if ragas_adapter.MODEL.startswith('claude-') else 'none','faithfulness_max_output_tokens':max(4096,api.anthropic_client.MIN_MAX_TOKENS) if ragas_adapter.MODEL.startswith('claude-') else 4096,'other_metric_max_output_tokens':max(768,api.anthropic_client.MIN_MAX_TOKENS) if ragas_adapter.MODEL.startswith('claude-') else 768,'relevance_strictness':3,
         'metrics':['recommendation_faithfulness','answer_relevancy','context_precision_at_3','email_faithfulness'],
         'context_precision':'Actual unchanged first three retrieved sources per branch, never selected-source filtering. Standard RAGAS no-reference context precision on this fixed prefix; not full-pool precision or exhaustive recall.',
         'rendering':'Same deterministic branch adapter in both arms: generated visible recommendation text/selected quote/contact cautions, source-reader descriptions as full contexts; email body verbatim with bound source and labelled user research/sender reference. Branch-task projection retains full original request separately.',
