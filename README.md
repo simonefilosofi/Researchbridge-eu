@@ -14,6 +14,7 @@ python3 scripts/prepare_release.py restore
 ./run.sh
 ```
 
+
 Open http://127.0.0.1:8765. Requires Python 3.11+ and no package installation. Local search and template drafts work without an API key; for AI matching, copy `.env.example` to `.env` and add your own OpenAI key.
 
 Verify the saved results offline, with no API calls:
